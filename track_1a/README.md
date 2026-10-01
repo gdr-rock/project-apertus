@@ -96,6 +96,15 @@ The total score for the team is calculated from two parts. Part 1 is the sum of 
 
 ## Support
 
+### Local API test
+
+Create `.env` in `track_1a/` using `.env.example` and set your API key.
+Run `python run.py` from `track_1a/` with your virtual environment active.
+
+The configured endpoint exposes `apertus-v1.5-70b` and `apertus-v1.5-8b`.
+Set `APERTUS_MODEL` in `.env` to select one; the default is
+`apertus-v1.5-70b`. The generic model name `apertus` returns a 403 error.
+
 ### Licensing requirements
 Please check our Terms & Conditions (6. What you build is open source):
 https://hackapertus.ch/terms-and-conditions
