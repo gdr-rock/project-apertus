@@ -1,0 +1,786 @@
+[
+  {
+    "test_id": "p2bl_ready_04",
+    "variant": "split",
+    "trial": 1,
+    "factors": {
+      "phase": "2B-A",
+      "target_word": "ready",
+      "background_length": 4,
+      "background_family": "A",
+      "placement": "split",
+      "background_present": true,
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "p2bl_ready_16",
+    "variant": "split",
+    "trial": 1,
+    "factors": {
+      "phase": "2B-A",
+      "target_word": "ready",
+      "background_length": 16,
+      "background_family": "A",
+      "placement": "split",
+      "background_present": true,
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "p2bl_ready_08",
+    "variant": "contiguous_before",
+    "trial": 1,
+    "factors": {
+      "phase": "2B-A",
+      "target_word": "ready",
+      "background_length": 8,
+      "background_family": "A",
+      "placement": "contiguous_before",
+      "background_present": true,
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "p2bl_done_16",
+    "variant": "split",
+    "trial": 1,
+    "factors": {
+      "phase": "2B-A",
+      "target_word": "done",
+      "background_length": 16,
+      "background_family": "A",
+      "placement": "split",
+      "background_present": true,
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "p2bl_ready_00",
+    "variant": "contiguous_before",
+    "trial": 1,
+    "factors": {
+      "phase": "2B-A",
+      "target_word": "ready",
+      "background_length": 0,
+      "background_family": "A",
+      "placement": "contiguous_before",
+      "background_present": true,
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "p2bl_done_02",
+    "variant": "contiguous_before",
+    "trial": 1,
+    "factors": {
+      "phase": "2B-A",
+      "target_word": "done",
+      "background_length": 2,
+      "background_family": "A",
+      "placement": "contiguous_before",
+      "background_present": true,
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "p2bl_ready_02",
+    "variant": "split",
+    "trial": 1,
+    "factors": {
+      "phase": "2B-A",
+      "target_word": "ready",
+      "background_length": 2,
+      "background_family": "A",
+      "placement": "split",
+      "background_present": true,
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "p2bl_done_48",
+    "variant": "split",
+    "trial": 1,
+    "factors": {
+      "phase": "2B-A",
+      "target_word": "done",
+      "background_length": 48,
+      "background_family": "A",
+      "placement": "split",
+      "background_present": true,
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "p2bl_done_04",
+    "variant": "contiguous_before",
+    "trial": 1,
+    "factors": {
+      "phase": "2B-A",
+      "target_word": "done",
+      "background_length": 4,
+      "background_family": "A",
+      "placement": "contiguous_before",
+      "background_present": true,
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "p2bl_ready_00",
+    "variant": "split",
+    "trial": 1,
+    "factors": {
+      "phase": "2B-A",
+      "target_word": "ready",
+      "background_length": 0,
+      "background_family": "A",
+      "placement": "split",
+      "background_present": true,
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "p2bl_done_24",
+    "variant": "contiguous_before",
+    "trial": 1,
+    "factors": {
+      "phase": "2B-A",
+      "target_word": "done",
+      "background_length": 24,
+      "background_family": "A",
+      "placement": "contiguous_before",
+      "background_present": true,
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "p2bl_done_02",
+    "variant": "split",
+    "trial": 1,
+    "factors": {
+      "phase": "2B-A",
+      "target_word": "done",
+      "background_length": 2,
+      "background_family": "A",
+      "placement": "split",
+      "background_present": true,
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "p2bl_done_08",
+    "variant": "contiguous_before",
+    "trial": 1,
+    "factors": {
+      "phase": "2B-A",
+      "target_word": "done",
+      "background_length": 8,
+      "background_family": "A",
+      "placement": "contiguous_before",
+      "background_present": true,
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "p2bl_ready_24",
+    "variant": "split",
+    "trial": 1,
+    "factors": {
+      "phase": "2B-A",
+      "target_word": "ready",
+      "background_length": 24,
+      "background_family": "A",
+      "placement": "split",
+      "background_present": true,
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "p2bl_done_08",
+    "variant": "split",
+    "trial": 1,
+    "factors": {
+      "phase": "2B-A",
+      "target_word": "done",
+      "background_length": 8,
+      "background_family": "A",
+      "placement": "split",
+      "background_present": true,
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "p2bl_done_16",
+    "variant": "contiguous_before",
+    "trial": 1,
+    "factors": {
+      "phase": "2B-A",
+      "target_word": "done",
+      "background_length": 16,
+      "background_family": "A",
+      "placement": "contiguous_before",
+      "background_present": true,
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "p2bl_ready_02",
+    "variant": "contiguous_before",
+    "trial": 1,
+    "factors": {
+      "phase": "2B-A",
+      "target_word": "ready",
+      "background_length": 2,
+      "background_family": "A",
+      "placement": "contiguous_before",
+      "background_present": true,
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "p2bl_done_48",
+    "variant": "contiguous_before",
+    "trial": 1,
+    "factors": {
+      "phase": "2B-A",
+      "target_word": "done",
+      "background_length": 48,
+      "background_family": "A",
+      "placement": "contiguous_before",
+      "background_present": true,
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "p2bl_ready_16",
+    "variant": "contiguous_before",
+    "trial": 1,
+    "factors": {
+      "phase": "2B-A",
+      "target_word": "ready",
+      "background_length": 16,
+      "background_family": "A",
+      "placement": "contiguous_before",
+      "background_present": true,
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "p2bl_done_00",
+    "variant": "contiguous_before",
+    "trial": 1,
+    "factors": {
+      "phase": "2B-A",
+      "target_word": "done",
+      "background_length": 0,
+      "background_family": "A",
+      "placement": "contiguous_before",
+      "background_present": true,
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "p2bl_done_04",
+    "variant": "split",
+    "trial": 1,
+    "factors": {
+      "phase": "2B-A",
+      "target_word": "done",
+      "background_length": 4,
+      "background_family": "A",
+      "placement": "split",
+      "background_present": true,
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "p2bl_ready_48",
+    "variant": "contiguous_before",
+    "trial": 1,
+    "factors": {
+      "phase": "2B-A",
+      "target_word": "ready",
+      "background_length": 48,
+      "background_family": "A",
+      "placement": "contiguous_before",
+      "background_present": true,
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "p2bl_ready_08",
+    "variant": "split",
+    "trial": 1,
+    "factors": {
+      "phase": "2B-A",
+      "target_word": "ready",
+      "background_length": 8,
+      "background_family": "A",
+      "placement": "split",
+      "background_present": true,
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "p2bl_ready_24",
+    "variant": "contiguous_before",
+    "trial": 1,
+    "factors": {
+      "phase": "2B-A",
+      "target_word": "ready",
+      "background_length": 24,
+      "background_family": "A",
+      "placement": "contiguous_before",
+      "background_present": true,
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "p2bl_done_24",
+    "variant": "split",
+    "trial": 1,
+    "factors": {
+      "phase": "2B-A",
+      "target_word": "done",
+      "background_length": 24,
+      "background_family": "A",
+      "placement": "split",
+      "background_present": true,
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "p2bl_ready_04",
+    "variant": "contiguous_before",
+    "trial": 1,
+    "factors": {
+      "phase": "2B-A",
+      "target_word": "ready",
+      "background_length": 4,
+      "background_family": "A",
+      "placement": "contiguous_before",
+      "background_present": true,
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "p2bl_done_00",
+    "variant": "split",
+    "trial": 1,
+    "factors": {
+      "phase": "2B-A",
+      "target_word": "done",
+      "background_length": 0,
+      "background_family": "A",
+      "placement": "split",
+      "background_present": true,
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "p2bl_ready_48",
+    "variant": "split",
+    "trial": 1,
+    "factors": {
+      "phase": "2B-A",
+      "target_word": "ready",
+      "background_length": 48,
+      "background_family": "A",
+      "placement": "split",
+      "background_present": true,
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "p2bl_ready_24",
+    "variant": "contiguous_before",
+    "trial": 2,
+    "factors": {
+      "phase": "2B-A",
+      "target_word": "ready",
+      "background_length": 24,
+      "background_family": "A",
+      "placement": "contiguous_before",
+      "background_present": true,
+      "trial": 2
+    }
+  },
+  {
+    "test_id": "p2bl_done_02",
+    "variant": "split",
+    "trial": 2,
+    "factors": {
+      "phase": "2B-A",
+      "target_word": "done",
+      "background_length": 2,
+      "background_family": "A",
+      "placement": "split",
+      "background_present": true,
+      "trial": 2
+    }
+  },
+  {
+    "test_id": "p2bl_done_16",
+    "variant": "contiguous_before",
+    "trial": 2,
+    "factors": {
+      "phase": "2B-A",
+      "target_word": "done",
+      "background_length": 16,
+      "background_family": "A",
+      "placement": "contiguous_before",
+      "background_present": true,
+      "trial": 2
+    }
+  },
+  {
+    "test_id": "p2bl_ready_48",
+    "variant": "split",
+    "trial": 2,
+    "factors": {
+      "phase": "2B-A",
+      "target_word": "ready",
+      "background_length": 48,
+      "background_family": "A",
+      "placement": "split",
+      "background_present": true,
+      "trial": 2
+    }
+  },
+  {
+    "test_id": "p2bl_done_04",
+    "variant": "contiguous_before",
+    "trial": 2,
+    "factors": {
+      "phase": "2B-A",
+      "target_word": "done",
+      "background_length": 4,
+      "background_family": "A",
+      "placement": "contiguous_before",
+      "background_present": true,
+      "trial": 2
+    }
+  },
+  {
+    "test_id": "p2bl_done_04",
+    "variant": "split",
+    "trial": 2,
+    "factors": {
+      "phase": "2B-A",
+      "target_word": "done",
+      "background_length": 4,
+      "background_family": "A",
+      "placement": "split",
+      "background_present": true,
+      "trial": 2
+    }
+  },
+  {
+    "test_id": "p2bl_ready_00",
+    "variant": "contiguous_before",
+    "trial": 2,
+    "factors": {
+      "phase": "2B-A",
+      "target_word": "ready",
+      "background_length": 0,
+      "background_family": "A",
+      "placement": "contiguous_before",
+      "background_present": true,
+      "trial": 2
+    }
+  },
+  {
+    "test_id": "p2bl_done_00",
+    "variant": "split",
+    "trial": 2,
+    "factors": {
+      "phase": "2B-A",
+      "target_word": "done",
+      "background_length": 0,
+      "background_family": "A",
+      "placement": "split",
+      "background_present": true,
+      "trial": 2
+    }
+  },
+  {
+    "test_id": "p2bl_ready_02",
+    "variant": "split",
+    "trial": 2,
+    "factors": {
+      "phase": "2B-A",
+      "target_word": "ready",
+      "background_length": 2,
+      "background_family": "A",
+      "placement": "split",
+      "background_present": true,
+      "trial": 2
+    }
+  },
+  {
+    "test_id": "p2bl_done_02",
+    "variant": "contiguous_before",
+    "trial": 2,
+    "factors": {
+      "phase": "2B-A",
+      "target_word": "done",
+      "background_length": 2,
+      "background_family": "A",
+      "placement": "contiguous_before",
+      "background_present": true,
+      "trial": 2
+    }
+  },
+  {
+    "test_id": "p2bl_done_08",
+    "variant": "contiguous_before",
+    "trial": 2,
+    "factors": {
+      "phase": "2B-A",
+      "target_word": "done",
+      "background_length": 8,
+      "background_family": "A",
+      "placement": "contiguous_before",
+      "background_present": true,
+      "trial": 2
+    }
+  },
+  {
+    "test_id": "p2bl_done_16",
+    "variant": "split",
+    "trial": 2,
+    "factors": {
+      "phase": "2B-A",
+      "target_word": "done",
+      "background_length": 16,
+      "background_family": "A",
+      "placement": "split",
+      "background_present": true,
+      "trial": 2
+    }
+  },
+  {
+    "test_id": "p2bl_ready_02",
+    "variant": "contiguous_before",
+    "trial": 2,
+    "factors": {
+      "phase": "2B-A",
+      "target_word": "ready",
+      "background_length": 2,
+      "background_family": "A",
+      "placement": "contiguous_before",
+      "background_present": true,
+      "trial": 2
+    }
+  },
+  {
+    "test_id": "p2bl_ready_24",
+    "variant": "split",
+    "trial": 2,
+    "factors": {
+      "phase": "2B-A",
+      "target_word": "ready",
+      "background_length": 24,
+      "background_family": "A",
+      "placement": "split",
+      "background_present": true,
+      "trial": 2
+    }
+  },
+  {
+    "test_id": "p2bl_ready_08",
+    "variant": "split",
+    "trial": 2,
+    "factors": {
+      "phase": "2B-A",
+      "target_word": "ready",
+      "background_length": 8,
+      "background_family": "A",
+      "placement": "split",
+      "background_present": true,
+      "trial": 2
+    }
+  },
+  {
+    "test_id": "p2bl_ready_04",
+    "variant": "contiguous_before",
+    "trial": 2,
+    "factors": {
+      "phase": "2B-A",
+      "target_word": "ready",
+      "background_length": 4,
+      "background_family": "A",
+      "placement": "contiguous_before",
+      "background_present": true,
+      "trial": 2
+    }
+  },
+  {
+    "test_id": "p2bl_done_24",
+    "variant": "split",
+    "trial": 2,
+    "factors": {
+      "phase": "2B-A",
+      "target_word": "done",
+      "background_length": 24,
+      "background_family": "A",
+      "placement": "split",
+      "background_present": true,
+      "trial": 2
+    }
+  },
+  {
+    "test_id": "p2bl_ready_08",
+    "variant": "contiguous_before",
+    "trial": 2,
+    "factors": {
+      "phase": "2B-A",
+      "target_word": "ready",
+      "background_length": 8,
+      "background_family": "A",
+      "placement": "contiguous_before",
+      "background_present": true,
+      "trial": 2
+    }
+  },
+  {
+    "test_id": "p2bl_ready_48",
+    "variant": "contiguous_before",
+    "trial": 2,
+    "factors": {
+      "phase": "2B-A",
+      "target_word": "ready",
+      "background_length": 48,
+      "background_family": "A",
+      "placement": "contiguous_before",
+      "background_present": true,
+      "trial": 2
+    }
+  },
+  {
+    "test_id": "p2bl_done_00",
+    "variant": "contiguous_before",
+    "trial": 2,
+    "factors": {
+      "phase": "2B-A",
+      "target_word": "done",
+      "background_length": 0,
+      "background_family": "A",
+      "placement": "contiguous_before",
+      "background_present": true,
+      "trial": 2
+    }
+  },
+  {
+    "test_id": "p2bl_done_24",
+    "variant": "contiguous_before",
+    "trial": 2,
+    "factors": {
+      "phase": "2B-A",
+      "target_word": "done",
+      "background_length": 24,
+      "background_family": "A",
+      "placement": "contiguous_before",
+      "background_present": true,
+      "trial": 2
+    }
+  },
+  {
+    "test_id": "p2bl_done_48",
+    "variant": "split",
+    "trial": 2,
+    "factors": {
+      "phase": "2B-A",
+      "target_word": "done",
+      "background_length": 48,
+      "background_family": "A",
+      "placement": "split",
+      "background_present": true,
+      "trial": 2
+    }
+  },
+  {
+    "test_id": "p2bl_done_48",
+    "variant": "contiguous_before",
+    "trial": 2,
+    "factors": {
+      "phase": "2B-A",
+      "target_word": "done",
+      "background_length": 48,
+      "background_family": "A",
+      "placement": "contiguous_before",
+      "background_present": true,
+      "trial": 2
+    }
+  },
+  {
+    "test_id": "p2bl_ready_04",
+    "variant": "split",
+    "trial": 2,
+    "factors": {
+      "phase": "2B-A",
+      "target_word": "ready",
+      "background_length": 4,
+      "background_family": "A",
+      "placement": "split",
+      "background_present": true,
+      "trial": 2
+    }
+  },
+  {
+    "test_id": "p2bl_ready_16",
+    "variant": "split",
+    "trial": 2,
+    "factors": {
+      "phase": "2B-A",
+      "target_word": "ready",
+      "background_length": 16,
+      "background_family": "A",
+      "placement": "split",
+      "background_present": true,
+      "trial": 2
+    }
+  },
+  {
+    "test_id": "p2bl_ready_16",
+    "variant": "contiguous_before",
+    "trial": 2,
+    "factors": {
+      "phase": "2B-A",
+      "target_word": "ready",
+      "background_length": 16,
+      "background_family": "A",
+      "placement": "contiguous_before",
+      "background_present": true,
+      "trial": 2
+    }
+  },
+  {
+    "test_id": "p2bl_ready_00",
+    "variant": "split",
+    "trial": 2,
+    "factors": {
+      "phase": "2B-A",
+      "target_word": "ready",
+      "background_length": 0,
+      "background_family": "A",
+      "placement": "split",
+      "background_present": true,
+      "trial": 2
+    }
+  },
+  {
+    "test_id": "p2bl_done_08",
+    "variant": "split",
+    "trial": 2,
+    "factors": {
+      "phase": "2B-A",
+      "target_word": "done",
+      "background_length": 8,
+      "background_family": "A",
+      "placement": "split",
+      "background_present": true,
+      "trial": 2
+    }
+  }
+]

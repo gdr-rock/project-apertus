@@ -1,0 +1,36 @@
+{
+  "historical_files_checked": 36,
+  "historical_changes": [],
+  "new_api_calls": 144,
+  "runs": {
+    "phase2a": {
+      "calls": 64,
+      "schedule_seed": 20261004,
+      "started_at": "2026-10-04T14:58:13.048156+00:00",
+      "finished_at": "2026-10-04T14:58:25.926994+00:00",
+      "all_schedule_and_request_checks_passed": true
+    },
+    "phase2b_length": {
+      "calls": 56,
+      "schedule_seed": 20261005,
+      "started_at": "2026-10-04T14:59:34.862359+00:00",
+      "finished_at": "2026-10-04T14:59:44.957227+00:00",
+      "all_schedule_and_request_checks_passed": true
+    },
+    "phase2b_background": {
+      "calls": 24,
+      "schedule_seed": 20261006,
+      "started_at": "2026-10-04T15:00:15.447981+00:00",
+      "finished_at": "2026-10-04T15:00:20.358908+00:00",
+      "all_schedule_and_request_checks_passed": true
+    }
+  },
+  "user_messages_identical_across_trials": true,
+  "cells_with_output_variation": [],
+  "api_token_usage": {
+    "completion_tokens": 330,
+    "prompt_tokens": 89460,
+    "total_tokens": 89790
+  },
+  "inference_and_logger_unchanged_during_phase2": true
+}

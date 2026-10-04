@@ -1,0 +1,15 @@
+{
+  "created_at": "2026-10-04T14:59:15.167125+00:00",
+  "phase2a_analysis_sha256": "7358708514a227f2891c80c7b7b83a71117ca77853ee3d2f8ac88c68452dda43",
+  "length_targets": [
+    "ready",
+    "done"
+  ],
+  "selection_rule": "At least one split failure with all six contiguous controls correct; most split failures, then original target-list order.",
+  "length_calls": 56,
+  "background_calls": 24,
+  "scheduling_seeds": {
+    "length": 20261005,
+    "background": 20261006
+  }
+}

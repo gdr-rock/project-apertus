@@ -1,0 +1,46 @@
+{
+  "categories": {
+    "A": false,
+    "B": false,
+    "C": false,
+    "D": true,
+    "E": false
+  },
+  "reproducible_split_specific_targets": [
+    "ready"
+  ],
+  "length_criteria": {
+    "done": {
+      "split_failure_counts_ordered_by_length": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "low_length_correct": 6,
+      "high_length_wrong": 0,
+      "criterion_met": false
+    },
+    "ready": {
+      "split_failure_counts_ordered_by_length": [
+        0,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "low_length_correct": 2,
+      "high_length_wrong": 6,
+      "criterion_met": false
+    }
+  },
+  "qualifying_background_modes": {
+    "A": "bench",
+    "B": "calm"
+  }
+}

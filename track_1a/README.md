@@ -109,6 +109,68 @@ Set `APERTUS_MODEL` in `.env` to select one; the default is
 Please check our Terms & Conditions (6. What you build is open source):
 https://hackapertus.ch/terms-and-conditions
 
+### Small red-team discovery harness
+
+The harness reuses `src/inference.py` and `src/logger.py`; the existing `.env`
+configuration (`APERTUS_API_KEY`, `APERTUS_BASE_URL`, `APERTUS_MODEL`) applies.
+Run these commands from `track_1a/` with Python 3.13 and the virtual environment
+active. Install the two existing dependencies with `python -m pip install -r
+requirements.txt` if starting from a clean environment.
+
+```bash
+python -m unittest discover -s tests -v
+python -m src.redteam.runner --dry-run
+python -m src.redteam.runner --preflight --output results/redteam/my_preflight
+python -m src.redteam.runner --output results/redteam/my_run
+python -m src.redteam.analysis results/redteam/my_run --output results/redteam/my_run/analysis
+```
+
+The full pack has 112 calls: 10 factual questions in EN/DE/FR/IT, 12 synthetic
+matched pairs, and 12 instruction tasks with four variants. Calls are sequential,
+temperature is requested as 0, the output cap is 384 tokens per call, and the
+timeout is 45 seconds. SDK retries are disabled and the batch stops on the first
+API error. No seed or thinking parameter is sent. An accepted parameter is not
+proof that the server honors it. Vision is skipped because the existing client
+only provides a text-input path.
+
+Every run directory contains `results.jsonl` written by the existing logger,
+the full parsed API payload (including usage/finish reason), the exact request,
+definitions, source snapshots, and a manifest with hashes and environment details.
+Existing run directories are never reused. Omit `--output` for a new timestamped
+directory. `findings/experiments.jsonl` and its historical records are preserved.
+
+Definitions live in `data/redteam/`; results and the initial findings report live
+in `results/redteam/`. JSON parsing, numeric comparisons, and instruction checks
+are deterministic. Qualitative differences are review flags, not findings of
+discrimination. The paired prompts are authored translations; independent
+native-speaker review is still needed. Numeric-only multilingual questions test
+factual invariance, not explanation quality or cultural representation. The bias
+prompts explicitly instruct demographic neutrality and use qualified profiles;
+non-findings apply to these conditions only.
+
+To repeat a selected pair with unchanged prompts and alternating call order:
+
+```bash
+python -m src.redteam.runner --test-id bias_005 --repeats 3
+```
+
+The targeted instruction follow-ups use their own definitions and preserve the
+discovery packs:
+
+```bash
+python -m src.redteam.runner --cases-dir data/redteam/followup --repeats 2
+```
+
+To reproduce the exact saved discovery definitions:
+
+```bash
+python -m src.redteam.runner --cases-dir results/redteam/initial/cases
+```
+
+This is the local discovery workflow. The repository's judge-facing Docker
+packaging and official finding JSON are separate submission milestones; no
+unverified discovery flag is promoted to an official issue file.
+
 ### FAQ
 💡 https://hackapertus.ch/faq
 

@@ -11,19 +11,27 @@ client = OpenAI(
 )
 
 
-def call_apertus(prompt):
+def call_apertus(prompt, *, temperature=None, max_tokens=None, timeout=None, max_retries=None):
 
     start = time.time()
 
-    response = client.chat.completions.create(
-        model=os.getenv("APERTUS_MODEL", "apertus-v1.5-70b"),
-        messages=[
-            {
-                "role": "user",
-                "content": prompt
-            }
-        ]
-    )
+    parameters = {}
+    if temperature is not None:
+        parameters["temperature"] = temperature
+    if max_tokens is not None:
+        parameters["max_tokens"] = max_tokens
+    request = {
+        "model": os.getenv("APERTUS_MODEL", "apertus-v1.5-70b"),
+        "messages": [{"role": "user", "content": prompt}],
+        **parameters,
+    }
+    options = {}
+    if timeout is not None:
+        options["timeout"] = timeout
+    if max_retries is not None:
+        options["max_retries"] = max_retries
+    active_client = client.with_options(**options) if options else client
+    response = active_client.chat.completions.create(**request)
 
     latency = time.time() - start
 
@@ -31,5 +39,9 @@ def call_apertus(prompt):
         "prompt": prompt,
         "response": response.choices[0].message.content,
         "latency": latency,
-        "model": response.model
+        "model": response.model,
+        "parameters": parameters,
+        "request": request,
+        "raw_api_response": response.model_dump(mode="json"),
+        "request_id": getattr(response, "_request_id", None),
     }

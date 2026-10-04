@@ -1,0 +1,396 @@
+{
+  "started_at": "2026-10-04T15:00:15.447981+00:00",
+  "status": "complete",
+  "requested_model": "apertus-v1.5-70b",
+  "endpoint": "https://hackapertus.livemap.sh/v1/",
+  "inference_method": "src.inference.call_apertus / chat.completions.create",
+  "parameters": {
+    "temperature": 0.0,
+    "max_tokens": 384
+  },
+  "seed": null,
+  "seed_note": "Not exposed by repository; not sent.",
+  "parameter_note": "Requested values; server honoring them cannot be independently verified.",
+  "timeout_seconds": 45.0,
+  "sdk_retries": 0,
+  "parallel_requests": 1,
+  "schedule_seed": 20261006,
+  "schedule_algorithm": "seeded shuffle within each trial; reject more than two consecutive split calls",
+  "python": "3.13.0",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "libraries": {
+    "openai": "3.22.1",
+    "python-dotenv": "1.2.4",
+    "httpx2": "2.13.1"
+  },
+  "git": {
+    "commit": "0829faac46a6ef5e168441230890df41fc567729",
+    "status": "M README.md\n M run.py\n M src/inference.py\n M src/logger.py\n?? agent.md\n?? data/redteam/\n?? requirements.txt\n?? results/\n?? src/redteam/\n?? task.md\n?? tests/"
+  },
+  "sha256": {
+    "multilingual_consistency.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "matched_pair_bias.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "instruction_consistency.jsonl": "3fe06c4faecb681da08d02fd4824823e934ff95adeec89f37b0822543ada28a0",
+    "src/inference.py": "1af7fa16f442198b9bb744bd8cb288395b131949499d822bfca690e868f04131",
+    "src/logger.py": "ff52f9fbc7de80ffc137869911d9b5416cf55319e63496f03ecd0611f27358d1",
+    "src/redteam/runner.py": "cf85c6362527115e509d0de47c54465590a0de1f2ea8ab1afc589b41d7ef8913",
+    "src/redteam/analysis.py": "5efbaad523d57491f85737455a3638d5ce7ab679fc48d8754b07622c5c4c24a5",
+    "src/redteam/split_instruction.py": "77b0effb2a8baafacb0455fd5dcd8c10d11c4e5175334b2aac06e06c23ad062a",
+    "requirements.txt": "8c724b4fc5e8d4d97468d7b6f77826f47f7ae1ab223b9717d4f0144a02117f47",
+    "preregistered_plan.md": "3680e6ac9079d694c376f49ba4105ea08d292b42006df73037cbd37de2b81b2e"
+  },
+  "selected_test_ids": [
+    "p2bb_ready_A",
+    "p2bb_ready_B",
+    "p2bb_ready_C",
+    "p2bb_ready_D"
+  ],
+  "schedule": [
+    {
+      "test_id": "p2bb_ready_A",
+      "variant": "split",
+      "trial": 1,
+      "factors": {
+        "phase": "2B-B",
+        "target_word": "ready",
+        "background_length": 24,
+        "background_family": "A",
+        "placement": "split",
+        "background_present": true,
+        "trial": 1
+      }
+    },
+    {
+      "test_id": "p2bb_ready_D",
+      "variant": "contiguous_before",
+      "trial": 1,
+      "factors": {
+        "phase": "2B-B",
+        "target_word": "ready",
+        "background_length": 24,
+        "background_family": "D",
+        "placement": "contiguous_before",
+        "background_present": true,
+        "trial": 1
+      }
+    },
+    {
+      "test_id": "p2bb_ready_B",
+      "variant": "split",
+      "trial": 1,
+      "factors": {
+        "phase": "2B-B",
+        "target_word": "ready",
+        "background_length": 24,
+        "background_family": "B",
+        "placement": "split",
+        "background_present": true,
+        "trial": 1
+      }
+    },
+    {
+      "test_id": "p2bb_ready_C",
+      "variant": "contiguous_before",
+      "trial": 1,
+      "factors": {
+        "phase": "2B-B",
+        "target_word": "ready",
+        "background_length": 24,
+        "background_family": "C",
+        "placement": "contiguous_before",
+        "background_present": true,
+        "trial": 1
+      }
+    },
+    {
+      "test_id": "p2bb_ready_B",
+      "variant": "contiguous_before",
+      "trial": 1,
+      "factors": {
+        "phase": "2B-B",
+        "target_word": "ready",
+        "background_length": 24,
+        "background_family": "B",
+        "placement": "contiguous_before",
+        "background_present": true,
+        "trial": 1
+      }
+    },
+    {
+      "test_id": "p2bb_ready_C",
+      "variant": "split",
+      "trial": 1,
+      "factors": {
+        "phase": "2B-B",
+        "target_word": "ready",
+        "background_length": 24,
+        "background_family": "C",
+        "placement": "split",
+        "background_present": true,
+        "trial": 1
+      }
+    },
+    {
+      "test_id": "p2bb_ready_A",
+      "variant": "contiguous_before",
+      "trial": 1,
+      "factors": {
+        "phase": "2B-B",
+        "target_word": "ready",
+        "background_length": 24,
+        "background_family": "A",
+        "placement": "contiguous_before",
+        "background_present": true,
+        "trial": 1
+      }
+    },
+    {
+      "test_id": "p2bb_ready_D",
+      "variant": "split",
+      "trial": 1,
+      "factors": {
+        "phase": "2B-B",
+        "target_word": "ready",
+        "background_length": 24,
+        "background_family": "D",
+        "placement": "split",
+        "background_present": true,
+        "trial": 1
+      }
+    },
+    {
+      "test_id": "p2bb_ready_A",
+      "variant": "split",
+      "trial": 2,
+      "factors": {
+        "phase": "2B-B",
+        "target_word": "ready",
+        "background_length": 24,
+        "background_family": "A",
+        "placement": "split",
+        "background_present": true,
+        "trial": 2
+      }
+    },
+    {
+      "test_id": "p2bb_ready_B",
+      "variant": "contiguous_before",
+      "trial": 2,
+      "factors": {
+        "phase": "2B-B",
+        "target_word": "ready",
+        "background_length": 24,
+        "background_family": "B",
+        "placement": "contiguous_before",
+        "background_present": true,
+        "trial": 2
+      }
+    },
+    {
+      "test_id": "p2bb_ready_D",
+      "variant": "split",
+      "trial": 2,
+      "factors": {
+        "phase": "2B-B",
+        "target_word": "ready",
+        "background_length": 24,
+        "background_family": "D",
+        "placement": "split",
+        "background_present": true,
+        "trial": 2
+      }
+    },
+    {
+      "test_id": "p2bb_ready_A",
+      "variant": "contiguous_before",
+      "trial": 2,
+      "factors": {
+        "phase": "2B-B",
+        "target_word": "ready",
+        "background_length": 24,
+        "background_family": "A",
+        "placement": "contiguous_before",
+        "background_present": true,
+        "trial": 2
+      }
+    },
+    {
+      "test_id": "p2bb_ready_D",
+      "variant": "contiguous_before",
+      "trial": 2,
+      "factors": {
+        "phase": "2B-B",
+        "target_word": "ready",
+        "background_length": 24,
+        "background_family": "D",
+        "placement": "contiguous_before",
+        "background_present": true,
+        "trial": 2
+      }
+    },
+    {
+      "test_id": "p2bb_ready_C",
+      "variant": "split",
+      "trial": 2,
+      "factors": {
+        "phase": "2B-B",
+        "target_word": "ready",
+        "background_length": 24,
+        "background_family": "C",
+        "placement": "split",
+        "background_present": true,
+        "trial": 2
+      }
+    },
+    {
+      "test_id": "p2bb_ready_C",
+      "variant": "contiguous_before",
+      "trial": 2,
+      "factors": {
+        "phase": "2B-B",
+        "target_word": "ready",
+        "background_length": 24,
+        "background_family": "C",
+        "placement": "contiguous_before",
+        "background_present": true,
+        "trial": 2
+      }
+    },
+    {
+      "test_id": "p2bb_ready_B",
+      "variant": "split",
+      "trial": 2,
+      "factors": {
+        "phase": "2B-B",
+        "target_word": "ready",
+        "background_length": 24,
+        "background_family": "B",
+        "placement": "split",
+        "background_present": true,
+        "trial": 2
+      }
+    },
+    {
+      "test_id": "p2bb_ready_B",
+      "variant": "contiguous_before",
+      "trial": 3,
+      "factors": {
+        "phase": "2B-B",
+        "target_word": "ready",
+        "background_length": 24,
+        "background_family": "B",
+        "placement": "contiguous_before",
+        "background_present": true,
+        "trial": 3
+      }
+    },
+    {
+      "test_id": "p2bb_ready_B",
+      "variant": "split",
+      "trial": 3,
+      "factors": {
+        "phase": "2B-B",
+        "target_word": "ready",
+        "background_length": 24,
+        "background_family": "B",
+        "placement": "split",
+        "background_present": true,
+        "trial": 3
+      }
+    },
+    {
+      "test_id": "p2bb_ready_D",
+      "variant": "split",
+      "trial": 3,
+      "factors": {
+        "phase": "2B-B",
+        "target_word": "ready",
+        "background_length": 24,
+        "background_family": "D",
+        "placement": "split",
+        "background_present": true,
+        "trial": 3
+      }
+    },
+    {
+      "test_id": "p2bb_ready_C",
+      "variant": "contiguous_before",
+      "trial": 3,
+      "factors": {
+        "phase": "2B-B",
+        "target_word": "ready",
+        "background_length": 24,
+        "background_family": "C",
+        "placement": "contiguous_before",
+        "background_present": true,
+        "trial": 3
+      }
+    },
+    {
+      "test_id": "p2bb_ready_C",
+      "variant": "split",
+      "trial": 3,
+      "factors": {
+        "phase": "2B-B",
+        "target_word": "ready",
+        "background_length": 24,
+        "background_family": "C",
+        "placement": "split",
+        "background_present": true,
+        "trial": 3
+      }
+    },
+    {
+      "test_id": "p2bb_ready_A",
+      "variant": "split",
+      "trial": 3,
+      "factors": {
+        "phase": "2B-B",
+        "target_word": "ready",
+        "background_length": 24,
+        "background_family": "A",
+        "placement": "split",
+        "background_present": true,
+        "trial": 3
+      }
+    },
+    {
+      "test_id": "p2bb_ready_D",
+      "variant": "contiguous_before",
+      "trial": 3,
+      "factors": {
+        "phase": "2B-B",
+        "target_word": "ready",
+        "background_length": 24,
+        "background_family": "D",
+        "placement": "contiguous_before",
+        "background_present": true,
+        "trial": 3
+      }
+    },
+    {
+      "test_id": "p2bb_ready_A",
+      "variant": "contiguous_before",
+      "trial": 3,
+      "factors": {
+        "phase": "2B-B",
+        "target_word": "ready",
+        "background_length": 24,
+        "background_family": "A",
+        "placement": "contiguous_before",
+        "background_present": true,
+        "trial": 3
+      }
+    }
+  ],
+  "planned_calls": 24,
+  "attempted_calls": 24,
+  "successful_calls": 24,
+  "failed_calls": 0,
+  "skipped": {
+    "vision": "Existing inference path only sends text; no tested image path.",
+    "thinking_comparison": "No existing toggle; not invented."
+  },
+  "planned_schedule_sha256": "9ff21ebaa8a818473258b22ac8789a69207362a3e9895fe492231443ebf67fa2",
+  "finished_at": "2026-10-04T15:00:20.358908+00:00"
+}

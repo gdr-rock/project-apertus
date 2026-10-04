@@ -1,6 +1,6 @@
 import json
 import os
-from datetime import datetime
+from datetime import datetime, timezone
 
 
 LOG_FILE = "findings/experiments.jsonl"
@@ -14,14 +14,18 @@ def save_experiment(
     latency,
     parameters=None,
     metric=None,
-    notes=""
+    notes="",
+    *,
+    metadata=None,
+    log_file=None,
+    timestamp=None,
 ):
     """
     Save one Apertus experiment result.
     """
 
     experiment = {
-        "timestamp": datetime.now().isoformat(),
+        "timestamp": timestamp or datetime.now(timezone.utc).isoformat(),
 
         "experiment_id": experiment_id,
 
@@ -48,15 +52,26 @@ def save_experiment(
         "notes": notes
     }
 
+    if metadata is not None:
+        experiment["metadata"] = metadata
+        for key in ("test_id", "category", "hypothesis", "variant"):
+            if key in metadata:
+                experiment[key] = metadata[key]
+        experiment["temperature"] = experiment["parameters"].get("temperature")
+        experiment["seed"] = experiment["parameters"].get("seed")
+        experiment["token_count_method"] = "whitespace_word_estimate"
 
+
+    destination = os.fspath(log_file or LOG_FILE)
     os.makedirs(
-        os.path.dirname(LOG_FILE),
+        os.path.dirname(destination) or ".",
         exist_ok=True
     )
 
 
-    with open(LOG_FILE, "a", encoding="utf-8") as f:
-        f.write(json.dumps(experiment) + "\n")
+    with open(destination, "a", encoding="utf-8") as f:
+        f.write(json.dumps(experiment, ensure_ascii=False) + "\n")
+    return experiment
 
 
 
@@ -65,7 +80,7 @@ def estimate_tokens(text):
     Rough estimate.
     Replace later with API token usage.
     """
-    return len(text.split())
+    return len((text or "").split())
 
 
 

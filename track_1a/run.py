@@ -14,9 +14,8 @@ save_experiment(
     prompt=prompt,
     response=result["response"],
     latency=result["latency"],
-    parameters={
-        "temperature": 0.7
-    },
+    parameters=result["parameters"],
+    metadata={"request": result["request"], "raw_api_response": result["raw_api_response"]},
     notes="First Apertus API test"
 )
 

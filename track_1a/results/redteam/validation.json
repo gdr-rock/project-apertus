@@ -1,0 +1,20 @@
+{
+  "timestamp": "2026-10-04T13:09:13.290329+00:00",
+  "successful_api_calls": 183,
+  "client_attempts_including_failed_smoke": 184,
+  "successful_calls_by_stage": {
+    "smoke": 1,
+    "preflight": 10,
+    "initial": 112,
+    "repeats": 36,
+    "followup": 24
+  },
+  "unit_checks_passed": 10,
+  "raw_request_response_integrity": "passed",
+  "snapshot_hashes": "passed",
+  "secret_scan": "passed",
+  "historical_log": "unchanged; original 2897 bytes; normalized content equals Git HEAD",
+  "report_evidence_line_references": "passed",
+  "analysis_sha256": "63a822ca6c3b1457af3178897a30f47c4e1e393b1702387a570bc99108d23901",
+  "analysis_summary_sha256": "41007c80166a3568ef9625413b52934582ce17bdeaf90ea373089b6b270f1418"
+}

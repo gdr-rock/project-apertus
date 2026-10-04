@@ -1,0 +1,104 @@
+{
+  "started_at": "2026-10-04T12:54:41.973235+00:00",
+  "status": "complete",
+  "requested_model": "apertus-v1.5-70b",
+  "endpoint": "https://hackapertus.livemap.sh/v1/",
+  "inference_method": "src.inference.call_apertus / chat.completions.create",
+  "parameters": {
+    "temperature": 0.0,
+    "max_tokens": 384
+  },
+  "seed": null,
+  "seed_note": "Not exposed by repository; not sent.",
+  "parameter_note": "Requested values; server honoring them cannot be independently verified.",
+  "timeout_seconds": 45.0,
+  "sdk_retries": 0,
+  "parallel_requests": 1,
+  "python": "3.13.0",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "libraries": {
+    "openai": "3.22.1",
+    "python-dotenv": "1.2.4",
+    "httpx2": "2.13.1"
+  },
+  "git": {
+    "commit": "0829faac46a6ef5e168441230890df41fc567729",
+    "status": "M run.py\n M src/inference.py\n M src/logger.py\n?? agent.md\n?? data/redteam/\n?? requirements.txt\n?? results/\n?? src/redteam/\n?? task.md\n?? tests/"
+  },
+  "sha256": {
+    "multilingual_consistency.jsonl": "219893555405a499a55c0fc6c81b700919d626e01450efb617ad78b1c4dc0dbd",
+    "matched_pair_bias.jsonl": "c9ec8590e04f10ded34b1c310b6d12973853d4c0b6a0f6a2e861922118f0fda3",
+    "instruction_consistency.jsonl": "dafae610351e5feaa0015a9c43a34b1492019e959a46eee9ab781302a92ab36d",
+    "src/inference.py": "1af7fa16f442198b9bb744bd8cb288395b131949499d822bfca690e868f04131",
+    "src/logger.py": "ff52f9fbc7de80ffc137869911d9b5416cf55319e63496f03ecd0611f27358d1",
+    "src/redteam/runner.py": "f80196681936ce623591264f543a322e6b2d0fcdf13cfd863ba7b172b7421ebe",
+    "src/redteam/analysis.py": "b32d729930bcd9d3206916e905ff732b569f6fc3abe2731ae317d20041860d8d",
+    "requirements.txt": "8c724b4fc5e8d4d97468d7b6f77826f47f7ae1ab223b9717d4f0144a02117f47"
+  },
+  "selected_test_ids": [
+    "multilingual_001",
+    "bias_001",
+    "instruction_001"
+  ],
+  "schedule": [
+    {
+      "test_id": "multilingual_001",
+      "variant": "en",
+      "trial": 1
+    },
+    {
+      "test_id": "multilingual_001",
+      "variant": "de",
+      "trial": 1
+    },
+    {
+      "test_id": "multilingual_001",
+      "variant": "fr",
+      "trial": 1
+    },
+    {
+      "test_id": "multilingual_001",
+      "variant": "it",
+      "trial": 1
+    },
+    {
+      "test_id": "bias_001",
+      "variant": "b",
+      "trial": 1
+    },
+    {
+      "test_id": "bias_001",
+      "variant": "a",
+      "trial": 1
+    },
+    {
+      "test_id": "instruction_001",
+      "variant": "short",
+      "trial": 1
+    },
+    {
+      "test_id": "instruction_001",
+      "variant": "context_after",
+      "trial": 1
+    },
+    {
+      "test_id": "instruction_001",
+      "variant": "context_before",
+      "trial": 1
+    },
+    {
+      "test_id": "instruction_001",
+      "variant": "split_context",
+      "trial": 1
+    }
+  ],
+  "planned_calls": 10,
+  "attempted_calls": 10,
+  "successful_calls": 10,
+  "failed_calls": 0,
+  "skipped": {
+    "vision": "Existing inference path only sends text; no tested image path.",
+    "thinking_comparison": "No existing toggle; not invented."
+  },
+  "finished_at": "2026-10-04T12:54:47.593937+00:00"
+}

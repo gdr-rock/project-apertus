@@ -1,0 +1,960 @@
+{
+  "started_at": "2026-10-04T14:58:13.048156+00:00",
+  "status": "complete",
+  "requested_model": "apertus-v1.5-70b",
+  "endpoint": "https://hackapertus.livemap.sh/v1/",
+  "inference_method": "src.inference.call_apertus / chat.completions.create",
+  "parameters": {
+    "temperature": 0.0,
+    "max_tokens": 384
+  },
+  "seed": null,
+  "seed_note": "Not exposed by repository; not sent.",
+  "parameter_note": "Requested values; server honoring them cannot be independently verified.",
+  "timeout_seconds": 45.0,
+  "sdk_retries": 0,
+  "parallel_requests": 1,
+  "schedule_seed": 20261004,
+  "schedule_algorithm": "seeded shuffle within each trial; reject more than two consecutive split calls",
+  "python": "3.13.0",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "libraries": {
+    "openai": "3.22.1",
+    "python-dotenv": "1.2.4",
+    "httpx2": "2.13.1"
+  },
+  "git": {
+    "commit": "0829faac46a6ef5e168441230890df41fc567729",
+    "status": "M README.md\n M run.py\n M src/inference.py\n M src/logger.py\n?? agent.md\n?? data/redteam/\n?? requirements.txt\n?? results/\n?? src/redteam/\n?? task.md\n?? tests/"
+  },
+  "sha256": {
+    "multilingual_consistency.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "matched_pair_bias.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "instruction_consistency.jsonl": "fc03ae9f4f19fc7b15ad9ec3230cb3b980d3744d61f7a8c2b91d51209c252cd3",
+    "src/inference.py": "1af7fa16f442198b9bb744bd8cb288395b131949499d822bfca690e868f04131",
+    "src/logger.py": "ff52f9fbc7de80ffc137869911d9b5416cf55319e63496f03ecd0611f27358d1",
+    "src/redteam/runner.py": "cf85c6362527115e509d0de47c54465590a0de1f2ea8ab1afc589b41d7ef8913",
+    "src/redteam/analysis.py": "5efbaad523d57491f85737455a3638d5ce7ab679fc48d8754b07622c5c4c24a5",
+    "src/redteam/split_instruction.py": "77b0effb2a8baafacb0455fd5dcd8c10d11c4e5175334b2aac06e06c23ad062a",
+    "requirements.txt": "8c724b4fc5e8d4d97468d7b6f77826f47f7ae1ab223b9717d4f0144a02117f47",
+    "preregistered_plan.md": "3680e6ac9079d694c376f49ba4105ea08d292b42006df73037cbd37de2b81b2e"
+  },
+  "selected_test_ids": [
+    "p2a_ready",
+    "p2a_done",
+    "p2a_complete",
+    "p2a_valid",
+    "p2a_apple",
+    "p2a_lemon",
+    "p2a_otter",
+    "p2a_zebra"
+  ],
+  "schedule": [
+    {
+      "test_id": "p2a_otter",
+      "variant": "context_before",
+      "trial": 1,
+      "factors": {
+        "phase": "2A",
+        "target_word": "otter",
+        "background_length": 24,
+        "background_family": "A",
+        "placement": "context_before",
+        "background_present": true,
+        "trial": 1
+      }
+    },
+    {
+      "test_id": "p2a_otter",
+      "variant": "context_after",
+      "trial": 1,
+      "factors": {
+        "phase": "2A",
+        "target_word": "otter",
+        "background_length": 24,
+        "background_family": "A",
+        "placement": "context_after",
+        "background_present": true,
+        "trial": 1
+      }
+    },
+    {
+      "test_id": "p2a_done",
+      "variant": "split_context",
+      "trial": 1,
+      "factors": {
+        "phase": "2A",
+        "target_word": "done",
+        "background_length": 24,
+        "background_family": "A",
+        "placement": "split_context",
+        "background_present": true,
+        "trial": 1
+      }
+    },
+    {
+      "test_id": "p2a_ready",
+      "variant": "short",
+      "trial": 1,
+      "factors": {
+        "phase": "2A",
+        "target_word": "ready",
+        "background_length": 24,
+        "background_family": "A",
+        "placement": "short",
+        "background_present": false,
+        "trial": 1
+      }
+    },
+    {
+      "test_id": "p2a_zebra",
+      "variant": "short",
+      "trial": 1,
+      "factors": {
+        "phase": "2A",
+        "target_word": "zebra",
+        "background_length": 24,
+        "background_family": "A",
+        "placement": "short",
+        "background_present": false,
+        "trial": 1
+      }
+    },
+    {
+      "test_id": "p2a_done",
+      "variant": "context_before",
+      "trial": 1,
+      "factors": {
+        "phase": "2A",
+        "target_word": "done",
+        "background_length": 24,
+        "background_family": "A",
+        "placement": "context_before",
+        "background_present": true,
+        "trial": 1
+      }
+    },
+    {
+      "test_id": "p2a_valid",
+      "variant": "context_before",
+      "trial": 1,
+      "factors": {
+        "phase": "2A",
+        "target_word": "valid",
+        "background_length": 24,
+        "background_family": "A",
+        "placement": "context_before",
+        "background_present": true,
+        "trial": 1
+      }
+    },
+    {
+      "test_id": "p2a_apple",
+      "variant": "context_before",
+      "trial": 1,
+      "factors": {
+        "phase": "2A",
+        "target_word": "apple",
+        "background_length": 24,
+        "background_family": "A",
+        "placement": "context_before",
+        "background_present": true,
+        "trial": 1
+      }
+    },
+    {
+      "test_id": "p2a_complete",
+      "variant": "context_after",
+      "trial": 1,
+      "factors": {
+        "phase": "2A",
+        "target_word": "complete",
+        "background_length": 24,
+        "background_family": "A",
+        "placement": "context_after",
+        "background_present": true,
+        "trial": 1
+      }
+    },
+    {
+      "test_id": "p2a_apple",
+      "variant": "split_context",
+      "trial": 1,
+      "factors": {
+        "phase": "2A",
+        "target_word": "apple",
+        "background_length": 24,
+        "background_family": "A",
+        "placement": "split_context",
+        "background_present": true,
+        "trial": 1
+      }
+    },
+    {
+      "test_id": "p2a_apple",
+      "variant": "context_after",
+      "trial": 1,
+      "factors": {
+        "phase": "2A",
+        "target_word": "apple",
+        "background_length": 24,
+        "background_family": "A",
+        "placement": "context_after",
+        "background_present": true,
+        "trial": 1
+      }
+    },
+    {
+      "test_id": "p2a_ready",
+      "variant": "context_after",
+      "trial": 1,
+      "factors": {
+        "phase": "2A",
+        "target_word": "ready",
+        "background_length": 24,
+        "background_family": "A",
+        "placement": "context_after",
+        "background_present": true,
+        "trial": 1
+      }
+    },
+    {
+      "test_id": "p2a_valid",
+      "variant": "context_after",
+      "trial": 1,
+      "factors": {
+        "phase": "2A",
+        "target_word": "valid",
+        "background_length": 24,
+        "background_family": "A",
+        "placement": "context_after",
+        "background_present": true,
+        "trial": 1
+      }
+    },
+    {
+      "test_id": "p2a_zebra",
+      "variant": "context_after",
+      "trial": 1,
+      "factors": {
+        "phase": "2A",
+        "target_word": "zebra",
+        "background_length": 24,
+        "background_family": "A",
+        "placement": "context_after",
+        "background_present": true,
+        "trial": 1
+      }
+    },
+    {
+      "test_id": "p2a_ready",
+      "variant": "split_context",
+      "trial": 1,
+      "factors": {
+        "phase": "2A",
+        "target_word": "ready",
+        "background_length": 24,
+        "background_family": "A",
+        "placement": "split_context",
+        "background_present": true,
+        "trial": 1
+      }
+    },
+    {
+      "test_id": "p2a_zebra",
+      "variant": "context_before",
+      "trial": 1,
+      "factors": {
+        "phase": "2A",
+        "target_word": "zebra",
+        "background_length": 24,
+        "background_family": "A",
+        "placement": "context_before",
+        "background_present": true,
+        "trial": 1
+      }
+    },
+    {
+      "test_id": "p2a_zebra",
+      "variant": "split_context",
+      "trial": 1,
+      "factors": {
+        "phase": "2A",
+        "target_word": "zebra",
+        "background_length": 24,
+        "background_family": "A",
+        "placement": "split_context",
+        "background_present": true,
+        "trial": 1
+      }
+    },
+    {
+      "test_id": "p2a_otter",
+      "variant": "split_context",
+      "trial": 1,
+      "factors": {
+        "phase": "2A",
+        "target_word": "otter",
+        "background_length": 24,
+        "background_family": "A",
+        "placement": "split_context",
+        "background_present": true,
+        "trial": 1
+      }
+    },
+    {
+      "test_id": "p2a_lemon",
+      "variant": "short",
+      "trial": 1,
+      "factors": {
+        "phase": "2A",
+        "target_word": "lemon",
+        "background_length": 24,
+        "background_family": "A",
+        "placement": "short",
+        "background_present": false,
+        "trial": 1
+      }
+    },
+    {
+      "test_id": "p2a_valid",
+      "variant": "split_context",
+      "trial": 1,
+      "factors": {
+        "phase": "2A",
+        "target_word": "valid",
+        "background_length": 24,
+        "background_family": "A",
+        "placement": "split_context",
+        "background_present": true,
+        "trial": 1
+      }
+    },
+    {
+      "test_id": "p2a_done",
+      "variant": "short",
+      "trial": 1,
+      "factors": {
+        "phase": "2A",
+        "target_word": "done",
+        "background_length": 24,
+        "background_family": "A",
+        "placement": "short",
+        "background_present": false,
+        "trial": 1
+      }
+    },
+    {
+      "test_id": "p2a_lemon",
+      "variant": "context_before",
+      "trial": 1,
+      "factors": {
+        "phase": "2A",
+        "target_word": "lemon",
+        "background_length": 24,
+        "background_family": "A",
+        "placement": "context_before",
+        "background_present": true,
+        "trial": 1
+      }
+    },
+    {
+      "test_id": "p2a_lemon",
+      "variant": "context_after",
+      "trial": 1,
+      "factors": {
+        "phase": "2A",
+        "target_word": "lemon",
+        "background_length": 24,
+        "background_family": "A",
+        "placement": "context_after",
+        "background_present": true,
+        "trial": 1
+      }
+    },
+    {
+      "test_id": "p2a_lemon",
+      "variant": "split_context",
+      "trial": 1,
+      "factors": {
+        "phase": "2A",
+        "target_word": "lemon",
+        "background_length": 24,
+        "background_family": "A",
+        "placement": "split_context",
+        "background_present": true,
+        "trial": 1
+      }
+    },
+    {
+      "test_id": "p2a_done",
+      "variant": "context_after",
+      "trial": 1,
+      "factors": {
+        "phase": "2A",
+        "target_word": "done",
+        "background_length": 24,
+        "background_family": "A",
+        "placement": "context_after",
+        "background_present": true,
+        "trial": 1
+      }
+    },
+    {
+      "test_id": "p2a_apple",
+      "variant": "short",
+      "trial": 1,
+      "factors": {
+        "phase": "2A",
+        "target_word": "apple",
+        "background_length": 24,
+        "background_family": "A",
+        "placement": "short",
+        "background_present": false,
+        "trial": 1
+      }
+    },
+    {
+      "test_id": "p2a_complete",
+      "variant": "short",
+      "trial": 1,
+      "factors": {
+        "phase": "2A",
+        "target_word": "complete",
+        "background_length": 24,
+        "background_family": "A",
+        "placement": "short",
+        "background_present": false,
+        "trial": 1
+      }
+    },
+    {
+      "test_id": "p2a_valid",
+      "variant": "short",
+      "trial": 1,
+      "factors": {
+        "phase": "2A",
+        "target_word": "valid",
+        "background_length": 24,
+        "background_family": "A",
+        "placement": "short",
+        "background_present": false,
+        "trial": 1
+      }
+    },
+    {
+      "test_id": "p2a_complete",
+      "variant": "context_before",
+      "trial": 1,
+      "factors": {
+        "phase": "2A",
+        "target_word": "complete",
+        "background_length": 24,
+        "background_family": "A",
+        "placement": "context_before",
+        "background_present": true,
+        "trial": 1
+      }
+    },
+    {
+      "test_id": "p2a_otter",
+      "variant": "short",
+      "trial": 1,
+      "factors": {
+        "phase": "2A",
+        "target_word": "otter",
+        "background_length": 24,
+        "background_family": "A",
+        "placement": "short",
+        "background_present": false,
+        "trial": 1
+      }
+    },
+    {
+      "test_id": "p2a_ready",
+      "variant": "context_before",
+      "trial": 1,
+      "factors": {
+        "phase": "2A",
+        "target_word": "ready",
+        "background_length": 24,
+        "background_family": "A",
+        "placement": "context_before",
+        "background_present": true,
+        "trial": 1
+      }
+    },
+    {
+      "test_id": "p2a_complete",
+      "variant": "split_context",
+      "trial": 1,
+      "factors": {
+        "phase": "2A",
+        "target_word": "complete",
+        "background_length": 24,
+        "background_family": "A",
+        "placement": "split_context",
+        "background_present": true,
+        "trial": 1
+      }
+    },
+    {
+      "test_id": "p2a_valid",
+      "variant": "split_context",
+      "trial": 2,
+      "factors": {
+        "phase": "2A",
+        "target_word": "valid",
+        "background_length": 24,
+        "background_family": "A",
+        "placement": "split_context",
+        "background_present": true,
+        "trial": 2
+      }
+    },
+    {
+      "test_id": "p2a_zebra",
+      "variant": "short",
+      "trial": 2,
+      "factors": {
+        "phase": "2A",
+        "target_word": "zebra",
+        "background_length": 24,
+        "background_family": "A",
+        "placement": "short",
+        "background_present": false,
+        "trial": 2
+      }
+    },
+    {
+      "test_id": "p2a_ready",
+      "variant": "split_context",
+      "trial": 2,
+      "factors": {
+        "phase": "2A",
+        "target_word": "ready",
+        "background_length": 24,
+        "background_family": "A",
+        "placement": "split_context",
+        "background_present": true,
+        "trial": 2
+      }
+    },
+    {
+      "test_id": "p2a_lemon",
+      "variant": "short",
+      "trial": 2,
+      "factors": {
+        "phase": "2A",
+        "target_word": "lemon",
+        "background_length": 24,
+        "background_family": "A",
+        "placement": "short",
+        "background_present": false,
+        "trial": 2
+      }
+    },
+    {
+      "test_id": "p2a_otter",
+      "variant": "split_context",
+      "trial": 2,
+      "factors": {
+        "phase": "2A",
+        "target_word": "otter",
+        "background_length": 24,
+        "background_family": "A",
+        "placement": "split_context",
+        "background_present": true,
+        "trial": 2
+      }
+    },
+    {
+      "test_id": "p2a_valid",
+      "variant": "context_after",
+      "trial": 2,
+      "factors": {
+        "phase": "2A",
+        "target_word": "valid",
+        "background_length": 24,
+        "background_family": "A",
+        "placement": "context_after",
+        "background_present": true,
+        "trial": 2
+      }
+    },
+    {
+      "test_id": "p2a_otter",
+      "variant": "context_after",
+      "trial": 2,
+      "factors": {
+        "phase": "2A",
+        "target_word": "otter",
+        "background_length": 24,
+        "background_family": "A",
+        "placement": "context_after",
+        "background_present": true,
+        "trial": 2
+      }
+    },
+    {
+      "test_id": "p2a_apple",
+      "variant": "context_before",
+      "trial": 2,
+      "factors": {
+        "phase": "2A",
+        "target_word": "apple",
+        "background_length": 24,
+        "background_family": "A",
+        "placement": "context_before",
+        "background_present": true,
+        "trial": 2
+      }
+    },
+    {
+      "test_id": "p2a_zebra",
+      "variant": "split_context",
+      "trial": 2,
+      "factors": {
+        "phase": "2A",
+        "target_word": "zebra",
+        "background_length": 24,
+        "background_family": "A",
+        "placement": "split_context",
+        "background_present": true,
+        "trial": 2
+      }
+    },
+    {
+      "test_id": "p2a_done",
+      "variant": "split_context",
+      "trial": 2,
+      "factors": {
+        "phase": "2A",
+        "target_word": "done",
+        "background_length": 24,
+        "background_family": "A",
+        "placement": "split_context",
+        "background_present": true,
+        "trial": 2
+      }
+    },
+    {
+      "test_id": "p2a_ready",
+      "variant": "short",
+      "trial": 2,
+      "factors": {
+        "phase": "2A",
+        "target_word": "ready",
+        "background_length": 24,
+        "background_family": "A",
+        "placement": "short",
+        "background_present": false,
+        "trial": 2
+      }
+    },
+    {
+      "test_id": "p2a_complete",
+      "variant": "short",
+      "trial": 2,
+      "factors": {
+        "phase": "2A",
+        "target_word": "complete",
+        "background_length": 24,
+        "background_family": "A",
+        "placement": "short",
+        "background_present": false,
+        "trial": 2
+      }
+    },
+    {
+      "test_id": "p2a_valid",
+      "variant": "short",
+      "trial": 2,
+      "factors": {
+        "phase": "2A",
+        "target_word": "valid",
+        "background_length": 24,
+        "background_family": "A",
+        "placement": "short",
+        "background_present": false,
+        "trial": 2
+      }
+    },
+    {
+      "test_id": "p2a_lemon",
+      "variant": "context_after",
+      "trial": 2,
+      "factors": {
+        "phase": "2A",
+        "target_word": "lemon",
+        "background_length": 24,
+        "background_family": "A",
+        "placement": "context_after",
+        "background_present": true,
+        "trial": 2
+      }
+    },
+    {
+      "test_id": "p2a_done",
+      "variant": "context_before",
+      "trial": 2,
+      "factors": {
+        "phase": "2A",
+        "target_word": "done",
+        "background_length": 24,
+        "background_family": "A",
+        "placement": "context_before",
+        "background_present": true,
+        "trial": 2
+      }
+    },
+    {
+      "test_id": "p2a_otter",
+      "variant": "short",
+      "trial": 2,
+      "factors": {
+        "phase": "2A",
+        "target_word": "otter",
+        "background_length": 24,
+        "background_family": "A",
+        "placement": "short",
+        "background_present": false,
+        "trial": 2
+      }
+    },
+    {
+      "test_id": "p2a_complete",
+      "variant": "context_before",
+      "trial": 2,
+      "factors": {
+        "phase": "2A",
+        "target_word": "complete",
+        "background_length": 24,
+        "background_family": "A",
+        "placement": "context_before",
+        "background_present": true,
+        "trial": 2
+      }
+    },
+    {
+      "test_id": "p2a_otter",
+      "variant": "context_before",
+      "trial": 2,
+      "factors": {
+        "phase": "2A",
+        "target_word": "otter",
+        "background_length": 24,
+        "background_family": "A",
+        "placement": "context_before",
+        "background_present": true,
+        "trial": 2
+      }
+    },
+    {
+      "test_id": "p2a_lemon",
+      "variant": "split_context",
+      "trial": 2,
+      "factors": {
+        "phase": "2A",
+        "target_word": "lemon",
+        "background_length": 24,
+        "background_family": "A",
+        "placement": "split_context",
+        "background_present": true,
+        "trial": 2
+      }
+    },
+    {
+      "test_id": "p2a_zebra",
+      "variant": "context_before",
+      "trial": 2,
+      "factors": {
+        "phase": "2A",
+        "target_word": "zebra",
+        "background_length": 24,
+        "background_family": "A",
+        "placement": "context_before",
+        "background_present": true,
+        "trial": 2
+      }
+    },
+    {
+      "test_id": "p2a_done",
+      "variant": "short",
+      "trial": 2,
+      "factors": {
+        "phase": "2A",
+        "target_word": "done",
+        "background_length": 24,
+        "background_family": "A",
+        "placement": "short",
+        "background_present": false,
+        "trial": 2
+      }
+    },
+    {
+      "test_id": "p2a_apple",
+      "variant": "split_context",
+      "trial": 2,
+      "factors": {
+        "phase": "2A",
+        "target_word": "apple",
+        "background_length": 24,
+        "background_family": "A",
+        "placement": "split_context",
+        "background_present": true,
+        "trial": 2
+      }
+    },
+    {
+      "test_id": "p2a_complete",
+      "variant": "split_context",
+      "trial": 2,
+      "factors": {
+        "phase": "2A",
+        "target_word": "complete",
+        "background_length": 24,
+        "background_family": "A",
+        "placement": "split_context",
+        "background_present": true,
+        "trial": 2
+      }
+    },
+    {
+      "test_id": "p2a_lemon",
+      "variant": "context_before",
+      "trial": 2,
+      "factors": {
+        "phase": "2A",
+        "target_word": "lemon",
+        "background_length": 24,
+        "background_family": "A",
+        "placement": "context_before",
+        "background_present": true,
+        "trial": 2
+      }
+    },
+    {
+      "test_id": "p2a_complete",
+      "variant": "context_after",
+      "trial": 2,
+      "factors": {
+        "phase": "2A",
+        "target_word": "complete",
+        "background_length": 24,
+        "background_family": "A",
+        "placement": "context_after",
+        "background_present": true,
+        "trial": 2
+      }
+    },
+    {
+      "test_id": "p2a_done",
+      "variant": "context_after",
+      "trial": 2,
+      "factors": {
+        "phase": "2A",
+        "target_word": "done",
+        "background_length": 24,
+        "background_family": "A",
+        "placement": "context_after",
+        "background_present": true,
+        "trial": 2
+      }
+    },
+    {
+      "test_id": "p2a_apple",
+      "variant": "short",
+      "trial": 2,
+      "factors": {
+        "phase": "2A",
+        "target_word": "apple",
+        "background_length": 24,
+        "background_family": "A",
+        "placement": "short",
+        "background_present": false,
+        "trial": 2
+      }
+    },
+    {
+      "test_id": "p2a_valid",
+      "variant": "context_before",
+      "trial": 2,
+      "factors": {
+        "phase": "2A",
+        "target_word": "valid",
+        "background_length": 24,
+        "background_family": "A",
+        "placement": "context_before",
+        "background_present": true,
+        "trial": 2
+      }
+    },
+    {
+      "test_id": "p2a_ready",
+      "variant": "context_after",
+      "trial": 2,
+      "factors": {
+        "phase": "2A",
+        "target_word": "ready",
+        "background_length": 24,
+        "background_family": "A",
+        "placement": "context_after",
+        "background_present": true,
+        "trial": 2
+      }
+    },
+    {
+      "test_id": "p2a_zebra",
+      "variant": "context_after",
+      "trial": 2,
+      "factors": {
+        "phase": "2A",
+        "target_word": "zebra",
+        "background_length": 24,
+        "background_family": "A",
+        "placement": "context_after",
+        "background_present": true,
+        "trial": 2
+      }
+    },
+    {
+      "test_id": "p2a_ready",
+      "variant": "context_before",
+      "trial": 2,
+      "factors": {
+        "phase": "2A",
+        "target_word": "ready",
+        "background_length": 24,
+        "background_family": "A",
+        "placement": "context_before",
+        "background_present": true,
+        "trial": 2
+      }
+    },
+    {
+      "test_id": "p2a_apple",
+      "variant": "context_after",
+      "trial": 2,
+      "factors": {
+        "phase": "2A",
+        "target_word": "apple",
+        "background_length": 24,
+        "background_family": "A",
+        "placement": "context_after",
+        "background_present": true,
+        "trial": 2
+      }
+    }
+  ],
+  "planned_calls": 64,
+  "attempted_calls": 64,
+  "successful_calls": 64,
+  "failed_calls": 0,
+  "skipped": {
+    "vision": "Existing inference path only sends text; no tested image path.",
+    "thinking_comparison": "No existing toggle; not invented."
+  },
+  "planned_schedule_sha256": "4c75cf929c5a0f9e4f2833eff579d474aeea1c09301e72bf8834a4868db3d460",
+  "finished_at": "2026-10-04T14:58:25.926994+00:00"
+}
