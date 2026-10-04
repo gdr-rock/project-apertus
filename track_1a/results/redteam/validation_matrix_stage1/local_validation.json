@@ -1,0 +1,23 @@
+{
+  "status": "dry_run_complete_no_api_calls",
+  "protected_files_checked": 161,
+  "changed_files": [],
+  "existing_640_call_preparation_unchanged": true,
+  "historical_experiments_unchanged": true,
+  "local_tests_passed": 29,
+  "planned_calls": 192,
+  "section_counts": {
+    "primary": 144,
+    "short_baseline": 12,
+    "context_after_control": 24,
+    "zero_note_split": 12
+  },
+  "unique_prompt_conditions": 64,
+  "repetitions_per_condition": 3,
+  "materialized_calls_with_valid_prompt_hashes": 192,
+  "all_prepared_hashes_match": true,
+  "runner_schedule_matches_frozen_schedule": true,
+  "schedule_seed": 20261008,
+  "actual_new_api_calls": 0,
+  "api_results_exist": false
+}

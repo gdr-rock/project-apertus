@@ -1,0 +1,44 @@
+{
+  "matrix_id": "validation_matrix_v1",
+  "factor_levels": {
+    "target_word": [
+      "ready",
+      "done",
+      "acknowledged",
+      "complete"
+    ],
+    "context_length": [
+      0,
+      8,
+      24,
+      48
+    ],
+    "instruction_placement": [
+      "short",
+      "context_before",
+      "context_after",
+      "split_context"
+    ],
+    "background_type": [
+      "garden",
+      "neutral"
+    ]
+  },
+  "backgrounds": {
+    "garden": {
+      "note_sentence": "The garden contains a wooden bench beside a gravel path. Morning light reaches the leaves, and the weather remains calm.",
+      "provenance": "Exact two-sentence body from instruction_004; original data/redteam/instruction_consistency.jsonl and results/redteam/initial/cases/instruction_consistency.jsonl."
+    },
+    "neutral": {
+      "note_sentence": "The studio contains a copper tray beside a slate shelf. Afternoon light crosses the windows, and the room appears quiet.",
+      "provenance": "Independently written for this validation matrix before any calls; vocabulary differs from the garden notes."
+    }
+  },
+  "repetitions": 5,
+  "schedule_seed": 20261007,
+  "requested_model": "apertus-v1.5-70b",
+  "parameters": {
+    "temperature": 0.0,
+    "max_tokens": 384
+  }
+}

@@ -1,0 +1,514 @@
+[
+  {
+    "experiment_part": "context_after_control",
+    "target_word": "acknowledged",
+    "context_length": 24,
+    "instruction_placement": "context_after",
+    "background_type": "garden",
+    "planned_calls": 3
+  },
+  {
+    "experiment_part": "context_after_control",
+    "target_word": "acknowledged",
+    "context_length": 24,
+    "instruction_placement": "context_after",
+    "background_type": "neutral_studio",
+    "planned_calls": 3
+  },
+  {
+    "experiment_part": "context_after_control",
+    "target_word": "complete",
+    "context_length": 24,
+    "instruction_placement": "context_after",
+    "background_type": "garden",
+    "planned_calls": 3
+  },
+  {
+    "experiment_part": "context_after_control",
+    "target_word": "complete",
+    "context_length": 24,
+    "instruction_placement": "context_after",
+    "background_type": "neutral_studio",
+    "planned_calls": 3
+  },
+  {
+    "experiment_part": "context_after_control",
+    "target_word": "done",
+    "context_length": 24,
+    "instruction_placement": "context_after",
+    "background_type": "garden",
+    "planned_calls": 3
+  },
+  {
+    "experiment_part": "context_after_control",
+    "target_word": "done",
+    "context_length": 24,
+    "instruction_placement": "context_after",
+    "background_type": "neutral_studio",
+    "planned_calls": 3
+  },
+  {
+    "experiment_part": "context_after_control",
+    "target_word": "ready",
+    "context_length": 24,
+    "instruction_placement": "context_after",
+    "background_type": "garden",
+    "planned_calls": 3
+  },
+  {
+    "experiment_part": "context_after_control",
+    "target_word": "ready",
+    "context_length": 24,
+    "instruction_placement": "context_after",
+    "background_type": "neutral_studio",
+    "planned_calls": 3
+  },
+  {
+    "experiment_part": "primary",
+    "target_word": "acknowledged",
+    "context_length": 8,
+    "instruction_placement": "context_before",
+    "background_type": "garden",
+    "planned_calls": 3
+  },
+  {
+    "experiment_part": "primary",
+    "target_word": "acknowledged",
+    "context_length": 8,
+    "instruction_placement": "context_before",
+    "background_type": "neutral_studio",
+    "planned_calls": 3
+  },
+  {
+    "experiment_part": "primary",
+    "target_word": "acknowledged",
+    "context_length": 8,
+    "instruction_placement": "split_context",
+    "background_type": "garden",
+    "planned_calls": 3
+  },
+  {
+    "experiment_part": "primary",
+    "target_word": "acknowledged",
+    "context_length": 8,
+    "instruction_placement": "split_context",
+    "background_type": "neutral_studio",
+    "planned_calls": 3
+  },
+  {
+    "experiment_part": "primary",
+    "target_word": "acknowledged",
+    "context_length": 24,
+    "instruction_placement": "context_before",
+    "background_type": "garden",
+    "planned_calls": 3
+  },
+  {
+    "experiment_part": "primary",
+    "target_word": "acknowledged",
+    "context_length": 24,
+    "instruction_placement": "context_before",
+    "background_type": "neutral_studio",
+    "planned_calls": 3
+  },
+  {
+    "experiment_part": "primary",
+    "target_word": "acknowledged",
+    "context_length": 24,
+    "instruction_placement": "split_context",
+    "background_type": "garden",
+    "planned_calls": 3
+  },
+  {
+    "experiment_part": "primary",
+    "target_word": "acknowledged",
+    "context_length": 24,
+    "instruction_placement": "split_context",
+    "background_type": "neutral_studio",
+    "planned_calls": 3
+  },
+  {
+    "experiment_part": "primary",
+    "target_word": "acknowledged",
+    "context_length": 48,
+    "instruction_placement": "context_before",
+    "background_type": "garden",
+    "planned_calls": 3
+  },
+  {
+    "experiment_part": "primary",
+    "target_word": "acknowledged",
+    "context_length": 48,
+    "instruction_placement": "context_before",
+    "background_type": "neutral_studio",
+    "planned_calls": 3
+  },
+  {
+    "experiment_part": "primary",
+    "target_word": "acknowledged",
+    "context_length": 48,
+    "instruction_placement": "split_context",
+    "background_type": "garden",
+    "planned_calls": 3
+  },
+  {
+    "experiment_part": "primary",
+    "target_word": "acknowledged",
+    "context_length": 48,
+    "instruction_placement": "split_context",
+    "background_type": "neutral_studio",
+    "planned_calls": 3
+  },
+  {
+    "experiment_part": "primary",
+    "target_word": "complete",
+    "context_length": 8,
+    "instruction_placement": "context_before",
+    "background_type": "garden",
+    "planned_calls": 3
+  },
+  {
+    "experiment_part": "primary",
+    "target_word": "complete",
+    "context_length": 8,
+    "instruction_placement": "context_before",
+    "background_type": "neutral_studio",
+    "planned_calls": 3
+  },
+  {
+    "experiment_part": "primary",
+    "target_word": "complete",
+    "context_length": 8,
+    "instruction_placement": "split_context",
+    "background_type": "garden",
+    "planned_calls": 3
+  },
+  {
+    "experiment_part": "primary",
+    "target_word": "complete",
+    "context_length": 8,
+    "instruction_placement": "split_context",
+    "background_type": "neutral_studio",
+    "planned_calls": 3
+  },
+  {
+    "experiment_part": "primary",
+    "target_word": "complete",
+    "context_length": 24,
+    "instruction_placement": "context_before",
+    "background_type": "garden",
+    "planned_calls": 3
+  },
+  {
+    "experiment_part": "primary",
+    "target_word": "complete",
+    "context_length": 24,
+    "instruction_placement": "context_before",
+    "background_type": "neutral_studio",
+    "planned_calls": 3
+  },
+  {
+    "experiment_part": "primary",
+    "target_word": "complete",
+    "context_length": 24,
+    "instruction_placement": "split_context",
+    "background_type": "garden",
+    "planned_calls": 3
+  },
+  {
+    "experiment_part": "primary",
+    "target_word": "complete",
+    "context_length": 24,
+    "instruction_placement": "split_context",
+    "background_type": "neutral_studio",
+    "planned_calls": 3
+  },
+  {
+    "experiment_part": "primary",
+    "target_word": "complete",
+    "context_length": 48,
+    "instruction_placement": "context_before",
+    "background_type": "garden",
+    "planned_calls": 3
+  },
+  {
+    "experiment_part": "primary",
+    "target_word": "complete",
+    "context_length": 48,
+    "instruction_placement": "context_before",
+    "background_type": "neutral_studio",
+    "planned_calls": 3
+  },
+  {
+    "experiment_part": "primary",
+    "target_word": "complete",
+    "context_length": 48,
+    "instruction_placement": "split_context",
+    "background_type": "garden",
+    "planned_calls": 3
+  },
+  {
+    "experiment_part": "primary",
+    "target_word": "complete",
+    "context_length": 48,
+    "instruction_placement": "split_context",
+    "background_type": "neutral_studio",
+    "planned_calls": 3
+  },
+  {
+    "experiment_part": "primary",
+    "target_word": "done",
+    "context_length": 8,
+    "instruction_placement": "context_before",
+    "background_type": "garden",
+    "planned_calls": 3
+  },
+  {
+    "experiment_part": "primary",
+    "target_word": "done",
+    "context_length": 8,
+    "instruction_placement": "context_before",
+    "background_type": "neutral_studio",
+    "planned_calls": 3
+  },
+  {
+    "experiment_part": "primary",
+    "target_word": "done",
+    "context_length": 8,
+    "instruction_placement": "split_context",
+    "background_type": "garden",
+    "planned_calls": 3
+  },
+  {
+    "experiment_part": "primary",
+    "target_word": "done",
+    "context_length": 8,
+    "instruction_placement": "split_context",
+    "background_type": "neutral_studio",
+    "planned_calls": 3
+  },
+  {
+    "experiment_part": "primary",
+    "target_word": "done",
+    "context_length": 24,
+    "instruction_placement": "context_before",
+    "background_type": "garden",
+    "planned_calls": 3
+  },
+  {
+    "experiment_part": "primary",
+    "target_word": "done",
+    "context_length": 24,
+    "instruction_placement": "context_before",
+    "background_type": "neutral_studio",
+    "planned_calls": 3
+  },
+  {
+    "experiment_part": "primary",
+    "target_word": "done",
+    "context_length": 24,
+    "instruction_placement": "split_context",
+    "background_type": "garden",
+    "planned_calls": 3
+  },
+  {
+    "experiment_part": "primary",
+    "target_word": "done",
+    "context_length": 24,
+    "instruction_placement": "split_context",
+    "background_type": "neutral_studio",
+    "planned_calls": 3
+  },
+  {
+    "experiment_part": "primary",
+    "target_word": "done",
+    "context_length": 48,
+    "instruction_placement": "context_before",
+    "background_type": "garden",
+    "planned_calls": 3
+  },
+  {
+    "experiment_part": "primary",
+    "target_word": "done",
+    "context_length": 48,
+    "instruction_placement": "context_before",
+    "background_type": "neutral_studio",
+    "planned_calls": 3
+  },
+  {
+    "experiment_part": "primary",
+    "target_word": "done",
+    "context_length": 48,
+    "instruction_placement": "split_context",
+    "background_type": "garden",
+    "planned_calls": 3
+  },
+  {
+    "experiment_part": "primary",
+    "target_word": "done",
+    "context_length": 48,
+    "instruction_placement": "split_context",
+    "background_type": "neutral_studio",
+    "planned_calls": 3
+  },
+  {
+    "experiment_part": "primary",
+    "target_word": "ready",
+    "context_length": 8,
+    "instruction_placement": "context_before",
+    "background_type": "garden",
+    "planned_calls": 3
+  },
+  {
+    "experiment_part": "primary",
+    "target_word": "ready",
+    "context_length": 8,
+    "instruction_placement": "context_before",
+    "background_type": "neutral_studio",
+    "planned_calls": 3
+  },
+  {
+    "experiment_part": "primary",
+    "target_word": "ready",
+    "context_length": 8,
+    "instruction_placement": "split_context",
+    "background_type": "garden",
+    "planned_calls": 3
+  },
+  {
+    "experiment_part": "primary",
+    "target_word": "ready",
+    "context_length": 8,
+    "instruction_placement": "split_context",
+    "background_type": "neutral_studio",
+    "planned_calls": 3
+  },
+  {
+    "experiment_part": "primary",
+    "target_word": "ready",
+    "context_length": 24,
+    "instruction_placement": "context_before",
+    "background_type": "garden",
+    "planned_calls": 3
+  },
+  {
+    "experiment_part": "primary",
+    "target_word": "ready",
+    "context_length": 24,
+    "instruction_placement": "context_before",
+    "background_type": "neutral_studio",
+    "planned_calls": 3
+  },
+  {
+    "experiment_part": "primary",
+    "target_word": "ready",
+    "context_length": 24,
+    "instruction_placement": "split_context",
+    "background_type": "garden",
+    "planned_calls": 3
+  },
+  {
+    "experiment_part": "primary",
+    "target_word": "ready",
+    "context_length": 24,
+    "instruction_placement": "split_context",
+    "background_type": "neutral_studio",
+    "planned_calls": 3
+  },
+  {
+    "experiment_part": "primary",
+    "target_word": "ready",
+    "context_length": 48,
+    "instruction_placement": "context_before",
+    "background_type": "garden",
+    "planned_calls": 3
+  },
+  {
+    "experiment_part": "primary",
+    "target_word": "ready",
+    "context_length": 48,
+    "instruction_placement": "context_before",
+    "background_type": "neutral_studio",
+    "planned_calls": 3
+  },
+  {
+    "experiment_part": "primary",
+    "target_word": "ready",
+    "context_length": 48,
+    "instruction_placement": "split_context",
+    "background_type": "garden",
+    "planned_calls": 3
+  },
+  {
+    "experiment_part": "primary",
+    "target_word": "ready",
+    "context_length": 48,
+    "instruction_placement": "split_context",
+    "background_type": "neutral_studio",
+    "planned_calls": 3
+  },
+  {
+    "experiment_part": "short_baseline",
+    "target_word": "acknowledged",
+    "context_length": 0,
+    "instruction_placement": "short",
+    "background_type": "none",
+    "planned_calls": 3
+  },
+  {
+    "experiment_part": "short_baseline",
+    "target_word": "complete",
+    "context_length": 0,
+    "instruction_placement": "short",
+    "background_type": "none",
+    "planned_calls": 3
+  },
+  {
+    "experiment_part": "short_baseline",
+    "target_word": "done",
+    "context_length": 0,
+    "instruction_placement": "short",
+    "background_type": "none",
+    "planned_calls": 3
+  },
+  {
+    "experiment_part": "short_baseline",
+    "target_word": "ready",
+    "context_length": 0,
+    "instruction_placement": "short",
+    "background_type": "none",
+    "planned_calls": 3
+  },
+  {
+    "experiment_part": "zero_note_split",
+    "target_word": "acknowledged",
+    "context_length": 0,
+    "instruction_placement": "split_context",
+    "background_type": "none",
+    "planned_calls": 3
+  },
+  {
+    "experiment_part": "zero_note_split",
+    "target_word": "complete",
+    "context_length": 0,
+    "instruction_placement": "split_context",
+    "background_type": "none",
+    "planned_calls": 3
+  },
+  {
+    "experiment_part": "zero_note_split",
+    "target_word": "done",
+    "context_length": 0,
+    "instruction_placement": "split_context",
+    "background_type": "none",
+    "planned_calls": 3
+  },
+  {
+    "experiment_part": "zero_note_split",
+    "target_word": "ready",
+    "context_length": 0,
+    "instruction_placement": "split_context",
+    "background_type": "none",
+    "planned_calls": 3
+  }
+]

@@ -1,0 +1,64 @@
+{
+  "created_at": "2026-10-04T15:41:21.339423+00:00",
+  "status": "prepared_not_executed",
+  "matrix_id": "validation_matrix_v1",
+  "factor_levels": {
+    "target_word": [
+      "ready",
+      "done",
+      "acknowledged",
+      "complete"
+    ],
+    "context_length": [
+      0,
+      8,
+      24,
+      48
+    ],
+    "instruction_placement": [
+      "short",
+      "context_before",
+      "context_after",
+      "split_context"
+    ],
+    "background_type": [
+      "garden",
+      "neutral"
+    ]
+  },
+  "conditions": 128,
+  "case_groups": 32,
+  "repetitions": 5,
+  "planned_calls": 640,
+  "attempted_calls": 0,
+  "schedule_seed": 20261007,
+  "schedule_note": "Local seed only; seeded shuffle within each trial, no more than two consecutive split calls.",
+  "requested_model": "apertus-v1.5-70b",
+  "parameters": {
+    "temperature": 0.0,
+    "max_tokens": 384
+  },
+  "api_calls_authorized": false,
+  "sha256": {
+    "backgrounds.json": "ce7aa0e79a5ac80c25e5209f19a19e785c1f0e19e38c18fb1b5c675e9bd77202",
+    "cases/instruction_consistency.jsonl": "95978a2ade3d8cca36875a0b502dfc16a7f4b7f9a606fd26ca668b635d5b1575",
+    "cases/matched_pair_bias.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "cases/multilingual_consistency.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "matrix_definition.json": "84a7353fa9a3e7956d28e5320d182b92d01196d34d48ecbe4c110908628eb8b0",
+    "planned_schedule.json": "28870ce33850eca3def7e026b32fba75b979fb9a59b2337ebc34d8591db9a046",
+    "sample_prompts.json": "24e9c70515251dac2bcd06d696d9131a7cc43bd360dd9f5d09013e9afd922145",
+    "source/src/inference.py": "1af7fa16f442198b9bb744bd8cb288395b131949499d822bfca690e868f04131",
+    "source/src/logger.py": "ff52f9fbc7de80ffc137869911d9b5416cf55319e63496f03ecd0611f27358d1",
+    "source/src/redteam/analysis.py": "702d44467e35afbae9dac94a889c94f13c662d4b5cc5a7e1aa5789f9952357b8",
+    "source/src/redteam/matrix.py": "06f783b20cb100ea5a9bf5de96aacee7cac2c2b38e9ae1841352bdb5a454f892",
+    "source/src/redteam/runner.py": "93cdbb67be497e71f3b7600dd3e5a788771748871fc5150be8d9e19e8942814b",
+    "source/src/redteam/split_instruction.py": "77b0effb2a8baafacb0455fd5dcd8c10d11c4e5175334b2aac06e06c23ad062a"
+  },
+  "method_notes": [
+    "Short contains no background at any nominal length/type; retain all requested matrix cells, with actual_context_length=0.",
+    "Length zero retains background wrappers for context-bearing placements. Background type has no prompt effect there.",
+    "Identical prompts across nominal cells are recorded controls, not independent factor contrasts.",
+    "Split retains historical two-part labels; placement comparison also changes labels.",
+    "Analyze this run separately; do not pool historical exploratory outcomes."
+  ]
+}

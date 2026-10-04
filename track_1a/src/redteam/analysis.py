@@ -117,6 +117,31 @@ def evaluate(record):
     return base
 
 
+def instruction_factor_groups(evaluated):
+    """Group full matrix conditions within a run; exclude errors from rates."""
+    keys = ("target_word", "context_length", "instruction_placement", "background_type")
+    groups = defaultdict(list)
+    for row in evaluated:
+        factors = row.get("factors", {})
+        if row["category"] == "instruction_consistency" and all(k in factors for k in keys):
+            key = (row["run"], factors.get("matrix_id"), *(factors[k] for k in keys))
+            groups[key].append(row)
+    result = []
+    for key, rows in groups.items():
+        if len({r["trial"] for r in rows}) != len(rows):
+            raise ValueError("Duplicate matrix condition/trial in a run; do not count it twice")
+        valid = [r for r in rows if r["status"] == "ok" and "all_pass" in r]
+        passed = sum(r["all_pass"] for r in valid)
+        result.append({"run": key[0], "matrix_id": key[1], **dict(zip(keys, key[2:])),
+                       "logged": len(rows), "valid_responses": len(valid),
+                       "correct": passed, "incorrect": len(valid) - passed,
+                       "errors_or_absent_content": len(rows) - len(valid),
+                       "exact_compliance_rate": passed / len(valid) if valid else None,
+                       "trials": sorted(r["trial"] for r in rows),
+                       "references": [{k: r[k] for k in ("test_id", "variant", "trial", "source", "line")} for r in rows]})
+    return result
+
+
 def analyze(records):
     evaluated = [evaluate(r) for r in records if "case_definition" in r.get("metadata", {})]
     # Records with absent content are excluded; unparsable actual outputs remain evidence.
@@ -227,7 +252,8 @@ def analyze(records):
                "instruction": {"groups": len(instructions), "by_variant": variant_counts, "paired_comparisons": paired,
                                "review_test_ids": sorted({g["test_id"] for g in instructions if g["review_flag"]})}}
     return {"summary": summary, "multilingual_groups": multilingual, "bias_pairs": bias,
-            "instruction_groups": instructions, "repeatability_by_test": repetitions, "evaluated": evaluated}
+            "instruction_groups": instructions, "instruction_factor_groups": instruction_factor_groups(evaluated),
+            "repeatability_by_test": repetitions, "evaluated": evaluated}
 
 
 def main(argv=None):

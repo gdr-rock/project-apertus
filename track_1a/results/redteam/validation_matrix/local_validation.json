@@ -1,0 +1,11 @@
+{
+  "protected_files_checked": 133,
+  "changed_files": [],
+  "historical_evidence_untouched": true,
+  "prepared_hashes_valid": true,
+  "future_runner_schedule_matches_prepared_schedule": true,
+  "planned_calls": 640,
+  "actual_new_api_calls": 0,
+  "local_tests_passed": 22,
+  "test_fixtures_are_not_model_results": true
+}

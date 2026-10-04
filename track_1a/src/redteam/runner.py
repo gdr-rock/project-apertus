@@ -108,8 +108,8 @@ def main(argv=None):
     parser.add_argument("--max-calls", type=int, default=120)
     parser.add_argument("--dry-run", action="store_true", help="Validate definitions without credentials or calls")
     args = parser.parse_args(argv)
-    if not 1 <= args.repeats <= 3 or not 1 <= args.max_tokens <= 1024 or args.timeout <= 0:
-        parser.error("repeats must be 1..3, max-tokens 1..1024, timeout positive")
+    if not 1 <= args.repeats <= 5 or not 1 <= args.max_tokens <= 1024 or args.timeout <= 0:
+        parser.error("repeats must be 1..5, max-tokens 1..1024, timeout positive")
     cases = load_cases(args.cases_dir)
     if args.test_id:
         missing = set(args.test_id) - {c["test_id"] for c in cases}
@@ -149,7 +149,7 @@ def main(argv=None):
         source = args.cases_dir / f"{pack}.jsonl"
         shutil.copyfile(source, snapshot / source.name)
         hashes[source.name] = hashlib.sha256(source.read_bytes()).hexdigest()
-    for relative in ("src/inference.py", "src/logger.py", "src/redteam/runner.py", "src/redteam/analysis.py", "src/redteam/split_instruction.py", "requirements.txt"):
+    for relative in ("src/inference.py", "src/logger.py", "src/redteam/runner.py", "src/redteam/analysis.py", "src/redteam/split_instruction.py", "src/redteam/matrix.py", "requirements.txt"):
         source = ROOT / relative
         if source.exists():
             destination = output / "source" / relative

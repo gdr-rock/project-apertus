@@ -1,0 +1,53 @@
+{
+  "created_at": "2026-10-04T15:56:49.696646+00:00",
+  "status": "prepared_not_executed",
+  "api_calls_authorized": false,
+  "matrix_id": "validation_matrix_stage1_v1",
+  "schedule_seed": 20261008,
+  "schedule_algorithm": "seeded shuffle within each full trial; reject more than two consecutive split calls",
+  "conditions": 64,
+  "unique_prompt_count": 64,
+  "case_groups": 40,
+  "repetitions": 3,
+  "planned_calls": 192,
+  "section_counts": {
+    "primary": 144,
+    "short_baseline": 12,
+    "zero_note_split": 12,
+    "context_after_control": 24
+  },
+  "attempted_calls": 0,
+  "requested_model": "apertus-v1.5-70b",
+  "parameters": {
+    "temperature": 0.0,
+    "max_tokens": 384
+  },
+  "timeout_seconds": 45.0,
+  "sdk_retries": 0,
+  "sha256": {
+    "backgrounds.json": "7b38458d8554af161cce0268501e664a3404d9d0c6f6c037a66c0c23c3629b2f",
+    "cases/instruction_consistency.jsonl": "df4e5e65bc9fc3964f40b3d12cbc6ad40f47050f4f74ebdc8cb82b748458d5d4",
+    "cases/matched_pair_bias.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "cases/multilingual_consistency.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "condition_counts.json": "692eb768b00ad29f9cf5b9559289a4bf38f750f429c27b8ad9721a87ad4f96ea",
+    "experiment_definition.json": "d79016ff96a115dfdc9d941d3aa27a23f6ea9adafe5890a38bdcc3533cc3b50e",
+    "planned_calls.jsonl": "0b0640606a8cbca942bdc99694c18c12bc309f2b9c6f16c52e407696be589e36",
+    "planned_schedule.json": "9d58390745baf39af831868b90b7a4a6eb355aed96d09ac2b98242ce182b7b90",
+    "preregistered_plan.md": "73cb2932bbed8d096a80e9cbb57e9e1e25fd5c817aa4be207706c55ba6a9c8af",
+    "sample_prompts.json": "83f40dd3e798615633824b559e60c5eac2a3b9181797abce9b8fbb53db339d18",
+    "source/src/inference.py": "1af7fa16f442198b9bb744bd8cb288395b131949499d822bfca690e868f04131",
+    "source/src/logger.py": "ff52f9fbc7de80ffc137869911d9b5416cf55319e63496f03ecd0611f27358d1",
+    "source/src/redteam/analysis.py": "702d44467e35afbae9dac94a889c94f13c662d4b5cc5a7e1aa5789f9952357b8",
+    "source/src/redteam/matrix.py": "06f783b20cb100ea5a9bf5de96aacee7cac2c2b38e9ae1841352bdb5a454f892",
+    "source/src/redteam/runner.py": "93cdbb67be497e71f3b7600dd3e5a788771748871fc5150be8d9e19e8942814b",
+    "source/src/redteam/split_instruction.py": "77b0effb2a8baafacb0455fd5dcd8c10d11c4e5175334b2aac06e06c23ad062a",
+    "source/src/redteam/stage1.py": "34ad5185e52c8bb2c94ef8370ed0f83699a95f75c780ccfdec11afa63256e564"
+  },
+  "notes": [
+    "One user message, no client system message/history; unchanged inference/logger.",
+    "Local scheduling seed is not a model sampling seed.",
+    "Zero-note split retains empty background wrappers and both clause labels.",
+    "Background-free controls have background_type=none and are not duplicated across nominal backgrounds.",
+    "Historical observations excluded from Stage 1 rates; lexical correspondence is not causality."
+  ]
+}
