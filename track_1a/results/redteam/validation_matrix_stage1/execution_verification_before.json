@@ -1,0 +1,40 @@
+{
+  "status": "verified_before_execution",
+  "protected_files_checked": 161,
+  "frozen_stage1_files_checked": 23,
+  "planned_calls": 192,
+  "section_counts": {
+    "primary": 144,
+    "short_baseline": 12,
+    "context_after_control": 24,
+    "zero_note_split": 12
+  },
+  "schedule_seed": 20261008,
+  "historical_and_full_matrix_unchanged": true,
+  "source_matches_frozen_snapshots": true,
+  "stage1_files_before_execution": {
+    "results/redteam/validation_matrix_stage1/experiment.json": "d873db7cc305e9a3127cb494bec66dfa2f5aa31ef14f992d428c666158349cdf",
+    "results/redteam/validation_matrix_stage1/local_validation.json": "7f2e26c73f790dd31bc84268a126faf6b4e2bacd86e1fc35c8cc82682c42ec99",
+    "results/redteam/validation_matrix_stage1/preregistered_plan.md": "73cb2932bbed8d096a80e9cbb57e9e1e25fd5c817aa4be207706c55ba6a9c8af",
+    "results/redteam/validation_matrix_stage1/protected_integrity_before.json": "7ba2702a66d6f892163c58756842109ec6c8af318a2518916365c7e348d9e128",
+    "results/redteam/validation_matrix_stage1/README.md": "f13ae4dc92fed3bbf8fbd76a6e152117060b275767b096c3a0948f36199d0137",
+    "results/redteam/validation_matrix_stage1/prepared/backgrounds.json": "7b38458d8554af161cce0268501e664a3404d9d0c6f6c037a66c0c23c3629b2f",
+    "results/redteam/validation_matrix_stage1/prepared/condition_counts.json": "692eb768b00ad29f9cf5b9559289a4bf38f750f429c27b8ad9721a87ad4f96ea",
+    "results/redteam/validation_matrix_stage1/prepared/experiment_definition.json": "d79016ff96a115dfdc9d941d3aa27a23f6ea9adafe5890a38bdcc3533cc3b50e",
+    "results/redteam/validation_matrix_stage1/prepared/planned_calls.jsonl": "0b0640606a8cbca942bdc99694c18c12bc309f2b9c6f16c52e407696be589e36",
+    "results/redteam/validation_matrix_stage1/prepared/planned_manifest.json": "c9ca52c9dc34e0457942604e0fcb60e0884c69285c8056d6338de949c948cc59",
+    "results/redteam/validation_matrix_stage1/prepared/planned_schedule.json": "9d58390745baf39af831868b90b7a4a6eb355aed96d09ac2b98242ce182b7b90",
+    "results/redteam/validation_matrix_stage1/prepared/preregistered_plan.md": "73cb2932bbed8d096a80e9cbb57e9e1e25fd5c817aa4be207706c55ba6a9c8af",
+    "results/redteam/validation_matrix_stage1/prepared/sample_prompts.json": "83f40dd3e798615633824b559e60c5eac2a3b9181797abce9b8fbb53db339d18",
+    "results/redteam/validation_matrix_stage1/prepared/cases/instruction_consistency.jsonl": "df4e5e65bc9fc3964f40b3d12cbc6ad40f47050f4f74ebdc8cb82b748458d5d4",
+    "results/redteam/validation_matrix_stage1/prepared/cases/matched_pair_bias.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/redteam/validation_matrix_stage1/prepared/cases/multilingual_consistency.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/redteam/validation_matrix_stage1/prepared/source/src/inference.py": "1af7fa16f442198b9bb744bd8cb288395b131949499d822bfca690e868f04131",
+    "results/redteam/validation_matrix_stage1/prepared/source/src/logger.py": "ff52f9fbc7de80ffc137869911d9b5416cf55319e63496f03ecd0611f27358d1",
+    "results/redteam/validation_matrix_stage1/prepared/source/src/redteam/analysis.py": "702d44467e35afbae9dac94a889c94f13c662d4b5cc5a7e1aa5789f9952357b8",
+    "results/redteam/validation_matrix_stage1/prepared/source/src/redteam/matrix.py": "06f783b20cb100ea5a9bf5de96aacee7cac2c2b38e9ae1841352bdb5a454f892",
+    "results/redteam/validation_matrix_stage1/prepared/source/src/redteam/runner.py": "93cdbb67be497e71f3b7600dd3e5a788771748871fc5150be8d9e19e8942814b",
+    "results/redteam/validation_matrix_stage1/prepared/source/src/redteam/split_instruction.py": "77b0effb2a8baafacb0455fd5dcd8c10d11c4e5175334b2aac06e06c23ad062a",
+    "results/redteam/validation_matrix_stage1/prepared/source/src/redteam/stage1.py": "34ad5185e52c8bb2c94ef8370ed0f83699a95f75c780ccfdec11afa63256e564"
+  }
+}

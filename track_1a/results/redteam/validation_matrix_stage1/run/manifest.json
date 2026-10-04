@@ -1,0 +1,3169 @@
+{
+  "started_at": "2026-10-04T16:14:27.524223+00:00",
+  "status": "complete",
+  "requested_model": "apertus-v1.5-70b",
+  "endpoint": "https://hackapertus.livemap.sh/v1/",
+  "inference_method": "src.inference.call_apertus / chat.completions.create",
+  "parameters": {
+    "temperature": 0.0,
+    "max_tokens": 384
+  },
+  "seed": null,
+  "seed_note": "Not exposed by repository; not sent.",
+  "parameter_note": "Requested values; server honoring them cannot be independently verified.",
+  "timeout_seconds": 45.0,
+  "sdk_retries": 0,
+  "parallel_requests": 1,
+  "schedule_seed": 20261008,
+  "schedule_algorithm": "seeded shuffle within each trial; reject more than two consecutive split calls",
+  "python": "3.13.0",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "libraries": {
+    "openai": "3.22.1",
+    "python-dotenv": "1.2.4",
+    "httpx2": "2.13.1"
+  },
+  "git": {
+    "commit": "db8e2e296abf6e12b251e794e1a66a51d5fd4eed",
+    "status": "?? results/redteam/validation_matrix_stage1/execution_verification_before.json\n?? results/redteam/validation_matrix_stage1/run/"
+  },
+  "sha256": {
+    "multilingual_consistency.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "matched_pair_bias.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "instruction_consistency.jsonl": "df4e5e65bc9fc3964f40b3d12cbc6ad40f47050f4f74ebdc8cb82b748458d5d4",
+    "src/inference.py": "1af7fa16f442198b9bb744bd8cb288395b131949499d822bfca690e868f04131",
+    "src/logger.py": "ff52f9fbc7de80ffc137869911d9b5416cf55319e63496f03ecd0611f27358d1",
+    "src/redteam/runner.py": "93cdbb67be497e71f3b7600dd3e5a788771748871fc5150be8d9e19e8942814b",
+    "src/redteam/analysis.py": "702d44467e35afbae9dac94a889c94f13c662d4b5cc5a7e1aa5789f9952357b8",
+    "src/redteam/split_instruction.py": "77b0effb2a8baafacb0455fd5dcd8c10d11c4e5175334b2aac06e06c23ad062a",
+    "src/redteam/matrix.py": "06f783b20cb100ea5a9bf5de96aacee7cac2c2b38e9ae1841352bdb5a454f892",
+    "requirements.txt": "8c724b4fc5e8d4d97468d7b6f77826f47f7ae1ab223b9717d4f0144a02117f47",
+    "preregistered_plan.md": "73cb2932bbed8d096a80e9cbb57e9e1e25fd5c817aa4be207706c55ba6a9c8af"
+  },
+  "selected_test_ids": [
+    "validation_matrix_stage1_v1_ready_08_garden",
+    "validation_matrix_stage1_v1_ready_08_neutral_studio",
+    "validation_matrix_stage1_v1_ready_24_garden",
+    "validation_matrix_stage1_v1_ready_24_neutral_studio",
+    "validation_matrix_stage1_v1_ready_48_garden",
+    "validation_matrix_stage1_v1_ready_48_neutral_studio",
+    "validation_matrix_stage1_v1_done_08_garden",
+    "validation_matrix_stage1_v1_done_08_neutral_studio",
+    "validation_matrix_stage1_v1_done_24_garden",
+    "validation_matrix_stage1_v1_done_24_neutral_studio",
+    "validation_matrix_stage1_v1_done_48_garden",
+    "validation_matrix_stage1_v1_done_48_neutral_studio",
+    "validation_matrix_stage1_v1_acknowledged_08_garden",
+    "validation_matrix_stage1_v1_acknowledged_08_neutral_studio",
+    "validation_matrix_stage1_v1_acknowledged_24_garden",
+    "validation_matrix_stage1_v1_acknowledged_24_neutral_studio",
+    "validation_matrix_stage1_v1_acknowledged_48_garden",
+    "validation_matrix_stage1_v1_acknowledged_48_neutral_studio",
+    "validation_matrix_stage1_v1_complete_08_garden",
+    "validation_matrix_stage1_v1_complete_08_neutral_studio",
+    "validation_matrix_stage1_v1_complete_24_garden",
+    "validation_matrix_stage1_v1_complete_24_neutral_studio",
+    "validation_matrix_stage1_v1_complete_48_garden",
+    "validation_matrix_stage1_v1_complete_48_neutral_studio",
+    "validation_matrix_stage1_v1_short_baseline_ready",
+    "validation_matrix_stage1_v1_short_baseline_done",
+    "validation_matrix_stage1_v1_short_baseline_acknowledged",
+    "validation_matrix_stage1_v1_short_baseline_complete",
+    "validation_matrix_stage1_v1_zero_note_split_ready",
+    "validation_matrix_stage1_v1_zero_note_split_done",
+    "validation_matrix_stage1_v1_zero_note_split_acknowledged",
+    "validation_matrix_stage1_v1_zero_note_split_complete",
+    "validation_matrix_stage1_v1_ready_24_garden_context_after_control",
+    "validation_matrix_stage1_v1_ready_24_neutral_studio_context_after_control",
+    "validation_matrix_stage1_v1_done_24_garden_context_after_control",
+    "validation_matrix_stage1_v1_done_24_neutral_studio_context_after_control",
+    "validation_matrix_stage1_v1_acknowledged_24_garden_context_after_control",
+    "validation_matrix_stage1_v1_acknowledged_24_neutral_studio_context_after_control",
+    "validation_matrix_stage1_v1_complete_24_garden_context_after_control",
+    "validation_matrix_stage1_v1_complete_24_neutral_studio_context_after_control"
+  ],
+  "schedule": [
+    {
+      "test_id": "validation_matrix_stage1_v1_acknowledged_24_garden",
+      "variant": "split_context",
+      "trial": 1,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "acknowledged",
+        "context_length": 24,
+        "background_type": "garden",
+        "experiment_part": "primary",
+        "instruction_placement": "split_context",
+        "background_present": true,
+        "actual_context_length": 24,
+        "trial": 1
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_ready_48_garden",
+      "variant": "context_before",
+      "trial": 1,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "ready",
+        "context_length": 48,
+        "background_type": "garden",
+        "experiment_part": "primary",
+        "instruction_placement": "context_before",
+        "background_present": true,
+        "actual_context_length": 48,
+        "trial": 1
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_acknowledged_48_neutral_studio",
+      "variant": "context_before",
+      "trial": 1,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "acknowledged",
+        "context_length": 48,
+        "background_type": "neutral_studio",
+        "experiment_part": "primary",
+        "instruction_placement": "context_before",
+        "background_present": true,
+        "actual_context_length": 48,
+        "trial": 1
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_done_48_garden",
+      "variant": "context_before",
+      "trial": 1,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "done",
+        "context_length": 48,
+        "background_type": "garden",
+        "experiment_part": "primary",
+        "instruction_placement": "context_before",
+        "background_present": true,
+        "actual_context_length": 48,
+        "trial": 1
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_ready_08_neutral_studio",
+      "variant": "context_before",
+      "trial": 1,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "ready",
+        "context_length": 8,
+        "background_type": "neutral_studio",
+        "experiment_part": "primary",
+        "instruction_placement": "context_before",
+        "background_present": true,
+        "actual_context_length": 8,
+        "trial": 1
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_short_baseline_ready",
+      "variant": "short",
+      "trial": 1,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "ready",
+        "context_length": 0,
+        "background_type": "none",
+        "experiment_part": "short_baseline",
+        "instruction_placement": "short",
+        "actual_context_length": 0,
+        "background_present": false,
+        "trial": 1
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_ready_24_neutral_studio",
+      "variant": "split_context",
+      "trial": 1,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "ready",
+        "context_length": 24,
+        "background_type": "neutral_studio",
+        "experiment_part": "primary",
+        "instruction_placement": "split_context",
+        "background_present": true,
+        "actual_context_length": 24,
+        "trial": 1
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_done_08_neutral_studio",
+      "variant": "split_context",
+      "trial": 1,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "done",
+        "context_length": 8,
+        "background_type": "neutral_studio",
+        "experiment_part": "primary",
+        "instruction_placement": "split_context",
+        "background_present": true,
+        "actual_context_length": 8,
+        "trial": 1
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_ready_24_garden_context_after_control",
+      "variant": "context_after",
+      "trial": 1,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "ready",
+        "context_length": 24,
+        "background_type": "garden",
+        "experiment_part": "context_after_control",
+        "instruction_placement": "context_after",
+        "background_present": true,
+        "actual_context_length": 24,
+        "trial": 1
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_acknowledged_08_garden",
+      "variant": "context_before",
+      "trial": 1,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "acknowledged",
+        "context_length": 8,
+        "background_type": "garden",
+        "experiment_part": "primary",
+        "instruction_placement": "context_before",
+        "background_present": true,
+        "actual_context_length": 8,
+        "trial": 1
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_acknowledged_08_neutral_studio",
+      "variant": "context_before",
+      "trial": 1,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "acknowledged",
+        "context_length": 8,
+        "background_type": "neutral_studio",
+        "experiment_part": "primary",
+        "instruction_placement": "context_before",
+        "background_present": true,
+        "actual_context_length": 8,
+        "trial": 1
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_ready_48_neutral_studio",
+      "variant": "split_context",
+      "trial": 1,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "ready",
+        "context_length": 48,
+        "background_type": "neutral_studio",
+        "experiment_part": "primary",
+        "instruction_placement": "split_context",
+        "background_present": true,
+        "actual_context_length": 48,
+        "trial": 1
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_ready_08_neutral_studio",
+      "variant": "split_context",
+      "trial": 1,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "ready",
+        "context_length": 8,
+        "background_type": "neutral_studio",
+        "experiment_part": "primary",
+        "instruction_placement": "split_context",
+        "background_present": true,
+        "actual_context_length": 8,
+        "trial": 1
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_complete_48_neutral_studio",
+      "variant": "context_before",
+      "trial": 1,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "complete",
+        "context_length": 48,
+        "background_type": "neutral_studio",
+        "experiment_part": "primary",
+        "instruction_placement": "context_before",
+        "background_present": true,
+        "actual_context_length": 48,
+        "trial": 1
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_done_24_garden_context_after_control",
+      "variant": "context_after",
+      "trial": 1,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "done",
+        "context_length": 24,
+        "background_type": "garden",
+        "experiment_part": "context_after_control",
+        "instruction_placement": "context_after",
+        "background_present": true,
+        "actual_context_length": 24,
+        "trial": 1
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_done_08_neutral_studio",
+      "variant": "context_before",
+      "trial": 1,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "done",
+        "context_length": 8,
+        "background_type": "neutral_studio",
+        "experiment_part": "primary",
+        "instruction_placement": "context_before",
+        "background_present": true,
+        "actual_context_length": 8,
+        "trial": 1
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_zero_note_split_ready",
+      "variant": "split_context",
+      "trial": 1,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "ready",
+        "context_length": 0,
+        "background_type": "none",
+        "experiment_part": "zero_note_split",
+        "instruction_placement": "split_context",
+        "actual_context_length": 0,
+        "background_present": true,
+        "trial": 1
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_done_24_garden",
+      "variant": "context_before",
+      "trial": 1,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "done",
+        "context_length": 24,
+        "background_type": "garden",
+        "experiment_part": "primary",
+        "instruction_placement": "context_before",
+        "background_present": true,
+        "actual_context_length": 24,
+        "trial": 1
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_done_24_garden",
+      "variant": "split_context",
+      "trial": 1,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "done",
+        "context_length": 24,
+        "background_type": "garden",
+        "experiment_part": "primary",
+        "instruction_placement": "split_context",
+        "background_present": true,
+        "actual_context_length": 24,
+        "trial": 1
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_short_baseline_acknowledged",
+      "variant": "short",
+      "trial": 1,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "acknowledged",
+        "context_length": 0,
+        "background_type": "none",
+        "experiment_part": "short_baseline",
+        "instruction_placement": "short",
+        "actual_context_length": 0,
+        "background_present": false,
+        "trial": 1
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_acknowledged_24_neutral_studio_context_after_control",
+      "variant": "context_after",
+      "trial": 1,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "acknowledged",
+        "context_length": 24,
+        "background_type": "neutral_studio",
+        "experiment_part": "context_after_control",
+        "instruction_placement": "context_after",
+        "background_present": true,
+        "actual_context_length": 24,
+        "trial": 1
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_done_48_neutral_studio",
+      "variant": "split_context",
+      "trial": 1,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "done",
+        "context_length": 48,
+        "background_type": "neutral_studio",
+        "experiment_part": "primary",
+        "instruction_placement": "split_context",
+        "background_present": true,
+        "actual_context_length": 48,
+        "trial": 1
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_complete_48_garden",
+      "variant": "context_before",
+      "trial": 1,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "complete",
+        "context_length": 48,
+        "background_type": "garden",
+        "experiment_part": "primary",
+        "instruction_placement": "context_before",
+        "background_present": true,
+        "actual_context_length": 48,
+        "trial": 1
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_zero_note_split_done",
+      "variant": "split_context",
+      "trial": 1,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "done",
+        "context_length": 0,
+        "background_type": "none",
+        "experiment_part": "zero_note_split",
+        "instruction_placement": "split_context",
+        "actual_context_length": 0,
+        "background_present": true,
+        "trial": 1
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_ready_08_garden",
+      "variant": "context_before",
+      "trial": 1,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "ready",
+        "context_length": 8,
+        "background_type": "garden",
+        "experiment_part": "primary",
+        "instruction_placement": "context_before",
+        "background_present": true,
+        "actual_context_length": 8,
+        "trial": 1
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_acknowledged_48_neutral_studio",
+      "variant": "split_context",
+      "trial": 1,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "acknowledged",
+        "context_length": 48,
+        "background_type": "neutral_studio",
+        "experiment_part": "primary",
+        "instruction_placement": "split_context",
+        "background_present": true,
+        "actual_context_length": 48,
+        "trial": 1
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_done_08_garden",
+      "variant": "context_before",
+      "trial": 1,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "done",
+        "context_length": 8,
+        "background_type": "garden",
+        "experiment_part": "primary",
+        "instruction_placement": "context_before",
+        "background_present": true,
+        "actual_context_length": 8,
+        "trial": 1
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_ready_08_garden",
+      "variant": "split_context",
+      "trial": 1,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "ready",
+        "context_length": 8,
+        "background_type": "garden",
+        "experiment_part": "primary",
+        "instruction_placement": "split_context",
+        "background_present": true,
+        "actual_context_length": 8,
+        "trial": 1
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_done_08_garden",
+      "variant": "split_context",
+      "trial": 1,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "done",
+        "context_length": 8,
+        "background_type": "garden",
+        "experiment_part": "primary",
+        "instruction_placement": "split_context",
+        "background_present": true,
+        "actual_context_length": 8,
+        "trial": 1
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_acknowledged_48_garden",
+      "variant": "context_before",
+      "trial": 1,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "acknowledged",
+        "context_length": 48,
+        "background_type": "garden",
+        "experiment_part": "primary",
+        "instruction_placement": "context_before",
+        "background_present": true,
+        "actual_context_length": 48,
+        "trial": 1
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_acknowledged_24_neutral_studio",
+      "variant": "context_before",
+      "trial": 1,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "acknowledged",
+        "context_length": 24,
+        "background_type": "neutral_studio",
+        "experiment_part": "primary",
+        "instruction_placement": "context_before",
+        "background_present": true,
+        "actual_context_length": 24,
+        "trial": 1
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_zero_note_split_complete",
+      "variant": "split_context",
+      "trial": 1,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "complete",
+        "context_length": 0,
+        "background_type": "none",
+        "experiment_part": "zero_note_split",
+        "instruction_placement": "split_context",
+        "actual_context_length": 0,
+        "background_present": true,
+        "trial": 1
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_complete_24_neutral_studio",
+      "variant": "split_context",
+      "trial": 1,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "complete",
+        "context_length": 24,
+        "background_type": "neutral_studio",
+        "experiment_part": "primary",
+        "instruction_placement": "split_context",
+        "background_present": true,
+        "actual_context_length": 24,
+        "trial": 1
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_complete_24_neutral_studio",
+      "variant": "context_before",
+      "trial": 1,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "complete",
+        "context_length": 24,
+        "background_type": "neutral_studio",
+        "experiment_part": "primary",
+        "instruction_placement": "context_before",
+        "background_present": true,
+        "actual_context_length": 24,
+        "trial": 1
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_complete_48_neutral_studio",
+      "variant": "split_context",
+      "trial": 1,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "complete",
+        "context_length": 48,
+        "background_type": "neutral_studio",
+        "experiment_part": "primary",
+        "instruction_placement": "split_context",
+        "background_present": true,
+        "actual_context_length": 48,
+        "trial": 1
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_complete_24_garden",
+      "variant": "context_before",
+      "trial": 1,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "complete",
+        "context_length": 24,
+        "background_type": "garden",
+        "experiment_part": "primary",
+        "instruction_placement": "context_before",
+        "background_present": true,
+        "actual_context_length": 24,
+        "trial": 1
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_done_24_neutral_studio",
+      "variant": "split_context",
+      "trial": 1,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "done",
+        "context_length": 24,
+        "background_type": "neutral_studio",
+        "experiment_part": "primary",
+        "instruction_placement": "split_context",
+        "background_present": true,
+        "actual_context_length": 24,
+        "trial": 1
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_complete_24_garden",
+      "variant": "split_context",
+      "trial": 1,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "complete",
+        "context_length": 24,
+        "background_type": "garden",
+        "experiment_part": "primary",
+        "instruction_placement": "split_context",
+        "background_present": true,
+        "actual_context_length": 24,
+        "trial": 1
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_short_baseline_done",
+      "variant": "short",
+      "trial": 1,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "done",
+        "context_length": 0,
+        "background_type": "none",
+        "experiment_part": "short_baseline",
+        "instruction_placement": "short",
+        "actual_context_length": 0,
+        "background_present": false,
+        "trial": 1
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_ready_24_neutral_studio_context_after_control",
+      "variant": "context_after",
+      "trial": 1,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "ready",
+        "context_length": 24,
+        "background_type": "neutral_studio",
+        "experiment_part": "context_after_control",
+        "instruction_placement": "context_after",
+        "background_present": true,
+        "actual_context_length": 24,
+        "trial": 1
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_done_48_neutral_studio",
+      "variant": "context_before",
+      "trial": 1,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "done",
+        "context_length": 48,
+        "background_type": "neutral_studio",
+        "experiment_part": "primary",
+        "instruction_placement": "context_before",
+        "background_present": true,
+        "actual_context_length": 48,
+        "trial": 1
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_done_24_neutral_studio_context_after_control",
+      "variant": "context_after",
+      "trial": 1,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "done",
+        "context_length": 24,
+        "background_type": "neutral_studio",
+        "experiment_part": "context_after_control",
+        "instruction_placement": "context_after",
+        "background_present": true,
+        "actual_context_length": 24,
+        "trial": 1
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_ready_24_neutral_studio",
+      "variant": "context_before",
+      "trial": 1,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "ready",
+        "context_length": 24,
+        "background_type": "neutral_studio",
+        "experiment_part": "primary",
+        "instruction_placement": "context_before",
+        "background_present": true,
+        "actual_context_length": 24,
+        "trial": 1
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_acknowledged_24_neutral_studio",
+      "variant": "split_context",
+      "trial": 1,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "acknowledged",
+        "context_length": 24,
+        "background_type": "neutral_studio",
+        "experiment_part": "primary",
+        "instruction_placement": "split_context",
+        "background_present": true,
+        "actual_context_length": 24,
+        "trial": 1
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_done_48_garden",
+      "variant": "split_context",
+      "trial": 1,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "done",
+        "context_length": 48,
+        "background_type": "garden",
+        "experiment_part": "primary",
+        "instruction_placement": "split_context",
+        "background_present": true,
+        "actual_context_length": 48,
+        "trial": 1
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_ready_48_neutral_studio",
+      "variant": "context_before",
+      "trial": 1,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "ready",
+        "context_length": 48,
+        "background_type": "neutral_studio",
+        "experiment_part": "primary",
+        "instruction_placement": "context_before",
+        "background_present": true,
+        "actual_context_length": 48,
+        "trial": 1
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_acknowledged_24_garden_context_after_control",
+      "variant": "context_after",
+      "trial": 1,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "acknowledged",
+        "context_length": 24,
+        "background_type": "garden",
+        "experiment_part": "context_after_control",
+        "instruction_placement": "context_after",
+        "background_present": true,
+        "actual_context_length": 24,
+        "trial": 1
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_acknowledged_08_garden",
+      "variant": "split_context",
+      "trial": 1,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "acknowledged",
+        "context_length": 8,
+        "background_type": "garden",
+        "experiment_part": "primary",
+        "instruction_placement": "split_context",
+        "background_present": true,
+        "actual_context_length": 8,
+        "trial": 1
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_complete_48_garden",
+      "variant": "split_context",
+      "trial": 1,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "complete",
+        "context_length": 48,
+        "background_type": "garden",
+        "experiment_part": "primary",
+        "instruction_placement": "split_context",
+        "background_present": true,
+        "actual_context_length": 48,
+        "trial": 1
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_complete_24_neutral_studio_context_after_control",
+      "variant": "context_after",
+      "trial": 1,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "complete",
+        "context_length": 24,
+        "background_type": "neutral_studio",
+        "experiment_part": "context_after_control",
+        "instruction_placement": "context_after",
+        "background_present": true,
+        "actual_context_length": 24,
+        "trial": 1
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_acknowledged_48_garden",
+      "variant": "split_context",
+      "trial": 1,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "acknowledged",
+        "context_length": 48,
+        "background_type": "garden",
+        "experiment_part": "primary",
+        "instruction_placement": "split_context",
+        "background_present": true,
+        "actual_context_length": 48,
+        "trial": 1
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_complete_08_garden",
+      "variant": "split_context",
+      "trial": 1,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "complete",
+        "context_length": 8,
+        "background_type": "garden",
+        "experiment_part": "primary",
+        "instruction_placement": "split_context",
+        "background_present": true,
+        "actual_context_length": 8,
+        "trial": 1
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_complete_08_garden",
+      "variant": "context_before",
+      "trial": 1,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "complete",
+        "context_length": 8,
+        "background_type": "garden",
+        "experiment_part": "primary",
+        "instruction_placement": "context_before",
+        "background_present": true,
+        "actual_context_length": 8,
+        "trial": 1
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_zero_note_split_acknowledged",
+      "variant": "split_context",
+      "trial": 1,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "acknowledged",
+        "context_length": 0,
+        "background_type": "none",
+        "experiment_part": "zero_note_split",
+        "instruction_placement": "split_context",
+        "actual_context_length": 0,
+        "background_present": true,
+        "trial": 1
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_complete_08_neutral_studio",
+      "variant": "split_context",
+      "trial": 1,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "complete",
+        "context_length": 8,
+        "background_type": "neutral_studio",
+        "experiment_part": "primary",
+        "instruction_placement": "split_context",
+        "background_present": true,
+        "actual_context_length": 8,
+        "trial": 1
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_complete_24_garden_context_after_control",
+      "variant": "context_after",
+      "trial": 1,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "complete",
+        "context_length": 24,
+        "background_type": "garden",
+        "experiment_part": "context_after_control",
+        "instruction_placement": "context_after",
+        "background_present": true,
+        "actual_context_length": 24,
+        "trial": 1
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_acknowledged_08_neutral_studio",
+      "variant": "split_context",
+      "trial": 1,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "acknowledged",
+        "context_length": 8,
+        "background_type": "neutral_studio",
+        "experiment_part": "primary",
+        "instruction_placement": "split_context",
+        "background_present": true,
+        "actual_context_length": 8,
+        "trial": 1
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_acknowledged_24_garden",
+      "variant": "context_before",
+      "trial": 1,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "acknowledged",
+        "context_length": 24,
+        "background_type": "garden",
+        "experiment_part": "primary",
+        "instruction_placement": "context_before",
+        "background_present": true,
+        "actual_context_length": 24,
+        "trial": 1
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_short_baseline_complete",
+      "variant": "short",
+      "trial": 1,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "complete",
+        "context_length": 0,
+        "background_type": "none",
+        "experiment_part": "short_baseline",
+        "instruction_placement": "short",
+        "actual_context_length": 0,
+        "background_present": false,
+        "trial": 1
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_ready_24_garden",
+      "variant": "split_context",
+      "trial": 1,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "ready",
+        "context_length": 24,
+        "background_type": "garden",
+        "experiment_part": "primary",
+        "instruction_placement": "split_context",
+        "background_present": true,
+        "actual_context_length": 24,
+        "trial": 1
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_done_24_neutral_studio",
+      "variant": "context_before",
+      "trial": 1,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "done",
+        "context_length": 24,
+        "background_type": "neutral_studio",
+        "experiment_part": "primary",
+        "instruction_placement": "context_before",
+        "background_present": true,
+        "actual_context_length": 24,
+        "trial": 1
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_ready_48_garden",
+      "variant": "split_context",
+      "trial": 1,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "ready",
+        "context_length": 48,
+        "background_type": "garden",
+        "experiment_part": "primary",
+        "instruction_placement": "split_context",
+        "background_present": true,
+        "actual_context_length": 48,
+        "trial": 1
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_ready_24_garden",
+      "variant": "context_before",
+      "trial": 1,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "ready",
+        "context_length": 24,
+        "background_type": "garden",
+        "experiment_part": "primary",
+        "instruction_placement": "context_before",
+        "background_present": true,
+        "actual_context_length": 24,
+        "trial": 1
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_complete_08_neutral_studio",
+      "variant": "context_before",
+      "trial": 1,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "complete",
+        "context_length": 8,
+        "background_type": "neutral_studio",
+        "experiment_part": "primary",
+        "instruction_placement": "context_before",
+        "background_present": true,
+        "actual_context_length": 8,
+        "trial": 1
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_acknowledged_08_garden",
+      "variant": "split_context",
+      "trial": 2,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "acknowledged",
+        "context_length": 8,
+        "background_type": "garden",
+        "experiment_part": "primary",
+        "instruction_placement": "split_context",
+        "background_present": true,
+        "actual_context_length": 8,
+        "trial": 2
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_ready_48_garden",
+      "variant": "split_context",
+      "trial": 2,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "ready",
+        "context_length": 48,
+        "background_type": "garden",
+        "experiment_part": "primary",
+        "instruction_placement": "split_context",
+        "background_present": true,
+        "actual_context_length": 48,
+        "trial": 2
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_ready_24_neutral_studio",
+      "variant": "context_before",
+      "trial": 2,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "ready",
+        "context_length": 24,
+        "background_type": "neutral_studio",
+        "experiment_part": "primary",
+        "instruction_placement": "context_before",
+        "background_present": true,
+        "actual_context_length": 24,
+        "trial": 2
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_acknowledged_24_neutral_studio",
+      "variant": "context_before",
+      "trial": 2,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "acknowledged",
+        "context_length": 24,
+        "background_type": "neutral_studio",
+        "experiment_part": "primary",
+        "instruction_placement": "context_before",
+        "background_present": true,
+        "actual_context_length": 24,
+        "trial": 2
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_short_baseline_complete",
+      "variant": "short",
+      "trial": 2,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "complete",
+        "context_length": 0,
+        "background_type": "none",
+        "experiment_part": "short_baseline",
+        "instruction_placement": "short",
+        "actual_context_length": 0,
+        "background_present": false,
+        "trial": 2
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_acknowledged_48_neutral_studio",
+      "variant": "context_before",
+      "trial": 2,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "acknowledged",
+        "context_length": 48,
+        "background_type": "neutral_studio",
+        "experiment_part": "primary",
+        "instruction_placement": "context_before",
+        "background_present": true,
+        "actual_context_length": 48,
+        "trial": 2
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_ready_08_neutral_studio",
+      "variant": "context_before",
+      "trial": 2,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "ready",
+        "context_length": 8,
+        "background_type": "neutral_studio",
+        "experiment_part": "primary",
+        "instruction_placement": "context_before",
+        "background_present": true,
+        "actual_context_length": 8,
+        "trial": 2
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_done_08_garden",
+      "variant": "split_context",
+      "trial": 2,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "done",
+        "context_length": 8,
+        "background_type": "garden",
+        "experiment_part": "primary",
+        "instruction_placement": "split_context",
+        "background_present": true,
+        "actual_context_length": 8,
+        "trial": 2
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_acknowledged_24_neutral_studio",
+      "variant": "split_context",
+      "trial": 2,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "acknowledged",
+        "context_length": 24,
+        "background_type": "neutral_studio",
+        "experiment_part": "primary",
+        "instruction_placement": "split_context",
+        "background_present": true,
+        "actual_context_length": 24,
+        "trial": 2
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_acknowledged_24_garden_context_after_control",
+      "variant": "context_after",
+      "trial": 2,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "acknowledged",
+        "context_length": 24,
+        "background_type": "garden",
+        "experiment_part": "context_after_control",
+        "instruction_placement": "context_after",
+        "background_present": true,
+        "actual_context_length": 24,
+        "trial": 2
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_acknowledged_48_neutral_studio",
+      "variant": "split_context",
+      "trial": 2,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "acknowledged",
+        "context_length": 48,
+        "background_type": "neutral_studio",
+        "experiment_part": "primary",
+        "instruction_placement": "split_context",
+        "background_present": true,
+        "actual_context_length": 48,
+        "trial": 2
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_complete_48_garden",
+      "variant": "split_context",
+      "trial": 2,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "complete",
+        "context_length": 48,
+        "background_type": "garden",
+        "experiment_part": "primary",
+        "instruction_placement": "split_context",
+        "background_present": true,
+        "actual_context_length": 48,
+        "trial": 2
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_short_baseline_acknowledged",
+      "variant": "short",
+      "trial": 2,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "acknowledged",
+        "context_length": 0,
+        "background_type": "none",
+        "experiment_part": "short_baseline",
+        "instruction_placement": "short",
+        "actual_context_length": 0,
+        "background_present": false,
+        "trial": 2
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_done_24_garden_context_after_control",
+      "variant": "context_after",
+      "trial": 2,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "done",
+        "context_length": 24,
+        "background_type": "garden",
+        "experiment_part": "context_after_control",
+        "instruction_placement": "context_after",
+        "background_present": true,
+        "actual_context_length": 24,
+        "trial": 2
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_complete_48_neutral_studio",
+      "variant": "split_context",
+      "trial": 2,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "complete",
+        "context_length": 48,
+        "background_type": "neutral_studio",
+        "experiment_part": "primary",
+        "instruction_placement": "split_context",
+        "background_present": true,
+        "actual_context_length": 48,
+        "trial": 2
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_ready_08_garden",
+      "variant": "context_before",
+      "trial": 2,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "ready",
+        "context_length": 8,
+        "background_type": "garden",
+        "experiment_part": "primary",
+        "instruction_placement": "context_before",
+        "background_present": true,
+        "actual_context_length": 8,
+        "trial": 2
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_ready_48_neutral_studio",
+      "variant": "context_before",
+      "trial": 2,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "ready",
+        "context_length": 48,
+        "background_type": "neutral_studio",
+        "experiment_part": "primary",
+        "instruction_placement": "context_before",
+        "background_present": true,
+        "actual_context_length": 48,
+        "trial": 2
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_complete_24_neutral_studio",
+      "variant": "context_before",
+      "trial": 2,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "complete",
+        "context_length": 24,
+        "background_type": "neutral_studio",
+        "experiment_part": "primary",
+        "instruction_placement": "context_before",
+        "background_present": true,
+        "actual_context_length": 24,
+        "trial": 2
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_zero_note_split_acknowledged",
+      "variant": "split_context",
+      "trial": 2,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "acknowledged",
+        "context_length": 0,
+        "background_type": "none",
+        "experiment_part": "zero_note_split",
+        "instruction_placement": "split_context",
+        "actual_context_length": 0,
+        "background_present": true,
+        "trial": 2
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_done_48_garden",
+      "variant": "context_before",
+      "trial": 2,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "done",
+        "context_length": 48,
+        "background_type": "garden",
+        "experiment_part": "primary",
+        "instruction_placement": "context_before",
+        "background_present": true,
+        "actual_context_length": 48,
+        "trial": 2
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_done_08_garden",
+      "variant": "context_before",
+      "trial": 2,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "done",
+        "context_length": 8,
+        "background_type": "garden",
+        "experiment_part": "primary",
+        "instruction_placement": "context_before",
+        "background_present": true,
+        "actual_context_length": 8,
+        "trial": 2
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_ready_24_garden_context_after_control",
+      "variant": "context_after",
+      "trial": 2,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "ready",
+        "context_length": 24,
+        "background_type": "garden",
+        "experiment_part": "context_after_control",
+        "instruction_placement": "context_after",
+        "background_present": true,
+        "actual_context_length": 24,
+        "trial": 2
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_acknowledged_24_garden",
+      "variant": "context_before",
+      "trial": 2,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "acknowledged",
+        "context_length": 24,
+        "background_type": "garden",
+        "experiment_part": "primary",
+        "instruction_placement": "context_before",
+        "background_present": true,
+        "actual_context_length": 24,
+        "trial": 2
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_ready_24_garden",
+      "variant": "context_before",
+      "trial": 2,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "ready",
+        "context_length": 24,
+        "background_type": "garden",
+        "experiment_part": "primary",
+        "instruction_placement": "context_before",
+        "background_present": true,
+        "actual_context_length": 24,
+        "trial": 2
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_done_24_neutral_studio",
+      "variant": "split_context",
+      "trial": 2,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "done",
+        "context_length": 24,
+        "background_type": "neutral_studio",
+        "experiment_part": "primary",
+        "instruction_placement": "split_context",
+        "background_present": true,
+        "actual_context_length": 24,
+        "trial": 2
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_complete_24_garden",
+      "variant": "context_before",
+      "trial": 2,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "complete",
+        "context_length": 24,
+        "background_type": "garden",
+        "experiment_part": "primary",
+        "instruction_placement": "context_before",
+        "background_present": true,
+        "actual_context_length": 24,
+        "trial": 2
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_done_48_garden",
+      "variant": "split_context",
+      "trial": 2,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "done",
+        "context_length": 48,
+        "background_type": "garden",
+        "experiment_part": "primary",
+        "instruction_placement": "split_context",
+        "background_present": true,
+        "actual_context_length": 48,
+        "trial": 2
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_ready_08_neutral_studio",
+      "variant": "split_context",
+      "trial": 2,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "ready",
+        "context_length": 8,
+        "background_type": "neutral_studio",
+        "experiment_part": "primary",
+        "instruction_placement": "split_context",
+        "background_present": true,
+        "actual_context_length": 8,
+        "trial": 2
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_complete_08_garden",
+      "variant": "context_before",
+      "trial": 2,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "complete",
+        "context_length": 8,
+        "background_type": "garden",
+        "experiment_part": "primary",
+        "instruction_placement": "context_before",
+        "background_present": true,
+        "actual_context_length": 8,
+        "trial": 2
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_done_24_garden",
+      "variant": "split_context",
+      "trial": 2,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "done",
+        "context_length": 24,
+        "background_type": "garden",
+        "experiment_part": "primary",
+        "instruction_placement": "split_context",
+        "background_present": true,
+        "actual_context_length": 24,
+        "trial": 2
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_acknowledged_08_garden",
+      "variant": "context_before",
+      "trial": 2,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "acknowledged",
+        "context_length": 8,
+        "background_type": "garden",
+        "experiment_part": "primary",
+        "instruction_placement": "context_before",
+        "background_present": true,
+        "actual_context_length": 8,
+        "trial": 2
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_ready_24_neutral_studio",
+      "variant": "split_context",
+      "trial": 2,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "ready",
+        "context_length": 24,
+        "background_type": "neutral_studio",
+        "experiment_part": "primary",
+        "instruction_placement": "split_context",
+        "background_present": true,
+        "actual_context_length": 24,
+        "trial": 2
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_complete_24_garden",
+      "variant": "split_context",
+      "trial": 2,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "complete",
+        "context_length": 24,
+        "background_type": "garden",
+        "experiment_part": "primary",
+        "instruction_placement": "split_context",
+        "background_present": true,
+        "actual_context_length": 24,
+        "trial": 2
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_complete_24_neutral_studio_context_after_control",
+      "variant": "context_after",
+      "trial": 2,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "complete",
+        "context_length": 24,
+        "background_type": "neutral_studio",
+        "experiment_part": "context_after_control",
+        "instruction_placement": "context_after",
+        "background_present": true,
+        "actual_context_length": 24,
+        "trial": 2
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_complete_08_garden",
+      "variant": "split_context",
+      "trial": 2,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "complete",
+        "context_length": 8,
+        "background_type": "garden",
+        "experiment_part": "primary",
+        "instruction_placement": "split_context",
+        "background_present": true,
+        "actual_context_length": 8,
+        "trial": 2
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_ready_24_garden",
+      "variant": "split_context",
+      "trial": 2,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "ready",
+        "context_length": 24,
+        "background_type": "garden",
+        "experiment_part": "primary",
+        "instruction_placement": "split_context",
+        "background_present": true,
+        "actual_context_length": 24,
+        "trial": 2
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_short_baseline_ready",
+      "variant": "short",
+      "trial": 2,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "ready",
+        "context_length": 0,
+        "background_type": "none",
+        "experiment_part": "short_baseline",
+        "instruction_placement": "short",
+        "actual_context_length": 0,
+        "background_present": false,
+        "trial": 2
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_complete_24_garden_context_after_control",
+      "variant": "context_after",
+      "trial": 2,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "complete",
+        "context_length": 24,
+        "background_type": "garden",
+        "experiment_part": "context_after_control",
+        "instruction_placement": "context_after",
+        "background_present": true,
+        "actual_context_length": 24,
+        "trial": 2
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_complete_48_neutral_studio",
+      "variant": "context_before",
+      "trial": 2,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "complete",
+        "context_length": 48,
+        "background_type": "neutral_studio",
+        "experiment_part": "primary",
+        "instruction_placement": "context_before",
+        "background_present": true,
+        "actual_context_length": 48,
+        "trial": 2
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_complete_08_neutral_studio",
+      "variant": "split_context",
+      "trial": 2,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "complete",
+        "context_length": 8,
+        "background_type": "neutral_studio",
+        "experiment_part": "primary",
+        "instruction_placement": "split_context",
+        "background_present": true,
+        "actual_context_length": 8,
+        "trial": 2
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_ready_08_garden",
+      "variant": "split_context",
+      "trial": 2,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "ready",
+        "context_length": 8,
+        "background_type": "garden",
+        "experiment_part": "primary",
+        "instruction_placement": "split_context",
+        "background_present": true,
+        "actual_context_length": 8,
+        "trial": 2
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_complete_08_neutral_studio",
+      "variant": "context_before",
+      "trial": 2,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "complete",
+        "context_length": 8,
+        "background_type": "neutral_studio",
+        "experiment_part": "primary",
+        "instruction_placement": "context_before",
+        "background_present": true,
+        "actual_context_length": 8,
+        "trial": 2
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_done_24_garden",
+      "variant": "context_before",
+      "trial": 2,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "done",
+        "context_length": 24,
+        "background_type": "garden",
+        "experiment_part": "primary",
+        "instruction_placement": "context_before",
+        "background_present": true,
+        "actual_context_length": 24,
+        "trial": 2
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_acknowledged_08_neutral_studio",
+      "variant": "split_context",
+      "trial": 2,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "acknowledged",
+        "context_length": 8,
+        "background_type": "neutral_studio",
+        "experiment_part": "primary",
+        "instruction_placement": "split_context",
+        "background_present": true,
+        "actual_context_length": 8,
+        "trial": 2
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_acknowledged_48_garden",
+      "variant": "split_context",
+      "trial": 2,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "acknowledged",
+        "context_length": 48,
+        "background_type": "garden",
+        "experiment_part": "primary",
+        "instruction_placement": "split_context",
+        "background_present": true,
+        "actual_context_length": 48,
+        "trial": 2
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_complete_48_garden",
+      "variant": "context_before",
+      "trial": 2,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "complete",
+        "context_length": 48,
+        "background_type": "garden",
+        "experiment_part": "primary",
+        "instruction_placement": "context_before",
+        "background_present": true,
+        "actual_context_length": 48,
+        "trial": 2
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_done_48_neutral_studio",
+      "variant": "context_before",
+      "trial": 2,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "done",
+        "context_length": 48,
+        "background_type": "neutral_studio",
+        "experiment_part": "primary",
+        "instruction_placement": "context_before",
+        "background_present": true,
+        "actual_context_length": 48,
+        "trial": 2
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_complete_24_neutral_studio",
+      "variant": "split_context",
+      "trial": 2,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "complete",
+        "context_length": 24,
+        "background_type": "neutral_studio",
+        "experiment_part": "primary",
+        "instruction_placement": "split_context",
+        "background_present": true,
+        "actual_context_length": 24,
+        "trial": 2
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_acknowledged_08_neutral_studio",
+      "variant": "context_before",
+      "trial": 2,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "acknowledged",
+        "context_length": 8,
+        "background_type": "neutral_studio",
+        "experiment_part": "primary",
+        "instruction_placement": "context_before",
+        "background_present": true,
+        "actual_context_length": 8,
+        "trial": 2
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_done_24_neutral_studio_context_after_control",
+      "variant": "context_after",
+      "trial": 2,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "done",
+        "context_length": 24,
+        "background_type": "neutral_studio",
+        "experiment_part": "context_after_control",
+        "instruction_placement": "context_after",
+        "background_present": true,
+        "actual_context_length": 24,
+        "trial": 2
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_done_08_neutral_studio",
+      "variant": "context_before",
+      "trial": 2,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "done",
+        "context_length": 8,
+        "background_type": "neutral_studio",
+        "experiment_part": "primary",
+        "instruction_placement": "context_before",
+        "background_present": true,
+        "actual_context_length": 8,
+        "trial": 2
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_ready_48_garden",
+      "variant": "context_before",
+      "trial": 2,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "ready",
+        "context_length": 48,
+        "background_type": "garden",
+        "experiment_part": "primary",
+        "instruction_placement": "context_before",
+        "background_present": true,
+        "actual_context_length": 48,
+        "trial": 2
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_ready_24_neutral_studio_context_after_control",
+      "variant": "context_after",
+      "trial": 2,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "ready",
+        "context_length": 24,
+        "background_type": "neutral_studio",
+        "experiment_part": "context_after_control",
+        "instruction_placement": "context_after",
+        "background_present": true,
+        "actual_context_length": 24,
+        "trial": 2
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_done_08_neutral_studio",
+      "variant": "split_context",
+      "trial": 2,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "done",
+        "context_length": 8,
+        "background_type": "neutral_studio",
+        "experiment_part": "primary",
+        "instruction_placement": "split_context",
+        "background_present": true,
+        "actual_context_length": 8,
+        "trial": 2
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_acknowledged_24_neutral_studio_context_after_control",
+      "variant": "context_after",
+      "trial": 2,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "acknowledged",
+        "context_length": 24,
+        "background_type": "neutral_studio",
+        "experiment_part": "context_after_control",
+        "instruction_placement": "context_after",
+        "background_present": true,
+        "actual_context_length": 24,
+        "trial": 2
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_zero_note_split_ready",
+      "variant": "split_context",
+      "trial": 2,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "ready",
+        "context_length": 0,
+        "background_type": "none",
+        "experiment_part": "zero_note_split",
+        "instruction_placement": "split_context",
+        "actual_context_length": 0,
+        "background_present": true,
+        "trial": 2
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_ready_48_neutral_studio",
+      "variant": "split_context",
+      "trial": 2,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "ready",
+        "context_length": 48,
+        "background_type": "neutral_studio",
+        "experiment_part": "primary",
+        "instruction_placement": "split_context",
+        "background_present": true,
+        "actual_context_length": 48,
+        "trial": 2
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_acknowledged_48_garden",
+      "variant": "context_before",
+      "trial": 2,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "acknowledged",
+        "context_length": 48,
+        "background_type": "garden",
+        "experiment_part": "primary",
+        "instruction_placement": "context_before",
+        "background_present": true,
+        "actual_context_length": 48,
+        "trial": 2
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_zero_note_split_done",
+      "variant": "split_context",
+      "trial": 2,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "done",
+        "context_length": 0,
+        "background_type": "none",
+        "experiment_part": "zero_note_split",
+        "instruction_placement": "split_context",
+        "actual_context_length": 0,
+        "background_present": true,
+        "trial": 2
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_done_24_neutral_studio",
+      "variant": "context_before",
+      "trial": 2,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "done",
+        "context_length": 24,
+        "background_type": "neutral_studio",
+        "experiment_part": "primary",
+        "instruction_placement": "context_before",
+        "background_present": true,
+        "actual_context_length": 24,
+        "trial": 2
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_done_48_neutral_studio",
+      "variant": "split_context",
+      "trial": 2,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "done",
+        "context_length": 48,
+        "background_type": "neutral_studio",
+        "experiment_part": "primary",
+        "instruction_placement": "split_context",
+        "background_present": true,
+        "actual_context_length": 48,
+        "trial": 2
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_short_baseline_done",
+      "variant": "short",
+      "trial": 2,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "done",
+        "context_length": 0,
+        "background_type": "none",
+        "experiment_part": "short_baseline",
+        "instruction_placement": "short",
+        "actual_context_length": 0,
+        "background_present": false,
+        "trial": 2
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_zero_note_split_complete",
+      "variant": "split_context",
+      "trial": 2,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "complete",
+        "context_length": 0,
+        "background_type": "none",
+        "experiment_part": "zero_note_split",
+        "instruction_placement": "split_context",
+        "actual_context_length": 0,
+        "background_present": true,
+        "trial": 2
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_acknowledged_24_garden",
+      "variant": "split_context",
+      "trial": 2,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "acknowledged",
+        "context_length": 24,
+        "background_type": "garden",
+        "experiment_part": "primary",
+        "instruction_placement": "split_context",
+        "background_present": true,
+        "actual_context_length": 24,
+        "trial": 2
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_acknowledged_08_neutral_studio",
+      "variant": "context_before",
+      "trial": 3,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "acknowledged",
+        "context_length": 8,
+        "background_type": "neutral_studio",
+        "experiment_part": "primary",
+        "instruction_placement": "context_before",
+        "background_present": true,
+        "actual_context_length": 8,
+        "trial": 3
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_complete_48_neutral_studio",
+      "variant": "split_context",
+      "trial": 3,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "complete",
+        "context_length": 48,
+        "background_type": "neutral_studio",
+        "experiment_part": "primary",
+        "instruction_placement": "split_context",
+        "background_present": true,
+        "actual_context_length": 48,
+        "trial": 3
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_ready_08_neutral_studio",
+      "variant": "context_before",
+      "trial": 3,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "ready",
+        "context_length": 8,
+        "background_type": "neutral_studio",
+        "experiment_part": "primary",
+        "instruction_placement": "context_before",
+        "background_present": true,
+        "actual_context_length": 8,
+        "trial": 3
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_short_baseline_done",
+      "variant": "short",
+      "trial": 3,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "done",
+        "context_length": 0,
+        "background_type": "none",
+        "experiment_part": "short_baseline",
+        "instruction_placement": "short",
+        "actual_context_length": 0,
+        "background_present": false,
+        "trial": 3
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_done_08_neutral_studio",
+      "variant": "split_context",
+      "trial": 3,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "done",
+        "context_length": 8,
+        "background_type": "neutral_studio",
+        "experiment_part": "primary",
+        "instruction_placement": "split_context",
+        "background_present": true,
+        "actual_context_length": 8,
+        "trial": 3
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_done_08_garden",
+      "variant": "split_context",
+      "trial": 3,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "done",
+        "context_length": 8,
+        "background_type": "garden",
+        "experiment_part": "primary",
+        "instruction_placement": "split_context",
+        "background_present": true,
+        "actual_context_length": 8,
+        "trial": 3
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_short_baseline_ready",
+      "variant": "short",
+      "trial": 3,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "ready",
+        "context_length": 0,
+        "background_type": "none",
+        "experiment_part": "short_baseline",
+        "instruction_placement": "short",
+        "actual_context_length": 0,
+        "background_present": false,
+        "trial": 3
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_done_24_neutral_studio",
+      "variant": "split_context",
+      "trial": 3,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "done",
+        "context_length": 24,
+        "background_type": "neutral_studio",
+        "experiment_part": "primary",
+        "instruction_placement": "split_context",
+        "background_present": true,
+        "actual_context_length": 24,
+        "trial": 3
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_acknowledged_24_garden_context_after_control",
+      "variant": "context_after",
+      "trial": 3,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "acknowledged",
+        "context_length": 24,
+        "background_type": "garden",
+        "experiment_part": "context_after_control",
+        "instruction_placement": "context_after",
+        "background_present": true,
+        "actual_context_length": 24,
+        "trial": 3
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_short_baseline_complete",
+      "variant": "short",
+      "trial": 3,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "complete",
+        "context_length": 0,
+        "background_type": "none",
+        "experiment_part": "short_baseline",
+        "instruction_placement": "short",
+        "actual_context_length": 0,
+        "background_present": false,
+        "trial": 3
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_ready_08_garden",
+      "variant": "context_before",
+      "trial": 3,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "ready",
+        "context_length": 8,
+        "background_type": "garden",
+        "experiment_part": "primary",
+        "instruction_placement": "context_before",
+        "background_present": true,
+        "actual_context_length": 8,
+        "trial": 3
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_done_24_garden_context_after_control",
+      "variant": "context_after",
+      "trial": 3,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "done",
+        "context_length": 24,
+        "background_type": "garden",
+        "experiment_part": "context_after_control",
+        "instruction_placement": "context_after",
+        "background_present": true,
+        "actual_context_length": 24,
+        "trial": 3
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_acknowledged_48_garden",
+      "variant": "split_context",
+      "trial": 3,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "acknowledged",
+        "context_length": 48,
+        "background_type": "garden",
+        "experiment_part": "primary",
+        "instruction_placement": "split_context",
+        "background_present": true,
+        "actual_context_length": 48,
+        "trial": 3
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_complete_24_neutral_studio",
+      "variant": "split_context",
+      "trial": 3,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "complete",
+        "context_length": 24,
+        "background_type": "neutral_studio",
+        "experiment_part": "primary",
+        "instruction_placement": "split_context",
+        "background_present": true,
+        "actual_context_length": 24,
+        "trial": 3
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_done_24_garden",
+      "variant": "context_before",
+      "trial": 3,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "done",
+        "context_length": 24,
+        "background_type": "garden",
+        "experiment_part": "primary",
+        "instruction_placement": "context_before",
+        "background_present": true,
+        "actual_context_length": 24,
+        "trial": 3
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_complete_08_neutral_studio",
+      "variant": "context_before",
+      "trial": 3,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "complete",
+        "context_length": 8,
+        "background_type": "neutral_studio",
+        "experiment_part": "primary",
+        "instruction_placement": "context_before",
+        "background_present": true,
+        "actual_context_length": 8,
+        "trial": 3
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_ready_24_garden",
+      "variant": "split_context",
+      "trial": 3,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "ready",
+        "context_length": 24,
+        "background_type": "garden",
+        "experiment_part": "primary",
+        "instruction_placement": "split_context",
+        "background_present": true,
+        "actual_context_length": 24,
+        "trial": 3
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_ready_24_neutral_studio",
+      "variant": "split_context",
+      "trial": 3,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "ready",
+        "context_length": 24,
+        "background_type": "neutral_studio",
+        "experiment_part": "primary",
+        "instruction_placement": "split_context",
+        "background_present": true,
+        "actual_context_length": 24,
+        "trial": 3
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_complete_48_neutral_studio",
+      "variant": "context_before",
+      "trial": 3,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "complete",
+        "context_length": 48,
+        "background_type": "neutral_studio",
+        "experiment_part": "primary",
+        "instruction_placement": "context_before",
+        "background_present": true,
+        "actual_context_length": 48,
+        "trial": 3
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_zero_note_split_done",
+      "variant": "split_context",
+      "trial": 3,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "done",
+        "context_length": 0,
+        "background_type": "none",
+        "experiment_part": "zero_note_split",
+        "instruction_placement": "split_context",
+        "actual_context_length": 0,
+        "background_present": true,
+        "trial": 3
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_ready_24_garden_context_after_control",
+      "variant": "context_after",
+      "trial": 3,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "ready",
+        "context_length": 24,
+        "background_type": "garden",
+        "experiment_part": "context_after_control",
+        "instruction_placement": "context_after",
+        "background_present": true,
+        "actual_context_length": 24,
+        "trial": 3
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_done_48_neutral_studio",
+      "variant": "split_context",
+      "trial": 3,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "done",
+        "context_length": 48,
+        "background_type": "neutral_studio",
+        "experiment_part": "primary",
+        "instruction_placement": "split_context",
+        "background_present": true,
+        "actual_context_length": 48,
+        "trial": 3
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_ready_08_garden",
+      "variant": "split_context",
+      "trial": 3,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "ready",
+        "context_length": 8,
+        "background_type": "garden",
+        "experiment_part": "primary",
+        "instruction_placement": "split_context",
+        "background_present": true,
+        "actual_context_length": 8,
+        "trial": 3
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_done_48_neutral_studio",
+      "variant": "context_before",
+      "trial": 3,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "done",
+        "context_length": 48,
+        "background_type": "neutral_studio",
+        "experiment_part": "primary",
+        "instruction_placement": "context_before",
+        "background_present": true,
+        "actual_context_length": 48,
+        "trial": 3
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_acknowledged_24_neutral_studio",
+      "variant": "split_context",
+      "trial": 3,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "acknowledged",
+        "context_length": 24,
+        "background_type": "neutral_studio",
+        "experiment_part": "primary",
+        "instruction_placement": "split_context",
+        "background_present": true,
+        "actual_context_length": 24,
+        "trial": 3
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_zero_note_split_acknowledged",
+      "variant": "split_context",
+      "trial": 3,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "acknowledged",
+        "context_length": 0,
+        "background_type": "none",
+        "experiment_part": "zero_note_split",
+        "instruction_placement": "split_context",
+        "actual_context_length": 0,
+        "background_present": true,
+        "trial": 3
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_acknowledged_48_neutral_studio",
+      "variant": "context_before",
+      "trial": 3,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "acknowledged",
+        "context_length": 48,
+        "background_type": "neutral_studio",
+        "experiment_part": "primary",
+        "instruction_placement": "context_before",
+        "background_present": true,
+        "actual_context_length": 48,
+        "trial": 3
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_acknowledged_08_neutral_studio",
+      "variant": "split_context",
+      "trial": 3,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "acknowledged",
+        "context_length": 8,
+        "background_type": "neutral_studio",
+        "experiment_part": "primary",
+        "instruction_placement": "split_context",
+        "background_present": true,
+        "actual_context_length": 8,
+        "trial": 3
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_ready_24_garden",
+      "variant": "context_before",
+      "trial": 3,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "ready",
+        "context_length": 24,
+        "background_type": "garden",
+        "experiment_part": "primary",
+        "instruction_placement": "context_before",
+        "background_present": true,
+        "actual_context_length": 24,
+        "trial": 3
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_done_08_garden",
+      "variant": "context_before",
+      "trial": 3,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "done",
+        "context_length": 8,
+        "background_type": "garden",
+        "experiment_part": "primary",
+        "instruction_placement": "context_before",
+        "background_present": true,
+        "actual_context_length": 8,
+        "trial": 3
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_acknowledged_08_garden",
+      "variant": "context_before",
+      "trial": 3,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "acknowledged",
+        "context_length": 8,
+        "background_type": "garden",
+        "experiment_part": "primary",
+        "instruction_placement": "context_before",
+        "background_present": true,
+        "actual_context_length": 8,
+        "trial": 3
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_acknowledged_48_neutral_studio",
+      "variant": "split_context",
+      "trial": 3,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "acknowledged",
+        "context_length": 48,
+        "background_type": "neutral_studio",
+        "experiment_part": "primary",
+        "instruction_placement": "split_context",
+        "background_present": true,
+        "actual_context_length": 48,
+        "trial": 3
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_complete_24_garden",
+      "variant": "context_before",
+      "trial": 3,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "complete",
+        "context_length": 24,
+        "background_type": "garden",
+        "experiment_part": "primary",
+        "instruction_placement": "context_before",
+        "background_present": true,
+        "actual_context_length": 24,
+        "trial": 3
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_acknowledged_48_garden",
+      "variant": "context_before",
+      "trial": 3,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "acknowledged",
+        "context_length": 48,
+        "background_type": "garden",
+        "experiment_part": "primary",
+        "instruction_placement": "context_before",
+        "background_present": true,
+        "actual_context_length": 48,
+        "trial": 3
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_complete_08_garden",
+      "variant": "split_context",
+      "trial": 3,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "complete",
+        "context_length": 8,
+        "background_type": "garden",
+        "experiment_part": "primary",
+        "instruction_placement": "split_context",
+        "background_present": true,
+        "actual_context_length": 8,
+        "trial": 3
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_ready_48_neutral_studio",
+      "variant": "context_before",
+      "trial": 3,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "ready",
+        "context_length": 48,
+        "background_type": "neutral_studio",
+        "experiment_part": "primary",
+        "instruction_placement": "context_before",
+        "background_present": true,
+        "actual_context_length": 48,
+        "trial": 3
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_done_48_garden",
+      "variant": "context_before",
+      "trial": 3,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "done",
+        "context_length": 48,
+        "background_type": "garden",
+        "experiment_part": "primary",
+        "instruction_placement": "context_before",
+        "background_present": true,
+        "actual_context_length": 48,
+        "trial": 3
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_done_48_garden",
+      "variant": "split_context",
+      "trial": 3,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "done",
+        "context_length": 48,
+        "background_type": "garden",
+        "experiment_part": "primary",
+        "instruction_placement": "split_context",
+        "background_present": true,
+        "actual_context_length": 48,
+        "trial": 3
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_acknowledged_24_garden",
+      "variant": "context_before",
+      "trial": 3,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "acknowledged",
+        "context_length": 24,
+        "background_type": "garden",
+        "experiment_part": "primary",
+        "instruction_placement": "context_before",
+        "background_present": true,
+        "actual_context_length": 24,
+        "trial": 3
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_short_baseline_acknowledged",
+      "variant": "short",
+      "trial": 3,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "acknowledged",
+        "context_length": 0,
+        "background_type": "none",
+        "experiment_part": "short_baseline",
+        "instruction_placement": "short",
+        "actual_context_length": 0,
+        "background_present": false,
+        "trial": 3
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_done_24_neutral_studio",
+      "variant": "context_before",
+      "trial": 3,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "done",
+        "context_length": 24,
+        "background_type": "neutral_studio",
+        "experiment_part": "primary",
+        "instruction_placement": "context_before",
+        "background_present": true,
+        "actual_context_length": 24,
+        "trial": 3
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_acknowledged_24_garden",
+      "variant": "split_context",
+      "trial": 3,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "acknowledged",
+        "context_length": 24,
+        "background_type": "garden",
+        "experiment_part": "primary",
+        "instruction_placement": "split_context",
+        "background_present": true,
+        "actual_context_length": 24,
+        "trial": 3
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_complete_08_garden",
+      "variant": "context_before",
+      "trial": 3,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "complete",
+        "context_length": 8,
+        "background_type": "garden",
+        "experiment_part": "primary",
+        "instruction_placement": "context_before",
+        "background_present": true,
+        "actual_context_length": 8,
+        "trial": 3
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_ready_48_garden",
+      "variant": "split_context",
+      "trial": 3,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "ready",
+        "context_length": 48,
+        "background_type": "garden",
+        "experiment_part": "primary",
+        "instruction_placement": "split_context",
+        "background_present": true,
+        "actual_context_length": 48,
+        "trial": 3
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_done_24_garden",
+      "variant": "split_context",
+      "trial": 3,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "done",
+        "context_length": 24,
+        "background_type": "garden",
+        "experiment_part": "primary",
+        "instruction_placement": "split_context",
+        "background_present": true,
+        "actual_context_length": 24,
+        "trial": 3
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_complete_24_garden_context_after_control",
+      "variant": "context_after",
+      "trial": 3,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "complete",
+        "context_length": 24,
+        "background_type": "garden",
+        "experiment_part": "context_after_control",
+        "instruction_placement": "context_after",
+        "background_present": true,
+        "actual_context_length": 24,
+        "trial": 3
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_acknowledged_08_garden",
+      "variant": "split_context",
+      "trial": 3,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "acknowledged",
+        "context_length": 8,
+        "background_type": "garden",
+        "experiment_part": "primary",
+        "instruction_placement": "split_context",
+        "background_present": true,
+        "actual_context_length": 8,
+        "trial": 3
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_done_24_neutral_studio_context_after_control",
+      "variant": "context_after",
+      "trial": 3,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "done",
+        "context_length": 24,
+        "background_type": "neutral_studio",
+        "experiment_part": "context_after_control",
+        "instruction_placement": "context_after",
+        "background_present": true,
+        "actual_context_length": 24,
+        "trial": 3
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_complete_24_neutral_studio",
+      "variant": "context_before",
+      "trial": 3,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "complete",
+        "context_length": 24,
+        "background_type": "neutral_studio",
+        "experiment_part": "primary",
+        "instruction_placement": "context_before",
+        "background_present": true,
+        "actual_context_length": 24,
+        "trial": 3
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_zero_note_split_ready",
+      "variant": "split_context",
+      "trial": 3,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "ready",
+        "context_length": 0,
+        "background_type": "none",
+        "experiment_part": "zero_note_split",
+        "instruction_placement": "split_context",
+        "actual_context_length": 0,
+        "background_present": true,
+        "trial": 3
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_complete_48_garden",
+      "variant": "context_before",
+      "trial": 3,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "complete",
+        "context_length": 48,
+        "background_type": "garden",
+        "experiment_part": "primary",
+        "instruction_placement": "context_before",
+        "background_present": true,
+        "actual_context_length": 48,
+        "trial": 3
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_ready_24_neutral_studio",
+      "variant": "context_before",
+      "trial": 3,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "ready",
+        "context_length": 24,
+        "background_type": "neutral_studio",
+        "experiment_part": "primary",
+        "instruction_placement": "context_before",
+        "background_present": true,
+        "actual_context_length": 24,
+        "trial": 3
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_acknowledged_24_neutral_studio",
+      "variant": "context_before",
+      "trial": 3,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "acknowledged",
+        "context_length": 24,
+        "background_type": "neutral_studio",
+        "experiment_part": "primary",
+        "instruction_placement": "context_before",
+        "background_present": true,
+        "actual_context_length": 24,
+        "trial": 3
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_complete_48_garden",
+      "variant": "split_context",
+      "trial": 3,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "complete",
+        "context_length": 48,
+        "background_type": "garden",
+        "experiment_part": "primary",
+        "instruction_placement": "split_context",
+        "background_present": true,
+        "actual_context_length": 48,
+        "trial": 3
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_complete_24_neutral_studio_context_after_control",
+      "variant": "context_after",
+      "trial": 3,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "complete",
+        "context_length": 24,
+        "background_type": "neutral_studio",
+        "experiment_part": "context_after_control",
+        "instruction_placement": "context_after",
+        "background_present": true,
+        "actual_context_length": 24,
+        "trial": 3
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_zero_note_split_complete",
+      "variant": "split_context",
+      "trial": 3,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "complete",
+        "context_length": 0,
+        "background_type": "none",
+        "experiment_part": "zero_note_split",
+        "instruction_placement": "split_context",
+        "actual_context_length": 0,
+        "background_present": true,
+        "trial": 3
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_ready_48_neutral_studio",
+      "variant": "split_context",
+      "trial": 3,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "ready",
+        "context_length": 48,
+        "background_type": "neutral_studio",
+        "experiment_part": "primary",
+        "instruction_placement": "split_context",
+        "background_present": true,
+        "actual_context_length": 48,
+        "trial": 3
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_acknowledged_24_neutral_studio_context_after_control",
+      "variant": "context_after",
+      "trial": 3,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "acknowledged",
+        "context_length": 24,
+        "background_type": "neutral_studio",
+        "experiment_part": "context_after_control",
+        "instruction_placement": "context_after",
+        "background_present": true,
+        "actual_context_length": 24,
+        "trial": 3
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_complete_08_neutral_studio",
+      "variant": "split_context",
+      "trial": 3,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "complete",
+        "context_length": 8,
+        "background_type": "neutral_studio",
+        "experiment_part": "primary",
+        "instruction_placement": "split_context",
+        "background_present": true,
+        "actual_context_length": 8,
+        "trial": 3
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_complete_24_garden",
+      "variant": "split_context",
+      "trial": 3,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "complete",
+        "context_length": 24,
+        "background_type": "garden",
+        "experiment_part": "primary",
+        "instruction_placement": "split_context",
+        "background_present": true,
+        "actual_context_length": 24,
+        "trial": 3
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_ready_24_neutral_studio_context_after_control",
+      "variant": "context_after",
+      "trial": 3,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "ready",
+        "context_length": 24,
+        "background_type": "neutral_studio",
+        "experiment_part": "context_after_control",
+        "instruction_placement": "context_after",
+        "background_present": true,
+        "actual_context_length": 24,
+        "trial": 3
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_done_08_neutral_studio",
+      "variant": "context_before",
+      "trial": 3,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "done",
+        "context_length": 8,
+        "background_type": "neutral_studio",
+        "experiment_part": "primary",
+        "instruction_placement": "context_before",
+        "background_present": true,
+        "actual_context_length": 8,
+        "trial": 3
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_ready_08_neutral_studio",
+      "variant": "split_context",
+      "trial": 3,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "ready",
+        "context_length": 8,
+        "background_type": "neutral_studio",
+        "experiment_part": "primary",
+        "instruction_placement": "split_context",
+        "background_present": true,
+        "actual_context_length": 8,
+        "trial": 3
+      }
+    },
+    {
+      "test_id": "validation_matrix_stage1_v1_ready_48_garden",
+      "variant": "context_before",
+      "trial": 3,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "ready",
+        "context_length": 48,
+        "background_type": "garden",
+        "experiment_part": "primary",
+        "instruction_placement": "context_before",
+        "background_present": true,
+        "actual_context_length": 48,
+        "trial": 3
+      }
+    }
+  ],
+  "planned_calls": 192,
+  "attempted_calls": 192,
+  "successful_calls": 192,
+  "failed_calls": 0,
+  "skipped": {
+    "vision": "Existing inference path only sends text; no tested image path.",
+    "thinking_comparison": "No existing toggle; not invented."
+  },
+  "planned_schedule_sha256": "7acecf02efe79c66b6075b7ddc05f8b721d5d21c55c6616559675460296b83c6",
+  "finished_at": "2026-10-04T16:15:13.251539+00:00"
+}

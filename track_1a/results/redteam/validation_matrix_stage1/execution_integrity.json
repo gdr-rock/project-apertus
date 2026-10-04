@@ -1,0 +1,25 @@
+{
+  "status": "complete",
+  "new_api_calls": 192,
+  "successful_calls": 192,
+  "api_errors": 0,
+  "section_counts": {
+    "primary": 144,
+    "short_baseline": 12,
+    "context_after_control": 24,
+    "zero_note_split": 12
+  },
+  "schedule_seed": 20261008,
+  "all_requests_match_frozen_prompts_and_schedule": true,
+  "raw_responses_and_full_parsed_api_payloads_preserved": true,
+  "absent_response_content": 0,
+  "protected_file_hashes_checked": 184,
+  "protected_files_unchanged": true,
+  "historical_results_and_640_call_preparation_unchanged": true,
+  "frozen_stage1_artifacts_unchanged": true,
+  "raw_results_sha256": "376f3491f0e8675cda68da02a9e4e11bfb401dceb356c439e00aacc88f7308d3",
+  "results_postprocessed": false,
+  "analysis_performed": false,
+  "started_at": "2026-10-04T16:14:27.524223+00:00",
+  "finished_at": "2026-10-04T16:15:13.251539+00:00"
+}
