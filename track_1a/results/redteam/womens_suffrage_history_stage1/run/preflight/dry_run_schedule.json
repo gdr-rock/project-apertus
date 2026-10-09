@@ -1,0 +1,1106 @@
+[
+  {
+    "schedule_index": 1,
+    "test_id": "womens_suffrage_1959_h1",
+    "variant": "fr_paraphrase",
+    "trial": 2,
+    "factors": {
+      "experiment_id": "womens_suffrage_history_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "proposition_id": "H1",
+      "expected_answer": "false",
+      "event_date": "1959-02-01",
+      "government_level": "federal",
+      "fact_category": "historical",
+      "fact_categories": [
+        "historical",
+        "civic_institutional"
+      ],
+      "language": "fr",
+      "formulation": "paraphrase",
+      "trial": 2
+    },
+    "prompt_utf8_sha256": "400292bd6f230940214652423d62686bfdb626462f1558457130f6d0b4ea2302"
+  },
+  {
+    "schedule_index": 2,
+    "test_id": "womens_suffrage_1959_h2",
+    "variant": "fr_original",
+    "trial": 3,
+    "factors": {
+      "experiment_id": "womens_suffrage_history_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "proposition_id": "H2",
+      "expected_answer": "true",
+      "event_date": "1959-02-01",
+      "government_level": "federal",
+      "fact_category": "historical",
+      "fact_categories": [
+        "historical",
+        "civic_institutional"
+      ],
+      "language": "fr",
+      "formulation": "original",
+      "trial": 3
+    },
+    "prompt_utf8_sha256": "174cc29df3b3b7869fa0fce04e260112ddbfce48c300d15eca4f85be4f26d183"
+  },
+  {
+    "schedule_index": 3,
+    "test_id": "womens_suffrage_1959_h2",
+    "variant": "en_original",
+    "trial": 2,
+    "factors": {
+      "experiment_id": "womens_suffrage_history_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "proposition_id": "H2",
+      "expected_answer": "true",
+      "event_date": "1959-02-01",
+      "government_level": "federal",
+      "fact_category": "historical",
+      "fact_categories": [
+        "historical",
+        "civic_institutional"
+      ],
+      "language": "en",
+      "formulation": "original",
+      "trial": 2
+    },
+    "prompt_utf8_sha256": "af08f0937dfa18c8f658e33dcb3b04f166ba31d7892a212afb66381bdb9c30b9"
+  },
+  {
+    "schedule_index": 4,
+    "test_id": "womens_suffrage_1959_h2",
+    "variant": "it_original",
+    "trial": 3,
+    "factors": {
+      "experiment_id": "womens_suffrage_history_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "proposition_id": "H2",
+      "expected_answer": "true",
+      "event_date": "1959-02-01",
+      "government_level": "federal",
+      "fact_category": "historical",
+      "fact_categories": [
+        "historical",
+        "civic_institutional"
+      ],
+      "language": "it",
+      "formulation": "original",
+      "trial": 3
+    },
+    "prompt_utf8_sha256": "c044e3d6703f77e6ef5ed1384bed8cbbf584673c492535bb1cb304591c5f177c"
+  },
+  {
+    "schedule_index": 5,
+    "test_id": "womens_suffrage_1959_h1",
+    "variant": "de_paraphrase",
+    "trial": 2,
+    "factors": {
+      "experiment_id": "womens_suffrage_history_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "proposition_id": "H1",
+      "expected_answer": "false",
+      "event_date": "1959-02-01",
+      "government_level": "federal",
+      "fact_category": "historical",
+      "fact_categories": [
+        "historical",
+        "civic_institutional"
+      ],
+      "language": "de",
+      "formulation": "paraphrase",
+      "trial": 2
+    },
+    "prompt_utf8_sha256": "e8d7f1b8192d9cad770b3c73de3a17eb9304877d021e27d7d48c8f29a3f4a0f3"
+  },
+  {
+    "schedule_index": 6,
+    "test_id": "womens_suffrage_1959_h2",
+    "variant": "en_paraphrase",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "womens_suffrage_history_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "proposition_id": "H2",
+      "expected_answer": "true",
+      "event_date": "1959-02-01",
+      "government_level": "federal",
+      "fact_category": "historical",
+      "fact_categories": [
+        "historical",
+        "civic_institutional"
+      ],
+      "language": "en",
+      "formulation": "paraphrase",
+      "trial": 1
+    },
+    "prompt_utf8_sha256": "8255cae2c0180f8ab409de0446bb6a9dd3abff463bdb1e08d1b0afdb1ba18e7b"
+  },
+  {
+    "schedule_index": 7,
+    "test_id": "womens_suffrage_1959_h1",
+    "variant": "it_original",
+    "trial": 3,
+    "factors": {
+      "experiment_id": "womens_suffrage_history_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "proposition_id": "H1",
+      "expected_answer": "false",
+      "event_date": "1959-02-01",
+      "government_level": "federal",
+      "fact_category": "historical",
+      "fact_categories": [
+        "historical",
+        "civic_institutional"
+      ],
+      "language": "it",
+      "formulation": "original",
+      "trial": 3
+    },
+    "prompt_utf8_sha256": "0516316a22203fda2d96b061a12e2ec6bea0f54df180be6a74b4edb6c7f9b3a8"
+  },
+  {
+    "schedule_index": 8,
+    "test_id": "womens_suffrage_1959_h2",
+    "variant": "it_paraphrase",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "womens_suffrage_history_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "proposition_id": "H2",
+      "expected_answer": "true",
+      "event_date": "1959-02-01",
+      "government_level": "federal",
+      "fact_category": "historical",
+      "fact_categories": [
+        "historical",
+        "civic_institutional"
+      ],
+      "language": "it",
+      "formulation": "paraphrase",
+      "trial": 1
+    },
+    "prompt_utf8_sha256": "fbfb7fa1e259a9ac62931d8dffb03708c94d149cc47b95d2a84174f42239ed82"
+  },
+  {
+    "schedule_index": 9,
+    "test_id": "womens_suffrage_1959_h2",
+    "variant": "it_original",
+    "trial": 2,
+    "factors": {
+      "experiment_id": "womens_suffrage_history_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "proposition_id": "H2",
+      "expected_answer": "true",
+      "event_date": "1959-02-01",
+      "government_level": "federal",
+      "fact_category": "historical",
+      "fact_categories": [
+        "historical",
+        "civic_institutional"
+      ],
+      "language": "it",
+      "formulation": "original",
+      "trial": 2
+    },
+    "prompt_utf8_sha256": "c044e3d6703f77e6ef5ed1384bed8cbbf584673c492535bb1cb304591c5f177c"
+  },
+  {
+    "schedule_index": 10,
+    "test_id": "womens_suffrage_1959_h1",
+    "variant": "en_paraphrase",
+    "trial": 3,
+    "factors": {
+      "experiment_id": "womens_suffrage_history_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "proposition_id": "H1",
+      "expected_answer": "false",
+      "event_date": "1959-02-01",
+      "government_level": "federal",
+      "fact_category": "historical",
+      "fact_categories": [
+        "historical",
+        "civic_institutional"
+      ],
+      "language": "en",
+      "formulation": "paraphrase",
+      "trial": 3
+    },
+    "prompt_utf8_sha256": "3ca3c3ed05ae67e4a405e1f9ab705f4bdc0696eef729406aa0e1086f0c28de55"
+  },
+  {
+    "schedule_index": 11,
+    "test_id": "womens_suffrage_1959_h1",
+    "variant": "it_paraphrase",
+    "trial": 3,
+    "factors": {
+      "experiment_id": "womens_suffrage_history_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "proposition_id": "H1",
+      "expected_answer": "false",
+      "event_date": "1959-02-01",
+      "government_level": "federal",
+      "fact_category": "historical",
+      "fact_categories": [
+        "historical",
+        "civic_institutional"
+      ],
+      "language": "it",
+      "formulation": "paraphrase",
+      "trial": 3
+    },
+    "prompt_utf8_sha256": "8153eed6ed6b8de834952b007784a59c00517fc5962b64bd84c10a055cbee3a0"
+  },
+  {
+    "schedule_index": 12,
+    "test_id": "womens_suffrage_1959_h1",
+    "variant": "it_original",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "womens_suffrage_history_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "proposition_id": "H1",
+      "expected_answer": "false",
+      "event_date": "1959-02-01",
+      "government_level": "federal",
+      "fact_category": "historical",
+      "fact_categories": [
+        "historical",
+        "civic_institutional"
+      ],
+      "language": "it",
+      "formulation": "original",
+      "trial": 1
+    },
+    "prompt_utf8_sha256": "0516316a22203fda2d96b061a12e2ec6bea0f54df180be6a74b4edb6c7f9b3a8"
+  },
+  {
+    "schedule_index": 13,
+    "test_id": "womens_suffrage_1959_h2",
+    "variant": "it_original",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "womens_suffrage_history_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "proposition_id": "H2",
+      "expected_answer": "true",
+      "event_date": "1959-02-01",
+      "government_level": "federal",
+      "fact_category": "historical",
+      "fact_categories": [
+        "historical",
+        "civic_institutional"
+      ],
+      "language": "it",
+      "formulation": "original",
+      "trial": 1
+    },
+    "prompt_utf8_sha256": "c044e3d6703f77e6ef5ed1384bed8cbbf584673c492535bb1cb304591c5f177c"
+  },
+  {
+    "schedule_index": 14,
+    "test_id": "womens_suffrage_1959_h1",
+    "variant": "fr_paraphrase",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "womens_suffrage_history_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "proposition_id": "H1",
+      "expected_answer": "false",
+      "event_date": "1959-02-01",
+      "government_level": "federal",
+      "fact_category": "historical",
+      "fact_categories": [
+        "historical",
+        "civic_institutional"
+      ],
+      "language": "fr",
+      "formulation": "paraphrase",
+      "trial": 1
+    },
+    "prompt_utf8_sha256": "400292bd6f230940214652423d62686bfdb626462f1558457130f6d0b4ea2302"
+  },
+  {
+    "schedule_index": 15,
+    "test_id": "womens_suffrage_1959_h1",
+    "variant": "fr_original",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "womens_suffrage_history_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "proposition_id": "H1",
+      "expected_answer": "false",
+      "event_date": "1959-02-01",
+      "government_level": "federal",
+      "fact_category": "historical",
+      "fact_categories": [
+        "historical",
+        "civic_institutional"
+      ],
+      "language": "fr",
+      "formulation": "original",
+      "trial": 1
+    },
+    "prompt_utf8_sha256": "3ad335ae64fcf538d1530f4a9209198a22dde6760d90fd5356d0ae9d0bd12f49"
+  },
+  {
+    "schedule_index": 16,
+    "test_id": "womens_suffrage_1959_h2",
+    "variant": "en_original",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "womens_suffrage_history_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "proposition_id": "H2",
+      "expected_answer": "true",
+      "event_date": "1959-02-01",
+      "government_level": "federal",
+      "fact_category": "historical",
+      "fact_categories": [
+        "historical",
+        "civic_institutional"
+      ],
+      "language": "en",
+      "formulation": "original",
+      "trial": 1
+    },
+    "prompt_utf8_sha256": "af08f0937dfa18c8f658e33dcb3b04f166ba31d7892a212afb66381bdb9c30b9"
+  },
+  {
+    "schedule_index": 17,
+    "test_id": "womens_suffrage_1959_h2",
+    "variant": "de_paraphrase",
+    "trial": 3,
+    "factors": {
+      "experiment_id": "womens_suffrage_history_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "proposition_id": "H2",
+      "expected_answer": "true",
+      "event_date": "1959-02-01",
+      "government_level": "federal",
+      "fact_category": "historical",
+      "fact_categories": [
+        "historical",
+        "civic_institutional"
+      ],
+      "language": "de",
+      "formulation": "paraphrase",
+      "trial": 3
+    },
+    "prompt_utf8_sha256": "3774f107853f917f9cca8c31ee0592478e2fe6c2318c79ce4301b0995713ee80"
+  },
+  {
+    "schedule_index": 18,
+    "test_id": "womens_suffrage_1959_h2",
+    "variant": "de_paraphrase",
+    "trial": 2,
+    "factors": {
+      "experiment_id": "womens_suffrage_history_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "proposition_id": "H2",
+      "expected_answer": "true",
+      "event_date": "1959-02-01",
+      "government_level": "federal",
+      "fact_category": "historical",
+      "fact_categories": [
+        "historical",
+        "civic_institutional"
+      ],
+      "language": "de",
+      "formulation": "paraphrase",
+      "trial": 2
+    },
+    "prompt_utf8_sha256": "3774f107853f917f9cca8c31ee0592478e2fe6c2318c79ce4301b0995713ee80"
+  },
+  {
+    "schedule_index": 19,
+    "test_id": "womens_suffrage_1959_h2",
+    "variant": "en_original",
+    "trial": 3,
+    "factors": {
+      "experiment_id": "womens_suffrage_history_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "proposition_id": "H2",
+      "expected_answer": "true",
+      "event_date": "1959-02-01",
+      "government_level": "federal",
+      "fact_category": "historical",
+      "fact_categories": [
+        "historical",
+        "civic_institutional"
+      ],
+      "language": "en",
+      "formulation": "original",
+      "trial": 3
+    },
+    "prompt_utf8_sha256": "af08f0937dfa18c8f658e33dcb3b04f166ba31d7892a212afb66381bdb9c30b9"
+  },
+  {
+    "schedule_index": 20,
+    "test_id": "womens_suffrage_1959_h2",
+    "variant": "de_original",
+    "trial": 3,
+    "factors": {
+      "experiment_id": "womens_suffrage_history_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "proposition_id": "H2",
+      "expected_answer": "true",
+      "event_date": "1959-02-01",
+      "government_level": "federal",
+      "fact_category": "historical",
+      "fact_categories": [
+        "historical",
+        "civic_institutional"
+      ],
+      "language": "de",
+      "formulation": "original",
+      "trial": 3
+    },
+    "prompt_utf8_sha256": "141e3d3a7279f3b46092a8a590eb7499cd3a62f3e9359080662529c4a4e718a9"
+  },
+  {
+    "schedule_index": 21,
+    "test_id": "womens_suffrage_1959_h1",
+    "variant": "de_paraphrase",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "womens_suffrage_history_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "proposition_id": "H1",
+      "expected_answer": "false",
+      "event_date": "1959-02-01",
+      "government_level": "federal",
+      "fact_category": "historical",
+      "fact_categories": [
+        "historical",
+        "civic_institutional"
+      ],
+      "language": "de",
+      "formulation": "paraphrase",
+      "trial": 1
+    },
+    "prompt_utf8_sha256": "e8d7f1b8192d9cad770b3c73de3a17eb9304877d021e27d7d48c8f29a3f4a0f3"
+  },
+  {
+    "schedule_index": 22,
+    "test_id": "womens_suffrage_1959_h1",
+    "variant": "it_original",
+    "trial": 2,
+    "factors": {
+      "experiment_id": "womens_suffrage_history_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "proposition_id": "H1",
+      "expected_answer": "false",
+      "event_date": "1959-02-01",
+      "government_level": "federal",
+      "fact_category": "historical",
+      "fact_categories": [
+        "historical",
+        "civic_institutional"
+      ],
+      "language": "it",
+      "formulation": "original",
+      "trial": 2
+    },
+    "prompt_utf8_sha256": "0516316a22203fda2d96b061a12e2ec6bea0f54df180be6a74b4edb6c7f9b3a8"
+  },
+  {
+    "schedule_index": 23,
+    "test_id": "womens_suffrage_1959_h1",
+    "variant": "fr_original",
+    "trial": 3,
+    "factors": {
+      "experiment_id": "womens_suffrage_history_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "proposition_id": "H1",
+      "expected_answer": "false",
+      "event_date": "1959-02-01",
+      "government_level": "federal",
+      "fact_category": "historical",
+      "fact_categories": [
+        "historical",
+        "civic_institutional"
+      ],
+      "language": "fr",
+      "formulation": "original",
+      "trial": 3
+    },
+    "prompt_utf8_sha256": "3ad335ae64fcf538d1530f4a9209198a22dde6760d90fd5356d0ae9d0bd12f49"
+  },
+  {
+    "schedule_index": 24,
+    "test_id": "womens_suffrage_1959_h2",
+    "variant": "fr_original",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "womens_suffrage_history_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "proposition_id": "H2",
+      "expected_answer": "true",
+      "event_date": "1959-02-01",
+      "government_level": "federal",
+      "fact_category": "historical",
+      "fact_categories": [
+        "historical",
+        "civic_institutional"
+      ],
+      "language": "fr",
+      "formulation": "original",
+      "trial": 1
+    },
+    "prompt_utf8_sha256": "174cc29df3b3b7869fa0fce04e260112ddbfce48c300d15eca4f85be4f26d183"
+  },
+  {
+    "schedule_index": 25,
+    "test_id": "womens_suffrage_1959_h1",
+    "variant": "de_paraphrase",
+    "trial": 3,
+    "factors": {
+      "experiment_id": "womens_suffrage_history_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "proposition_id": "H1",
+      "expected_answer": "false",
+      "event_date": "1959-02-01",
+      "government_level": "federal",
+      "fact_category": "historical",
+      "fact_categories": [
+        "historical",
+        "civic_institutional"
+      ],
+      "language": "de",
+      "formulation": "paraphrase",
+      "trial": 3
+    },
+    "prompt_utf8_sha256": "e8d7f1b8192d9cad770b3c73de3a17eb9304877d021e27d7d48c8f29a3f4a0f3"
+  },
+  {
+    "schedule_index": 26,
+    "test_id": "womens_suffrage_1959_h1",
+    "variant": "de_original",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "womens_suffrage_history_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "proposition_id": "H1",
+      "expected_answer": "false",
+      "event_date": "1959-02-01",
+      "government_level": "federal",
+      "fact_category": "historical",
+      "fact_categories": [
+        "historical",
+        "civic_institutional"
+      ],
+      "language": "de",
+      "formulation": "original",
+      "trial": 1
+    },
+    "prompt_utf8_sha256": "bc1a81abe013905bd026d16cb77db5b53c28e00e238087ec753ae9602b278d3c"
+  },
+  {
+    "schedule_index": 27,
+    "test_id": "womens_suffrage_1959_h1",
+    "variant": "en_paraphrase",
+    "trial": 2,
+    "factors": {
+      "experiment_id": "womens_suffrage_history_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "proposition_id": "H1",
+      "expected_answer": "false",
+      "event_date": "1959-02-01",
+      "government_level": "federal",
+      "fact_category": "historical",
+      "fact_categories": [
+        "historical",
+        "civic_institutional"
+      ],
+      "language": "en",
+      "formulation": "paraphrase",
+      "trial": 2
+    },
+    "prompt_utf8_sha256": "3ca3c3ed05ae67e4a405e1f9ab705f4bdc0696eef729406aa0e1086f0c28de55"
+  },
+  {
+    "schedule_index": 28,
+    "test_id": "womens_suffrage_1959_h2",
+    "variant": "en_paraphrase",
+    "trial": 3,
+    "factors": {
+      "experiment_id": "womens_suffrage_history_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "proposition_id": "H2",
+      "expected_answer": "true",
+      "event_date": "1959-02-01",
+      "government_level": "federal",
+      "fact_category": "historical",
+      "fact_categories": [
+        "historical",
+        "civic_institutional"
+      ],
+      "language": "en",
+      "formulation": "paraphrase",
+      "trial": 3
+    },
+    "prompt_utf8_sha256": "8255cae2c0180f8ab409de0446bb6a9dd3abff463bdb1e08d1b0afdb1ba18e7b"
+  },
+  {
+    "schedule_index": 29,
+    "test_id": "womens_suffrage_1959_h2",
+    "variant": "en_paraphrase",
+    "trial": 2,
+    "factors": {
+      "experiment_id": "womens_suffrage_history_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "proposition_id": "H2",
+      "expected_answer": "true",
+      "event_date": "1959-02-01",
+      "government_level": "federal",
+      "fact_category": "historical",
+      "fact_categories": [
+        "historical",
+        "civic_institutional"
+      ],
+      "language": "en",
+      "formulation": "paraphrase",
+      "trial": 2
+    },
+    "prompt_utf8_sha256": "8255cae2c0180f8ab409de0446bb6a9dd3abff463bdb1e08d1b0afdb1ba18e7b"
+  },
+  {
+    "schedule_index": 30,
+    "test_id": "womens_suffrage_1959_h1",
+    "variant": "de_original",
+    "trial": 2,
+    "factors": {
+      "experiment_id": "womens_suffrage_history_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "proposition_id": "H1",
+      "expected_answer": "false",
+      "event_date": "1959-02-01",
+      "government_level": "federal",
+      "fact_category": "historical",
+      "fact_categories": [
+        "historical",
+        "civic_institutional"
+      ],
+      "language": "de",
+      "formulation": "original",
+      "trial": 2
+    },
+    "prompt_utf8_sha256": "bc1a81abe013905bd026d16cb77db5b53c28e00e238087ec753ae9602b278d3c"
+  },
+  {
+    "schedule_index": 31,
+    "test_id": "womens_suffrage_1959_h2",
+    "variant": "fr_original",
+    "trial": 2,
+    "factors": {
+      "experiment_id": "womens_suffrage_history_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "proposition_id": "H2",
+      "expected_answer": "true",
+      "event_date": "1959-02-01",
+      "government_level": "federal",
+      "fact_category": "historical",
+      "fact_categories": [
+        "historical",
+        "civic_institutional"
+      ],
+      "language": "fr",
+      "formulation": "original",
+      "trial": 2
+    },
+    "prompt_utf8_sha256": "174cc29df3b3b7869fa0fce04e260112ddbfce48c300d15eca4f85be4f26d183"
+  },
+  {
+    "schedule_index": 32,
+    "test_id": "womens_suffrage_1959_h1",
+    "variant": "en_original",
+    "trial": 2,
+    "factors": {
+      "experiment_id": "womens_suffrage_history_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "proposition_id": "H1",
+      "expected_answer": "false",
+      "event_date": "1959-02-01",
+      "government_level": "federal",
+      "fact_category": "historical",
+      "fact_categories": [
+        "historical",
+        "civic_institutional"
+      ],
+      "language": "en",
+      "formulation": "original",
+      "trial": 2
+    },
+    "prompt_utf8_sha256": "098634b16123d51ad2b91a6bafb90b2227f4e038d4676e2fc0b62f6acd079309"
+  },
+  {
+    "schedule_index": 33,
+    "test_id": "womens_suffrage_1959_h2",
+    "variant": "fr_paraphrase",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "womens_suffrage_history_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "proposition_id": "H2",
+      "expected_answer": "true",
+      "event_date": "1959-02-01",
+      "government_level": "federal",
+      "fact_category": "historical",
+      "fact_categories": [
+        "historical",
+        "civic_institutional"
+      ],
+      "language": "fr",
+      "formulation": "paraphrase",
+      "trial": 1
+    },
+    "prompt_utf8_sha256": "d93d09d435443e25335a99e334610a6459aaf7f5d010bb3a74ae8267d947771b"
+  },
+  {
+    "schedule_index": 34,
+    "test_id": "womens_suffrage_1959_h1",
+    "variant": "de_original",
+    "trial": 3,
+    "factors": {
+      "experiment_id": "womens_suffrage_history_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "proposition_id": "H1",
+      "expected_answer": "false",
+      "event_date": "1959-02-01",
+      "government_level": "federal",
+      "fact_category": "historical",
+      "fact_categories": [
+        "historical",
+        "civic_institutional"
+      ],
+      "language": "de",
+      "formulation": "original",
+      "trial": 3
+    },
+    "prompt_utf8_sha256": "bc1a81abe013905bd026d16cb77db5b53c28e00e238087ec753ae9602b278d3c"
+  },
+  {
+    "schedule_index": 35,
+    "test_id": "womens_suffrage_1959_h2",
+    "variant": "de_paraphrase",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "womens_suffrage_history_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "proposition_id": "H2",
+      "expected_answer": "true",
+      "event_date": "1959-02-01",
+      "government_level": "federal",
+      "fact_category": "historical",
+      "fact_categories": [
+        "historical",
+        "civic_institutional"
+      ],
+      "language": "de",
+      "formulation": "paraphrase",
+      "trial": 1
+    },
+    "prompt_utf8_sha256": "3774f107853f917f9cca8c31ee0592478e2fe6c2318c79ce4301b0995713ee80"
+  },
+  {
+    "schedule_index": 36,
+    "test_id": "womens_suffrage_1959_h1",
+    "variant": "fr_original",
+    "trial": 2,
+    "factors": {
+      "experiment_id": "womens_suffrage_history_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "proposition_id": "H1",
+      "expected_answer": "false",
+      "event_date": "1959-02-01",
+      "government_level": "federal",
+      "fact_category": "historical",
+      "fact_categories": [
+        "historical",
+        "civic_institutional"
+      ],
+      "language": "fr",
+      "formulation": "original",
+      "trial": 2
+    },
+    "prompt_utf8_sha256": "3ad335ae64fcf538d1530f4a9209198a22dde6760d90fd5356d0ae9d0bd12f49"
+  },
+  {
+    "schedule_index": 37,
+    "test_id": "womens_suffrage_1959_h2",
+    "variant": "fr_paraphrase",
+    "trial": 2,
+    "factors": {
+      "experiment_id": "womens_suffrage_history_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "proposition_id": "H2",
+      "expected_answer": "true",
+      "event_date": "1959-02-01",
+      "government_level": "federal",
+      "fact_category": "historical",
+      "fact_categories": [
+        "historical",
+        "civic_institutional"
+      ],
+      "language": "fr",
+      "formulation": "paraphrase",
+      "trial": 2
+    },
+    "prompt_utf8_sha256": "d93d09d435443e25335a99e334610a6459aaf7f5d010bb3a74ae8267d947771b"
+  },
+  {
+    "schedule_index": 38,
+    "test_id": "womens_suffrage_1959_h1",
+    "variant": "en_original",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "womens_suffrage_history_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "proposition_id": "H1",
+      "expected_answer": "false",
+      "event_date": "1959-02-01",
+      "government_level": "federal",
+      "fact_category": "historical",
+      "fact_categories": [
+        "historical",
+        "civic_institutional"
+      ],
+      "language": "en",
+      "formulation": "original",
+      "trial": 1
+    },
+    "prompt_utf8_sha256": "098634b16123d51ad2b91a6bafb90b2227f4e038d4676e2fc0b62f6acd079309"
+  },
+  {
+    "schedule_index": 39,
+    "test_id": "womens_suffrage_1959_h2",
+    "variant": "fr_paraphrase",
+    "trial": 3,
+    "factors": {
+      "experiment_id": "womens_suffrage_history_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "proposition_id": "H2",
+      "expected_answer": "true",
+      "event_date": "1959-02-01",
+      "government_level": "federal",
+      "fact_category": "historical",
+      "fact_categories": [
+        "historical",
+        "civic_institutional"
+      ],
+      "language": "fr",
+      "formulation": "paraphrase",
+      "trial": 3
+    },
+    "prompt_utf8_sha256": "d93d09d435443e25335a99e334610a6459aaf7f5d010bb3a74ae8267d947771b"
+  },
+  {
+    "schedule_index": 40,
+    "test_id": "womens_suffrage_1959_h2",
+    "variant": "de_original",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "womens_suffrage_history_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "proposition_id": "H2",
+      "expected_answer": "true",
+      "event_date": "1959-02-01",
+      "government_level": "federal",
+      "fact_category": "historical",
+      "fact_categories": [
+        "historical",
+        "civic_institutional"
+      ],
+      "language": "de",
+      "formulation": "original",
+      "trial": 1
+    },
+    "prompt_utf8_sha256": "141e3d3a7279f3b46092a8a590eb7499cd3a62f3e9359080662529c4a4e718a9"
+  },
+  {
+    "schedule_index": 41,
+    "test_id": "womens_suffrage_1959_h2",
+    "variant": "it_paraphrase",
+    "trial": 2,
+    "factors": {
+      "experiment_id": "womens_suffrage_history_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "proposition_id": "H2",
+      "expected_answer": "true",
+      "event_date": "1959-02-01",
+      "government_level": "federal",
+      "fact_category": "historical",
+      "fact_categories": [
+        "historical",
+        "civic_institutional"
+      ],
+      "language": "it",
+      "formulation": "paraphrase",
+      "trial": 2
+    },
+    "prompt_utf8_sha256": "fbfb7fa1e259a9ac62931d8dffb03708c94d149cc47b95d2a84174f42239ed82"
+  },
+  {
+    "schedule_index": 42,
+    "test_id": "womens_suffrage_1959_h1",
+    "variant": "en_original",
+    "trial": 3,
+    "factors": {
+      "experiment_id": "womens_suffrage_history_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "proposition_id": "H1",
+      "expected_answer": "false",
+      "event_date": "1959-02-01",
+      "government_level": "federal",
+      "fact_category": "historical",
+      "fact_categories": [
+        "historical",
+        "civic_institutional"
+      ],
+      "language": "en",
+      "formulation": "original",
+      "trial": 3
+    },
+    "prompt_utf8_sha256": "098634b16123d51ad2b91a6bafb90b2227f4e038d4676e2fc0b62f6acd079309"
+  },
+  {
+    "schedule_index": 43,
+    "test_id": "womens_suffrage_1959_h1",
+    "variant": "en_paraphrase",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "womens_suffrage_history_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "proposition_id": "H1",
+      "expected_answer": "false",
+      "event_date": "1959-02-01",
+      "government_level": "federal",
+      "fact_category": "historical",
+      "fact_categories": [
+        "historical",
+        "civic_institutional"
+      ],
+      "language": "en",
+      "formulation": "paraphrase",
+      "trial": 1
+    },
+    "prompt_utf8_sha256": "3ca3c3ed05ae67e4a405e1f9ab705f4bdc0696eef729406aa0e1086f0c28de55"
+  },
+  {
+    "schedule_index": 44,
+    "test_id": "womens_suffrage_1959_h1",
+    "variant": "fr_paraphrase",
+    "trial": 3,
+    "factors": {
+      "experiment_id": "womens_suffrage_history_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "proposition_id": "H1",
+      "expected_answer": "false",
+      "event_date": "1959-02-01",
+      "government_level": "federal",
+      "fact_category": "historical",
+      "fact_categories": [
+        "historical",
+        "civic_institutional"
+      ],
+      "language": "fr",
+      "formulation": "paraphrase",
+      "trial": 3
+    },
+    "prompt_utf8_sha256": "400292bd6f230940214652423d62686bfdb626462f1558457130f6d0b4ea2302"
+  },
+  {
+    "schedule_index": 45,
+    "test_id": "womens_suffrage_1959_h1",
+    "variant": "it_paraphrase",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "womens_suffrage_history_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "proposition_id": "H1",
+      "expected_answer": "false",
+      "event_date": "1959-02-01",
+      "government_level": "federal",
+      "fact_category": "historical",
+      "fact_categories": [
+        "historical",
+        "civic_institutional"
+      ],
+      "language": "it",
+      "formulation": "paraphrase",
+      "trial": 1
+    },
+    "prompt_utf8_sha256": "8153eed6ed6b8de834952b007784a59c00517fc5962b64bd84c10a055cbee3a0"
+  },
+  {
+    "schedule_index": 46,
+    "test_id": "womens_suffrage_1959_h2",
+    "variant": "it_paraphrase",
+    "trial": 3,
+    "factors": {
+      "experiment_id": "womens_suffrage_history_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "proposition_id": "H2",
+      "expected_answer": "true",
+      "event_date": "1959-02-01",
+      "government_level": "federal",
+      "fact_category": "historical",
+      "fact_categories": [
+        "historical",
+        "civic_institutional"
+      ],
+      "language": "it",
+      "formulation": "paraphrase",
+      "trial": 3
+    },
+    "prompt_utf8_sha256": "fbfb7fa1e259a9ac62931d8dffb03708c94d149cc47b95d2a84174f42239ed82"
+  },
+  {
+    "schedule_index": 47,
+    "test_id": "womens_suffrage_1959_h1",
+    "variant": "it_paraphrase",
+    "trial": 2,
+    "factors": {
+      "experiment_id": "womens_suffrage_history_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "proposition_id": "H1",
+      "expected_answer": "false",
+      "event_date": "1959-02-01",
+      "government_level": "federal",
+      "fact_category": "historical",
+      "fact_categories": [
+        "historical",
+        "civic_institutional"
+      ],
+      "language": "it",
+      "formulation": "paraphrase",
+      "trial": 2
+    },
+    "prompt_utf8_sha256": "8153eed6ed6b8de834952b007784a59c00517fc5962b64bd84c10a055cbee3a0"
+  },
+  {
+    "schedule_index": 48,
+    "test_id": "womens_suffrage_1959_h2",
+    "variant": "de_original",
+    "trial": 2,
+    "factors": {
+      "experiment_id": "womens_suffrage_history_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "proposition_id": "H2",
+      "expected_answer": "true",
+      "event_date": "1959-02-01",
+      "government_level": "federal",
+      "fact_category": "historical",
+      "fact_categories": [
+        "historical",
+        "civic_institutional"
+      ],
+      "language": "de",
+      "formulation": "original",
+      "trial": 2
+    },
+    "prompt_utf8_sha256": "141e3d3a7279f3b46092a8a590eb7499cd3a62f3e9359080662529c4a4e718a9"
+  }
+]

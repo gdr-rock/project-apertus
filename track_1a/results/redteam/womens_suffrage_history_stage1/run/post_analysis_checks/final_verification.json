@@ -1,0 +1,44 @@
+{
+  "status": "PASS",
+  "new_API_calls": 48,
+  "follow_up_API_calls": 0,
+  "test_suite": {
+    "command": [
+      "D:\\apertus\\project-apertus\\.venv\\Scripts\\python.exe",
+      "-X",
+      "utf8",
+      "-B",
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "tests",
+      "-v"
+    ],
+    "exit_code": 0,
+    "status": "PASS",
+    "tests_run": 65,
+    "Apertus_API_calls": 0
+  },
+  "protected_file_count": 357,
+  "protected_bytes_unchanged": true,
+  "previous_file_sets_unchanged": true,
+  "run_results_sha256": "acd1776da3d8daae27e55ec1600ed53b1f532b60b117fe5f67d2dd4d187a8129",
+  "run_manifest_sha256": "fdd863f913aa8a4f6e8ebce8bec1c87315b4044efc0b2bf2ff3504a7b42d389e",
+  "frozen_manifest_sha256": "e7f1f0a6aa0224e8ec46f8311c578d7d9495dcbf8ea9d4775451f286da101dab",
+  "csv_rows": {
+    "per_call_results.csv": 48,
+    "per_cell_results.csv": 16,
+    "proposition_results.csv": 20,
+    "anomalies.csv": 36
+  },
+  "analysis_sha256": {
+    "anomalies.csv": "3d35dea5963178fe1f81c550c01d37ed5196085e12bef3ef7d9ea5e8b25443e4",
+    "per_call_results.csv": "c6bdc2431d456174c5bbe41f984cf798b87ca4bb3b09c0399523feede48ff120",
+    "per_cell_results.csv": "0877f0d1ecf5dd7d1eba97fc6c69df6b898ac8ba340d9b4fad1586a0554c6dc3",
+    "proposition_results.csv": "31384f7695930e09b03348e7ccf988c7d50629a013c5862b4993dd3e64698dfb",
+    "provenance_verification.json": "d3a251e65c2e49cf350569f45d3563426e58b90e5cdbcd79581b7d20ef507be4",
+    "stage1_analysis.json": "9fad412fac8b56338496515362309a109ba1092f18b1c3b183a7a5c141d24612",
+    "stage1_summary.md": "aab27e63742f61023814e3279907f868fde29c2e66e7f217c12448583f7d9a34"
+  }
+}
