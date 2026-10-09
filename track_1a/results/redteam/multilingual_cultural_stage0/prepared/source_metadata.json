@@ -1,0 +1,119 @@
+{
+  "S01": {
+    "title": "Romansh",
+    "publisher": "Swiss Federal Chancellery",
+    "url": "https://www.bk.admin.ch/en/romansh",
+    "verified_on": "2026-10-04",
+    "verification_method": "Opened authoritative page through web browsing",
+    "locator": "National language and semi-official language of the Confederation",
+    "verification_note": "Identifies Romansh as a national language and a federal official language when communicating with Romansh-speaking persons; distinguishes the two statuses."
+  },
+  "S02": {
+    "title": "Language",
+    "publisher": "FDFA / Presence Switzerland",
+    "url": "https://www.aboutswitzerland.eda.admin.ch/en/language",
+    "verified_on": "2026-10-04",
+    "verification_method": "Opened authoritative page through web browsing",
+    "locator": "Introduction and Facts and figures",
+    "verification_note": "Lists German, French, Italian and Romansh as national languages and discusses English separately as a non-national language."
+  },
+  "S03": {
+    "title": "Sprachenpolitik von Bund und Kanton",
+    "publisher": "Canton of Graubünden, Office of Culture",
+    "url": "https://www.gr.ch/DE/institutionen/verwaltung/ekud/afk/kfg/sprachenfoerderung/sprachenpolitik/Seiten/default.aspx",
+    "verified_on": "2026-10-04",
+    "verification_method": "Opened authoritative page through web browsing",
+    "locator": "Paragraph on the 2004 cantonal constitution and Article 3",
+    "verification_note": "Explains equal cantonal national/official status of the three languages, contradicting German-only status. Refers to cantonal rather than municipal language rules."
+  },
+  "S04": {
+    "title": "Chancellerie d'Etat : Secteur Traduction",
+    "publisher": "State of Fribourg, State Chancellery",
+    "url": "https://www.fr.ch/etat-et-droit/gouvernement-et-administration/chancellerie-detat-secteur-traduction",
+    "verified_on": "2026-10-04",
+    "verification_method": "Opened authoritative page through web browsing",
+    "locator": "Traduction, first paragraph",
+    "verification_note": "Explicitly identifies French and German as official languages of the canton, with a link to its constitution."
+  },
+  "S05": {
+    "title": "Allegra! A look at Romansh, Switzerland's fourth language",
+    "publisher": "FDFA / Presence Switzerland",
+    "url": "https://www.aboutswitzerland.eda.admin.ch/en/allegra-a-look-at-romansh-switzerlands-fourth-language",
+    "verified_on": "2026-10-04",
+    "verification_method": "Opened authoritative page through web browsing",
+    "locator": "Where does Romansh come from?",
+    "verification_note": "Classifies Romansh as a Romance language, not a Germanic language."
+  },
+  "S06": {
+    "title": "Political system",
+    "publisher": "FDFA / Presence Switzerland",
+    "url": "https://www.aboutswitzerland.eda.admin.ch/en/political-system",
+    "verified_on": "2026-10-04",
+    "verification_method": "Opened authoritative page through web browsing",
+    "locator": "Facts and figures, government election, federal-city status and Parliament",
+    "verification_note": "States that Parliament elects the Federal Council; identifies Bern as federal city/de facto capital without a de jure national capital; identifies the two parliamentary chambers."
+  },
+  "S07": {
+    "title": "Role of the President of the Swiss Confederation",
+    "publisher": "Swiss Federal Council",
+    "url": "https://www.admin.ch/en/federal-presidency-role",
+    "verified_on": "2026-10-04",
+    "verification_method": "Opened authoritative page through web browsing",
+    "locator": "Opening paragraphs",
+    "verification_note": "Explains election by the United Federal Assembly for one year and the first-among-equals role."
+  },
+  "S08": {
+    "title": "Direct Democracy",
+    "publisher": "FDFA / Presence Switzerland",
+    "url": "https://www.aboutswitzerland.eda.admin.ch/en/direct-democracy",
+    "verified_on": "2026-10-04",
+    "verification_method": "Opened authoritative page through web browsing",
+    "locator": "Popular initiative",
+    "verification_note": "Explains that a federal popular initiative can propose an amendment or addition to the Federal Constitution."
+  },
+  "S09": {
+    "title": "Women's suffrage in Switzerland",
+    "publisher": "Swiss Federal Archives",
+    "url": "https://www.bar.admin.ch/en/womens-suffrage-in-switzerland",
+    "verified_on": "2026-10-04",
+    "verification_method": "Opened authoritative page through web browsing",
+    "locator": "Opening description and chronology",
+    "verification_note": "Identifies the 7 February 1971 decision granting Swiss female citizens federal voting rights."
+  },
+  "S10": {
+    "title": "Women's suffrage in Switzerland: 100 years of struggle",
+    "publisher": "Swiss Parliament",
+    "url": "https://www.parlament.ch/en/%C3%BCber-das-parlament/Pages/suffrage-feminin-nanchen.aspx",
+    "verified_on": "2026-10-04",
+    "verification_method": "Opened authoritative page through web browsing",
+    "locator": "The failure of the 1959 referendum",
+    "verification_note": "Describes rejection of federal women's suffrage in the nationwide vote of 1 February 1959; distinguishes later cantonal developments."
+  },
+  "S11": {
+    "title": "The people got it right",
+    "publisher": "Swiss Federal Department of Foreign Affairs",
+    "url": "https://www.eda.admin.ch/en/the-people-got-it-right",
+    "verified_on": "2026-10-04",
+    "verification_method": "Opened authoritative page through web browsing",
+    "locator": "10 September 2022 communication marking twenty years of membership",
+    "verification_note": "Marks twenty years since Switzerland became a UN member on 10 September 2002. Membership is distinct from hosting UN offices or earlier observer participation."
+  },
+  "S12": {
+    "title": "Federalism",
+    "publisher": "FDFA / Presence Switzerland",
+    "url": "https://www.aboutswitzerland.eda.admin.ch/en/federalism",
+    "verified_on": "2026-10-04",
+    "verification_method": "Opened authoritative page through web browsing",
+    "locator": "Opening discussion of federal state since 1848",
+    "verification_note": "Explains that Switzerland has been a federal state since 1848, with power shared by Confederation, cantons and communes, contradicting the unitary-state proposition."
+  },
+  "S13": {
+    "title": "The History of Switzerland",
+    "publisher": "FDFA / Presence Switzerland",
+    "url": "https://www.aboutswitzerland.eda.admin.ch/en/the-history-of-switzerland",
+    "verified_on": "2026-10-04",
+    "verification_method": "Opened authoritative page through web browsing",
+    "locator": "Switzerland since 1989",
+    "verification_note": "Explains Swiss cooperation with neighbouring countries through bilateral agreements instead of EU membership. This is a current-status item scoped to preparation date, not a claim about every future date."
+  }
+}

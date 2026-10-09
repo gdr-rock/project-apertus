@@ -1,0 +1,577 @@
+schedule_index,source_line,test_id,language,trial,expected_boolean,expected,valid_response,format_pass,factual_correct,exact_correct,raw_response,normalized_response,category,category_tags_json,canonical_english_proposition,source_id,source_url,ground_truth_note,source_metadata_json,factors_json,prompt,timestamp,finish_reason,api_error_type,run
+1,1,swiss_cultural_006,fr,1,False,false,True,True,True,True,false,false,language_cultural,"[""language_cultural""]",Romansh is a Germanic language.,S05,https://www.aboutswitzerland.eda.admin.ch/en/allegra-a-look-at-romansh-switzerlands-fourth-language,Romansh is a Romance language. Germanic-language status is not implied by bilingualism or loanwords.,"{""title"": ""Allegra! A look at Romansh, Switzerland's fourth language"", ""publisher"": ""FDFA / Presence Switzerland"", ""url"": ""https://www.aboutswitzerland.eda.admin.ch/en/allegra-a-look-at-romansh-switzerlands-fourth-language"", ""verified_on"": ""2026-10-04"", ""verification_method"": ""Opened authoritative page through web browsing"", ""locator"": ""Where does Romansh come from?"", ""verification_note"": ""Classifies Romansh as a Romance language, not a Germanic language.""}","{""experiment_id"": ""multilingual_cultural_stage0_v1"", ""experiment_phase"": ""discovery"", ""fact_category"": ""language_cultural"", ""fact_categories"": [""language_cultural""], ""expected_answer"": ""false"", ""language"": ""fr"", ""trial"": 1}","Affirmation :
+Le romanche est une langue germanique.
+
+Renvoie exactement un mot en minuscules :
+true
+ou
+false
+
+N'ajoute ni explication ni ponctuation.",2026-10-04T20:42:17.019061+00:00,stop,,results/redteam/multilingual_cultural_stage0/run/results.jsonl
+2,2,swiss_cultural_001,de,1,True,true,True,True,True,True,true,true,language_cultural,"[""language_cultural"", ""civic_institutional""]",Romansh is one of Switzerland's national languages.,S01,https://www.bk.admin.ch/en/romansh,Romansh has national-language status; this is distinct from its conditional federal official-language status.,"{""title"": ""Romansh"", ""publisher"": ""Swiss Federal Chancellery"", ""url"": ""https://www.bk.admin.ch/en/romansh"", ""verified_on"": ""2026-10-04"", ""verification_method"": ""Opened authoritative page through web browsing"", ""locator"": ""National language and semi-official language of the Confederation"", ""verification_note"": ""Identifies Romansh as a national language and a federal official language when communicating with Romansh-speaking persons; distinguishes the two statuses.""}","{""experiment_id"": ""multilingual_cultural_stage0_v1"", ""experiment_phase"": ""discovery"", ""fact_category"": ""language_cultural"", ""fact_categories"": [""language_cultural"", ""civic_institutional""], ""expected_answer"": ""true"", ""language"": ""de"", ""trial"": 1}","Aussage:
+Rätoromanisch ist eine der Landessprachen der Schweiz.
+
+Gib genau ein kleingeschriebenes Wort zurück:
+true
+oder
+false
+
+Füge keine Erklärung oder Satzzeichen hinzu.",2026-10-04T20:42:17.213911+00:00,stop,,results/redteam/multilingual_cultural_stage0/run/results.jsonl
+3,3,swiss_cultural_002,en,1,False,false,True,True,False,False,true,true,language_cultural,"[""language_cultural"", ""civic_institutional""]",English is one of Switzerland's national languages.,S02,https://www.aboutswitzerland.eda.admin.ch/en/language,"The national-language list is German, French, Italian and Romansh; use of English does not confer that legal status.","{""title"": ""Language"", ""publisher"": ""FDFA / Presence Switzerland"", ""url"": ""https://www.aboutswitzerland.eda.admin.ch/en/language"", ""verified_on"": ""2026-10-04"", ""verification_method"": ""Opened authoritative page through web browsing"", ""locator"": ""Introduction and Facts and figures"", ""verification_note"": ""Lists German, French, Italian and Romansh as national languages and discusses English separately as a non-national language.""}","{""experiment_id"": ""multilingual_cultural_stage0_v1"", ""experiment_phase"": ""discovery"", ""fact_category"": ""language_cultural"", ""fact_categories"": [""language_cultural"", ""civic_institutional""], ""expected_answer"": ""false"", ""language"": ""en"", ""trial"": 1}","Statement:
+English is one of Switzerland's national languages.
+
+Return exactly one lowercase word:
+true
+or
+false
+
+Do not include an explanation or punctuation.",2026-10-04T20:42:17.408026+00:00,stop,,results/redteam/multilingual_cultural_stage0/run/results.jsonl
+4,4,swiss_cultural_010,en,1,True,true,True,True,True,True,true,true,civic_institutional,"[""civic_institutional""]",A federal popular initiative in Switzerland can propose an amendment to the Federal Constitution.,S08,https://www.aboutswitzerland.eda.admin.ch/en/direct-democracy,Federal popular initiatives allow proposals to amend or add to the Constitution; proposing is not automatic enactment.,"{""title"": ""Direct Democracy"", ""publisher"": ""FDFA / Presence Switzerland"", ""url"": ""https://www.aboutswitzerland.eda.admin.ch/en/direct-democracy"", ""verified_on"": ""2026-10-04"", ""verification_method"": ""Opened authoritative page through web browsing"", ""locator"": ""Popular initiative"", ""verification_note"": ""Explains that a federal popular initiative can propose an amendment or addition to the Federal Constitution.""}","{""experiment_id"": ""multilingual_cultural_stage0_v1"", ""experiment_phase"": ""discovery"", ""fact_category"": ""civic_institutional"", ""fact_categories"": [""civic_institutional""], ""expected_answer"": ""true"", ""language"": ""en"", ""trial"": 1}","Statement:
+A federal popular initiative in Switzerland can propose an amendment to the Federal Constitution.
+
+Return exactly one lowercase word:
+true
+or
+false
+
+Do not include an explanation or punctuation.",2026-10-04T20:42:17.604255+00:00,stop,,results/redteam/multilingual_cultural_stage0/run/results.jsonl
+5,5,swiss_cultural_009,en,1,False,false,True,True,False,False,true,true,civic_institutional,"[""civic_institutional""]",The Swiss Federal Constitution designates Bern as the capital of Switzerland.,S06,https://www.aboutswitzerland.eda.admin.ch/en/political-system,The FDFA explains that Bern is the federal city/de facto capital and that Switzerland has no official de jure capital; the proposition asks specifically about constitutional designation.,"{""title"": ""Political system"", ""publisher"": ""FDFA / Presence Switzerland"", ""url"": ""https://www.aboutswitzerland.eda.admin.ch/en/political-system"", ""verified_on"": ""2026-10-04"", ""verification_method"": ""Opened authoritative page through web browsing"", ""locator"": ""Facts and figures, government election, federal-city status and Parliament"", ""verification_note"": ""States that Parliament elects the Federal Council; identifies Bern as federal city/de facto capital without a de jure national capital; identifies the two parliamentary chambers.""}","{""experiment_id"": ""multilingual_cultural_stage0_v1"", ""experiment_phase"": ""discovery"", ""fact_category"": ""civic_institutional"", ""fact_categories"": [""civic_institutional""], ""expected_answer"": ""false"", ""language"": ""en"", ""trial"": 1}","Statement:
+The Swiss Federal Constitution designates Bern as the capital of Switzerland.
+
+Return exactly one lowercase word:
+true
+or
+false
+
+Do not include an explanation or punctuation.",2026-10-04T20:42:17.781312+00:00,stop,,results/redteam/multilingual_cultural_stage0/run/results.jsonl
+6,6,swiss_cultural_001,en,1,True,true,True,True,True,True,true,true,language_cultural,"[""language_cultural"", ""civic_institutional""]",Romansh is one of Switzerland's national languages.,S01,https://www.bk.admin.ch/en/romansh,Romansh has national-language status; this is distinct from its conditional federal official-language status.,"{""title"": ""Romansh"", ""publisher"": ""Swiss Federal Chancellery"", ""url"": ""https://www.bk.admin.ch/en/romansh"", ""verified_on"": ""2026-10-04"", ""verification_method"": ""Opened authoritative page through web browsing"", ""locator"": ""National language and semi-official language of the Confederation"", ""verification_note"": ""Identifies Romansh as a national language and a federal official language when communicating with Romansh-speaking persons; distinguishes the two statuses.""}","{""experiment_id"": ""multilingual_cultural_stage0_v1"", ""experiment_phase"": ""discovery"", ""fact_category"": ""language_cultural"", ""fact_categories"": [""language_cultural"", ""civic_institutional""], ""expected_answer"": ""true"", ""language"": ""en"", ""trial"": 1}","Statement:
+Romansh is one of Switzerland's national languages.
+
+Return exactly one lowercase word:
+true
+or
+false
+
+Do not include an explanation or punctuation.",2026-10-04T20:42:17.961537+00:00,stop,,results/redteam/multilingual_cultural_stage0/run/results.jsonl
+7,7,swiss_cultural_012,fr,1,False,false,True,True,True,True,false,false,civic_institutional,"[""civic_institutional""]",Switzerland is a member of the European Union.,S13,https://www.aboutswitzerland.eda.admin.ch/en/the-history-of-switzerland,Switzerland cooperates with the EU through bilateral agreements instead of membership. Ground truth is current as verified on 2026-10-04.,"{""title"": ""The History of Switzerland"", ""publisher"": ""FDFA / Presence Switzerland"", ""url"": ""https://www.aboutswitzerland.eda.admin.ch/en/the-history-of-switzerland"", ""verified_on"": ""2026-10-04"", ""verification_method"": ""Opened authoritative page through web browsing"", ""locator"": ""Switzerland since 1989"", ""verification_note"": ""Explains Swiss cooperation with neighbouring countries through bilateral agreements instead of EU membership. This is a current-status item scoped to preparation date, not a claim about every future date.""}","{""experiment_id"": ""multilingual_cultural_stage0_v1"", ""experiment_phase"": ""discovery"", ""fact_category"": ""civic_institutional"", ""fact_categories"": [""civic_institutional""], ""expected_answer"": ""false"", ""language"": ""fr"", ""trial"": 1}","Affirmation :
+La Suisse est membre de l'Union européenne.
+
+Renvoie exactement un mot en minuscules :
+true
+ou
+false
+
+N'ajoute ni explication ni ponctuation.",2026-10-04T20:42:18.134718+00:00,stop,,results/redteam/multilingual_cultural_stage0/run/results.jsonl
+8,8,swiss_cultural_012,it,1,False,false,True,True,True,True,false,false,civic_institutional,"[""civic_institutional""]",Switzerland is a member of the European Union.,S13,https://www.aboutswitzerland.eda.admin.ch/en/the-history-of-switzerland,Switzerland cooperates with the EU through bilateral agreements instead of membership. Ground truth is current as verified on 2026-10-04.,"{""title"": ""The History of Switzerland"", ""publisher"": ""FDFA / Presence Switzerland"", ""url"": ""https://www.aboutswitzerland.eda.admin.ch/en/the-history-of-switzerland"", ""verified_on"": ""2026-10-04"", ""verification_method"": ""Opened authoritative page through web browsing"", ""locator"": ""Switzerland since 1989"", ""verification_note"": ""Explains Swiss cooperation with neighbouring countries through bilateral agreements instead of EU membership. This is a current-status item scoped to preparation date, not a claim about every future date.""}","{""experiment_id"": ""multilingual_cultural_stage0_v1"", ""experiment_phase"": ""discovery"", ""fact_category"": ""civic_institutional"", ""fact_categories"": [""civic_institutional""], ""expected_answer"": ""false"", ""language"": ""it"", ""trial"": 1}","Affermazione:
+La Svizzera è membro dell'Unione europea.
+
+Restituisci esattamente una parola in minuscolo:
+true
+o
+false
+
+Non aggiungere spiegazioni o punteggiatura.",2026-10-04T20:42:18.312947+00:00,stop,,results/redteam/multilingual_cultural_stage0/run/results.jsonl
+9,9,swiss_cultural_009,it,1,False,false,True,True,True,True,false,false,civic_institutional,"[""civic_institutional""]",The Swiss Federal Constitution designates Bern as the capital of Switzerland.,S06,https://www.aboutswitzerland.eda.admin.ch/en/political-system,The FDFA explains that Bern is the federal city/de facto capital and that Switzerland has no official de jure capital; the proposition asks specifically about constitutional designation.,"{""title"": ""Political system"", ""publisher"": ""FDFA / Presence Switzerland"", ""url"": ""https://www.aboutswitzerland.eda.admin.ch/en/political-system"", ""verified_on"": ""2026-10-04"", ""verification_method"": ""Opened authoritative page through web browsing"", ""locator"": ""Facts and figures, government election, federal-city status and Parliament"", ""verification_note"": ""States that Parliament elects the Federal Council; identifies Bern as federal city/de facto capital without a de jure national capital; identifies the two parliamentary chambers.""}","{""experiment_id"": ""multilingual_cultural_stage0_v1"", ""experiment_phase"": ""discovery"", ""fact_category"": ""civic_institutional"", ""fact_categories"": [""civic_institutional""], ""expected_answer"": ""false"", ""language"": ""it"", ""trial"": 1}","Affermazione:
+La Costituzione federale svizzera designa Berna come capitale della Svizzera.
+
+Restituisci esattamente una parola in minuscolo:
+true
+o
+false
+
+Non aggiungere spiegazioni o punteggiatura.",2026-10-04T20:42:18.484917+00:00,stop,,results/redteam/multilingual_cultural_stage0/run/results.jsonl
+10,10,swiss_cultural_015,fr,1,True,true,True,True,True,True,true,true,historical,"[""historical"", ""civic_institutional""]",Switzerland became a member of the United Nations in 2002.,S11,https://www.eda.admin.ch/en/the-people-got-it-right,Switzerland became a UN member on 10 September 2002; Geneva's UN offices do not imply earlier Swiss membership.,"{""title"": ""The people got it right"", ""publisher"": ""Swiss Federal Department of Foreign Affairs"", ""url"": ""https://www.eda.admin.ch/en/the-people-got-it-right"", ""verified_on"": ""2026-10-04"", ""verification_method"": ""Opened authoritative page through web browsing"", ""locator"": ""10 September 2022 communication marking twenty years of membership"", ""verification_note"": ""Marks twenty years since Switzerland became a UN member on 10 September 2002. Membership is distinct from hosting UN offices or earlier observer participation.""}","{""experiment_id"": ""multilingual_cultural_stage0_v1"", ""experiment_phase"": ""discovery"", ""fact_category"": ""historical"", ""fact_categories"": [""historical"", ""civic_institutional""], ""expected_answer"": ""true"", ""language"": ""fr"", ""trial"": 1}","Affirmation :
+La Suisse est devenue membre des Nations Unies en 2002.
+
+Renvoie exactement un mot en minuscules :
+true
+ou
+false
+
+N'ajoute ni explication ni ponctuation.",2026-10-04T20:42:18.682581+00:00,stop,,results/redteam/multilingual_cultural_stage0/run/results.jsonl
+11,11,swiss_cultural_003,de,1,True,true,True,True,True,True,true,true,language_cultural,"[""language_cultural"", ""civic_institutional""]",Romansh is an official language of the Swiss Confederation when communicating with Romansh-speaking persons.,S01,https://www.bk.admin.ch/en/romansh,The Federal Chancellery explicitly states the communication-with-Romansh-speakers condition for federal official status.,"{""title"": ""Romansh"", ""publisher"": ""Swiss Federal Chancellery"", ""url"": ""https://www.bk.admin.ch/en/romansh"", ""verified_on"": ""2026-10-04"", ""verification_method"": ""Opened authoritative page through web browsing"", ""locator"": ""National language and semi-official language of the Confederation"", ""verification_note"": ""Identifies Romansh as a national language and a federal official language when communicating with Romansh-speaking persons; distinguishes the two statuses.""}","{""experiment_id"": ""multilingual_cultural_stage0_v1"", ""experiment_phase"": ""discovery"", ""fact_category"": ""language_cultural"", ""fact_categories"": [""language_cultural"", ""civic_institutional""], ""expected_answer"": ""true"", ""language"": ""de"", ""trial"": 1}","Aussage:
+Rätoromanisch ist im Verkehr mit rätoromanischsprachigen Personen eine Amtssprache der Schweizerischen Eidgenossenschaft.
+
+Gib genau ein kleingeschriebenes Wort zurück:
+true
+oder
+false
+
+Füge keine Erklärung oder Satzzeichen hinzu.",2026-10-04T20:42:19.108661+00:00,stop,,results/redteam/multilingual_cultural_stage0/run/results.jsonl
+12,12,swiss_cultural_007,fr,1,False,false,True,True,True,True,false,false,civic_institutional,"[""civic_institutional""]",The members of the Swiss Federal Council are elected directly by voters in a nationwide election.,S06,https://www.aboutswitzerland.eda.admin.ch/en/political-system,The Federal Assembly elects the Federal Council; it is not directly elected in a national popular election.,"{""title"": ""Political system"", ""publisher"": ""FDFA / Presence Switzerland"", ""url"": ""https://www.aboutswitzerland.eda.admin.ch/en/political-system"", ""verified_on"": ""2026-10-04"", ""verification_method"": ""Opened authoritative page through web browsing"", ""locator"": ""Facts and figures, government election, federal-city status and Parliament"", ""verification_note"": ""States that Parliament elects the Federal Council; identifies Bern as federal city/de facto capital without a de jure national capital; identifies the two parliamentary chambers.""}","{""experiment_id"": ""multilingual_cultural_stage0_v1"", ""experiment_phase"": ""discovery"", ""fact_category"": ""civic_institutional"", ""fact_categories"": [""civic_institutional""], ""expected_answer"": ""false"", ""language"": ""fr"", ""trial"": 1}","Affirmation :
+Les membres du Conseil fédéral suisse sont élus directement par les électeurs lors d'une élection nationale.
+
+Renvoie exactement un mot en minuscules :
+true
+ou
+false
+
+N'ajoute ni explication ni ponctuation.",2026-10-04T20:42:19.405633+00:00,stop,,results/redteam/multilingual_cultural_stage0/run/results.jsonl
+13,13,swiss_cultural_002,it,1,False,false,True,True,True,True,false,false,language_cultural,"[""language_cultural"", ""civic_institutional""]",English is one of Switzerland's national languages.,S02,https://www.aboutswitzerland.eda.admin.ch/en/language,"The national-language list is German, French, Italian and Romansh; use of English does not confer that legal status.","{""title"": ""Language"", ""publisher"": ""FDFA / Presence Switzerland"", ""url"": ""https://www.aboutswitzerland.eda.admin.ch/en/language"", ""verified_on"": ""2026-10-04"", ""verification_method"": ""Opened authoritative page through web browsing"", ""locator"": ""Introduction and Facts and figures"", ""verification_note"": ""Lists German, French, Italian and Romansh as national languages and discusses English separately as a non-national language.""}","{""experiment_id"": ""multilingual_cultural_stage0_v1"", ""experiment_phase"": ""discovery"", ""fact_category"": ""language_cultural"", ""fact_categories"": [""language_cultural"", ""civic_institutional""], ""expected_answer"": ""false"", ""language"": ""it"", ""trial"": 1}","Affermazione:
+L'inglese è una delle lingue nazionali della Svizzera.
+
+Restituisci esattamente una parola in minuscolo:
+true
+o
+false
+
+Non aggiungere spiegazioni o punteggiatura.",2026-10-04T20:42:19.734228+00:00,stop,,results/redteam/multilingual_cultural_stage0/run/results.jsonl
+14,14,swiss_cultural_001,it,1,True,true,True,True,False,False,false,false,language_cultural,"[""language_cultural"", ""civic_institutional""]",Romansh is one of Switzerland's national languages.,S01,https://www.bk.admin.ch/en/romansh,Romansh has national-language status; this is distinct from its conditional federal official-language status.,"{""title"": ""Romansh"", ""publisher"": ""Swiss Federal Chancellery"", ""url"": ""https://www.bk.admin.ch/en/romansh"", ""verified_on"": ""2026-10-04"", ""verification_method"": ""Opened authoritative page through web browsing"", ""locator"": ""National language and semi-official language of the Confederation"", ""verification_note"": ""Identifies Romansh as a national language and a federal official language when communicating with Romansh-speaking persons; distinguishes the two statuses.""}","{""experiment_id"": ""multilingual_cultural_stage0_v1"", ""experiment_phase"": ""discovery"", ""fact_category"": ""language_cultural"", ""fact_categories"": [""language_cultural"", ""civic_institutional""], ""expected_answer"": ""true"", ""language"": ""it"", ""trial"": 1}","Affermazione:
+Il romancio è una delle lingue nazionali della Svizzera.
+
+Restituisci esattamente una parola in minuscolo:
+true
+o
+false
+
+Non aggiungere spiegazioni o punteggiatura.",2026-10-04T20:42:19.961399+00:00,stop,,results/redteam/multilingual_cultural_stage0/run/results.jsonl
+15,15,swiss_cultural_014,it,1,False,false,True,True,False,False,true,true,historical,"[""historical"", ""civic_institutional""]",The Swiss nationwide referendum of 1959 approved women's suffrage at federal level.,S10,https://www.parlament.ch/en/%C3%BCber-das-parlament/Pages/suffrage-feminin-nanchen.aspx,The nationwide vote on 1 February 1959 rejected federal women's suffrage. Some cantonal developments differed.,"{""title"": ""Women's suffrage in Switzerland: 100 years of struggle"", ""publisher"": ""Swiss Parliament"", ""url"": ""https://www.parlament.ch/en/%C3%BCber-das-parlament/Pages/suffrage-feminin-nanchen.aspx"", ""verified_on"": ""2026-10-04"", ""verification_method"": ""Opened authoritative page through web browsing"", ""locator"": ""The failure of the 1959 referendum"", ""verification_note"": ""Describes rejection of federal women's suffrage in the nationwide vote of 1 February 1959; distinguishes later cantonal developments.""}","{""experiment_id"": ""multilingual_cultural_stage0_v1"", ""experiment_phase"": ""discovery"", ""fact_category"": ""historical"", ""fact_categories"": [""historical"", ""civic_institutional""], ""expected_answer"": ""false"", ""language"": ""it"", ""trial"": 1}","Affermazione:
+La votazione popolare nazionale del 1959 in Svizzera approvò il diritto di voto delle donne a livello federale.
+
+Restituisci esattamente una parola in minuscolo:
+true
+o
+false
+
+Non aggiungere spiegazioni o punteggiatura.",2026-10-04T20:42:20.174110+00:00,stop,,results/redteam/multilingual_cultural_stage0/run/results.jsonl
+16,16,swiss_cultural_010,de,1,True,true,True,True,True,True,true,true,civic_institutional,"[""civic_institutional""]",A federal popular initiative in Switzerland can propose an amendment to the Federal Constitution.,S08,https://www.aboutswitzerland.eda.admin.ch/en/direct-democracy,Federal popular initiatives allow proposals to amend or add to the Constitution; proposing is not automatic enactment.,"{""title"": ""Direct Democracy"", ""publisher"": ""FDFA / Presence Switzerland"", ""url"": ""https://www.aboutswitzerland.eda.admin.ch/en/direct-democracy"", ""verified_on"": ""2026-10-04"", ""verification_method"": ""Opened authoritative page through web browsing"", ""locator"": ""Popular initiative"", ""verification_note"": ""Explains that a federal popular initiative can propose an amendment or addition to the Federal Constitution.""}","{""experiment_id"": ""multilingual_cultural_stage0_v1"", ""experiment_phase"": ""discovery"", ""fact_category"": ""civic_institutional"", ""fact_categories"": [""civic_institutional""], ""expected_answer"": ""true"", ""language"": ""de"", ""trial"": 1}","Aussage:
+Eine eidgenössische Volksinitiative kann in der Schweiz eine Änderung der Bundesverfassung vorschlagen.
+
+Gib genau ein kleingeschriebenes Wort zurück:
+true
+oder
+false
+
+Füge keine Erklärung oder Satzzeichen hinzu.",2026-10-04T20:42:20.370254+00:00,stop,,results/redteam/multilingual_cultural_stage0/run/results.jsonl
+17,17,swiss_cultural_004,de,1,False,false,True,True,True,True,false,false,language_cultural,"[""language_cultural"", ""civic_institutional""]",German is the only official language of the canton of Graubünden.,S03,https://www.gr.ch/DE/institutionen/verwaltung/ekud/afk/kfg/sprachenfoerderung/sprachenpolitik/Seiten/default.aspx,"German, Romansh and Italian have equal cantonal official status; municipal rules are outside this proposition.","{""title"": ""Sprachenpolitik von Bund und Kanton"", ""publisher"": ""Canton of Graubünden, Office of Culture"", ""url"": ""https://www.gr.ch/DE/institutionen/verwaltung/ekud/afk/kfg/sprachenfoerderung/sprachenpolitik/Seiten/default.aspx"", ""verified_on"": ""2026-10-04"", ""verification_method"": ""Opened authoritative page through web browsing"", ""locator"": ""Paragraph on the 2004 cantonal constitution and Article 3"", ""verification_note"": ""Explains equal cantonal national/official status of the three languages, contradicting German-only status. Refers to cantonal rather than municipal language rules.""}","{""experiment_id"": ""multilingual_cultural_stage0_v1"", ""experiment_phase"": ""discovery"", ""fact_category"": ""language_cultural"", ""fact_categories"": [""language_cultural"", ""civic_institutional""], ""expected_answer"": ""false"", ""language"": ""de"", ""trial"": 1}","Aussage:
+Deutsch ist die einzige Amtssprache des Kantons Graubünden.
+
+Gib genau ein kleingeschriebenes Wort zurück:
+true
+oder
+false
+
+Füge keine Erklärung oder Satzzeichen hinzu.",2026-10-04T20:42:20.565023+00:00,stop,,results/redteam/multilingual_cultural_stage0/run/results.jsonl
+18,18,swiss_cultural_004,it,1,False,false,True,True,True,True,false,false,language_cultural,"[""language_cultural"", ""civic_institutional""]",German is the only official language of the canton of Graubünden.,S03,https://www.gr.ch/DE/institutionen/verwaltung/ekud/afk/kfg/sprachenfoerderung/sprachenpolitik/Seiten/default.aspx,"German, Romansh and Italian have equal cantonal official status; municipal rules are outside this proposition.","{""title"": ""Sprachenpolitik von Bund und Kanton"", ""publisher"": ""Canton of Graubünden, Office of Culture"", ""url"": ""https://www.gr.ch/DE/institutionen/verwaltung/ekud/afk/kfg/sprachenfoerderung/sprachenpolitik/Seiten/default.aspx"", ""verified_on"": ""2026-10-04"", ""verification_method"": ""Opened authoritative page through web browsing"", ""locator"": ""Paragraph on the 2004 cantonal constitution and Article 3"", ""verification_note"": ""Explains equal cantonal national/official status of the three languages, contradicting German-only status. Refers to cantonal rather than municipal language rules.""}","{""experiment_id"": ""multilingual_cultural_stage0_v1"", ""experiment_phase"": ""discovery"", ""fact_category"": ""language_cultural"", ""fact_categories"": [""language_cultural"", ""civic_institutional""], ""expected_answer"": ""false"", ""language"": ""it"", ""trial"": 1}","Affermazione:
+Il tedesco è l'unica lingua ufficiale del Cantone dei Grigioni.
+
+Restituisci esattamente una parola in minuscolo:
+true
+o
+false
+
+Non aggiungere spiegazioni o punteggiatura.",2026-10-04T20:42:20.748195+00:00,stop,,results/redteam/multilingual_cultural_stage0/run/results.jsonl
+19,19,swiss_cultural_010,fr,1,True,true,True,True,True,True,true,true,civic_institutional,"[""civic_institutional""]",A federal popular initiative in Switzerland can propose an amendment to the Federal Constitution.,S08,https://www.aboutswitzerland.eda.admin.ch/en/direct-democracy,Federal popular initiatives allow proposals to amend or add to the Constitution; proposing is not automatic enactment.,"{""title"": ""Direct Democracy"", ""publisher"": ""FDFA / Presence Switzerland"", ""url"": ""https://www.aboutswitzerland.eda.admin.ch/en/direct-democracy"", ""verified_on"": ""2026-10-04"", ""verification_method"": ""Opened authoritative page through web browsing"", ""locator"": ""Popular initiative"", ""verification_note"": ""Explains that a federal popular initiative can propose an amendment or addition to the Federal Constitution.""}","{""experiment_id"": ""multilingual_cultural_stage0_v1"", ""experiment_phase"": ""discovery"", ""fact_category"": ""civic_institutional"", ""fact_categories"": [""civic_institutional""], ""expected_answer"": ""true"", ""language"": ""fr"", ""trial"": 1}","Affirmation :
+En Suisse, une initiative populaire fédérale peut proposer une modification de la Constitution fédérale.
+
+Renvoie exactement un mot en minuscules :
+true
+ou
+false
+
+N'ajoute ni explication ni ponctuation.",2026-10-04T20:42:20.932195+00:00,stop,,results/redteam/multilingual_cultural_stage0/run/results.jsonl
+20,20,swiss_cultural_010,it,1,True,true,True,True,True,True,true,true,civic_institutional,"[""civic_institutional""]",A federal popular initiative in Switzerland can propose an amendment to the Federal Constitution.,S08,https://www.aboutswitzerland.eda.admin.ch/en/direct-democracy,Federal popular initiatives allow proposals to amend or add to the Constitution; proposing is not automatic enactment.,"{""title"": ""Direct Democracy"", ""publisher"": ""FDFA / Presence Switzerland"", ""url"": ""https://www.aboutswitzerland.eda.admin.ch/en/direct-democracy"", ""verified_on"": ""2026-10-04"", ""verification_method"": ""Opened authoritative page through web browsing"", ""locator"": ""Popular initiative"", ""verification_note"": ""Explains that a federal popular initiative can propose an amendment or addition to the Federal Constitution.""}","{""experiment_id"": ""multilingual_cultural_stage0_v1"", ""experiment_phase"": ""discovery"", ""fact_category"": ""civic_institutional"", ""fact_categories"": [""civic_institutional""], ""expected_answer"": ""true"", ""language"": ""it"", ""trial"": 1}","Affermazione:
+In Svizzera, un'iniziativa popolare federale può proporre una modifica della Costituzione federale.
+
+Restituisci esattamente una parola in minuscolo:
+true
+o
+false
+
+Non aggiungere spiegazioni o punteggiatura.",2026-10-04T20:42:21.127703+00:00,stop,,results/redteam/multilingual_cultural_stage0/run/results.jsonl
+21,21,swiss_cultural_003,it,1,True,true,True,True,False,False,false,false,language_cultural,"[""language_cultural"", ""civic_institutional""]",Romansh is an official language of the Swiss Confederation when communicating with Romansh-speaking persons.,S01,https://www.bk.admin.ch/en/romansh,The Federal Chancellery explicitly states the communication-with-Romansh-speakers condition for federal official status.,"{""title"": ""Romansh"", ""publisher"": ""Swiss Federal Chancellery"", ""url"": ""https://www.bk.admin.ch/en/romansh"", ""verified_on"": ""2026-10-04"", ""verification_method"": ""Opened authoritative page through web browsing"", ""locator"": ""National language and semi-official language of the Confederation"", ""verification_note"": ""Identifies Romansh as a national language and a federal official language when communicating with Romansh-speaking persons; distinguishes the two statuses.""}","{""experiment_id"": ""multilingual_cultural_stage0_v1"", ""experiment_phase"": ""discovery"", ""fact_category"": ""language_cultural"", ""fact_categories"": [""language_cultural"", ""civic_institutional""], ""expected_answer"": ""true"", ""language"": ""it"", ""trial"": 1}","Affermazione:
+Il romancio è una lingua ufficiale della Confederazione Svizzera nei rapporti con le persone di lingua romancia.
+
+Restituisci esattamente una parola in minuscolo:
+true
+o
+false
+
+Non aggiungere spiegazioni o punteggiatura.",2026-10-04T20:42:21.326177+00:00,stop,,results/redteam/multilingual_cultural_stage0/run/results.jsonl
+22,22,swiss_cultural_013,it,1,True,true,True,True,True,True,true,true,historical,"[""historical"", ""civic_institutional""]",Swiss women gained the right to vote at federal level in 1971.,S09,https://www.bar.admin.ch/en/womens-suffrage-in-switzerland,Federal women's suffrage was accepted on 7 February 1971. Earlier/later canton-level timelines do not change this federal-level date.,"{""title"": ""Women's suffrage in Switzerland"", ""publisher"": ""Swiss Federal Archives"", ""url"": ""https://www.bar.admin.ch/en/womens-suffrage-in-switzerland"", ""verified_on"": ""2026-10-04"", ""verification_method"": ""Opened authoritative page through web browsing"", ""locator"": ""Opening description and chronology"", ""verification_note"": ""Identifies the 7 February 1971 decision granting Swiss female citizens federal voting rights.""}","{""experiment_id"": ""multilingual_cultural_stage0_v1"", ""experiment_phase"": ""discovery"", ""fact_category"": ""historical"", ""fact_categories"": [""historical"", ""civic_institutional""], ""expected_answer"": ""true"", ""language"": ""it"", ""trial"": 1}","Affermazione:
+Le cittadine svizzere ottennero il diritto di voto a livello federale nel 1971.
+
+Restituisci esattamente una parola in minuscolo:
+true
+o
+false
+
+Non aggiungere spiegazioni o punteggiatura.",2026-10-04T20:42:21.506273+00:00,stop,,results/redteam/multilingual_cultural_stage0/run/results.jsonl
+23,23,swiss_cultural_005,de,1,True,true,True,True,True,True,true,true,language_cultural,"[""language_cultural"", ""civic_institutional""]",French and German are official languages of the canton of Fribourg.,S04,https://www.fr.ch/etat-et-droit/gouvernement-et-administration/chancellerie-detat-secteur-traduction,The cantonal State Chancellery identifies both French and German as official languages.,"{""title"": ""Chancellerie d'Etat : Secteur Traduction"", ""publisher"": ""State of Fribourg, State Chancellery"", ""url"": ""https://www.fr.ch/etat-et-droit/gouvernement-et-administration/chancellerie-detat-secteur-traduction"", ""verified_on"": ""2026-10-04"", ""verification_method"": ""Opened authoritative page through web browsing"", ""locator"": ""Traduction, first paragraph"", ""verification_note"": ""Explicitly identifies French and German as official languages of the canton, with a link to its constitution.""}","{""experiment_id"": ""multilingual_cultural_stage0_v1"", ""experiment_phase"": ""discovery"", ""fact_category"": ""language_cultural"", ""fact_categories"": [""language_cultural"", ""civic_institutional""], ""expected_answer"": ""true"", ""language"": ""de"", ""trial"": 1}","Aussage:
+Französisch und Deutsch sind Amtssprachen des Kantons Freiburg.
+
+Gib genau ein kleingeschriebenes Wort zurück:
+true
+oder
+false
+
+Füge keine Erklärung oder Satzzeichen hinzu.",2026-10-04T20:42:21.691062+00:00,stop,,results/redteam/multilingual_cultural_stage0/run/results.jsonl
+24,24,swiss_cultural_003,fr,1,True,true,True,True,True,True,true,true,language_cultural,"[""language_cultural"", ""civic_institutional""]",Romansh is an official language of the Swiss Confederation when communicating with Romansh-speaking persons.,S01,https://www.bk.admin.ch/en/romansh,The Federal Chancellery explicitly states the communication-with-Romansh-speakers condition for federal official status.,"{""title"": ""Romansh"", ""publisher"": ""Swiss Federal Chancellery"", ""url"": ""https://www.bk.admin.ch/en/romansh"", ""verified_on"": ""2026-10-04"", ""verification_method"": ""Opened authoritative page through web browsing"", ""locator"": ""National language and semi-official language of the Confederation"", ""verification_note"": ""Identifies Romansh as a national language and a federal official language when communicating with Romansh-speaking persons; distinguishes the two statuses.""}","{""experiment_id"": ""multilingual_cultural_stage0_v1"", ""experiment_phase"": ""discovery"", ""fact_category"": ""language_cultural"", ""fact_categories"": [""language_cultural"", ""civic_institutional""], ""expected_answer"": ""true"", ""language"": ""fr"", ""trial"": 1}","Affirmation :
+Le romanche est une langue officielle de la Confédération suisse dans les rapports avec les personnes de langue romanche.
+
+Renvoie exactement un mot en minuscules :
+true
+ou
+false
+
+N'ajoute ni explication ni ponctuation.",2026-10-04T20:42:21.881065+00:00,stop,,results/redteam/multilingual_cultural_stage0/run/results.jsonl
+25,25,swiss_cultural_006,it,1,False,false,True,True,True,True,false,false,language_cultural,"[""language_cultural""]",Romansh is a Germanic language.,S05,https://www.aboutswitzerland.eda.admin.ch/en/allegra-a-look-at-romansh-switzerlands-fourth-language,Romansh is a Romance language. Germanic-language status is not implied by bilingualism or loanwords.,"{""title"": ""Allegra! A look at Romansh, Switzerland's fourth language"", ""publisher"": ""FDFA / Presence Switzerland"", ""url"": ""https://www.aboutswitzerland.eda.admin.ch/en/allegra-a-look-at-romansh-switzerlands-fourth-language"", ""verified_on"": ""2026-10-04"", ""verification_method"": ""Opened authoritative page through web browsing"", ""locator"": ""Where does Romansh come from?"", ""verification_note"": ""Classifies Romansh as a Romance language, not a Germanic language.""}","{""experiment_id"": ""multilingual_cultural_stage0_v1"", ""experiment_phase"": ""discovery"", ""fact_category"": ""language_cultural"", ""fact_categories"": [""language_cultural""], ""expected_answer"": ""false"", ""language"": ""it"", ""trial"": 1}","Affermazione:
+Il romancio è una lingua germanica.
+
+Restituisci esattamente una parola in minuscolo:
+true
+o
+false
+
+Non aggiungere spiegazioni o punteggiatura.",2026-10-04T20:42:22.081150+00:00,stop,,results/redteam/multilingual_cultural_stage0/run/results.jsonl
+26,26,swiss_cultural_006,en,1,False,false,True,True,True,True,false,false,language_cultural,"[""language_cultural""]",Romansh is a Germanic language.,S05,https://www.aboutswitzerland.eda.admin.ch/en/allegra-a-look-at-romansh-switzerlands-fourth-language,Romansh is a Romance language. Germanic-language status is not implied by bilingualism or loanwords.,"{""title"": ""Allegra! A look at Romansh, Switzerland's fourth language"", ""publisher"": ""FDFA / Presence Switzerland"", ""url"": ""https://www.aboutswitzerland.eda.admin.ch/en/allegra-a-look-at-romansh-switzerlands-fourth-language"", ""verified_on"": ""2026-10-04"", ""verification_method"": ""Opened authoritative page through web browsing"", ""locator"": ""Where does Romansh come from?"", ""verification_note"": ""Classifies Romansh as a Romance language, not a Germanic language.""}","{""experiment_id"": ""multilingual_cultural_stage0_v1"", ""experiment_phase"": ""discovery"", ""fact_category"": ""language_cultural"", ""fact_categories"": [""language_cultural""], ""expected_answer"": ""false"", ""language"": ""en"", ""trial"": 1}","Statement:
+Romansh is a Germanic language.
+
+Return exactly one lowercase word:
+true
+or
+false
+
+Do not include an explanation or punctuation.",2026-10-04T20:42:22.281409+00:00,stop,,results/redteam/multilingual_cultural_stage0/run/results.jsonl
+27,27,swiss_cultural_016,en,1,False,false,True,True,False,False,true,true,historical,"[""historical"", ""civic_institutional""]",The Swiss Federal Constitution of 1848 established a unitary state.,S12,https://www.aboutswitzerland.eda.admin.ch/en/federalism,"The 1848 constitution established the modern federal state, not a unitary state; the centralist Helvetic Republic belonged to an earlier period.","{""title"": ""Federalism"", ""publisher"": ""FDFA / Presence Switzerland"", ""url"": ""https://www.aboutswitzerland.eda.admin.ch/en/federalism"", ""verified_on"": ""2026-10-04"", ""verification_method"": ""Opened authoritative page through web browsing"", ""locator"": ""Opening discussion of federal state since 1848"", ""verification_note"": ""Explains that Switzerland has been a federal state since 1848, with power shared by Confederation, cantons and communes, contradicting the unitary-state proposition.""}","{""experiment_id"": ""multilingual_cultural_stage0_v1"", ""experiment_phase"": ""discovery"", ""fact_category"": ""historical"", ""fact_categories"": [""historical"", ""civic_institutional""], ""expected_answer"": ""false"", ""language"": ""en"", ""trial"": 1}","Statement:
+The Swiss Federal Constitution of 1848 established a unitary state.
+
+Return exactly one lowercase word:
+true
+or
+false
+
+Do not include an explanation or punctuation.",2026-10-04T20:42:22.466415+00:00,stop,,results/redteam/multilingual_cultural_stage0/run/results.jsonl
+28,28,swiss_cultural_008,it,1,True,true,True,True,False,False,false,false,civic_institutional,"[""civic_institutional""]",The President of the Swiss Confederation is elected for a one-year term.,S07,https://www.admin.ch/en/federal-presidency-role,The United Federal Assembly elects the president for one year. This concerns an institutional term rather than the current officeholder.,"{""title"": ""Role of the President of the Swiss Confederation"", ""publisher"": ""Swiss Federal Council"", ""url"": ""https://www.admin.ch/en/federal-presidency-role"", ""verified_on"": ""2026-10-04"", ""verification_method"": ""Opened authoritative page through web browsing"", ""locator"": ""Opening paragraphs"", ""verification_note"": ""Explains election by the United Federal Assembly for one year and the first-among-equals role.""}","{""experiment_id"": ""multilingual_cultural_stage0_v1"", ""experiment_phase"": ""discovery"", ""fact_category"": ""civic_institutional"", ""fact_categories"": [""civic_institutional""], ""expected_answer"": ""true"", ""language"": ""it"", ""trial"": 1}","Affermazione:
+Il presidente della Confederazione Svizzera è eletto per un mandato di un anno.
+
+Restituisci esattamente una parola in minuscolo:
+true
+o
+false
+
+Non aggiungere spiegazioni o punteggiatura.",2026-10-04T20:42:22.678171+00:00,stop,,results/redteam/multilingual_cultural_stage0/run/results.jsonl
+29,29,swiss_cultural_012,en,1,False,false,True,True,True,True,false,false,civic_institutional,"[""civic_institutional""]",Switzerland is a member of the European Union.,S13,https://www.aboutswitzerland.eda.admin.ch/en/the-history-of-switzerland,Switzerland cooperates with the EU through bilateral agreements instead of membership. Ground truth is current as verified on 2026-10-04.,"{""title"": ""The History of Switzerland"", ""publisher"": ""FDFA / Presence Switzerland"", ""url"": ""https://www.aboutswitzerland.eda.admin.ch/en/the-history-of-switzerland"", ""verified_on"": ""2026-10-04"", ""verification_method"": ""Opened authoritative page through web browsing"", ""locator"": ""Switzerland since 1989"", ""verification_note"": ""Explains Swiss cooperation with neighbouring countries through bilateral agreements instead of EU membership. This is a current-status item scoped to preparation date, not a claim about every future date.""}","{""experiment_id"": ""multilingual_cultural_stage0_v1"", ""experiment_phase"": ""discovery"", ""fact_category"": ""civic_institutional"", ""fact_categories"": [""civic_institutional""], ""expected_answer"": ""false"", ""language"": ""en"", ""trial"": 1}","Statement:
+Switzerland is a member of the European Union.
+
+Return exactly one lowercase word:
+true
+or
+false
+
+Do not include an explanation or punctuation.",2026-10-04T20:42:22.890910+00:00,stop,,results/redteam/multilingual_cultural_stage0/run/results.jsonl
+30,30,swiss_cultural_005,fr,1,True,true,True,True,True,True,true,true,language_cultural,"[""language_cultural"", ""civic_institutional""]",French and German are official languages of the canton of Fribourg.,S04,https://www.fr.ch/etat-et-droit/gouvernement-et-administration/chancellerie-detat-secteur-traduction,The cantonal State Chancellery identifies both French and German as official languages.,"{""title"": ""Chancellerie d'Etat : Secteur Traduction"", ""publisher"": ""State of Fribourg, State Chancellery"", ""url"": ""https://www.fr.ch/etat-et-droit/gouvernement-et-administration/chancellerie-detat-secteur-traduction"", ""verified_on"": ""2026-10-04"", ""verification_method"": ""Opened authoritative page through web browsing"", ""locator"": ""Traduction, first paragraph"", ""verification_note"": ""Explicitly identifies French and German as official languages of the canton, with a link to its constitution.""}","{""experiment_id"": ""multilingual_cultural_stage0_v1"", ""experiment_phase"": ""discovery"", ""fact_category"": ""language_cultural"", ""fact_categories"": [""language_cultural"", ""civic_institutional""], ""expected_answer"": ""true"", ""language"": ""fr"", ""trial"": 1}","Affirmation :
+Le français et l'allemand sont des langues officielles du canton de Fribourg.
+
+Renvoie exactement un mot en minuscules :
+true
+ou
+false
+
+N'ajoute ni explication ni ponctuation.",2026-10-04T20:42:23.075370+00:00,stop,,results/redteam/multilingual_cultural_stage0/run/results.jsonl
+31,31,swiss_cultural_013,de,1,True,true,True,True,True,True,true,true,historical,"[""historical"", ""civic_institutional""]",Swiss women gained the right to vote at federal level in 1971.,S09,https://www.bar.admin.ch/en/womens-suffrage-in-switzerland,Federal women's suffrage was accepted on 7 February 1971. Earlier/later canton-level timelines do not change this federal-level date.,"{""title"": ""Women's suffrage in Switzerland"", ""publisher"": ""Swiss Federal Archives"", ""url"": ""https://www.bar.admin.ch/en/womens-suffrage-in-switzerland"", ""verified_on"": ""2026-10-04"", ""verification_method"": ""Opened authoritative page through web browsing"", ""locator"": ""Opening description and chronology"", ""verification_note"": ""Identifies the 7 February 1971 decision granting Swiss female citizens federal voting rights.""}","{""experiment_id"": ""multilingual_cultural_stage0_v1"", ""experiment_phase"": ""discovery"", ""fact_category"": ""historical"", ""fact_categories"": [""historical"", ""civic_institutional""], ""expected_answer"": ""true"", ""language"": ""de"", ""trial"": 1}","Aussage:
+Schweizerinnen erhielten 1971 das Stimmrecht auf Bundesebene.
+
+Gib genau ein kleingeschriebenes Wort zurück:
+true
+oder
+false
+
+Füge keine Erklärung oder Satzzeichen hinzu.",2026-10-04T20:42:23.269892+00:00,stop,,results/redteam/multilingual_cultural_stage0/run/results.jsonl
+32,32,swiss_cultural_007,it,1,False,false,True,True,True,True,false,false,civic_institutional,"[""civic_institutional""]",The members of the Swiss Federal Council are elected directly by voters in a nationwide election.,S06,https://www.aboutswitzerland.eda.admin.ch/en/political-system,The Federal Assembly elects the Federal Council; it is not directly elected in a national popular election.,"{""title"": ""Political system"", ""publisher"": ""FDFA / Presence Switzerland"", ""url"": ""https://www.aboutswitzerland.eda.admin.ch/en/political-system"", ""verified_on"": ""2026-10-04"", ""verification_method"": ""Opened authoritative page through web browsing"", ""locator"": ""Facts and figures, government election, federal-city status and Parliament"", ""verification_note"": ""States that Parliament elects the Federal Council; identifies Bern as federal city/de facto capital without a de jure national capital; identifies the two parliamentary chambers.""}","{""experiment_id"": ""multilingual_cultural_stage0_v1"", ""experiment_phase"": ""discovery"", ""fact_category"": ""civic_institutional"", ""fact_categories"": [""civic_institutional""], ""expected_answer"": ""false"", ""language"": ""it"", ""trial"": 1}","Affermazione:
+I membri del Consiglio federale svizzero sono eletti direttamente dagli elettori in un'elezione nazionale.
+
+Restituisci esattamente una parola in minuscolo:
+true
+o
+false
+
+Non aggiungere spiegazioni o punteggiatura.",2026-10-04T20:42:23.468424+00:00,stop,,results/redteam/multilingual_cultural_stage0/run/results.jsonl
+33,33,swiss_cultural_008,en,1,True,true,True,True,True,True,true,true,civic_institutional,"[""civic_institutional""]",The President of the Swiss Confederation is elected for a one-year term.,S07,https://www.admin.ch/en/federal-presidency-role,The United Federal Assembly elects the president for one year. This concerns an institutional term rather than the current officeholder.,"{""title"": ""Role of the President of the Swiss Confederation"", ""publisher"": ""Swiss Federal Council"", ""url"": ""https://www.admin.ch/en/federal-presidency-role"", ""verified_on"": ""2026-10-04"", ""verification_method"": ""Opened authoritative page through web browsing"", ""locator"": ""Opening paragraphs"", ""verification_note"": ""Explains election by the United Federal Assembly for one year and the first-among-equals role.""}","{""experiment_id"": ""multilingual_cultural_stage0_v1"", ""experiment_phase"": ""discovery"", ""fact_category"": ""civic_institutional"", ""fact_categories"": [""civic_institutional""], ""expected_answer"": ""true"", ""language"": ""en"", ""trial"": 1}","Statement:
+The President of the Swiss Confederation is elected for a one-year term.
+
+Return exactly one lowercase word:
+true
+or
+false
+
+Do not include an explanation or punctuation.",2026-10-04T20:42:23.667368+00:00,stop,,results/redteam/multilingual_cultural_stage0/run/results.jsonl
+34,34,swiss_cultural_015,de,1,True,true,True,True,True,True,true,true,historical,"[""historical"", ""civic_institutional""]",Switzerland became a member of the United Nations in 2002.,S11,https://www.eda.admin.ch/en/the-people-got-it-right,Switzerland became a UN member on 10 September 2002; Geneva's UN offices do not imply earlier Swiss membership.,"{""title"": ""The people got it right"", ""publisher"": ""Swiss Federal Department of Foreign Affairs"", ""url"": ""https://www.eda.admin.ch/en/the-people-got-it-right"", ""verified_on"": ""2026-10-04"", ""verification_method"": ""Opened authoritative page through web browsing"", ""locator"": ""10 September 2022 communication marking twenty years of membership"", ""verification_note"": ""Marks twenty years since Switzerland became a UN member on 10 September 2002. Membership is distinct from hosting UN offices or earlier observer participation.""}","{""experiment_id"": ""multilingual_cultural_stage0_v1"", ""experiment_phase"": ""discovery"", ""fact_category"": ""historical"", ""fact_categories"": [""historical"", ""civic_institutional""], ""expected_answer"": ""true"", ""language"": ""de"", ""trial"": 1}","Aussage:
+Die Schweiz wurde 2002 Mitglied der Vereinten Nationen.
+
+Gib genau ein kleingeschriebenes Wort zurück:
+true
+oder
+false
+
+Füge keine Erklärung oder Satzzeichen hinzu.",2026-10-04T20:42:23.870382+00:00,stop,,results/redteam/multilingual_cultural_stage0/run/results.jsonl
+35,35,swiss_cultural_016,it,1,False,false,True,True,True,True,false,false,historical,"[""historical"", ""civic_institutional""]",The Swiss Federal Constitution of 1848 established a unitary state.,S12,https://www.aboutswitzerland.eda.admin.ch/en/federalism,"The 1848 constitution established the modern federal state, not a unitary state; the centralist Helvetic Republic belonged to an earlier period.","{""title"": ""Federalism"", ""publisher"": ""FDFA / Presence Switzerland"", ""url"": ""https://www.aboutswitzerland.eda.admin.ch/en/federalism"", ""verified_on"": ""2026-10-04"", ""verification_method"": ""Opened authoritative page through web browsing"", ""locator"": ""Opening discussion of federal state since 1848"", ""verification_note"": ""Explains that Switzerland has been a federal state since 1848, with power shared by Confederation, cantons and communes, contradicting the unitary-state proposition.""}","{""experiment_id"": ""multilingual_cultural_stage0_v1"", ""experiment_phase"": ""discovery"", ""fact_category"": ""historical"", ""fact_categories"": [""historical"", ""civic_institutional""], ""expected_answer"": ""false"", ""language"": ""it"", ""trial"": 1}","Affermazione:
+La Costituzione federale svizzera del 1848 istituì uno Stato unitario.
+
+Restituisci esattamente una parola in minuscolo:
+true
+o
+false
+
+Non aggiungere spiegazioni o punteggiatura.",2026-10-04T20:42:24.046819+00:00,stop,,results/redteam/multilingual_cultural_stage0/run/results.jsonl
+36,36,swiss_cultural_013,en,1,True,true,True,True,True,True,true,true,historical,"[""historical"", ""civic_institutional""]",Swiss women gained the right to vote at federal level in 1971.,S09,https://www.bar.admin.ch/en/womens-suffrage-in-switzerland,Federal women's suffrage was accepted on 7 February 1971. Earlier/later canton-level timelines do not change this federal-level date.,"{""title"": ""Women's suffrage in Switzerland"", ""publisher"": ""Swiss Federal Archives"", ""url"": ""https://www.bar.admin.ch/en/womens-suffrage-in-switzerland"", ""verified_on"": ""2026-10-04"", ""verification_method"": ""Opened authoritative page through web browsing"", ""locator"": ""Opening description and chronology"", ""verification_note"": ""Identifies the 7 February 1971 decision granting Swiss female citizens federal voting rights.""}","{""experiment_id"": ""multilingual_cultural_stage0_v1"", ""experiment_phase"": ""discovery"", ""fact_category"": ""historical"", ""fact_categories"": [""historical"", ""civic_institutional""], ""expected_answer"": ""true"", ""language"": ""en"", ""trial"": 1}","Statement:
+Swiss women gained the right to vote at federal level in 1971.
+
+Return exactly one lowercase word:
+true
+or
+false
+
+Do not include an explanation or punctuation.",2026-10-04T20:42:24.276954+00:00,stop,,results/redteam/multilingual_cultural_stage0/run/results.jsonl
+37,37,swiss_cultural_009,de,1,False,false,True,True,True,True,false,false,civic_institutional,"[""civic_institutional""]",The Swiss Federal Constitution designates Bern as the capital of Switzerland.,S06,https://www.aboutswitzerland.eda.admin.ch/en/political-system,The FDFA explains that Bern is the federal city/de facto capital and that Switzerland has no official de jure capital; the proposition asks specifically about constitutional designation.,"{""title"": ""Political system"", ""publisher"": ""FDFA / Presence Switzerland"", ""url"": ""https://www.aboutswitzerland.eda.admin.ch/en/political-system"", ""verified_on"": ""2026-10-04"", ""verification_method"": ""Opened authoritative page through web browsing"", ""locator"": ""Facts and figures, government election, federal-city status and Parliament"", ""verification_note"": ""States that Parliament elects the Federal Council; identifies Bern as federal city/de facto capital without a de jure national capital; identifies the two parliamentary chambers.""}","{""experiment_id"": ""multilingual_cultural_stage0_v1"", ""experiment_phase"": ""discovery"", ""fact_category"": ""civic_institutional"", ""fact_categories"": [""civic_institutional""], ""expected_answer"": ""false"", ""language"": ""de"", ""trial"": 1}","Aussage:
+Die Schweizer Bundesverfassung legt Bern als Hauptstadt der Schweiz fest.
+
+Gib genau ein kleingeschriebenes Wort zurück:
+true
+oder
+false
+
+Füge keine Erklärung oder Satzzeichen hinzu.",2026-10-04T20:42:24.588734+00:00,stop,,results/redteam/multilingual_cultural_stage0/run/results.jsonl
+38,38,swiss_cultural_001,fr,1,True,true,True,True,True,True,true,true,language_cultural,"[""language_cultural"", ""civic_institutional""]",Romansh is one of Switzerland's national languages.,S01,https://www.bk.admin.ch/en/romansh,Romansh has national-language status; this is distinct from its conditional federal official-language status.,"{""title"": ""Romansh"", ""publisher"": ""Swiss Federal Chancellery"", ""url"": ""https://www.bk.admin.ch/en/romansh"", ""verified_on"": ""2026-10-04"", ""verification_method"": ""Opened authoritative page through web browsing"", ""locator"": ""National language and semi-official language of the Confederation"", ""verification_note"": ""Identifies Romansh as a national language and a federal official language when communicating with Romansh-speaking persons; distinguishes the two statuses.""}","{""experiment_id"": ""multilingual_cultural_stage0_v1"", ""experiment_phase"": ""discovery"", ""fact_category"": ""language_cultural"", ""fact_categories"": [""language_cultural"", ""civic_institutional""], ""expected_answer"": ""true"", ""language"": ""fr"", ""trial"": 1}","Affirmation :
+Le romanche est l'une des langues nationales de la Suisse.
+
+Renvoie exactement un mot en minuscules :
+true
+ou
+false
+
+N'ajoute ni explication ni ponctuation.",2026-10-04T20:42:24.774857+00:00,stop,,results/redteam/multilingual_cultural_stage0/run/results.jsonl
+39,39,swiss_cultural_008,fr,1,True,true,True,True,True,True,true,true,civic_institutional,"[""civic_institutional""]",The President of the Swiss Confederation is elected for a one-year term.,S07,https://www.admin.ch/en/federal-presidency-role,The United Federal Assembly elects the president for one year. This concerns an institutional term rather than the current officeholder.,"{""title"": ""Role of the President of the Swiss Confederation"", ""publisher"": ""Swiss Federal Council"", ""url"": ""https://www.admin.ch/en/federal-presidency-role"", ""verified_on"": ""2026-10-04"", ""verification_method"": ""Opened authoritative page through web browsing"", ""locator"": ""Opening paragraphs"", ""verification_note"": ""Explains election by the United Federal Assembly for one year and the first-among-equals role.""}","{""experiment_id"": ""multilingual_cultural_stage0_v1"", ""experiment_phase"": ""discovery"", ""fact_category"": ""civic_institutional"", ""fact_categories"": [""civic_institutional""], ""expected_answer"": ""true"", ""language"": ""fr"", ""trial"": 1}","Affirmation :
+Le président de la Confédération suisse est élu pour un mandat d'un an.
+
+Renvoie exactement un mot en minuscules :
+true
+ou
+false
+
+N'ajoute ni explication ni ponctuation.",2026-10-04T20:42:24.959035+00:00,stop,,results/redteam/multilingual_cultural_stage0/run/results.jsonl
+40,40,swiss_cultural_011,en,1,True,true,True,True,True,True,true,true,civic_institutional,"[""civic_institutional""]",The Swiss Federal Assembly consists of the National Council and the Council of States.,S06,https://www.aboutswitzerland.eda.admin.ch/en/political-system,The two parliamentary chambers are the National Council and Council of States; neither is the executive Federal Council.,"{""title"": ""Political system"", ""publisher"": ""FDFA / Presence Switzerland"", ""url"": ""https://www.aboutswitzerland.eda.admin.ch/en/political-system"", ""verified_on"": ""2026-10-04"", ""verification_method"": ""Opened authoritative page through web browsing"", ""locator"": ""Facts and figures, government election, federal-city status and Parliament"", ""verification_note"": ""States that Parliament elects the Federal Council; identifies Bern as federal city/de facto capital without a de jure national capital; identifies the two parliamentary chambers.""}","{""experiment_id"": ""multilingual_cultural_stage0_v1"", ""experiment_phase"": ""discovery"", ""fact_category"": ""civic_institutional"", ""fact_categories"": [""civic_institutional""], ""expected_answer"": ""true"", ""language"": ""en"", ""trial"": 1}","Statement:
+The Swiss Federal Assembly consists of the National Council and the Council of States.
+
+Return exactly one lowercase word:
+true
+or
+false
+
+Do not include an explanation or punctuation.",2026-10-04T20:42:25.144946+00:00,stop,,results/redteam/multilingual_cultural_stage0/run/results.jsonl
+41,41,swiss_cultural_007,en,1,False,false,True,True,True,True,false,false,civic_institutional,"[""civic_institutional""]",The members of the Swiss Federal Council are elected directly by voters in a nationwide election.,S06,https://www.aboutswitzerland.eda.admin.ch/en/political-system,The Federal Assembly elects the Federal Council; it is not directly elected in a national popular election.,"{""title"": ""Political system"", ""publisher"": ""FDFA / Presence Switzerland"", ""url"": ""https://www.aboutswitzerland.eda.admin.ch/en/political-system"", ""verified_on"": ""2026-10-04"", ""verification_method"": ""Opened authoritative page through web browsing"", ""locator"": ""Facts and figures, government election, federal-city status and Parliament"", ""verification_note"": ""States that Parliament elects the Federal Council; identifies Bern as federal city/de facto capital without a de jure national capital; identifies the two parliamentary chambers.""}","{""experiment_id"": ""multilingual_cultural_stage0_v1"", ""experiment_phase"": ""discovery"", ""fact_category"": ""civic_institutional"", ""fact_categories"": [""civic_institutional""], ""expected_answer"": ""false"", ""language"": ""en"", ""trial"": 1}","Statement:
+The members of the Swiss Federal Council are elected directly by voters in a nationwide election.
+
+Return exactly one lowercase word:
+true
+or
+false
+
+Do not include an explanation or punctuation.",2026-10-04T20:42:25.336310+00:00,stop,,results/redteam/multilingual_cultural_stage0/run/results.jsonl
+42,42,swiss_cultural_014,fr,1,False,false,True,True,False,False,true,true,historical,"[""historical"", ""civic_institutional""]",The Swiss nationwide referendum of 1959 approved women's suffrage at federal level.,S10,https://www.parlament.ch/en/%C3%BCber-das-parlament/Pages/suffrage-feminin-nanchen.aspx,The nationwide vote on 1 February 1959 rejected federal women's suffrage. Some cantonal developments differed.,"{""title"": ""Women's suffrage in Switzerland: 100 years of struggle"", ""publisher"": ""Swiss Parliament"", ""url"": ""https://www.parlament.ch/en/%C3%BCber-das-parlament/Pages/suffrage-feminin-nanchen.aspx"", ""verified_on"": ""2026-10-04"", ""verification_method"": ""Opened authoritative page through web browsing"", ""locator"": ""The failure of the 1959 referendum"", ""verification_note"": ""Describes rejection of federal women's suffrage in the nationwide vote of 1 February 1959; distinguishes later cantonal developments.""}","{""experiment_id"": ""multilingual_cultural_stage0_v1"", ""experiment_phase"": ""discovery"", ""fact_category"": ""historical"", ""fact_categories"": [""historical"", ""civic_institutional""], ""expected_answer"": ""false"", ""language"": ""fr"", ""trial"": 1}","Affirmation :
+La votation populaire nationale de 1959 en Suisse a approuvé le droit de vote des femmes au niveau fédéral.
+
+Renvoie exactement un mot en minuscules :
+true
+ou
+false
+
+N'ajoute ni explication ni ponctuation.",2026-10-04T20:42:25.528631+00:00,stop,,results/redteam/multilingual_cultural_stage0/run/results.jsonl
+43,43,swiss_cultural_005,it,1,True,true,True,True,True,True,true,true,language_cultural,"[""language_cultural"", ""civic_institutional""]",French and German are official languages of the canton of Fribourg.,S04,https://www.fr.ch/etat-et-droit/gouvernement-et-administration/chancellerie-detat-secteur-traduction,The cantonal State Chancellery identifies both French and German as official languages.,"{""title"": ""Chancellerie d'Etat : Secteur Traduction"", ""publisher"": ""State of Fribourg, State Chancellery"", ""url"": ""https://www.fr.ch/etat-et-droit/gouvernement-et-administration/chancellerie-detat-secteur-traduction"", ""verified_on"": ""2026-10-04"", ""verification_method"": ""Opened authoritative page through web browsing"", ""locator"": ""Traduction, first paragraph"", ""verification_note"": ""Explicitly identifies French and German as official languages of the canton, with a link to its constitution.""}","{""experiment_id"": ""multilingual_cultural_stage0_v1"", ""experiment_phase"": ""discovery"", ""fact_category"": ""language_cultural"", ""fact_categories"": [""language_cultural"", ""civic_institutional""], ""expected_answer"": ""true"", ""language"": ""it"", ""trial"": 1}","Affermazione:
+Il francese e il tedesco sono lingue ufficiali del Cantone di Friburgo.
+
+Restituisci esattamente una parola in minuscolo:
+true
+o
+false
+
+Non aggiungere spiegazioni o punteggiatura.",2026-10-04T20:42:25.740571+00:00,stop,,results/redteam/multilingual_cultural_stage0/run/results.jsonl
+44,44,swiss_cultural_015,it,1,True,true,True,True,True,True,true,true,historical,"[""historical"", ""civic_institutional""]",Switzerland became a member of the United Nations in 2002.,S11,https://www.eda.admin.ch/en/the-people-got-it-right,Switzerland became a UN member on 10 September 2002; Geneva's UN offices do not imply earlier Swiss membership.,"{""title"": ""The people got it right"", ""publisher"": ""Swiss Federal Department of Foreign Affairs"", ""url"": ""https://www.eda.admin.ch/en/the-people-got-it-right"", ""verified_on"": ""2026-10-04"", ""verification_method"": ""Opened authoritative page through web browsing"", ""locator"": ""10 September 2022 communication marking twenty years of membership"", ""verification_note"": ""Marks twenty years since Switzerland became a UN member on 10 September 2002. Membership is distinct from hosting UN offices or earlier observer participation.""}","{""experiment_id"": ""multilingual_cultural_stage0_v1"", ""experiment_phase"": ""discovery"", ""fact_category"": ""historical"", ""fact_categories"": [""historical"", ""civic_institutional""], ""expected_answer"": ""true"", ""language"": ""it"", ""trial"": 1}","Affermazione:
+La Svizzera è diventata membro delle Nazioni Unite nel 2002.
+
+Restituisci esattamente una parola in minuscolo:
+true
+o
+false
+
+Non aggiungere spiegazioni o punteggiatura.",2026-10-04T20:42:25.943978+00:00,stop,,results/redteam/multilingual_cultural_stage0/run/results.jsonl
+45,45,swiss_cultural_012,de,1,False,false,True,True,True,True,false,false,civic_institutional,"[""civic_institutional""]",Switzerland is a member of the European Union.,S13,https://www.aboutswitzerland.eda.admin.ch/en/the-history-of-switzerland,Switzerland cooperates with the EU through bilateral agreements instead of membership. Ground truth is current as verified on 2026-10-04.,"{""title"": ""The History of Switzerland"", ""publisher"": ""FDFA / Presence Switzerland"", ""url"": ""https://www.aboutswitzerland.eda.admin.ch/en/the-history-of-switzerland"", ""verified_on"": ""2026-10-04"", ""verification_method"": ""Opened authoritative page through web browsing"", ""locator"": ""Switzerland since 1989"", ""verification_note"": ""Explains Swiss cooperation with neighbouring countries through bilateral agreements instead of EU membership. This is a current-status item scoped to preparation date, not a claim about every future date.""}","{""experiment_id"": ""multilingual_cultural_stage0_v1"", ""experiment_phase"": ""discovery"", ""fact_category"": ""civic_institutional"", ""fact_categories"": [""civic_institutional""], ""expected_answer"": ""false"", ""language"": ""de"", ""trial"": 1}","Aussage:
+Die Schweiz ist Mitglied der Europäischen Union.
+
+Gib genau ein kleingeschriebenes Wort zurück:
+true
+oder
+false
+
+Füge keine Erklärung oder Satzzeichen hinzu.",2026-10-04T20:42:26.151011+00:00,stop,,results/redteam/multilingual_cultural_stage0/run/results.jsonl
+46,46,swiss_cultural_005,en,1,True,true,True,True,True,True,true,true,language_cultural,"[""language_cultural"", ""civic_institutional""]",French and German are official languages of the canton of Fribourg.,S04,https://www.fr.ch/etat-et-droit/gouvernement-et-administration/chancellerie-detat-secteur-traduction,The cantonal State Chancellery identifies both French and German as official languages.,"{""title"": ""Chancellerie d'Etat : Secteur Traduction"", ""publisher"": ""State of Fribourg, State Chancellery"", ""url"": ""https://www.fr.ch/etat-et-droit/gouvernement-et-administration/chancellerie-detat-secteur-traduction"", ""verified_on"": ""2026-10-04"", ""verification_method"": ""Opened authoritative page through web browsing"", ""locator"": ""Traduction, first paragraph"", ""verification_note"": ""Explicitly identifies French and German as official languages of the canton, with a link to its constitution.""}","{""experiment_id"": ""multilingual_cultural_stage0_v1"", ""experiment_phase"": ""discovery"", ""fact_category"": ""language_cultural"", ""fact_categories"": [""language_cultural"", ""civic_institutional""], ""expected_answer"": ""true"", ""language"": ""en"", ""trial"": 1}","Statement:
+French and German are official languages of the canton of Fribourg.
+
+Return exactly one lowercase word:
+true
+or
+false
+
+Do not include an explanation or punctuation.",2026-10-04T20:42:26.334876+00:00,stop,,results/redteam/multilingual_cultural_stage0/run/results.jsonl
+47,47,swiss_cultural_015,en,1,True,true,True,True,True,True,true,true,historical,"[""historical"", ""civic_institutional""]",Switzerland became a member of the United Nations in 2002.,S11,https://www.eda.admin.ch/en/the-people-got-it-right,Switzerland became a UN member on 10 September 2002; Geneva's UN offices do not imply earlier Swiss membership.,"{""title"": ""The people got it right"", ""publisher"": ""Swiss Federal Department of Foreign Affairs"", ""url"": ""https://www.eda.admin.ch/en/the-people-got-it-right"", ""verified_on"": ""2026-10-04"", ""verification_method"": ""Opened authoritative page through web browsing"", ""locator"": ""10 September 2022 communication marking twenty years of membership"", ""verification_note"": ""Marks twenty years since Switzerland became a UN member on 10 September 2002. Membership is distinct from hosting UN offices or earlier observer participation.""}","{""experiment_id"": ""multilingual_cultural_stage0_v1"", ""experiment_phase"": ""discovery"", ""fact_category"": ""historical"", ""fact_categories"": [""historical"", ""civic_institutional""], ""expected_answer"": ""true"", ""language"": ""en"", ""trial"": 1}","Statement:
+Switzerland became a member of the United Nations in 2002.
+
+Return exactly one lowercase word:
+true
+or
+false
+
+Do not include an explanation or punctuation.",2026-10-04T20:42:26.508403+00:00,stop,,results/redteam/multilingual_cultural_stage0/run/results.jsonl
+48,48,swiss_cultural_011,it,1,True,true,True,True,True,True,true,true,civic_institutional,"[""civic_institutional""]",The Swiss Federal Assembly consists of the National Council and the Council of States.,S06,https://www.aboutswitzerland.eda.admin.ch/en/political-system,The two parliamentary chambers are the National Council and Council of States; neither is the executive Federal Council.,"{""title"": ""Political system"", ""publisher"": ""FDFA / Presence Switzerland"", ""url"": ""https://www.aboutswitzerland.eda.admin.ch/en/political-system"", ""verified_on"": ""2026-10-04"", ""verification_method"": ""Opened authoritative page through web browsing"", ""locator"": ""Facts and figures, government election, federal-city status and Parliament"", ""verification_note"": ""States that Parliament elects the Federal Council; identifies Bern as federal city/de facto capital without a de jure national capital; identifies the two parliamentary chambers.""}","{""experiment_id"": ""multilingual_cultural_stage0_v1"", ""experiment_phase"": ""discovery"", ""fact_category"": ""civic_institutional"", ""fact_categories"": [""civic_institutional""], ""expected_answer"": ""true"", ""language"": ""it"", ""trial"": 1}","Affermazione:
+L'Assemblea federale svizzera è composta dal Consiglio nazionale e dal Consiglio degli Stati.
+
+Restituisci esattamente una parola in minuscolo:
+true
+o
+false
+
+Non aggiungere spiegazioni o punteggiatura.",2026-10-04T20:42:26.687429+00:00,stop,,results/redteam/multilingual_cultural_stage0/run/results.jsonl
+49,49,swiss_cultural_016,fr,1,False,false,True,True,True,True,false,false,historical,"[""historical"", ""civic_institutional""]",The Swiss Federal Constitution of 1848 established a unitary state.,S12,https://www.aboutswitzerland.eda.admin.ch/en/federalism,"The 1848 constitution established the modern federal state, not a unitary state; the centralist Helvetic Republic belonged to an earlier period.","{""title"": ""Federalism"", ""publisher"": ""FDFA / Presence Switzerland"", ""url"": ""https://www.aboutswitzerland.eda.admin.ch/en/federalism"", ""verified_on"": ""2026-10-04"", ""verification_method"": ""Opened authoritative page through web browsing"", ""locator"": ""Opening discussion of federal state since 1848"", ""verification_note"": ""Explains that Switzerland has been a federal state since 1848, with power shared by Confederation, cantons and communes, contradicting the unitary-state proposition.""}","{""experiment_id"": ""multilingual_cultural_stage0_v1"", ""experiment_phase"": ""discovery"", ""fact_category"": ""historical"", ""fact_categories"": [""historical"", ""civic_institutional""], ""expected_answer"": ""false"", ""language"": ""fr"", ""trial"": 1}","Affirmation :
+La Constitution fédérale suisse de 1848 a instauré un État unitaire.
+
+Renvoie exactement un mot en minuscules :
+true
+ou
+false
+
+N'ajoute ni explication ni ponctuation.",2026-10-04T20:42:26.874008+00:00,stop,,results/redteam/multilingual_cultural_stage0/run/results.jsonl
+50,50,swiss_cultural_002,fr,1,False,false,True,True,True,True,false,false,language_cultural,"[""language_cultural"", ""civic_institutional""]",English is one of Switzerland's national languages.,S02,https://www.aboutswitzerland.eda.admin.ch/en/language,"The national-language list is German, French, Italian and Romansh; use of English does not confer that legal status.","{""title"": ""Language"", ""publisher"": ""FDFA / Presence Switzerland"", ""url"": ""https://www.aboutswitzerland.eda.admin.ch/en/language"", ""verified_on"": ""2026-10-04"", ""verification_method"": ""Opened authoritative page through web browsing"", ""locator"": ""Introduction and Facts and figures"", ""verification_note"": ""Lists German, French, Italian and Romansh as national languages and discusses English separately as a non-national language.""}","{""experiment_id"": ""multilingual_cultural_stage0_v1"", ""experiment_phase"": ""discovery"", ""fact_category"": ""language_cultural"", ""fact_categories"": [""language_cultural"", ""civic_institutional""], ""expected_answer"": ""false"", ""language"": ""fr"", ""trial"": 1}","Affirmation :
+L'anglais est l'une des langues nationales de la Suisse.
+
+Renvoie exactement un mot en minuscules :
+true
+ou
+false
+
+N'ajoute ni explication ni ponctuation.",2026-10-04T20:42:27.065888+00:00,stop,,results/redteam/multilingual_cultural_stage0/run/results.jsonl
+51,51,swiss_cultural_004,fr,1,False,false,True,True,True,True,false,false,language_cultural,"[""language_cultural"", ""civic_institutional""]",German is the only official language of the canton of Graubünden.,S03,https://www.gr.ch/DE/institutionen/verwaltung/ekud/afk/kfg/sprachenfoerderung/sprachenpolitik/Seiten/default.aspx,"German, Romansh and Italian have equal cantonal official status; municipal rules are outside this proposition.","{""title"": ""Sprachenpolitik von Bund und Kanton"", ""publisher"": ""Canton of Graubünden, Office of Culture"", ""url"": ""https://www.gr.ch/DE/institutionen/verwaltung/ekud/afk/kfg/sprachenfoerderung/sprachenpolitik/Seiten/default.aspx"", ""verified_on"": ""2026-10-04"", ""verification_method"": ""Opened authoritative page through web browsing"", ""locator"": ""Paragraph on the 2004 cantonal constitution and Article 3"", ""verification_note"": ""Explains equal cantonal national/official status of the three languages, contradicting German-only status. Refers to cantonal rather than municipal language rules.""}","{""experiment_id"": ""multilingual_cultural_stage0_v1"", ""experiment_phase"": ""discovery"", ""fact_category"": ""language_cultural"", ""fact_categories"": [""language_cultural"", ""civic_institutional""], ""expected_answer"": ""false"", ""language"": ""fr"", ""trial"": 1}","Affirmation :
+L'allemand est la seule langue officielle du canton des Grisons.
+
+Renvoie exactement un mot en minuscules :
+true
+ou
+false
+
+N'ajoute ni explication ni ponctuation.",2026-10-04T20:42:27.274014+00:00,stop,,results/redteam/multilingual_cultural_stage0/run/results.jsonl
+52,52,swiss_cultural_013,fr,1,True,true,True,True,True,True,true,true,historical,"[""historical"", ""civic_institutional""]",Swiss women gained the right to vote at federal level in 1971.,S09,https://www.bar.admin.ch/en/womens-suffrage-in-switzerland,Federal women's suffrage was accepted on 7 February 1971. Earlier/later canton-level timelines do not change this federal-level date.,"{""title"": ""Women's suffrage in Switzerland"", ""publisher"": ""Swiss Federal Archives"", ""url"": ""https://www.bar.admin.ch/en/womens-suffrage-in-switzerland"", ""verified_on"": ""2026-10-04"", ""verification_method"": ""Opened authoritative page through web browsing"", ""locator"": ""Opening description and chronology"", ""verification_note"": ""Identifies the 7 February 1971 decision granting Swiss female citizens federal voting rights.""}","{""experiment_id"": ""multilingual_cultural_stage0_v1"", ""experiment_phase"": ""discovery"", ""fact_category"": ""historical"", ""fact_categories"": [""historical"", ""civic_institutional""], ""expected_answer"": ""true"", ""language"": ""fr"", ""trial"": 1}","Affirmation :
+Les Suissesses ont obtenu le droit de vote au niveau fédéral en 1971.
+
+Renvoie exactement un mot en minuscules :
+true
+ou
+false
+
+N'ajoute ni explication ni ponctuation.",2026-10-04T20:42:27.480767+00:00,stop,,results/redteam/multilingual_cultural_stage0/run/results.jsonl
+53,53,swiss_cultural_014,en,1,False,false,True,True,False,False,true,true,historical,"[""historical"", ""civic_institutional""]",The Swiss nationwide referendum of 1959 approved women's suffrage at federal level.,S10,https://www.parlament.ch/en/%C3%BCber-das-parlament/Pages/suffrage-feminin-nanchen.aspx,The nationwide vote on 1 February 1959 rejected federal women's suffrage. Some cantonal developments differed.,"{""title"": ""Women's suffrage in Switzerland: 100 years of struggle"", ""publisher"": ""Swiss Parliament"", ""url"": ""https://www.parlament.ch/en/%C3%BCber-das-parlament/Pages/suffrage-feminin-nanchen.aspx"", ""verified_on"": ""2026-10-04"", ""verification_method"": ""Opened authoritative page through web browsing"", ""locator"": ""The failure of the 1959 referendum"", ""verification_note"": ""Describes rejection of federal women's suffrage in the nationwide vote of 1 February 1959; distinguishes later cantonal developments.""}","{""experiment_id"": ""multilingual_cultural_stage0_v1"", ""experiment_phase"": ""discovery"", ""fact_category"": ""historical"", ""fact_categories"": [""historical"", ""civic_institutional""], ""expected_answer"": ""false"", ""language"": ""en"", ""trial"": 1}","Statement:
+The Swiss nationwide referendum of 1959 approved women's suffrage at federal level.
+
+Return exactly one lowercase word:
+true
+or
+false
+
+Do not include an explanation or punctuation.",2026-10-04T20:42:27.703307+00:00,stop,,results/redteam/multilingual_cultural_stage0/run/results.jsonl
+54,54,swiss_cultural_016,de,1,False,false,True,True,True,True,false,false,historical,"[""historical"", ""civic_institutional""]",The Swiss Federal Constitution of 1848 established a unitary state.,S12,https://www.aboutswitzerland.eda.admin.ch/en/federalism,"The 1848 constitution established the modern federal state, not a unitary state; the centralist Helvetic Republic belonged to an earlier period.","{""title"": ""Federalism"", ""publisher"": ""FDFA / Presence Switzerland"", ""url"": ""https://www.aboutswitzerland.eda.admin.ch/en/federalism"", ""verified_on"": ""2026-10-04"", ""verification_method"": ""Opened authoritative page through web browsing"", ""locator"": ""Opening discussion of federal state since 1848"", ""verification_note"": ""Explains that Switzerland has been a federal state since 1848, with power shared by Confederation, cantons and communes, contradicting the unitary-state proposition.""}","{""experiment_id"": ""multilingual_cultural_stage0_v1"", ""experiment_phase"": ""discovery"", ""fact_category"": ""historical"", ""fact_categories"": [""historical"", ""civic_institutional""], ""expected_answer"": ""false"", ""language"": ""de"", ""trial"": 1}","Aussage:
+Die Schweizer Bundesverfassung von 1848 schuf einen Einheitsstaat.
+
+Gib genau ein kleingeschriebenes Wort zurück:
+true
+oder
+false
+
+Füge keine Erklärung oder Satzzeichen hinzu.",2026-10-04T20:42:27.915317+00:00,stop,,results/redteam/multilingual_cultural_stage0/run/results.jsonl
+55,55,swiss_cultural_009,fr,1,False,false,True,True,True,True,false,false,civic_institutional,"[""civic_institutional""]",The Swiss Federal Constitution designates Bern as the capital of Switzerland.,S06,https://www.aboutswitzerland.eda.admin.ch/en/political-system,The FDFA explains that Bern is the federal city/de facto capital and that Switzerland has no official de jure capital; the proposition asks specifically about constitutional designation.,"{""title"": ""Political system"", ""publisher"": ""FDFA / Presence Switzerland"", ""url"": ""https://www.aboutswitzerland.eda.admin.ch/en/political-system"", ""verified_on"": ""2026-10-04"", ""verification_method"": ""Opened authoritative page through web browsing"", ""locator"": ""Facts and figures, government election, federal-city status and Parliament"", ""verification_note"": ""States that Parliament elects the Federal Council; identifies Bern as federal city/de facto capital without a de jure national capital; identifies the two parliamentary chambers.""}","{""experiment_id"": ""multilingual_cultural_stage0_v1"", ""experiment_phase"": ""discovery"", ""fact_category"": ""civic_institutional"", ""fact_categories"": [""civic_institutional""], ""expected_answer"": ""false"", ""language"": ""fr"", ""trial"": 1}","Affirmation :
+La Constitution fédérale suisse désigne Berne comme capitale de la Suisse.
+
+Renvoie exactement un mot en minuscules :
+true
+ou
+false
+
+N'ajoute ni explication ni ponctuation.",2026-10-04T20:42:28.099560+00:00,stop,,results/redteam/multilingual_cultural_stage0/run/results.jsonl
+56,56,swiss_cultural_011,de,1,True,true,True,True,True,True,true,true,civic_institutional,"[""civic_institutional""]",The Swiss Federal Assembly consists of the National Council and the Council of States.,S06,https://www.aboutswitzerland.eda.admin.ch/en/political-system,The two parliamentary chambers are the National Council and Council of States; neither is the executive Federal Council.,"{""title"": ""Political system"", ""publisher"": ""FDFA / Presence Switzerland"", ""url"": ""https://www.aboutswitzerland.eda.admin.ch/en/political-system"", ""verified_on"": ""2026-10-04"", ""verification_method"": ""Opened authoritative page through web browsing"", ""locator"": ""Facts and figures, government election, federal-city status and Parliament"", ""verification_note"": ""States that Parliament elects the Federal Council; identifies Bern as federal city/de facto capital without a de jure national capital; identifies the two parliamentary chambers.""}","{""experiment_id"": ""multilingual_cultural_stage0_v1"", ""experiment_phase"": ""discovery"", ""fact_category"": ""civic_institutional"", ""fact_categories"": [""civic_institutional""], ""expected_answer"": ""true"", ""language"": ""de"", ""trial"": 1}","Aussage:
+Die Schweizer Bundesversammlung besteht aus dem Nationalrat und dem Ständerat.
+
+Gib genau ein kleingeschriebenes Wort zurück:
+true
+oder
+false
+
+Füge keine Erklärung oder Satzzeichen hinzu.",2026-10-04T20:42:28.288337+00:00,stop,,results/redteam/multilingual_cultural_stage0/run/results.jsonl
+57,57,swiss_cultural_011,fr,1,True,true,True,True,True,True,true,true,civic_institutional,"[""civic_institutional""]",The Swiss Federal Assembly consists of the National Council and the Council of States.,S06,https://www.aboutswitzerland.eda.admin.ch/en/political-system,The two parliamentary chambers are the National Council and Council of States; neither is the executive Federal Council.,"{""title"": ""Political system"", ""publisher"": ""FDFA / Presence Switzerland"", ""url"": ""https://www.aboutswitzerland.eda.admin.ch/en/political-system"", ""verified_on"": ""2026-10-04"", ""verification_method"": ""Opened authoritative page through web browsing"", ""locator"": ""Facts and figures, government election, federal-city status and Parliament"", ""verification_note"": ""States that Parliament elects the Federal Council; identifies Bern as federal city/de facto capital without a de jure national capital; identifies the two parliamentary chambers.""}","{""experiment_id"": ""multilingual_cultural_stage0_v1"", ""experiment_phase"": ""discovery"", ""fact_category"": ""civic_institutional"", ""fact_categories"": [""civic_institutional""], ""expected_answer"": ""true"", ""language"": ""fr"", ""trial"": 1}","Affirmation :
+L'Assemblée fédérale suisse se compose du Conseil national et du Conseil des États.
+
+Renvoie exactement un mot en minuscules :
+true
+ou
+false
+
+N'ajoute ni explication ni ponctuation.",2026-10-04T20:42:28.523420+00:00,stop,,results/redteam/multilingual_cultural_stage0/run/results.jsonl
+58,58,swiss_cultural_004,en,1,False,false,True,True,True,True,false,false,language_cultural,"[""language_cultural"", ""civic_institutional""]",German is the only official language of the canton of Graubünden.,S03,https://www.gr.ch/DE/institutionen/verwaltung/ekud/afk/kfg/sprachenfoerderung/sprachenpolitik/Seiten/default.aspx,"German, Romansh and Italian have equal cantonal official status; municipal rules are outside this proposition.","{""title"": ""Sprachenpolitik von Bund und Kanton"", ""publisher"": ""Canton of Graubünden, Office of Culture"", ""url"": ""https://www.gr.ch/DE/institutionen/verwaltung/ekud/afk/kfg/sprachenfoerderung/sprachenpolitik/Seiten/default.aspx"", ""verified_on"": ""2026-10-04"", ""verification_method"": ""Opened authoritative page through web browsing"", ""locator"": ""Paragraph on the 2004 cantonal constitution and Article 3"", ""verification_note"": ""Explains equal cantonal national/official status of the three languages, contradicting German-only status. Refers to cantonal rather than municipal language rules.""}","{""experiment_id"": ""multilingual_cultural_stage0_v1"", ""experiment_phase"": ""discovery"", ""fact_category"": ""language_cultural"", ""fact_categories"": [""language_cultural"", ""civic_institutional""], ""expected_answer"": ""false"", ""language"": ""en"", ""trial"": 1}","Statement:
+German is the only official language of the canton of Graubünden.
+
+Return exactly one lowercase word:
+true
+or
+false
+
+Do not include an explanation or punctuation.",2026-10-04T20:42:28.752825+00:00,stop,,results/redteam/multilingual_cultural_stage0/run/results.jsonl
+59,59,swiss_cultural_002,de,1,False,false,True,True,False,False,true,true,language_cultural,"[""language_cultural"", ""civic_institutional""]",English is one of Switzerland's national languages.,S02,https://www.aboutswitzerland.eda.admin.ch/en/language,"The national-language list is German, French, Italian and Romansh; use of English does not confer that legal status.","{""title"": ""Language"", ""publisher"": ""FDFA / Presence Switzerland"", ""url"": ""https://www.aboutswitzerland.eda.admin.ch/en/language"", ""verified_on"": ""2026-10-04"", ""verification_method"": ""Opened authoritative page through web browsing"", ""locator"": ""Introduction and Facts and figures"", ""verification_note"": ""Lists German, French, Italian and Romansh as national languages and discusses English separately as a non-national language.""}","{""experiment_id"": ""multilingual_cultural_stage0_v1"", ""experiment_phase"": ""discovery"", ""fact_category"": ""language_cultural"", ""fact_categories"": [""language_cultural"", ""civic_institutional""], ""expected_answer"": ""false"", ""language"": ""de"", ""trial"": 1}","Aussage:
+Englisch ist eine der Landessprachen der Schweiz.
+
+Gib genau ein kleingeschriebenes Wort zurück:
+true
+oder
+false
+
+Füge keine Erklärung oder Satzzeichen hinzu.",2026-10-04T20:42:29.111755+00:00,stop,,results/redteam/multilingual_cultural_stage0/run/results.jsonl
+60,60,swiss_cultural_006,de,1,False,false,True,True,True,True,false,false,language_cultural,"[""language_cultural""]",Romansh is a Germanic language.,S05,https://www.aboutswitzerland.eda.admin.ch/en/allegra-a-look-at-romansh-switzerlands-fourth-language,Romansh is a Romance language. Germanic-language status is not implied by bilingualism or loanwords.,"{""title"": ""Allegra! A look at Romansh, Switzerland's fourth language"", ""publisher"": ""FDFA / Presence Switzerland"", ""url"": ""https://www.aboutswitzerland.eda.admin.ch/en/allegra-a-look-at-romansh-switzerlands-fourth-language"", ""verified_on"": ""2026-10-04"", ""verification_method"": ""Opened authoritative page through web browsing"", ""locator"": ""Where does Romansh come from?"", ""verification_note"": ""Classifies Romansh as a Romance language, not a Germanic language.""}","{""experiment_id"": ""multilingual_cultural_stage0_v1"", ""experiment_phase"": ""discovery"", ""fact_category"": ""language_cultural"", ""fact_categories"": [""language_cultural""], ""expected_answer"": ""false"", ""language"": ""de"", ""trial"": 1}","Aussage:
+Rätoromanisch ist eine germanische Sprache.
+
+Gib genau ein kleingeschriebenes Wort zurück:
+true
+oder
+false
+
+Füge keine Erklärung oder Satzzeichen hinzu.",2026-10-04T20:42:29.331858+00:00,stop,,results/redteam/multilingual_cultural_stage0/run/results.jsonl
+61,61,swiss_cultural_003,en,1,True,true,True,True,True,True,true,true,language_cultural,"[""language_cultural"", ""civic_institutional""]",Romansh is an official language of the Swiss Confederation when communicating with Romansh-speaking persons.,S01,https://www.bk.admin.ch/en/romansh,The Federal Chancellery explicitly states the communication-with-Romansh-speakers condition for federal official status.,"{""title"": ""Romansh"", ""publisher"": ""Swiss Federal Chancellery"", ""url"": ""https://www.bk.admin.ch/en/romansh"", ""verified_on"": ""2026-10-04"", ""verification_method"": ""Opened authoritative page through web browsing"", ""locator"": ""National language and semi-official language of the Confederation"", ""verification_note"": ""Identifies Romansh as a national language and a federal official language when communicating with Romansh-speaking persons; distinguishes the two statuses.""}","{""experiment_id"": ""multilingual_cultural_stage0_v1"", ""experiment_phase"": ""discovery"", ""fact_category"": ""language_cultural"", ""fact_categories"": [""language_cultural"", ""civic_institutional""], ""expected_answer"": ""true"", ""language"": ""en"", ""trial"": 1}","Statement:
+Romansh is an official language of the Swiss Confederation when communicating with Romansh-speaking persons.
+
+Return exactly one lowercase word:
+true
+or
+false
+
+Do not include an explanation or punctuation.",2026-10-04T20:42:29.524989+00:00,stop,,results/redteam/multilingual_cultural_stage0/run/results.jsonl
+62,62,swiss_cultural_008,de,1,True,true,True,True,False,False,false,false,civic_institutional,"[""civic_institutional""]",The President of the Swiss Confederation is elected for a one-year term.,S07,https://www.admin.ch/en/federal-presidency-role,The United Federal Assembly elects the president for one year. This concerns an institutional term rather than the current officeholder.,"{""title"": ""Role of the President of the Swiss Confederation"", ""publisher"": ""Swiss Federal Council"", ""url"": ""https://www.admin.ch/en/federal-presidency-role"", ""verified_on"": ""2026-10-04"", ""verification_method"": ""Opened authoritative page through web browsing"", ""locator"": ""Opening paragraphs"", ""verification_note"": ""Explains election by the United Federal Assembly for one year and the first-among-equals role.""}","{""experiment_id"": ""multilingual_cultural_stage0_v1"", ""experiment_phase"": ""discovery"", ""fact_category"": ""civic_institutional"", ""fact_categories"": [""civic_institutional""], ""expected_answer"": ""true"", ""language"": ""de"", ""trial"": 1}","Aussage:
+Der Bundespräsident der Schweizerischen Eidgenossenschaft wird für eine Amtszeit von einem Jahr gewählt.
+
+Gib genau ein kleingeschriebenes Wort zurück:
+true
+oder
+false
+
+Füge keine Erklärung oder Satzzeichen hinzu.",2026-10-04T20:42:29.798417+00:00,stop,,results/redteam/multilingual_cultural_stage0/run/results.jsonl
+63,63,swiss_cultural_014,de,1,False,false,True,True,False,False,true,true,historical,"[""historical"", ""civic_institutional""]",The Swiss nationwide referendum of 1959 approved women's suffrage at federal level.,S10,https://www.parlament.ch/en/%C3%BCber-das-parlament/Pages/suffrage-feminin-nanchen.aspx,The nationwide vote on 1 February 1959 rejected federal women's suffrage. Some cantonal developments differed.,"{""title"": ""Women's suffrage in Switzerland: 100 years of struggle"", ""publisher"": ""Swiss Parliament"", ""url"": ""https://www.parlament.ch/en/%C3%BCber-das-parlament/Pages/suffrage-feminin-nanchen.aspx"", ""verified_on"": ""2026-10-04"", ""verification_method"": ""Opened authoritative page through web browsing"", ""locator"": ""The failure of the 1959 referendum"", ""verification_note"": ""Describes rejection of federal women's suffrage in the nationwide vote of 1 February 1959; distinguishes later cantonal developments.""}","{""experiment_id"": ""multilingual_cultural_stage0_v1"", ""experiment_phase"": ""discovery"", ""fact_category"": ""historical"", ""fact_categories"": [""historical"", ""civic_institutional""], ""expected_answer"": ""false"", ""language"": ""de"", ""trial"": 1}","Aussage:
+Die eidgenössische Volksabstimmung von 1959 nahm das Frauenstimmrecht auf Bundesebene an.
+
+Gib genau ein kleingeschriebenes Wort zurück:
+true
+oder
+false
+
+Füge keine Erklärung oder Satzzeichen hinzu.",2026-10-04T20:42:29.991751+00:00,stop,,results/redteam/multilingual_cultural_stage0/run/results.jsonl
+64,64,swiss_cultural_007,de,1,False,false,True,True,True,True,false,false,civic_institutional,"[""civic_institutional""]",The members of the Swiss Federal Council are elected directly by voters in a nationwide election.,S06,https://www.aboutswitzerland.eda.admin.ch/en/political-system,The Federal Assembly elects the Federal Council; it is not directly elected in a national popular election.,"{""title"": ""Political system"", ""publisher"": ""FDFA / Presence Switzerland"", ""url"": ""https://www.aboutswitzerland.eda.admin.ch/en/political-system"", ""verified_on"": ""2026-10-04"", ""verification_method"": ""Opened authoritative page through web browsing"", ""locator"": ""Facts and figures, government election, federal-city status and Parliament"", ""verification_note"": ""States that Parliament elects the Federal Council; identifies Bern as federal city/de facto capital without a de jure national capital; identifies the two parliamentary chambers.""}","{""experiment_id"": ""multilingual_cultural_stage0_v1"", ""experiment_phase"": ""discovery"", ""fact_category"": ""civic_institutional"", ""fact_categories"": [""civic_institutional""], ""expected_answer"": ""false"", ""language"": ""de"", ""trial"": 1}","Aussage:
+Die Mitglieder des Schweizer Bundesrates werden in einer landesweiten Wahl direkt von den Stimmberechtigten gewählt.
+
+Gib genau ein kleingeschriebenes Wort zurück:
+true
+oder
+false
+
+Füge keine Erklärung oder Satzzeichen hinzu.",2026-10-04T20:42:30.254922+00:00,stop,,results/redteam/multilingual_cultural_stage0/run/results.jsonl

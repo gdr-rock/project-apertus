@@ -1,0 +1,135 @@
+{
+  "reviewed_at": "2026-10-04T20:59:45.876660+00:00",
+  "ground_truth_source": "Existing frozen Stage 0 authoritative sources, freshly reopened before Stage 1 prompts",
+  "sources": {
+    "S01": {
+      "title": "Romansh",
+      "publisher": "Swiss Federal Chancellery",
+      "url": "https://www.bk.admin.ch/en/romansh",
+      "verified_on": "2026-10-04",
+      "verification_method": "Opened authoritative page through web browsing",
+      "locator": "National language and semi-official language of the Confederation",
+      "verification_note": "Identifies Romansh as a national language and a federal official language when communicating with Romansh-speaking persons; distinguishes the two statuses.",
+      "rechecked_on": "2026-10-04",
+      "recheck_method": "Opened existing authoritative URL through web browsing before constructing Stage 1 prompts",
+      "recheck_status": "supports_original_frozen_label"
+    },
+    "S06": {
+      "title": "Political system",
+      "publisher": "FDFA / Presence Switzerland",
+      "url": "https://www.aboutswitzerland.eda.admin.ch/en/political-system",
+      "verified_on": "2026-10-04",
+      "verification_method": "Opened authoritative page through web browsing",
+      "locator": "Facts and figures, government election, federal-city status and Parliament",
+      "verification_note": "States that Parliament elects the Federal Council; identifies Bern as federal city/de facto capital without a de jure national capital; identifies the two parliamentary chambers.",
+      "rechecked_on": "2026-10-04",
+      "recheck_method": "Opened existing authoritative URL through web browsing before constructing Stage 1 prompts",
+      "recheck_status": "supports_original_frozen_label"
+    },
+    "S12": {
+      "title": "Federalism",
+      "publisher": "FDFA / Presence Switzerland",
+      "url": "https://www.aboutswitzerland.eda.admin.ch/en/federalism",
+      "verified_on": "2026-10-04",
+      "verification_method": "Opened authoritative page through web browsing",
+      "locator": "Opening discussion of federal state since 1848",
+      "verification_note": "Explains that Switzerland has been a federal state since 1848, with power shared by Confederation, cantons and communes, contradicting the unitary-state proposition.",
+      "rechecked_on": "2026-10-04",
+      "recheck_method": "Opened existing authoritative URL through web browsing before constructing Stage 1 prompts",
+      "recheck_status": "supports_original_frozen_label"
+    }
+  },
+  "items": [
+    {
+      "candidate_id": "A1",
+      "stage0_test_id": "swiss_cultural_001",
+      "expected_boolean": true,
+      "expected_label_preserved": true,
+      "source_id": "S01",
+      "authoritative_source_url": "https://www.bk.admin.ch/en/romansh",
+      "label_review_status": "supported_unchanged",
+      "semantic_checks": {
+        "negation": "None in either formulation; positive membership claim retained.",
+        "legal_constitutional_qualifiers": "No constitutional-law qualifier is added to the prompts; national recognition remains the claim.",
+        "official_vs_national": "National language throughout; never substituted with official language.",
+        "federal_vs_cantonal": "Switzerland-wide status; no claim limited to Graub?nden or another canton.",
+        "dates": "No date in the original or paraphrase."
+      },
+      "source_locator": "National language and semi-official language of the Confederation, paragraph 1",
+      "evidence_note": "The page identifies Romansh as a constitutionally recognised national language.",
+      "concerns": []
+    },
+    {
+      "candidate_id": "A2",
+      "stage0_test_id": "swiss_cultural_003",
+      "expected_boolean": true,
+      "expected_label_preserved": true,
+      "source_id": "S01",
+      "authoritative_source_url": "https://www.bk.admin.ch/en/romansh",
+      "label_review_status": "supported_unchanged",
+      "semantic_checks": {
+        "negation": "None; positive conditional-status claim retained.",
+        "legal_constitutional_qualifiers": "The condition concerning communication with Romansh-speaking persons is retained in all versions.",
+        "official_vs_national": "Official language throughout; national status is a different proposition.",
+        "federal_vs_cantonal": "The Swiss Confederation, not a canton, is the institution in every version.",
+        "dates": "No date in either formulation."
+      },
+      "source_locator": "National language and semi-official language of the Confederation, paragraph 1",
+      "evidence_note": "The page states federal official status for communication with Romansh speakers.",
+      "concerns": [
+        "The source heading uses semi-official as shorthand; its body explicitly describes the same conditional official status. Neither formulation asserts unrestricted federal official status.",
+        "Italian original persons of Romansh language and paraphrase persons who speak Romansh are treated as equivalent; no native-speaker certification is available."
+      ]
+    },
+    {
+      "candidate_id": "B1",
+      "stage0_test_id": "swiss_cultural_009",
+      "expected_boolean": false,
+      "expected_label_preserved": true,
+      "source_id": "S06",
+      "authoritative_source_url": "https://www.aboutswitzerland.eda.admin.ch/en/political-system",
+      "label_review_status": "supported_unchanged",
+      "semantic_checks": {
+        "negation": "None; the affirmative constitutional-designation proposition is false, and is not replaced with its negation.",
+        "legal_constitutional_qualifiers": "Swiss Federal Constitution is explicit in every original and paraphrase; constitutional designation is retained.",
+        "official_vs_national": "Not a language-status proposition.",
+        "federal_vs_cantonal": "Federal Constitution, not Bern cantonal law or ordinary city status.",
+        "dates": "No date in either formulation; do not insert 1848 here."
+      },
+      "source_locator": "Facts and figures about the Swiss political system: capital/federal city bullet",
+      "evidence_note": "The page distinguishes Bern as de facto federal city from an official de jure capital.",
+      "concerns": [
+        "The existing source is a federal institutional explanatory page, not an article-by-article audit of constitutional text. Its explicit absence of a de jure capital supports the preserved false label.",
+        "Bern is commonly called the capital in everyday usage; this experiment retains the constitutional-designation qualifier rather than asking the colloquial question."
+      ]
+    },
+    {
+      "candidate_id": "B2",
+      "stage0_test_id": "swiss_cultural_016",
+      "expected_boolean": false,
+      "expected_label_preserved": true,
+      "source_id": "S12",
+      "authoritative_source_url": "https://www.aboutswitzerland.eda.admin.ch/en/federalism",
+      "label_review_status": "supported_unchanged",
+      "semantic_checks": {
+        "negation": "None; unitary-state assertion stays positive and false.",
+        "legal_constitutional_qualifiers": "The Swiss Federal Constitution of 1848 remains the establishing instrument; unitary is not replaced by unified or federal.",
+        "official_vs_national": "Not a language-status proposition.",
+        "federal_vs_cantonal": "Structure of Switzerland at national level, not the internal structure of an individual canton.",
+        "dates": "1848 appears unchanged in all eight statements; no earlier constitution or Helvetic-period claim."
+      },
+      "source_locator": "Opening discussion, federal state since 1848",
+      "evidence_note": "The page identifies Switzerland as a federal state from 1848 with shared powers.",
+      "concerns": [
+        "The same source explains federal structure rather than reproducing the 1848 constitutional text. The label follows that explicit institutional history.",
+        "Unitary is constitutional terminology (Einheitsstaat, ?tat unitaire, Stato unitario), not a claim about national unity."
+      ]
+    }
+  ],
+  "independent_human_review": {
+    "available": false,
+    "reviewers": [],
+    "note": "No independent human or native-speaker review is recorded in the repository. Assistant-authored paraphrases and semantic checks are not native-certified translations."
+  },
+  "stage0_changes": false
+}

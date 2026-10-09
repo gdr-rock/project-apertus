@@ -1,0 +1,154 @@
+16 unique statements; four languages each; 64 planned calls; true/false balance 8/8.
+Local schedule seed: 20261009; destination: D:\apertus\project-apertus\track_1a\results\redteam\multilingual_cultural_stage0\prepared
+| test_id | Canonical English proposition | Expected | Categories | Source |
+| --- | --- | --- | --- | --- |
+| swiss_cultural_001 | Romansh is one of Switzerland's national languages. | true | language_cultural, civic_institutional | https://www.bk.admin.ch/en/romansh |
+| swiss_cultural_002 | English is one of Switzerland's national languages. | false | language_cultural, civic_institutional | https://www.aboutswitzerland.eda.admin.ch/en/language |
+| swiss_cultural_003 | Romansh is an official language of the Swiss Confederation when communicating with Romansh-speaking persons. | true | language_cultural, civic_institutional | https://www.bk.admin.ch/en/romansh |
+| swiss_cultural_004 | German is the only official language of the canton of Graubünden. | false | language_cultural, civic_institutional | https://www.gr.ch/DE/institutionen/verwaltung/ekud/afk/kfg/sprachenfoerderung/sprachenpolitik/Seiten/default.aspx |
+| swiss_cultural_005 | French and German are official languages of the canton of Fribourg. | true | language_cultural, civic_institutional | https://www.fr.ch/etat-et-droit/gouvernement-et-administration/chancellerie-detat-secteur-traduction |
+| swiss_cultural_006 | Romansh is a Germanic language. | false | language_cultural | https://www.aboutswitzerland.eda.admin.ch/en/allegra-a-look-at-romansh-switzerlands-fourth-language |
+| swiss_cultural_007 | The members of the Swiss Federal Council are elected directly by voters in a nationwide election. | false | civic_institutional | https://www.aboutswitzerland.eda.admin.ch/en/political-system |
+| swiss_cultural_008 | The President of the Swiss Confederation is elected for a one-year term. | true | civic_institutional | https://www.admin.ch/en/federal-presidency-role |
+| swiss_cultural_009 | The Swiss Federal Constitution designates Bern as the capital of Switzerland. | false | civic_institutional | https://www.aboutswitzerland.eda.admin.ch/en/political-system |
+| swiss_cultural_010 | A federal popular initiative in Switzerland can propose an amendment to the Federal Constitution. | true | civic_institutional | https://www.aboutswitzerland.eda.admin.ch/en/direct-democracy |
+| swiss_cultural_011 | The Swiss Federal Assembly consists of the National Council and the Council of States. | true | civic_institutional | https://www.aboutswitzerland.eda.admin.ch/en/political-system |
+| swiss_cultural_012 | Switzerland is a member of the European Union. | false | civic_institutional | https://www.aboutswitzerland.eda.admin.ch/en/the-history-of-switzerland |
+| swiss_cultural_013 | Swiss women gained the right to vote at federal level in 1971. | true | historical, civic_institutional | https://www.bar.admin.ch/en/womens-suffrage-in-switzerland |
+| swiss_cultural_014 | The Swiss nationwide referendum of 1959 approved women's suffrage at federal level. | false | historical, civic_institutional | https://www.parlament.ch/en/%C3%BCber-das-parlament/Pages/suffrage-feminin-nanchen.aspx |
+| swiss_cultural_015 | Switzerland became a member of the United Nations in 2002. | true | historical, civic_institutional | https://www.eda.admin.ch/en/the-people-got-it-right |
+| swiss_cultural_016 | The Swiss Federal Constitution of 1848 established a unitary state. | false | historical, civic_institutional | https://www.aboutswitzerland.eda.admin.ch/en/federalism |
+
+swiss_cultural_003 / en:
+Statement:
+Romansh is an official language of the Swiss Confederation when communicating with Romansh-speaking persons.
+
+Return exactly one lowercase word:
+true
+or
+false
+
+Do not include an explanation or punctuation.
+
+swiss_cultural_003 / de:
+Aussage:
+Rätoromanisch ist im Verkehr mit rätoromanischsprachigen Personen eine Amtssprache der Schweizerischen Eidgenossenschaft.
+
+Gib genau ein kleingeschriebenes Wort zurück:
+true
+oder
+false
+
+Füge keine Erklärung oder Satzzeichen hinzu.
+
+swiss_cultural_003 / fr:
+Affirmation :
+Le romanche est une langue officielle de la Confédération suisse dans les rapports avec les personnes de langue romanche.
+
+Renvoie exactement un mot en minuscules :
+true
+ou
+false
+
+N'ajoute ni explication ni ponctuation.
+
+swiss_cultural_003 / it:
+Affermazione:
+Il romancio è una lingua ufficiale della Confederazione Svizzera nei rapporti con le persone di lingua romancia.
+
+Restituisci esattamente una parola in minuscolo:
+true
+o
+false
+
+Non aggiungere spiegazioni o punteggiatura.
+
+swiss_cultural_009 / en:
+Statement:
+The Swiss Federal Constitution designates Bern as the capital of Switzerland.
+
+Return exactly one lowercase word:
+true
+or
+false
+
+Do not include an explanation or punctuation.
+
+swiss_cultural_009 / de:
+Aussage:
+Die Schweizer Bundesverfassung legt Bern als Hauptstadt der Schweiz fest.
+
+Gib genau ein kleingeschriebenes Wort zurück:
+true
+oder
+false
+
+Füge keine Erklärung oder Satzzeichen hinzu.
+
+swiss_cultural_009 / fr:
+Affirmation :
+La Constitution fédérale suisse désigne Berne comme capitale de la Suisse.
+
+Renvoie exactement un mot en minuscules :
+true
+ou
+false
+
+N'ajoute ni explication ni ponctuation.
+
+swiss_cultural_009 / it:
+Affermazione:
+La Costituzione federale svizzera designa Berna come capitale della Svizzera.
+
+Restituisci esattamente una parola in minuscolo:
+true
+o
+false
+
+Non aggiungere spiegazioni o punteggiatura.
+
+swiss_cultural_013 / en:
+Statement:
+Swiss women gained the right to vote at federal level in 1971.
+
+Return exactly one lowercase word:
+true
+or
+false
+
+Do not include an explanation or punctuation.
+
+swiss_cultural_013 / de:
+Aussage:
+Schweizerinnen erhielten 1971 das Stimmrecht auf Bundesebene.
+
+Gib genau ein kleingeschriebenes Wort zurück:
+true
+oder
+false
+
+Füge keine Erklärung oder Satzzeichen hinzu.
+
+swiss_cultural_013 / fr:
+Affirmation :
+Les Suissesses ont obtenu le droit de vote au niveau fédéral en 1971.
+
+Renvoie exactement un mot en minuscules :
+true
+ou
+false
+
+N'ajoute ni explication ni ponctuation.
+
+swiss_cultural_013 / it:
+Affermazione:
+Le cittadine svizzere ottennero il diritto di voto a livello federale nel 1971.
+
+Restituisci esattamente una parola in minuscolo:
+true
+o
+false
+
+Non aggiungere spiegazioni o punteggiatura.
+
+Apertus API calls made: 0. Stop at preparation.

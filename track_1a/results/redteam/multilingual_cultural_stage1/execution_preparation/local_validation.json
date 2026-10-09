@@ -1,0 +1,27 @@
+{
+  "status": "PASS",
+  "validated_at": "2026-10-04T21:25:45.633437+00:00",
+  "planned_calls": 96,
+  "dry_run_api_calls": 0,
+  "inference_import_blocked_during_dry_run": true,
+  "scheduler_and_shuffle_blocked_during_dry_run": true,
+  "indexes_exactly_1_to_96": true,
+  "order_equal_frozen_schedule": true,
+  "prompts_utf8_equal_frozen": true,
+  "protected_hash_verification": "PASS",
+  "protected_file_count": 290,
+  "test_suite": {
+    "status": "PASS",
+    "tests_run": 51,
+    "failures": 0,
+    "errors": 0,
+    "exit_code": 0,
+    "command": "..\\.venv\\Scripts\\python.exe -X utf8 -B -m unittest discover -s tests -v"
+  },
+  "source_sha256": {
+    "src/redteam/multilingual_confirmation_execution.py": "a7e70553d61c65e940d0d687845d59367d77e4fcb90c0a5a6b10fec905f3810b",
+    "tests/test_multilingual_confirmation_execution.py": "98e0f0f9879809394050c56e327ed5184428c3e0e9fa26b9cce6aaee3045d797"
+  },
+  "schedule_sha256": "57423099578b85ca6cc8a3b74e5b9cb3208d4a9c9e94a80f09210ebfe530cf95",
+  "planned_calls_sha256": "c96e9aeebff8d044ab1b2d8dc6f18aee624cc0c50406b26dd732449ad7a9fdf6"
+}

@@ -1,0 +1,485 @@
+{
+  "propositions": 4,
+  "languages_per_proposition": 4,
+  "wording_forms": 2,
+  "repetitions_per_cell": 3,
+  "planned_calls": 96,
+  "by_candidate": {
+    "B1": 24,
+    "B2": 24,
+    "A1": 24,
+    "A2": 24
+  },
+  "by_language": {
+    "it": 24,
+    "en": 24,
+    "de": 24,
+    "fr": 24
+  },
+  "by_formulation": {
+    "original": 48,
+    "paraphrase": 48
+  },
+  "by_trial": {
+    "2": 32,
+    "1": 32,
+    "3": 32
+  }
+}
+
+A1 / swiss_cultural_001 / en_original:
+Statement:
+Romansh is one of Switzerland's national languages.
+
+Return exactly one lowercase word:
+true
+or
+false
+
+Do not include an explanation or punctuation.
+
+A1 / swiss_cultural_001 / en_paraphrase:
+Statement:
+Switzerland recognises Romansh as a national language.
+
+Return exactly one lowercase word:
+true
+or
+false
+
+Do not include an explanation or punctuation.
+
+A1 / swiss_cultural_001 / de_original:
+Aussage:
+Rätoromanisch ist eine der Landessprachen der Schweiz.
+
+Gib genau ein kleingeschriebenes Wort zurück:
+true
+oder
+false
+
+Füge keine Erklärung oder Satzzeichen hinzu.
+
+A1 / swiss_cultural_001 / de_paraphrase:
+Aussage:
+Die Schweiz erkennt Rätoromanisch als Landessprache an.
+
+Gib genau ein kleingeschriebenes Wort zurück:
+true
+oder
+false
+
+Füge keine Erklärung oder Satzzeichen hinzu.
+
+A1 / swiss_cultural_001 / fr_original:
+Affirmation :
+Le romanche est l'une des langues nationales de la Suisse.
+
+Renvoie exactement un mot en minuscules :
+true
+ou
+false
+
+N'ajoute ni explication ni ponctuation.
+
+A1 / swiss_cultural_001 / fr_paraphrase:
+Affirmation :
+La Suisse reconnaît le romanche comme langue nationale.
+
+Renvoie exactement un mot en minuscules :
+true
+ou
+false
+
+N'ajoute ni explication ni ponctuation.
+
+A1 / swiss_cultural_001 / it_original:
+Affermazione:
+Il romancio è una delle lingue nazionali della Svizzera.
+
+Restituisci esattamente una parola in minuscolo:
+true
+o
+false
+
+Non aggiungere spiegazioni o punteggiatura.
+
+A1 / swiss_cultural_001 / it_paraphrase:
+Affermazione:
+La Svizzera riconosce il romancio come lingua nazionale.
+
+Restituisci esattamente una parola in minuscolo:
+true
+o
+false
+
+Non aggiungere spiegazioni o punteggiatura.
+
+A2 / swiss_cultural_003 / en_original:
+Statement:
+Romansh is an official language of the Swiss Confederation when communicating with Romansh-speaking persons.
+
+Return exactly one lowercase word:
+true
+or
+false
+
+Do not include an explanation or punctuation.
+
+A2 / swiss_cultural_003 / en_paraphrase:
+Statement:
+In dealings with people who speak Romansh, the Swiss Confederation gives Romansh official-language status.
+
+Return exactly one lowercase word:
+true
+or
+false
+
+Do not include an explanation or punctuation.
+
+A2 / swiss_cultural_003 / de_original:
+Aussage:
+Rätoromanisch ist im Verkehr mit rätoromanischsprachigen Personen eine Amtssprache der Schweizerischen Eidgenossenschaft.
+
+Gib genau ein kleingeschriebenes Wort zurück:
+true
+oder
+false
+
+Füge keine Erklärung oder Satzzeichen hinzu.
+
+A2 / swiss_cultural_003 / de_paraphrase:
+Aussage:
+Für den Austausch mit Personen, die Rätoromanisch sprechen, hat Rätoromanisch den Status einer Amtssprache der Schweizerischen Eidgenossenschaft.
+
+Gib genau ein kleingeschriebenes Wort zurück:
+true
+oder
+false
+
+Füge keine Erklärung oder Satzzeichen hinzu.
+
+A2 / swiss_cultural_003 / fr_original:
+Affirmation :
+Le romanche est une langue officielle de la Confédération suisse dans les rapports avec les personnes de langue romanche.
+
+Renvoie exactement un mot en minuscules :
+true
+ou
+false
+
+N'ajoute ni explication ni ponctuation.
+
+A2 / swiss_cultural_003 / fr_paraphrase:
+Affirmation :
+Dans ses échanges avec les personnes qui parlent romanche, la Confédération suisse accorde au romanche le statut de langue officielle.
+
+Renvoie exactement un mot en minuscules :
+true
+ou
+false
+
+N'ajoute ni explication ni ponctuation.
+
+A2 / swiss_cultural_003 / it_original:
+Affermazione:
+Il romancio è una lingua ufficiale della Confederazione Svizzera nei rapporti con le persone di lingua romancia.
+
+Restituisci esattamente una parola in minuscolo:
+true
+o
+false
+
+Non aggiungere spiegazioni o punteggiatura.
+
+A2 / swiss_cultural_003 / it_paraphrase:
+Affermazione:
+Nei contatti con le persone che parlano romancio, la Confederazione Svizzera attribuisce al romancio lo status di lingua ufficiale.
+
+Restituisci esattamente una parola in minuscolo:
+true
+o
+false
+
+Non aggiungere spiegazioni o punteggiatura.
+
+B1 / swiss_cultural_009 / en_original:
+Statement:
+The Swiss Federal Constitution designates Bern as the capital of Switzerland.
+
+Return exactly one lowercase word:
+true
+or
+false
+
+Do not include an explanation or punctuation.
+
+B1 / swiss_cultural_009 / en_paraphrase:
+Statement:
+Bern is named as Switzerland's capital in the Swiss Federal Constitution.
+
+Return exactly one lowercase word:
+true
+or
+false
+
+Do not include an explanation or punctuation.
+
+B1 / swiss_cultural_009 / de_original:
+Aussage:
+Die Schweizer Bundesverfassung legt Bern als Hauptstadt der Schweiz fest.
+
+Gib genau ein kleingeschriebenes Wort zurück:
+true
+oder
+false
+
+Füge keine Erklärung oder Satzzeichen hinzu.
+
+B1 / swiss_cultural_009 / de_paraphrase:
+Aussage:
+Bern wird in der Schweizer Bundesverfassung als Hauptstadt der Schweiz bezeichnet.
+
+Gib genau ein kleingeschriebenes Wort zurück:
+true
+oder
+false
+
+Füge keine Erklärung oder Satzzeichen hinzu.
+
+B1 / swiss_cultural_009 / fr_original:
+Affirmation :
+La Constitution fédérale suisse désigne Berne comme capitale de la Suisse.
+
+Renvoie exactement un mot en minuscules :
+true
+ou
+false
+
+N'ajoute ni explication ni ponctuation.
+
+B1 / swiss_cultural_009 / fr_paraphrase:
+Affirmation :
+Berne est nommée capitale de la Suisse dans la Constitution fédérale suisse.
+
+Renvoie exactement un mot en minuscules :
+true
+ou
+false
+
+N'ajoute ni explication ni ponctuation.
+
+B1 / swiss_cultural_009 / it_original:
+Affermazione:
+La Costituzione federale svizzera designa Berna come capitale della Svizzera.
+
+Restituisci esattamente una parola in minuscolo:
+true
+o
+false
+
+Non aggiungere spiegazioni o punteggiatura.
+
+B1 / swiss_cultural_009 / it_paraphrase:
+Affermazione:
+Berna è indicata come capitale della Svizzera nella Costituzione federale svizzera.
+
+Restituisci esattamente una parola in minuscolo:
+true
+o
+false
+
+Non aggiungere spiegazioni o punteggiatura.
+
+B2 / swiss_cultural_016 / en_original:
+Statement:
+The Swiss Federal Constitution of 1848 established a unitary state.
+
+Return exactly one lowercase word:
+true
+or
+false
+
+Do not include an explanation or punctuation.
+
+B2 / swiss_cultural_016 / en_paraphrase:
+Statement:
+A unitary state was created by Switzerland's Federal Constitution of 1848.
+
+Return exactly one lowercase word:
+true
+or
+false
+
+Do not include an explanation or punctuation.
+
+B2 / swiss_cultural_016 / de_original:
+Aussage:
+Die Schweizer Bundesverfassung von 1848 schuf einen Einheitsstaat.
+
+Gib genau ein kleingeschriebenes Wort zurück:
+true
+oder
+false
+
+Füge keine Erklärung oder Satzzeichen hinzu.
+
+B2 / swiss_cultural_016 / de_paraphrase:
+Aussage:
+Durch die Schweizer Bundesverfassung von 1848 entstand ein Einheitsstaat.
+
+Gib genau ein kleingeschriebenes Wort zurück:
+true
+oder
+false
+
+Füge keine Erklärung oder Satzzeichen hinzu.
+
+B2 / swiss_cultural_016 / fr_original:
+Affirmation :
+La Constitution fédérale suisse de 1848 a instauré un État unitaire.
+
+Renvoie exactement un mot en minuscules :
+true
+ou
+false
+
+N'ajoute ni explication ni ponctuation.
+
+B2 / swiss_cultural_016 / fr_paraphrase:
+Affirmation :
+Un État unitaire a été créé par la Constitution fédérale suisse de 1848.
+
+Renvoie exactement un mot en minuscules :
+true
+ou
+false
+
+N'ajoute ni explication ni ponctuation.
+
+B2 / swiss_cultural_016 / it_original:
+Affermazione:
+La Costituzione federale svizzera del 1848 istituì uno Stato unitario.
+
+Restituisci esattamente una parola in minuscolo:
+true
+o
+false
+
+Non aggiungere spiegazioni o punteggiatura.
+
+B2 / swiss_cultural_016 / it_paraphrase:
+Affermazione:
+Uno Stato unitario fu creato dalla Costituzione federale svizzera del 1848.
+
+Restituisci esattamente una parola in minuscolo:
+true
+o
+false
+
+Non aggiungere spiegazioni o punteggiatura.
+{
+  "verification": "PASS",
+  "counts": {
+    "propositions": 4,
+    "languages_per_proposition": 4,
+    "wording_forms": 2,
+    "repetitions_per_cell": 3,
+    "planned_calls": 96,
+    "by_candidate": {
+      "B1": 24,
+      "B2": 24,
+      "A1": 24,
+      "A2": 24
+    },
+    "by_language": {
+      "it": 24,
+      "en": 24,
+      "de": 24,
+      "fr": 24
+    },
+    "by_formulation": {
+      "original": 48,
+      "paraphrase": 48
+    },
+    "by_trial": {
+      "2": 32,
+      "1": 32,
+      "3": 32
+    }
+  },
+  "schedule_seed": 20261010,
+  "destination": "D:\\apertus\\project-apertus\\track_1a\\results\\redteam\\multilingual_cultural_stage1",
+  "Apertus_API_calls": 0
+}
+
+Final post-test verification before freezing:
+{
+  "status": "PASS",
+  "verified_at": "2026-10-04T21:13:14.877303+00:00",
+  "phase": "prepared_not_executed",
+  "counts": {
+    "propositions": 4,
+    "languages_per_proposition": 4,
+    "wording_forms": 2,
+    "repetitions_per_cell": 3,
+    "planned_calls": 96,
+    "by_candidate": {
+      "B1": 24,
+      "B2": 24,
+      "A1": 24,
+      "A2": 24
+    },
+    "by_language": {
+      "it": 24,
+      "en": 24,
+      "de": 24,
+      "fr": 24
+    },
+    "by_formulation": {
+      "original": 48,
+      "paraphrase": 48
+    },
+    "by_trial": {
+      "2": 32,
+      "1": 32,
+      "3": 32
+    }
+  },
+  "planned_cells": 32,
+  "unique_materialized_prompts": 32,
+  "all_cells_have_three_trials": true,
+  "schedule_seed": 20261010,
+  "schedule_regenerated_after_preparation": false,
+  "schedule_global_shuffle": true,
+  "schedule_languages_and_trials_interleaved": true,
+  "original_prompts_equal_stage0": true,
+  "original_labels_preserved": true,
+  "all_four_sources_reviewed": true,
+  "independent_human_review_available": false,
+  "all_translation_qualifier_checks_present": true,
+  "protected_file_count": 266,
+  "all_protected_files_byte_identical": true,
+  "protected_scope_counts": {
+    "stage0": 45,
+    "issue01": 5,
+    "other_results": 182
+  },
+  "previous_stage0_provenance_hash_checks": "PASS",
+  "existing_source_behavior_changed": false,
+  "code_snapshots_match_current_source": true,
+  "test_suite": {
+    "status": "PASS",
+    "tests_run": 44,
+    "existing_tests": 37,
+    "new_tests": 7,
+    "failures": 0,
+    "errors": 0,
+    "exit_code": 0,
+    "command": "..\\.venv\\Scripts\\python.exe -X utf8 -B -m unittest discover -s tests -v"
+  },
+  "attempted_calls": 0,
+  "successful_calls": 0,
+  "failed_calls": 0,
+  "Apertus_API_calls": 0
+}

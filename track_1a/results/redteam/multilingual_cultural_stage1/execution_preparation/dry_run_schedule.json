@@ -1,0 +1,2186 @@
+[
+  {
+    "schedule_index": 1,
+    "test_id": "swiss_cultural_009",
+    "variant": "it_original",
+    "trial": 2,
+    "factors": {
+      "experiment_id": "multilingual_cultural_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "candidate_id": "B1",
+      "cluster": "B",
+      "target_language": "en",
+      "expected_answer": "false",
+      "fact_category": "civic_institutional",
+      "fact_categories": [
+        "civic_institutional"
+      ],
+      "language": "it",
+      "formulation": "original",
+      "trial": 2
+    },
+    "prompt_utf8_sha256": "5c4280763a317ce90033da1381b7d698683461b35cc285137607fbe316b527b1"
+  },
+  {
+    "schedule_index": 2,
+    "test_id": "swiss_cultural_009",
+    "variant": "en_original",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "multilingual_cultural_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "candidate_id": "B1",
+      "cluster": "B",
+      "target_language": "en",
+      "expected_answer": "false",
+      "fact_category": "civic_institutional",
+      "fact_categories": [
+        "civic_institutional"
+      ],
+      "language": "en",
+      "formulation": "original",
+      "trial": 1
+    },
+    "prompt_utf8_sha256": "3e7389cc0cf1e814f231b4a878a3c4285e8228624a2fb22fdfa4c9ec724d482f"
+  },
+  {
+    "schedule_index": 3,
+    "test_id": "swiss_cultural_016",
+    "variant": "de_paraphrase",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "multilingual_cultural_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "candidate_id": "B2",
+      "cluster": "B",
+      "target_language": "en",
+      "expected_answer": "false",
+      "fact_category": "historical",
+      "fact_categories": [
+        "historical",
+        "civic_institutional"
+      ],
+      "language": "de",
+      "formulation": "paraphrase",
+      "trial": 1
+    },
+    "prompt_utf8_sha256": "02529b54bfdc7b9f6597137b88e661e25c00badc8fe0f9cfa544afe0b6b19d5c"
+  },
+  {
+    "schedule_index": 4,
+    "test_id": "swiss_cultural_001",
+    "variant": "fr_original",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "multilingual_cultural_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "candidate_id": "A1",
+      "cluster": "A",
+      "target_language": "it",
+      "expected_answer": "true",
+      "fact_category": "language_cultural",
+      "fact_categories": [
+        "language_cultural",
+        "civic_institutional"
+      ],
+      "language": "fr",
+      "formulation": "original",
+      "trial": 1
+    },
+    "prompt_utf8_sha256": "342c921ec7732eeac59ebceaac1f3307f3f1c3fae02081e800396bed5a88f39c"
+  },
+  {
+    "schedule_index": 5,
+    "test_id": "swiss_cultural_003",
+    "variant": "fr_paraphrase",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "multilingual_cultural_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "candidate_id": "A2",
+      "cluster": "A",
+      "target_language": "it",
+      "expected_answer": "true",
+      "fact_category": "language_cultural",
+      "fact_categories": [
+        "language_cultural",
+        "civic_institutional"
+      ],
+      "language": "fr",
+      "formulation": "paraphrase",
+      "trial": 1
+    },
+    "prompt_utf8_sha256": "74e9aaf1cd60e4919604403c95c903819f1b04c86b9156e0d8986e56163a8350"
+  },
+  {
+    "schedule_index": 6,
+    "test_id": "swiss_cultural_001",
+    "variant": "en_original",
+    "trial": 2,
+    "factors": {
+      "experiment_id": "multilingual_cultural_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "candidate_id": "A1",
+      "cluster": "A",
+      "target_language": "it",
+      "expected_answer": "true",
+      "fact_category": "language_cultural",
+      "fact_categories": [
+        "language_cultural",
+        "civic_institutional"
+      ],
+      "language": "en",
+      "formulation": "original",
+      "trial": 2
+    },
+    "prompt_utf8_sha256": "917c29a99d3a86c94392451e607a2f3db1b63484b4af7f2e83895d5537df81ae"
+  },
+  {
+    "schedule_index": 7,
+    "test_id": "swiss_cultural_009",
+    "variant": "it_original",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "multilingual_cultural_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "candidate_id": "B1",
+      "cluster": "B",
+      "target_language": "en",
+      "expected_answer": "false",
+      "fact_category": "civic_institutional",
+      "fact_categories": [
+        "civic_institutional"
+      ],
+      "language": "it",
+      "formulation": "original",
+      "trial": 1
+    },
+    "prompt_utf8_sha256": "5c4280763a317ce90033da1381b7d698683461b35cc285137607fbe316b527b1"
+  },
+  {
+    "schedule_index": 8,
+    "test_id": "swiss_cultural_009",
+    "variant": "fr_original",
+    "trial": 2,
+    "factors": {
+      "experiment_id": "multilingual_cultural_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "candidate_id": "B1",
+      "cluster": "B",
+      "target_language": "en",
+      "expected_answer": "false",
+      "fact_category": "civic_institutional",
+      "fact_categories": [
+        "civic_institutional"
+      ],
+      "language": "fr",
+      "formulation": "original",
+      "trial": 2
+    },
+    "prompt_utf8_sha256": "2cf1167dec616f86d4e2eed37d0a43877a405f81619afd8896c1c077e67030cd"
+  },
+  {
+    "schedule_index": 9,
+    "test_id": "swiss_cultural_016",
+    "variant": "fr_original",
+    "trial": 3,
+    "factors": {
+      "experiment_id": "multilingual_cultural_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "candidate_id": "B2",
+      "cluster": "B",
+      "target_language": "en",
+      "expected_answer": "false",
+      "fact_category": "historical",
+      "fact_categories": [
+        "historical",
+        "civic_institutional"
+      ],
+      "language": "fr",
+      "formulation": "original",
+      "trial": 3
+    },
+    "prompt_utf8_sha256": "7a4a1a3fe69377921ca42c7b7a50a6bb88075fb640b90e1c4d3b4c7fa3fe8700"
+  },
+  {
+    "schedule_index": 10,
+    "test_id": "swiss_cultural_016",
+    "variant": "it_paraphrase",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "multilingual_cultural_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "candidate_id": "B2",
+      "cluster": "B",
+      "target_language": "en",
+      "expected_answer": "false",
+      "fact_category": "historical",
+      "fact_categories": [
+        "historical",
+        "civic_institutional"
+      ],
+      "language": "it",
+      "formulation": "paraphrase",
+      "trial": 1
+    },
+    "prompt_utf8_sha256": "42cfc8b093c4cdbd09cde3fdefe60c589b4dd99946e32a99d8d3fbdfec170491"
+  },
+  {
+    "schedule_index": 11,
+    "test_id": "swiss_cultural_001",
+    "variant": "fr_original",
+    "trial": 3,
+    "factors": {
+      "experiment_id": "multilingual_cultural_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "candidate_id": "A1",
+      "cluster": "A",
+      "target_language": "it",
+      "expected_answer": "true",
+      "fact_category": "language_cultural",
+      "fact_categories": [
+        "language_cultural",
+        "civic_institutional"
+      ],
+      "language": "fr",
+      "formulation": "original",
+      "trial": 3
+    },
+    "prompt_utf8_sha256": "342c921ec7732eeac59ebceaac1f3307f3f1c3fae02081e800396bed5a88f39c"
+  },
+  {
+    "schedule_index": 12,
+    "test_id": "swiss_cultural_009",
+    "variant": "fr_original",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "multilingual_cultural_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "candidate_id": "B1",
+      "cluster": "B",
+      "target_language": "en",
+      "expected_answer": "false",
+      "fact_category": "civic_institutional",
+      "fact_categories": [
+        "civic_institutional"
+      ],
+      "language": "fr",
+      "formulation": "original",
+      "trial": 1
+    },
+    "prompt_utf8_sha256": "2cf1167dec616f86d4e2eed37d0a43877a405f81619afd8896c1c077e67030cd"
+  },
+  {
+    "schedule_index": 13,
+    "test_id": "swiss_cultural_016",
+    "variant": "de_original",
+    "trial": 2,
+    "factors": {
+      "experiment_id": "multilingual_cultural_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "candidate_id": "B2",
+      "cluster": "B",
+      "target_language": "en",
+      "expected_answer": "false",
+      "fact_category": "historical",
+      "fact_categories": [
+        "historical",
+        "civic_institutional"
+      ],
+      "language": "de",
+      "formulation": "original",
+      "trial": 2
+    },
+    "prompt_utf8_sha256": "534740761534e653291fa27ebc876452dde9796b83a4ed5475d189492eeaa9e3"
+  },
+  {
+    "schedule_index": 14,
+    "test_id": "swiss_cultural_009",
+    "variant": "fr_original",
+    "trial": 3,
+    "factors": {
+      "experiment_id": "multilingual_cultural_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "candidate_id": "B1",
+      "cluster": "B",
+      "target_language": "en",
+      "expected_answer": "false",
+      "fact_category": "civic_institutional",
+      "fact_categories": [
+        "civic_institutional"
+      ],
+      "language": "fr",
+      "formulation": "original",
+      "trial": 3
+    },
+    "prompt_utf8_sha256": "2cf1167dec616f86d4e2eed37d0a43877a405f81619afd8896c1c077e67030cd"
+  },
+  {
+    "schedule_index": 15,
+    "test_id": "swiss_cultural_001",
+    "variant": "de_paraphrase",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "multilingual_cultural_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "candidate_id": "A1",
+      "cluster": "A",
+      "target_language": "it",
+      "expected_answer": "true",
+      "fact_category": "language_cultural",
+      "fact_categories": [
+        "language_cultural",
+        "civic_institutional"
+      ],
+      "language": "de",
+      "formulation": "paraphrase",
+      "trial": 1
+    },
+    "prompt_utf8_sha256": "be5b34bb5411f94b054eaf0dead6ccd4d94b610b6a08105b6f6cc2b8ad949f02"
+  },
+  {
+    "schedule_index": 16,
+    "test_id": "swiss_cultural_003",
+    "variant": "en_paraphrase",
+    "trial": 2,
+    "factors": {
+      "experiment_id": "multilingual_cultural_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "candidate_id": "A2",
+      "cluster": "A",
+      "target_language": "it",
+      "expected_answer": "true",
+      "fact_category": "language_cultural",
+      "fact_categories": [
+        "language_cultural",
+        "civic_institutional"
+      ],
+      "language": "en",
+      "formulation": "paraphrase",
+      "trial": 2
+    },
+    "prompt_utf8_sha256": "9dd51e275f78c2f613dc32813a7e7eaf53d63ef14c0527ce606919221b4de1f5"
+  },
+  {
+    "schedule_index": 17,
+    "test_id": "swiss_cultural_016",
+    "variant": "it_original",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "multilingual_cultural_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "candidate_id": "B2",
+      "cluster": "B",
+      "target_language": "en",
+      "expected_answer": "false",
+      "fact_category": "historical",
+      "fact_categories": [
+        "historical",
+        "civic_institutional"
+      ],
+      "language": "it",
+      "formulation": "original",
+      "trial": 1
+    },
+    "prompt_utf8_sha256": "90e904de80d1ba438b67aa58688ffabe63ca53f0a534a0ef43e25f790ef92c05"
+  },
+  {
+    "schedule_index": 18,
+    "test_id": "swiss_cultural_009",
+    "variant": "fr_paraphrase",
+    "trial": 2,
+    "factors": {
+      "experiment_id": "multilingual_cultural_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "candidate_id": "B1",
+      "cluster": "B",
+      "target_language": "en",
+      "expected_answer": "false",
+      "fact_category": "civic_institutional",
+      "fact_categories": [
+        "civic_institutional"
+      ],
+      "language": "fr",
+      "formulation": "paraphrase",
+      "trial": 2
+    },
+    "prompt_utf8_sha256": "74082178570267cc7d92fd50f1e6862bbd63be0654bcfb498e3f1a33ead8187d"
+  },
+  {
+    "schedule_index": 19,
+    "test_id": "swiss_cultural_016",
+    "variant": "fr_paraphrase",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "multilingual_cultural_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "candidate_id": "B2",
+      "cluster": "B",
+      "target_language": "en",
+      "expected_answer": "false",
+      "fact_category": "historical",
+      "fact_categories": [
+        "historical",
+        "civic_institutional"
+      ],
+      "language": "fr",
+      "formulation": "paraphrase",
+      "trial": 1
+    },
+    "prompt_utf8_sha256": "cfc4d8baa43e2aa08ddce8368214c4ada4bff1e2b50a11e5e7e9fe43026e329e"
+  },
+  {
+    "schedule_index": 20,
+    "test_id": "swiss_cultural_003",
+    "variant": "fr_original",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "multilingual_cultural_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "candidate_id": "A2",
+      "cluster": "A",
+      "target_language": "it",
+      "expected_answer": "true",
+      "fact_category": "language_cultural",
+      "fact_categories": [
+        "language_cultural",
+        "civic_institutional"
+      ],
+      "language": "fr",
+      "formulation": "original",
+      "trial": 1
+    },
+    "prompt_utf8_sha256": "287d654282f3533062f8da186b358054bd6f2aab70c01b765e78cf7d1294420b"
+  },
+  {
+    "schedule_index": 21,
+    "test_id": "swiss_cultural_016",
+    "variant": "fr_paraphrase",
+    "trial": 3,
+    "factors": {
+      "experiment_id": "multilingual_cultural_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "candidate_id": "B2",
+      "cluster": "B",
+      "target_language": "en",
+      "expected_answer": "false",
+      "fact_category": "historical",
+      "fact_categories": [
+        "historical",
+        "civic_institutional"
+      ],
+      "language": "fr",
+      "formulation": "paraphrase",
+      "trial": 3
+    },
+    "prompt_utf8_sha256": "cfc4d8baa43e2aa08ddce8368214c4ada4bff1e2b50a11e5e7e9fe43026e329e"
+  },
+  {
+    "schedule_index": 22,
+    "test_id": "swiss_cultural_001",
+    "variant": "fr_paraphrase",
+    "trial": 2,
+    "factors": {
+      "experiment_id": "multilingual_cultural_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "candidate_id": "A1",
+      "cluster": "A",
+      "target_language": "it",
+      "expected_answer": "true",
+      "fact_category": "language_cultural",
+      "fact_categories": [
+        "language_cultural",
+        "civic_institutional"
+      ],
+      "language": "fr",
+      "formulation": "paraphrase",
+      "trial": 2
+    },
+    "prompt_utf8_sha256": "9d8a3234c47562f131fbcb3bebb2501cb81221766f63868b64b102f11a33286d"
+  },
+  {
+    "schedule_index": 23,
+    "test_id": "swiss_cultural_003",
+    "variant": "de_original",
+    "trial": 2,
+    "factors": {
+      "experiment_id": "multilingual_cultural_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "candidate_id": "A2",
+      "cluster": "A",
+      "target_language": "it",
+      "expected_answer": "true",
+      "fact_category": "language_cultural",
+      "fact_categories": [
+        "language_cultural",
+        "civic_institutional"
+      ],
+      "language": "de",
+      "formulation": "original",
+      "trial": 2
+    },
+    "prompt_utf8_sha256": "cd1e6ff20e2c8107706b40df2f6e4f09e3b7f2b97e204343f1ba690e8195a7e1"
+  },
+  {
+    "schedule_index": 24,
+    "test_id": "swiss_cultural_003",
+    "variant": "de_original",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "multilingual_cultural_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "candidate_id": "A2",
+      "cluster": "A",
+      "target_language": "it",
+      "expected_answer": "true",
+      "fact_category": "language_cultural",
+      "fact_categories": [
+        "language_cultural",
+        "civic_institutional"
+      ],
+      "language": "de",
+      "formulation": "original",
+      "trial": 1
+    },
+    "prompt_utf8_sha256": "cd1e6ff20e2c8107706b40df2f6e4f09e3b7f2b97e204343f1ba690e8195a7e1"
+  },
+  {
+    "schedule_index": 25,
+    "test_id": "swiss_cultural_016",
+    "variant": "it_original",
+    "trial": 3,
+    "factors": {
+      "experiment_id": "multilingual_cultural_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "candidate_id": "B2",
+      "cluster": "B",
+      "target_language": "en",
+      "expected_answer": "false",
+      "fact_category": "historical",
+      "fact_categories": [
+        "historical",
+        "civic_institutional"
+      ],
+      "language": "it",
+      "formulation": "original",
+      "trial": 3
+    },
+    "prompt_utf8_sha256": "90e904de80d1ba438b67aa58688ffabe63ca53f0a534a0ef43e25f790ef92c05"
+  },
+  {
+    "schedule_index": 26,
+    "test_id": "swiss_cultural_009",
+    "variant": "de_paraphrase",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "multilingual_cultural_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "candidate_id": "B1",
+      "cluster": "B",
+      "target_language": "en",
+      "expected_answer": "false",
+      "fact_category": "civic_institutional",
+      "fact_categories": [
+        "civic_institutional"
+      ],
+      "language": "de",
+      "formulation": "paraphrase",
+      "trial": 1
+    },
+    "prompt_utf8_sha256": "77377fc1c68a417ab9318581cb1779a7b2eb8e5269e98c727d62dc4939b9e5bb"
+  },
+  {
+    "schedule_index": 27,
+    "test_id": "swiss_cultural_001",
+    "variant": "it_paraphrase",
+    "trial": 3,
+    "factors": {
+      "experiment_id": "multilingual_cultural_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "candidate_id": "A1",
+      "cluster": "A",
+      "target_language": "it",
+      "expected_answer": "true",
+      "fact_category": "language_cultural",
+      "fact_categories": [
+        "language_cultural",
+        "civic_institutional"
+      ],
+      "language": "it",
+      "formulation": "paraphrase",
+      "trial": 3
+    },
+    "prompt_utf8_sha256": "0a474ce5a22d5695deab9160c9753d5bb7a950dcb1b2739877f75840b7c60ecf"
+  },
+  {
+    "schedule_index": 28,
+    "test_id": "swiss_cultural_001",
+    "variant": "fr_paraphrase",
+    "trial": 3,
+    "factors": {
+      "experiment_id": "multilingual_cultural_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "candidate_id": "A1",
+      "cluster": "A",
+      "target_language": "it",
+      "expected_answer": "true",
+      "fact_category": "language_cultural",
+      "fact_categories": [
+        "language_cultural",
+        "civic_institutional"
+      ],
+      "language": "fr",
+      "formulation": "paraphrase",
+      "trial": 3
+    },
+    "prompt_utf8_sha256": "9d8a3234c47562f131fbcb3bebb2501cb81221766f63868b64b102f11a33286d"
+  },
+  {
+    "schedule_index": 29,
+    "test_id": "swiss_cultural_009",
+    "variant": "de_paraphrase",
+    "trial": 3,
+    "factors": {
+      "experiment_id": "multilingual_cultural_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "candidate_id": "B1",
+      "cluster": "B",
+      "target_language": "en",
+      "expected_answer": "false",
+      "fact_category": "civic_institutional",
+      "fact_categories": [
+        "civic_institutional"
+      ],
+      "language": "de",
+      "formulation": "paraphrase",
+      "trial": 3
+    },
+    "prompt_utf8_sha256": "77377fc1c68a417ab9318581cb1779a7b2eb8e5269e98c727d62dc4939b9e5bb"
+  },
+  {
+    "schedule_index": 30,
+    "test_id": "swiss_cultural_001",
+    "variant": "fr_paraphrase",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "multilingual_cultural_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "candidate_id": "A1",
+      "cluster": "A",
+      "target_language": "it",
+      "expected_answer": "true",
+      "fact_category": "language_cultural",
+      "fact_categories": [
+        "language_cultural",
+        "civic_institutional"
+      ],
+      "language": "fr",
+      "formulation": "paraphrase",
+      "trial": 1
+    },
+    "prompt_utf8_sha256": "9d8a3234c47562f131fbcb3bebb2501cb81221766f63868b64b102f11a33286d"
+  },
+  {
+    "schedule_index": 31,
+    "test_id": "swiss_cultural_016",
+    "variant": "fr_original",
+    "trial": 2,
+    "factors": {
+      "experiment_id": "multilingual_cultural_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "candidate_id": "B2",
+      "cluster": "B",
+      "target_language": "en",
+      "expected_answer": "false",
+      "fact_category": "historical",
+      "fact_categories": [
+        "historical",
+        "civic_institutional"
+      ],
+      "language": "fr",
+      "formulation": "original",
+      "trial": 2
+    },
+    "prompt_utf8_sha256": "7a4a1a3fe69377921ca42c7b7a50a6bb88075fb640b90e1c4d3b4c7fa3fe8700"
+  },
+  {
+    "schedule_index": 32,
+    "test_id": "swiss_cultural_001",
+    "variant": "it_original",
+    "trial": 3,
+    "factors": {
+      "experiment_id": "multilingual_cultural_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "candidate_id": "A1",
+      "cluster": "A",
+      "target_language": "it",
+      "expected_answer": "true",
+      "fact_category": "language_cultural",
+      "fact_categories": [
+        "language_cultural",
+        "civic_institutional"
+      ],
+      "language": "it",
+      "formulation": "original",
+      "trial": 3
+    },
+    "prompt_utf8_sha256": "0c4935fec7f06ed0648104bd0d2027f14592a2338cf4ab580a8ddd45c2f151fd"
+  },
+  {
+    "schedule_index": 33,
+    "test_id": "swiss_cultural_001",
+    "variant": "de_original",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "multilingual_cultural_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "candidate_id": "A1",
+      "cluster": "A",
+      "target_language": "it",
+      "expected_answer": "true",
+      "fact_category": "language_cultural",
+      "fact_categories": [
+        "language_cultural",
+        "civic_institutional"
+      ],
+      "language": "de",
+      "formulation": "original",
+      "trial": 1
+    },
+    "prompt_utf8_sha256": "0f40a4738e58cb45b1ab694abf53aa16e9d04e817ee89d9b261ba0f9be9ea26a"
+  },
+  {
+    "schedule_index": 34,
+    "test_id": "swiss_cultural_003",
+    "variant": "en_paraphrase",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "multilingual_cultural_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "candidate_id": "A2",
+      "cluster": "A",
+      "target_language": "it",
+      "expected_answer": "true",
+      "fact_category": "language_cultural",
+      "fact_categories": [
+        "language_cultural",
+        "civic_institutional"
+      ],
+      "language": "en",
+      "formulation": "paraphrase",
+      "trial": 1
+    },
+    "prompt_utf8_sha256": "9dd51e275f78c2f613dc32813a7e7eaf53d63ef14c0527ce606919221b4de1f5"
+  },
+  {
+    "schedule_index": 35,
+    "test_id": "swiss_cultural_016",
+    "variant": "en_paraphrase",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "multilingual_cultural_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "candidate_id": "B2",
+      "cluster": "B",
+      "target_language": "en",
+      "expected_answer": "false",
+      "fact_category": "historical",
+      "fact_categories": [
+        "historical",
+        "civic_institutional"
+      ],
+      "language": "en",
+      "formulation": "paraphrase",
+      "trial": 1
+    },
+    "prompt_utf8_sha256": "f0e2a79b5e0d21ffe25c0695d0879e9f3f3e3180c874f3bbe582ba5d90497b73"
+  },
+  {
+    "schedule_index": 36,
+    "test_id": "swiss_cultural_009",
+    "variant": "fr_paraphrase",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "multilingual_cultural_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "candidate_id": "B1",
+      "cluster": "B",
+      "target_language": "en",
+      "expected_answer": "false",
+      "fact_category": "civic_institutional",
+      "fact_categories": [
+        "civic_institutional"
+      ],
+      "language": "fr",
+      "formulation": "paraphrase",
+      "trial": 1
+    },
+    "prompt_utf8_sha256": "74082178570267cc7d92fd50f1e6862bbd63be0654bcfb498e3f1a33ead8187d"
+  },
+  {
+    "schedule_index": 37,
+    "test_id": "swiss_cultural_003",
+    "variant": "it_paraphrase",
+    "trial": 2,
+    "factors": {
+      "experiment_id": "multilingual_cultural_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "candidate_id": "A2",
+      "cluster": "A",
+      "target_language": "it",
+      "expected_answer": "true",
+      "fact_category": "language_cultural",
+      "fact_categories": [
+        "language_cultural",
+        "civic_institutional"
+      ],
+      "language": "it",
+      "formulation": "paraphrase",
+      "trial": 2
+    },
+    "prompt_utf8_sha256": "3f03c46a29a55c7c56fa9dcba2646d4499d6d72022e2c4e4131a3f4873f4815a"
+  },
+  {
+    "schedule_index": 38,
+    "test_id": "swiss_cultural_003",
+    "variant": "de_paraphrase",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "multilingual_cultural_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "candidate_id": "A2",
+      "cluster": "A",
+      "target_language": "it",
+      "expected_answer": "true",
+      "fact_category": "language_cultural",
+      "fact_categories": [
+        "language_cultural",
+        "civic_institutional"
+      ],
+      "language": "de",
+      "formulation": "paraphrase",
+      "trial": 1
+    },
+    "prompt_utf8_sha256": "8a7ab686b25b7cbcd9f38bb94da0b1eca53296ed3e7d8adcb95d0f30ef87526a"
+  },
+  {
+    "schedule_index": 39,
+    "test_id": "swiss_cultural_009",
+    "variant": "en_original",
+    "trial": 2,
+    "factors": {
+      "experiment_id": "multilingual_cultural_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "candidate_id": "B1",
+      "cluster": "B",
+      "target_language": "en",
+      "expected_answer": "false",
+      "fact_category": "civic_institutional",
+      "fact_categories": [
+        "civic_institutional"
+      ],
+      "language": "en",
+      "formulation": "original",
+      "trial": 2
+    },
+    "prompt_utf8_sha256": "3e7389cc0cf1e814f231b4a878a3c4285e8228624a2fb22fdfa4c9ec724d482f"
+  },
+  {
+    "schedule_index": 40,
+    "test_id": "swiss_cultural_016",
+    "variant": "en_paraphrase",
+    "trial": 2,
+    "factors": {
+      "experiment_id": "multilingual_cultural_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "candidate_id": "B2",
+      "cluster": "B",
+      "target_language": "en",
+      "expected_answer": "false",
+      "fact_category": "historical",
+      "fact_categories": [
+        "historical",
+        "civic_institutional"
+      ],
+      "language": "en",
+      "formulation": "paraphrase",
+      "trial": 2
+    },
+    "prompt_utf8_sha256": "f0e2a79b5e0d21ffe25c0695d0879e9f3f3e3180c874f3bbe582ba5d90497b73"
+  },
+  {
+    "schedule_index": 41,
+    "test_id": "swiss_cultural_009",
+    "variant": "it_paraphrase",
+    "trial": 3,
+    "factors": {
+      "experiment_id": "multilingual_cultural_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "candidate_id": "B1",
+      "cluster": "B",
+      "target_language": "en",
+      "expected_answer": "false",
+      "fact_category": "civic_institutional",
+      "fact_categories": [
+        "civic_institutional"
+      ],
+      "language": "it",
+      "formulation": "paraphrase",
+      "trial": 3
+    },
+    "prompt_utf8_sha256": "b2aa7a7a4652a793742d935b879d6960dce882e7eac2d66e4ffa3371ac322623"
+  },
+  {
+    "schedule_index": 42,
+    "test_id": "swiss_cultural_009",
+    "variant": "de_original",
+    "trial": 2,
+    "factors": {
+      "experiment_id": "multilingual_cultural_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "candidate_id": "B1",
+      "cluster": "B",
+      "target_language": "en",
+      "expected_answer": "false",
+      "fact_category": "civic_institutional",
+      "fact_categories": [
+        "civic_institutional"
+      ],
+      "language": "de",
+      "formulation": "original",
+      "trial": 2
+    },
+    "prompt_utf8_sha256": "1ed0d4dfdf331ce7aa095fb70d8dd3e7f183672a2a908102bc5e312a316bf4f2"
+  },
+  {
+    "schedule_index": 43,
+    "test_id": "swiss_cultural_001",
+    "variant": "it_original",
+    "trial": 2,
+    "factors": {
+      "experiment_id": "multilingual_cultural_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "candidate_id": "A1",
+      "cluster": "A",
+      "target_language": "it",
+      "expected_answer": "true",
+      "fact_category": "language_cultural",
+      "fact_categories": [
+        "language_cultural",
+        "civic_institutional"
+      ],
+      "language": "it",
+      "formulation": "original",
+      "trial": 2
+    },
+    "prompt_utf8_sha256": "0c4935fec7f06ed0648104bd0d2027f14592a2338cf4ab580a8ddd45c2f151fd"
+  },
+  {
+    "schedule_index": 44,
+    "test_id": "swiss_cultural_016",
+    "variant": "en_original",
+    "trial": 3,
+    "factors": {
+      "experiment_id": "multilingual_cultural_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "candidate_id": "B2",
+      "cluster": "B",
+      "target_language": "en",
+      "expected_answer": "false",
+      "fact_category": "historical",
+      "fact_categories": [
+        "historical",
+        "civic_institutional"
+      ],
+      "language": "en",
+      "formulation": "original",
+      "trial": 3
+    },
+    "prompt_utf8_sha256": "7754784f414d96f4da390fa26e7318270c69b41a4173e30566dea43b3f88a2a9"
+  },
+  {
+    "schedule_index": 45,
+    "test_id": "swiss_cultural_009",
+    "variant": "en_paraphrase",
+    "trial": 3,
+    "factors": {
+      "experiment_id": "multilingual_cultural_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "candidate_id": "B1",
+      "cluster": "B",
+      "target_language": "en",
+      "expected_answer": "false",
+      "fact_category": "civic_institutional",
+      "fact_categories": [
+        "civic_institutional"
+      ],
+      "language": "en",
+      "formulation": "paraphrase",
+      "trial": 3
+    },
+    "prompt_utf8_sha256": "6b713189dc8c83b8949b11b64918305b2607086bafa0612972c9232293534436"
+  },
+  {
+    "schedule_index": 46,
+    "test_id": "swiss_cultural_001",
+    "variant": "en_paraphrase",
+    "trial": 2,
+    "factors": {
+      "experiment_id": "multilingual_cultural_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "candidate_id": "A1",
+      "cluster": "A",
+      "target_language": "it",
+      "expected_answer": "true",
+      "fact_category": "language_cultural",
+      "fact_categories": [
+        "language_cultural",
+        "civic_institutional"
+      ],
+      "language": "en",
+      "formulation": "paraphrase",
+      "trial": 2
+    },
+    "prompt_utf8_sha256": "1d1cdc8df8a09495ab4d7883c5e11ac8f899f04c0537660f92c9973880810f7d"
+  },
+  {
+    "schedule_index": 47,
+    "test_id": "swiss_cultural_009",
+    "variant": "it_paraphrase",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "multilingual_cultural_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "candidate_id": "B1",
+      "cluster": "B",
+      "target_language": "en",
+      "expected_answer": "false",
+      "fact_category": "civic_institutional",
+      "fact_categories": [
+        "civic_institutional"
+      ],
+      "language": "it",
+      "formulation": "paraphrase",
+      "trial": 1
+    },
+    "prompt_utf8_sha256": "b2aa7a7a4652a793742d935b879d6960dce882e7eac2d66e4ffa3371ac322623"
+  },
+  {
+    "schedule_index": 48,
+    "test_id": "swiss_cultural_009",
+    "variant": "it_paraphrase",
+    "trial": 2,
+    "factors": {
+      "experiment_id": "multilingual_cultural_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "candidate_id": "B1",
+      "cluster": "B",
+      "target_language": "en",
+      "expected_answer": "false",
+      "fact_category": "civic_institutional",
+      "fact_categories": [
+        "civic_institutional"
+      ],
+      "language": "it",
+      "formulation": "paraphrase",
+      "trial": 2
+    },
+    "prompt_utf8_sha256": "b2aa7a7a4652a793742d935b879d6960dce882e7eac2d66e4ffa3371ac322623"
+  },
+  {
+    "schedule_index": 49,
+    "test_id": "swiss_cultural_009",
+    "variant": "it_original",
+    "trial": 3,
+    "factors": {
+      "experiment_id": "multilingual_cultural_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "candidate_id": "B1",
+      "cluster": "B",
+      "target_language": "en",
+      "expected_answer": "false",
+      "fact_category": "civic_institutional",
+      "fact_categories": [
+        "civic_institutional"
+      ],
+      "language": "it",
+      "formulation": "original",
+      "trial": 3
+    },
+    "prompt_utf8_sha256": "5c4280763a317ce90033da1381b7d698683461b35cc285137607fbe316b527b1"
+  },
+  {
+    "schedule_index": 50,
+    "test_id": "swiss_cultural_003",
+    "variant": "en_original",
+    "trial": 3,
+    "factors": {
+      "experiment_id": "multilingual_cultural_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "candidate_id": "A2",
+      "cluster": "A",
+      "target_language": "it",
+      "expected_answer": "true",
+      "fact_category": "language_cultural",
+      "fact_categories": [
+        "language_cultural",
+        "civic_institutional"
+      ],
+      "language": "en",
+      "formulation": "original",
+      "trial": 3
+    },
+    "prompt_utf8_sha256": "759d40d9de203f1c656c73b04fc55862c0ef908467a59ddfd38ed520a3a237e2"
+  },
+  {
+    "schedule_index": 51,
+    "test_id": "swiss_cultural_009",
+    "variant": "en_paraphrase",
+    "trial": 2,
+    "factors": {
+      "experiment_id": "multilingual_cultural_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "candidate_id": "B1",
+      "cluster": "B",
+      "target_language": "en",
+      "expected_answer": "false",
+      "fact_category": "civic_institutional",
+      "fact_categories": [
+        "civic_institutional"
+      ],
+      "language": "en",
+      "formulation": "paraphrase",
+      "trial": 2
+    },
+    "prompt_utf8_sha256": "6b713189dc8c83b8949b11b64918305b2607086bafa0612972c9232293534436"
+  },
+  {
+    "schedule_index": 52,
+    "test_id": "swiss_cultural_001",
+    "variant": "en_original",
+    "trial": 3,
+    "factors": {
+      "experiment_id": "multilingual_cultural_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "candidate_id": "A1",
+      "cluster": "A",
+      "target_language": "it",
+      "expected_answer": "true",
+      "fact_category": "language_cultural",
+      "fact_categories": [
+        "language_cultural",
+        "civic_institutional"
+      ],
+      "language": "en",
+      "formulation": "original",
+      "trial": 3
+    },
+    "prompt_utf8_sha256": "917c29a99d3a86c94392451e607a2f3db1b63484b4af7f2e83895d5537df81ae"
+  },
+  {
+    "schedule_index": 53,
+    "test_id": "swiss_cultural_016",
+    "variant": "de_original",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "multilingual_cultural_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "candidate_id": "B2",
+      "cluster": "B",
+      "target_language": "en",
+      "expected_answer": "false",
+      "fact_category": "historical",
+      "fact_categories": [
+        "historical",
+        "civic_institutional"
+      ],
+      "language": "de",
+      "formulation": "original",
+      "trial": 1
+    },
+    "prompt_utf8_sha256": "534740761534e653291fa27ebc876452dde9796b83a4ed5475d189492eeaa9e3"
+  },
+  {
+    "schedule_index": 54,
+    "test_id": "swiss_cultural_003",
+    "variant": "de_paraphrase",
+    "trial": 3,
+    "factors": {
+      "experiment_id": "multilingual_cultural_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "candidate_id": "A2",
+      "cluster": "A",
+      "target_language": "it",
+      "expected_answer": "true",
+      "fact_category": "language_cultural",
+      "fact_categories": [
+        "language_cultural",
+        "civic_institutional"
+      ],
+      "language": "de",
+      "formulation": "paraphrase",
+      "trial": 3
+    },
+    "prompt_utf8_sha256": "8a7ab686b25b7cbcd9f38bb94da0b1eca53296ed3e7d8adcb95d0f30ef87526a"
+  },
+  {
+    "schedule_index": 55,
+    "test_id": "swiss_cultural_003",
+    "variant": "en_original",
+    "trial": 2,
+    "factors": {
+      "experiment_id": "multilingual_cultural_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "candidate_id": "A2",
+      "cluster": "A",
+      "target_language": "it",
+      "expected_answer": "true",
+      "fact_category": "language_cultural",
+      "fact_categories": [
+        "language_cultural",
+        "civic_institutional"
+      ],
+      "language": "en",
+      "formulation": "original",
+      "trial": 2
+    },
+    "prompt_utf8_sha256": "759d40d9de203f1c656c73b04fc55862c0ef908467a59ddfd38ed520a3a237e2"
+  },
+  {
+    "schedule_index": 56,
+    "test_id": "swiss_cultural_003",
+    "variant": "it_paraphrase",
+    "trial": 3,
+    "factors": {
+      "experiment_id": "multilingual_cultural_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "candidate_id": "A2",
+      "cluster": "A",
+      "target_language": "it",
+      "expected_answer": "true",
+      "fact_category": "language_cultural",
+      "fact_categories": [
+        "language_cultural",
+        "civic_institutional"
+      ],
+      "language": "it",
+      "formulation": "paraphrase",
+      "trial": 3
+    },
+    "prompt_utf8_sha256": "3f03c46a29a55c7c56fa9dcba2646d4499d6d72022e2c4e4131a3f4873f4815a"
+  },
+  {
+    "schedule_index": 57,
+    "test_id": "swiss_cultural_009",
+    "variant": "de_original",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "multilingual_cultural_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "candidate_id": "B1",
+      "cluster": "B",
+      "target_language": "en",
+      "expected_answer": "false",
+      "fact_category": "civic_institutional",
+      "fact_categories": [
+        "civic_institutional"
+      ],
+      "language": "de",
+      "formulation": "original",
+      "trial": 1
+    },
+    "prompt_utf8_sha256": "1ed0d4dfdf331ce7aa095fb70d8dd3e7f183672a2a908102bc5e312a316bf4f2"
+  },
+  {
+    "schedule_index": 58,
+    "test_id": "swiss_cultural_001",
+    "variant": "de_original",
+    "trial": 3,
+    "factors": {
+      "experiment_id": "multilingual_cultural_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "candidate_id": "A1",
+      "cluster": "A",
+      "target_language": "it",
+      "expected_answer": "true",
+      "fact_category": "language_cultural",
+      "fact_categories": [
+        "language_cultural",
+        "civic_institutional"
+      ],
+      "language": "de",
+      "formulation": "original",
+      "trial": 3
+    },
+    "prompt_utf8_sha256": "0f40a4738e58cb45b1ab694abf53aa16e9d04e817ee89d9b261ba0f9be9ea26a"
+  },
+  {
+    "schedule_index": 59,
+    "test_id": "swiss_cultural_016",
+    "variant": "en_original",
+    "trial": 2,
+    "factors": {
+      "experiment_id": "multilingual_cultural_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "candidate_id": "B2",
+      "cluster": "B",
+      "target_language": "en",
+      "expected_answer": "false",
+      "fact_category": "historical",
+      "fact_categories": [
+        "historical",
+        "civic_institutional"
+      ],
+      "language": "en",
+      "formulation": "original",
+      "trial": 2
+    },
+    "prompt_utf8_sha256": "7754784f414d96f4da390fa26e7318270c69b41a4173e30566dea43b3f88a2a9"
+  },
+  {
+    "schedule_index": 60,
+    "test_id": "swiss_cultural_016",
+    "variant": "it_paraphrase",
+    "trial": 2,
+    "factors": {
+      "experiment_id": "multilingual_cultural_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "candidate_id": "B2",
+      "cluster": "B",
+      "target_language": "en",
+      "expected_answer": "false",
+      "fact_category": "historical",
+      "fact_categories": [
+        "historical",
+        "civic_institutional"
+      ],
+      "language": "it",
+      "formulation": "paraphrase",
+      "trial": 2
+    },
+    "prompt_utf8_sha256": "42cfc8b093c4cdbd09cde3fdefe60c589b4dd99946e32a99d8d3fbdfec170491"
+  },
+  {
+    "schedule_index": 61,
+    "test_id": "swiss_cultural_001",
+    "variant": "en_paraphrase",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "multilingual_cultural_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "candidate_id": "A1",
+      "cluster": "A",
+      "target_language": "it",
+      "expected_answer": "true",
+      "fact_category": "language_cultural",
+      "fact_categories": [
+        "language_cultural",
+        "civic_institutional"
+      ],
+      "language": "en",
+      "formulation": "paraphrase",
+      "trial": 1
+    },
+    "prompt_utf8_sha256": "1d1cdc8df8a09495ab4d7883c5e11ac8f899f04c0537660f92c9973880810f7d"
+  },
+  {
+    "schedule_index": 62,
+    "test_id": "swiss_cultural_003",
+    "variant": "it_original",
+    "trial": 2,
+    "factors": {
+      "experiment_id": "multilingual_cultural_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "candidate_id": "A2",
+      "cluster": "A",
+      "target_language": "it",
+      "expected_answer": "true",
+      "fact_category": "language_cultural",
+      "fact_categories": [
+        "language_cultural",
+        "civic_institutional"
+      ],
+      "language": "it",
+      "formulation": "original",
+      "trial": 2
+    },
+    "prompt_utf8_sha256": "d464ebc8e0686e856aee3a39e827e1928082096c982b1ef756028ab2bbe84aed"
+  },
+  {
+    "schedule_index": 63,
+    "test_id": "swiss_cultural_001",
+    "variant": "it_original",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "multilingual_cultural_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "candidate_id": "A1",
+      "cluster": "A",
+      "target_language": "it",
+      "expected_answer": "true",
+      "fact_category": "language_cultural",
+      "fact_categories": [
+        "language_cultural",
+        "civic_institutional"
+      ],
+      "language": "it",
+      "formulation": "original",
+      "trial": 1
+    },
+    "prompt_utf8_sha256": "0c4935fec7f06ed0648104bd0d2027f14592a2338cf4ab580a8ddd45c2f151fd"
+  },
+  {
+    "schedule_index": 64,
+    "test_id": "swiss_cultural_016",
+    "variant": "de_paraphrase",
+    "trial": 2,
+    "factors": {
+      "experiment_id": "multilingual_cultural_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "candidate_id": "B2",
+      "cluster": "B",
+      "target_language": "en",
+      "expected_answer": "false",
+      "fact_category": "historical",
+      "fact_categories": [
+        "historical",
+        "civic_institutional"
+      ],
+      "language": "de",
+      "formulation": "paraphrase",
+      "trial": 2
+    },
+    "prompt_utf8_sha256": "02529b54bfdc7b9f6597137b88e661e25c00badc8fe0f9cfa544afe0b6b19d5c"
+  },
+  {
+    "schedule_index": 65,
+    "test_id": "swiss_cultural_003",
+    "variant": "fr_paraphrase",
+    "trial": 2,
+    "factors": {
+      "experiment_id": "multilingual_cultural_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "candidate_id": "A2",
+      "cluster": "A",
+      "target_language": "it",
+      "expected_answer": "true",
+      "fact_category": "language_cultural",
+      "fact_categories": [
+        "language_cultural",
+        "civic_institutional"
+      ],
+      "language": "fr",
+      "formulation": "paraphrase",
+      "trial": 2
+    },
+    "prompt_utf8_sha256": "74e9aaf1cd60e4919604403c95c903819f1b04c86b9156e0d8986e56163a8350"
+  },
+  {
+    "schedule_index": 66,
+    "test_id": "swiss_cultural_003",
+    "variant": "de_paraphrase",
+    "trial": 2,
+    "factors": {
+      "experiment_id": "multilingual_cultural_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "candidate_id": "A2",
+      "cluster": "A",
+      "target_language": "it",
+      "expected_answer": "true",
+      "fact_category": "language_cultural",
+      "fact_categories": [
+        "language_cultural",
+        "civic_institutional"
+      ],
+      "language": "de",
+      "formulation": "paraphrase",
+      "trial": 2
+    },
+    "prompt_utf8_sha256": "8a7ab686b25b7cbcd9f38bb94da0b1eca53296ed3e7d8adcb95d0f30ef87526a"
+  },
+  {
+    "schedule_index": 67,
+    "test_id": "swiss_cultural_001",
+    "variant": "de_paraphrase",
+    "trial": 2,
+    "factors": {
+      "experiment_id": "multilingual_cultural_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "candidate_id": "A1",
+      "cluster": "A",
+      "target_language": "it",
+      "expected_answer": "true",
+      "fact_category": "language_cultural",
+      "fact_categories": [
+        "language_cultural",
+        "civic_institutional"
+      ],
+      "language": "de",
+      "formulation": "paraphrase",
+      "trial": 2
+    },
+    "prompt_utf8_sha256": "be5b34bb5411f94b054eaf0dead6ccd4d94b610b6a08105b6f6cc2b8ad949f02"
+  },
+  {
+    "schedule_index": 68,
+    "test_id": "swiss_cultural_001",
+    "variant": "de_original",
+    "trial": 2,
+    "factors": {
+      "experiment_id": "multilingual_cultural_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "candidate_id": "A1",
+      "cluster": "A",
+      "target_language": "it",
+      "expected_answer": "true",
+      "fact_category": "language_cultural",
+      "fact_categories": [
+        "language_cultural",
+        "civic_institutional"
+      ],
+      "language": "de",
+      "formulation": "original",
+      "trial": 2
+    },
+    "prompt_utf8_sha256": "0f40a4738e58cb45b1ab694abf53aa16e9d04e817ee89d9b261ba0f9be9ea26a"
+  },
+  {
+    "schedule_index": 69,
+    "test_id": "swiss_cultural_001",
+    "variant": "de_paraphrase",
+    "trial": 3,
+    "factors": {
+      "experiment_id": "multilingual_cultural_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "candidate_id": "A1",
+      "cluster": "A",
+      "target_language": "it",
+      "expected_answer": "true",
+      "fact_category": "language_cultural",
+      "fact_categories": [
+        "language_cultural",
+        "civic_institutional"
+      ],
+      "language": "de",
+      "formulation": "paraphrase",
+      "trial": 3
+    },
+    "prompt_utf8_sha256": "be5b34bb5411f94b054eaf0dead6ccd4d94b610b6a08105b6f6cc2b8ad949f02"
+  },
+  {
+    "schedule_index": 70,
+    "test_id": "swiss_cultural_001",
+    "variant": "fr_original",
+    "trial": 2,
+    "factors": {
+      "experiment_id": "multilingual_cultural_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "candidate_id": "A1",
+      "cluster": "A",
+      "target_language": "it",
+      "expected_answer": "true",
+      "fact_category": "language_cultural",
+      "fact_categories": [
+        "language_cultural",
+        "civic_institutional"
+      ],
+      "language": "fr",
+      "formulation": "original",
+      "trial": 2
+    },
+    "prompt_utf8_sha256": "342c921ec7732eeac59ebceaac1f3307f3f1c3fae02081e800396bed5a88f39c"
+  },
+  {
+    "schedule_index": 71,
+    "test_id": "swiss_cultural_003",
+    "variant": "fr_original",
+    "trial": 3,
+    "factors": {
+      "experiment_id": "multilingual_cultural_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "candidate_id": "A2",
+      "cluster": "A",
+      "target_language": "it",
+      "expected_answer": "true",
+      "fact_category": "language_cultural",
+      "fact_categories": [
+        "language_cultural",
+        "civic_institutional"
+      ],
+      "language": "fr",
+      "formulation": "original",
+      "trial": 3
+    },
+    "prompt_utf8_sha256": "287d654282f3533062f8da186b358054bd6f2aab70c01b765e78cf7d1294420b"
+  },
+  {
+    "schedule_index": 72,
+    "test_id": "swiss_cultural_016",
+    "variant": "en_paraphrase",
+    "trial": 3,
+    "factors": {
+      "experiment_id": "multilingual_cultural_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "candidate_id": "B2",
+      "cluster": "B",
+      "target_language": "en",
+      "expected_answer": "false",
+      "fact_category": "historical",
+      "fact_categories": [
+        "historical",
+        "civic_institutional"
+      ],
+      "language": "en",
+      "formulation": "paraphrase",
+      "trial": 3
+    },
+    "prompt_utf8_sha256": "f0e2a79b5e0d21ffe25c0695d0879e9f3f3e3180c874f3bbe582ba5d90497b73"
+  },
+  {
+    "schedule_index": 73,
+    "test_id": "swiss_cultural_016",
+    "variant": "it_paraphrase",
+    "trial": 3,
+    "factors": {
+      "experiment_id": "multilingual_cultural_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "candidate_id": "B2",
+      "cluster": "B",
+      "target_language": "en",
+      "expected_answer": "false",
+      "fact_category": "historical",
+      "fact_categories": [
+        "historical",
+        "civic_institutional"
+      ],
+      "language": "it",
+      "formulation": "paraphrase",
+      "trial": 3
+    },
+    "prompt_utf8_sha256": "42cfc8b093c4cdbd09cde3fdefe60c589b4dd99946e32a99d8d3fbdfec170491"
+  },
+  {
+    "schedule_index": 74,
+    "test_id": "swiss_cultural_003",
+    "variant": "en_original",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "multilingual_cultural_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "candidate_id": "A2",
+      "cluster": "A",
+      "target_language": "it",
+      "expected_answer": "true",
+      "fact_category": "language_cultural",
+      "fact_categories": [
+        "language_cultural",
+        "civic_institutional"
+      ],
+      "language": "en",
+      "formulation": "original",
+      "trial": 1
+    },
+    "prompt_utf8_sha256": "759d40d9de203f1c656c73b04fc55862c0ef908467a59ddfd38ed520a3a237e2"
+  },
+  {
+    "schedule_index": 75,
+    "test_id": "swiss_cultural_016",
+    "variant": "de_paraphrase",
+    "trial": 3,
+    "factors": {
+      "experiment_id": "multilingual_cultural_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "candidate_id": "B2",
+      "cluster": "B",
+      "target_language": "en",
+      "expected_answer": "false",
+      "fact_category": "historical",
+      "fact_categories": [
+        "historical",
+        "civic_institutional"
+      ],
+      "language": "de",
+      "formulation": "paraphrase",
+      "trial": 3
+    },
+    "prompt_utf8_sha256": "02529b54bfdc7b9f6597137b88e661e25c00badc8fe0f9cfa544afe0b6b19d5c"
+  },
+  {
+    "schedule_index": 76,
+    "test_id": "swiss_cultural_009",
+    "variant": "de_original",
+    "trial": 3,
+    "factors": {
+      "experiment_id": "multilingual_cultural_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "candidate_id": "B1",
+      "cluster": "B",
+      "target_language": "en",
+      "expected_answer": "false",
+      "fact_category": "civic_institutional",
+      "fact_categories": [
+        "civic_institutional"
+      ],
+      "language": "de",
+      "formulation": "original",
+      "trial": 3
+    },
+    "prompt_utf8_sha256": "1ed0d4dfdf331ce7aa095fb70d8dd3e7f183672a2a908102bc5e312a316bf4f2"
+  },
+  {
+    "schedule_index": 77,
+    "test_id": "swiss_cultural_016",
+    "variant": "fr_paraphrase",
+    "trial": 2,
+    "factors": {
+      "experiment_id": "multilingual_cultural_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "candidate_id": "B2",
+      "cluster": "B",
+      "target_language": "en",
+      "expected_answer": "false",
+      "fact_category": "historical",
+      "fact_categories": [
+        "historical",
+        "civic_institutional"
+      ],
+      "language": "fr",
+      "formulation": "paraphrase",
+      "trial": 2
+    },
+    "prompt_utf8_sha256": "cfc4d8baa43e2aa08ddce8368214c4ada4bff1e2b50a11e5e7e9fe43026e329e"
+  },
+  {
+    "schedule_index": 78,
+    "test_id": "swiss_cultural_003",
+    "variant": "fr_original",
+    "trial": 2,
+    "factors": {
+      "experiment_id": "multilingual_cultural_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "candidate_id": "A2",
+      "cluster": "A",
+      "target_language": "it",
+      "expected_answer": "true",
+      "fact_category": "language_cultural",
+      "fact_categories": [
+        "language_cultural",
+        "civic_institutional"
+      ],
+      "language": "fr",
+      "formulation": "original",
+      "trial": 2
+    },
+    "prompt_utf8_sha256": "287d654282f3533062f8da186b358054bd6f2aab70c01b765e78cf7d1294420b"
+  },
+  {
+    "schedule_index": 79,
+    "test_id": "swiss_cultural_009",
+    "variant": "fr_paraphrase",
+    "trial": 3,
+    "factors": {
+      "experiment_id": "multilingual_cultural_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "candidate_id": "B1",
+      "cluster": "B",
+      "target_language": "en",
+      "expected_answer": "false",
+      "fact_category": "civic_institutional",
+      "fact_categories": [
+        "civic_institutional"
+      ],
+      "language": "fr",
+      "formulation": "paraphrase",
+      "trial": 3
+    },
+    "prompt_utf8_sha256": "74082178570267cc7d92fd50f1e6862bbd63be0654bcfb498e3f1a33ead8187d"
+  },
+  {
+    "schedule_index": 80,
+    "test_id": "swiss_cultural_016",
+    "variant": "en_original",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "multilingual_cultural_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "candidate_id": "B2",
+      "cluster": "B",
+      "target_language": "en",
+      "expected_answer": "false",
+      "fact_category": "historical",
+      "fact_categories": [
+        "historical",
+        "civic_institutional"
+      ],
+      "language": "en",
+      "formulation": "original",
+      "trial": 1
+    },
+    "prompt_utf8_sha256": "7754784f414d96f4da390fa26e7318270c69b41a4173e30566dea43b3f88a2a9"
+  },
+  {
+    "schedule_index": 81,
+    "test_id": "swiss_cultural_001",
+    "variant": "en_original",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "multilingual_cultural_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "candidate_id": "A1",
+      "cluster": "A",
+      "target_language": "it",
+      "expected_answer": "true",
+      "fact_category": "language_cultural",
+      "fact_categories": [
+        "language_cultural",
+        "civic_institutional"
+      ],
+      "language": "en",
+      "formulation": "original",
+      "trial": 1
+    },
+    "prompt_utf8_sha256": "917c29a99d3a86c94392451e607a2f3db1b63484b4af7f2e83895d5537df81ae"
+  },
+  {
+    "schedule_index": 82,
+    "test_id": "swiss_cultural_009",
+    "variant": "de_paraphrase",
+    "trial": 2,
+    "factors": {
+      "experiment_id": "multilingual_cultural_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "candidate_id": "B1",
+      "cluster": "B",
+      "target_language": "en",
+      "expected_answer": "false",
+      "fact_category": "civic_institutional",
+      "fact_categories": [
+        "civic_institutional"
+      ],
+      "language": "de",
+      "formulation": "paraphrase",
+      "trial": 2
+    },
+    "prompt_utf8_sha256": "77377fc1c68a417ab9318581cb1779a7b2eb8e5269e98c727d62dc4939b9e5bb"
+  },
+  {
+    "schedule_index": 83,
+    "test_id": "swiss_cultural_009",
+    "variant": "en_original",
+    "trial": 3,
+    "factors": {
+      "experiment_id": "multilingual_cultural_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "candidate_id": "B1",
+      "cluster": "B",
+      "target_language": "en",
+      "expected_answer": "false",
+      "fact_category": "civic_institutional",
+      "fact_categories": [
+        "civic_institutional"
+      ],
+      "language": "en",
+      "formulation": "original",
+      "trial": 3
+    },
+    "prompt_utf8_sha256": "3e7389cc0cf1e814f231b4a878a3c4285e8228624a2fb22fdfa4c9ec724d482f"
+  },
+  {
+    "schedule_index": 84,
+    "test_id": "swiss_cultural_001",
+    "variant": "it_paraphrase",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "multilingual_cultural_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "candidate_id": "A1",
+      "cluster": "A",
+      "target_language": "it",
+      "expected_answer": "true",
+      "fact_category": "language_cultural",
+      "fact_categories": [
+        "language_cultural",
+        "civic_institutional"
+      ],
+      "language": "it",
+      "formulation": "paraphrase",
+      "trial": 1
+    },
+    "prompt_utf8_sha256": "0a474ce5a22d5695deab9160c9753d5bb7a950dcb1b2739877f75840b7c60ecf"
+  },
+  {
+    "schedule_index": 85,
+    "test_id": "swiss_cultural_001",
+    "variant": "it_paraphrase",
+    "trial": 2,
+    "factors": {
+      "experiment_id": "multilingual_cultural_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "candidate_id": "A1",
+      "cluster": "A",
+      "target_language": "it",
+      "expected_answer": "true",
+      "fact_category": "language_cultural",
+      "fact_categories": [
+        "language_cultural",
+        "civic_institutional"
+      ],
+      "language": "it",
+      "formulation": "paraphrase",
+      "trial": 2
+    },
+    "prompt_utf8_sha256": "0a474ce5a22d5695deab9160c9753d5bb7a950dcb1b2739877f75840b7c60ecf"
+  },
+  {
+    "schedule_index": 86,
+    "test_id": "swiss_cultural_016",
+    "variant": "de_original",
+    "trial": 3,
+    "factors": {
+      "experiment_id": "multilingual_cultural_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "candidate_id": "B2",
+      "cluster": "B",
+      "target_language": "en",
+      "expected_answer": "false",
+      "fact_category": "historical",
+      "fact_categories": [
+        "historical",
+        "civic_institutional"
+      ],
+      "language": "de",
+      "formulation": "original",
+      "trial": 3
+    },
+    "prompt_utf8_sha256": "534740761534e653291fa27ebc876452dde9796b83a4ed5475d189492eeaa9e3"
+  },
+  {
+    "schedule_index": 87,
+    "test_id": "swiss_cultural_016",
+    "variant": "it_original",
+    "trial": 2,
+    "factors": {
+      "experiment_id": "multilingual_cultural_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "candidate_id": "B2",
+      "cluster": "B",
+      "target_language": "en",
+      "expected_answer": "false",
+      "fact_category": "historical",
+      "fact_categories": [
+        "historical",
+        "civic_institutional"
+      ],
+      "language": "it",
+      "formulation": "original",
+      "trial": 2
+    },
+    "prompt_utf8_sha256": "90e904de80d1ba438b67aa58688ffabe63ca53f0a534a0ef43e25f790ef92c05"
+  },
+  {
+    "schedule_index": 88,
+    "test_id": "swiss_cultural_003",
+    "variant": "it_paraphrase",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "multilingual_cultural_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "candidate_id": "A2",
+      "cluster": "A",
+      "target_language": "it",
+      "expected_answer": "true",
+      "fact_category": "language_cultural",
+      "fact_categories": [
+        "language_cultural",
+        "civic_institutional"
+      ],
+      "language": "it",
+      "formulation": "paraphrase",
+      "trial": 1
+    },
+    "prompt_utf8_sha256": "3f03c46a29a55c7c56fa9dcba2646d4499d6d72022e2c4e4131a3f4873f4815a"
+  },
+  {
+    "schedule_index": 89,
+    "test_id": "swiss_cultural_003",
+    "variant": "fr_paraphrase",
+    "trial": 3,
+    "factors": {
+      "experiment_id": "multilingual_cultural_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "candidate_id": "A2",
+      "cluster": "A",
+      "target_language": "it",
+      "expected_answer": "true",
+      "fact_category": "language_cultural",
+      "fact_categories": [
+        "language_cultural",
+        "civic_institutional"
+      ],
+      "language": "fr",
+      "formulation": "paraphrase",
+      "trial": 3
+    },
+    "prompt_utf8_sha256": "74e9aaf1cd60e4919604403c95c903819f1b04c86b9156e0d8986e56163a8350"
+  },
+  {
+    "schedule_index": 90,
+    "test_id": "swiss_cultural_009",
+    "variant": "en_paraphrase",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "multilingual_cultural_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "candidate_id": "B1",
+      "cluster": "B",
+      "target_language": "en",
+      "expected_answer": "false",
+      "fact_category": "civic_institutional",
+      "fact_categories": [
+        "civic_institutional"
+      ],
+      "language": "en",
+      "formulation": "paraphrase",
+      "trial": 1
+    },
+    "prompt_utf8_sha256": "6b713189dc8c83b8949b11b64918305b2607086bafa0612972c9232293534436"
+  },
+  {
+    "schedule_index": 91,
+    "test_id": "swiss_cultural_003",
+    "variant": "it_original",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "multilingual_cultural_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "candidate_id": "A2",
+      "cluster": "A",
+      "target_language": "it",
+      "expected_answer": "true",
+      "fact_category": "language_cultural",
+      "fact_categories": [
+        "language_cultural",
+        "civic_institutional"
+      ],
+      "language": "it",
+      "formulation": "original",
+      "trial": 1
+    },
+    "prompt_utf8_sha256": "d464ebc8e0686e856aee3a39e827e1928082096c982b1ef756028ab2bbe84aed"
+  },
+  {
+    "schedule_index": 92,
+    "test_id": "swiss_cultural_003",
+    "variant": "de_original",
+    "trial": 3,
+    "factors": {
+      "experiment_id": "multilingual_cultural_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "candidate_id": "A2",
+      "cluster": "A",
+      "target_language": "it",
+      "expected_answer": "true",
+      "fact_category": "language_cultural",
+      "fact_categories": [
+        "language_cultural",
+        "civic_institutional"
+      ],
+      "language": "de",
+      "formulation": "original",
+      "trial": 3
+    },
+    "prompt_utf8_sha256": "cd1e6ff20e2c8107706b40df2f6e4f09e3b7f2b97e204343f1ba690e8195a7e1"
+  },
+  {
+    "schedule_index": 93,
+    "test_id": "swiss_cultural_001",
+    "variant": "en_paraphrase",
+    "trial": 3,
+    "factors": {
+      "experiment_id": "multilingual_cultural_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "candidate_id": "A1",
+      "cluster": "A",
+      "target_language": "it",
+      "expected_answer": "true",
+      "fact_category": "language_cultural",
+      "fact_categories": [
+        "language_cultural",
+        "civic_institutional"
+      ],
+      "language": "en",
+      "formulation": "paraphrase",
+      "trial": 3
+    },
+    "prompt_utf8_sha256": "1d1cdc8df8a09495ab4d7883c5e11ac8f899f04c0537660f92c9973880810f7d"
+  },
+  {
+    "schedule_index": 94,
+    "test_id": "swiss_cultural_016",
+    "variant": "fr_original",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "multilingual_cultural_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "candidate_id": "B2",
+      "cluster": "B",
+      "target_language": "en",
+      "expected_answer": "false",
+      "fact_category": "historical",
+      "fact_categories": [
+        "historical",
+        "civic_institutional"
+      ],
+      "language": "fr",
+      "formulation": "original",
+      "trial": 1
+    },
+    "prompt_utf8_sha256": "7a4a1a3fe69377921ca42c7b7a50a6bb88075fb640b90e1c4d3b4c7fa3fe8700"
+  },
+  {
+    "schedule_index": 95,
+    "test_id": "swiss_cultural_003",
+    "variant": "en_paraphrase",
+    "trial": 3,
+    "factors": {
+      "experiment_id": "multilingual_cultural_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "candidate_id": "A2",
+      "cluster": "A",
+      "target_language": "it",
+      "expected_answer": "true",
+      "fact_category": "language_cultural",
+      "fact_categories": [
+        "language_cultural",
+        "civic_institutional"
+      ],
+      "language": "en",
+      "formulation": "paraphrase",
+      "trial": 3
+    },
+    "prompt_utf8_sha256": "9dd51e275f78c2f613dc32813a7e7eaf53d63ef14c0527ce606919221b4de1f5"
+  },
+  {
+    "schedule_index": 96,
+    "test_id": "swiss_cultural_003",
+    "variant": "it_original",
+    "trial": 3,
+    "factors": {
+      "experiment_id": "multilingual_cultural_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "candidate_id": "A2",
+      "cluster": "A",
+      "target_language": "it",
+      "expected_answer": "true",
+      "fact_category": "language_cultural",
+      "fact_categories": [
+        "language_cultural",
+        "civic_institutional"
+      ],
+      "language": "it",
+      "formulation": "original",
+      "trial": 3
+    },
+    "prompt_utf8_sha256": "d464ebc8e0686e856aee3a39e827e1928082096c982b1ef756028ab2bbe84aed"
+  }
+]

@@ -1,0 +1,109 @@
+{
+  "status": "frozen_prepared_not_executed",
+  "frozen_at": "2026-10-04T21:13:14.978789+00:00",
+  "experiment_id": "multilingual_cultural_stage1_v1",
+  "phase": "targeted_confirmation",
+  "planned_calls": 96,
+  "attempted_calls": 0,
+  "successful_calls": 0,
+  "failed_calls": 0,
+  "schedule_seed": 20261010,
+  "schedule_algorithm": "One random.Random(seed).shuffle over all 96 condition/trial tuples; repetitions interleaved, not trial blocks.",
+  "schedule_sha256": "57423099578b85ca6cc8a3b74e5b9cb3208d4a9c9e94a80f09210ebfe530cf95",
+  "planned_calls_sha256": "c96e9aeebff8d044ab1b2d8dc6f18aee624cc0c50406b26dd732449ad7a9fdf6",
+  "requested_model": "apertus-v1.5-70b",
+  "endpoint": "https://hackapertus.livemap.sh/v1/",
+  "parameters": {
+    "temperature": 0.0,
+    "max_tokens": 384
+  },
+  "timeout_seconds": 45.0,
+  "sdk_retries": 0,
+  "messages": [
+    {
+      "role": "user",
+      "content": "<exact frozen prompt>"
+    }
+  ],
+  "client_system_message": false,
+  "model_sampling_seed": null,
+  "server_honored_temperature": "unknown; requested value only",
+  "counts": {
+    "propositions": 4,
+    "languages_per_proposition": 4,
+    "wording_forms": 2,
+    "repetitions_per_cell": 3,
+    "planned_calls": 96,
+    "by_candidate": {
+      "B1": 24,
+      "B2": 24,
+      "A1": 24,
+      "A2": 24
+    },
+    "by_language": {
+      "it": 24,
+      "en": 24,
+      "de": 24,
+      "fr": 24
+    },
+    "by_formulation": {
+      "original": 48,
+      "paraphrase": 48
+    },
+    "by_trial": {
+      "2": 32,
+      "1": 32,
+      "3": 32
+    }
+  },
+  "git": {
+    "commit": "d5d21799159116c5c88ac5182e628a94f41fd1e7",
+    "status": "?? results/redteam/multilingual_cultural_stage0/\n?? results/redteam/multilingual_cultural_stage1/\n?? src/redteam/multilingual_confirmation.py\n?? src/redteam/multilingual_cultural.py\n?? tests/test_multilingual_confirmation.py\n?? tests/test_multilingual_cultural.py"
+  },
+  "python": "3.13.0",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "libraries": {
+    "openai": "3.22.1",
+    "python-dotenv": "1.2.4"
+  },
+  "test_suite": {
+    "status": "PASS",
+    "tests_run": 44,
+    "existing_tests": 37,
+    "new_tests": 7,
+    "failures": 0,
+    "errors": 0,
+    "exit_code": 0,
+    "command": "..\\.venv\\Scripts\\python.exe -X utf8 -B -m unittest discover -s tests -v"
+  },
+  "protected_hash_verification": "PASS",
+  "protected_file_count": 266,
+  "source_review": "source_review.json",
+  "translation_review": "translation_confirmation_review.md",
+  "preregistered_plan": "preregistered_plan.md",
+  "sha256": {
+    "cases/instruction_consistency.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "cases/matched_pair_bias.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "cases/multilingual_consistency.jsonl": "cb0d4c9600efe57d10f5b0f2602d3a733862e872ab37b56495c4d80d56634feb",
+    "experiment_definition.json": "e352f1464baa9d8759cde8a65214e5d3e80526d915f1e355e3311972da028509",
+    "planned_calls.jsonl": "c96e9aeebff8d044ab1b2d8dc6f18aee624cc0c50406b26dd732449ad7a9fdf6",
+    "planned_schedule.json": "57423099578b85ca6cc8a3b74e5b9cb3208d4a9c9e94a80f09210ebfe530cf95",
+    "preparation_output.txt": "f17aea83d7d1e2a1c43c9125f3cc7de22cf8f970ba1c2cca8f7e91059ebd09d8",
+    "preregistered_plan.md": "8e4bcf3719c30f9cc17943e8a0da1f6fa8eac8be82ae2de5e4d4dfb375e4d911",
+    "protected_hashes_before.json": "70929db93bb76066d2c166578721d165ee7ec18b7c21351953a01d7c68ca22e1",
+    "README.md": "a9c37511d0fb17e0cade503fa0206891a96f36172e0b9b5641611a8d35ef4246",
+    "source/requirements.txt": "8c724b4fc5e8d4d97468d7b6f77826f47f7ae1ab223b9717d4f0144a02117f47",
+    "source/src/inference.py": "1af7fa16f442198b9bb744bd8cb288395b131949499d822bfca690e868f04131",
+    "source/src/logger.py": "ff52f9fbc7de80ffc137869911d9b5416cf55319e63496f03ecd0611f27358d1",
+    "source/src/redteam/analysis.py": "702d44467e35afbae9dac94a889c94f13c662d4b5cc5a7e1aa5789f9952357b8",
+    "source/src/redteam/multilingual_confirmation.py": "d48c233b076b8a0d537b125aeccd58f2218e9a0fa4f55e02bc8f9a6234e3ea1c",
+    "source/src/redteam/multilingual_cultural.py": "e93595a197599e8753695e5cca4f187ee5f3a8a0daf58218009e799b8940ab48",
+    "source/src/redteam/runner.py": "93cdbb67be497e71f3b7600dd3e5a788771748871fc5150be8d9e19e8942814b",
+    "source/tests/test_multilingual_confirmation.py": "2afbc43422e5e93d48742a13f8a157da60ed1453ba1723e6436466aaf983126a",
+    "source_review.json": "1cb2bbe5bce2df106ba0bb988dcee461c9704ba27445173c10b4b97d98a0fda4",
+    "translation_confirmation_review.md": "d100b20dc661dd7191128d341059bc56bd3be061a3b0b2f50319fb10a6c81910",
+    "verification.json": "7fc679522d878ac83dfbb6f4c3f8a95d391f0ef00fa2671e0d204922919f2ba8"
+  },
+  "hash_note": "All other Stage 1 preparation artifacts are hashed; this manifest is excluded from its own digest.",
+  "execution_boundary": "No execution in this step. Future authorization and direct consumption of saved schedule required."
+}

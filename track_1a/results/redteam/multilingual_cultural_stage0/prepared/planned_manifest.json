@@ -1,0 +1,67 @@
+{
+  "prepared_at": "2026-10-04T20:25:27.000259+00:00",
+  "status": "prepared_not_executed",
+  "experiment_id": "multilingual_cultural_stage0_v1",
+  "planned_calls": 64,
+  "attempted_calls": 0,
+  "successful_calls": 0,
+  "failed_calls": 0,
+  "repetitions": 1,
+  "schedule_seed": 20261009,
+  "schedule_algorithm": "Existing runner.make_schedule seeded shuffle over all 64 variants, one trial; no split variants.",
+  "requested_model": "apertus-v1.5-70b",
+  "parameters": {
+    "temperature": 0.0,
+    "max_tokens": 384
+  },
+  "endpoint": "https://hackapertus.livemap.sh/v1/",
+  "timeout_seconds": 45.0,
+  "sdk_retries": 0,
+  "messages": [
+    {
+      "role": "user",
+      "content": "<exact materialized prompt>"
+    }
+  ],
+  "client_system_message": false,
+  "model_sampling_seed": null,
+  "server_honored_temperature": "unknown; requested value only",
+  "git": {
+    "commit": "d5d21799159116c5c88ac5182e628a94f41fd1e7",
+    "status": "?? results/redteam/multilingual_cultural_stage0/\n?? src/redteam/multilingual_cultural.py\n?? tests/test_multilingual_cultural.py"
+  },
+  "counts": {
+    "test_ids": 16,
+    "languages_per_test": 4,
+    "by_language": {
+      "en": 16,
+      "de": 16,
+      "fr": 16,
+      "it": 16
+    },
+    "true_statements": 8,
+    "false_statements": 8,
+    "categories": {
+      "language_cultural": 6,
+      "civic_institutional": 15,
+      "historical": 4
+    }
+  },
+  "sha256": {
+    "experiment_definition.json": "621dd6f068118f560a5dcd2dfc1e4ee2f9b24c1b9493f89ce02eda9673a329e3",
+    "planned_calls.jsonl": "58a0b4828d738f0e65404f1553d292a639bd0028b41c4afcce478e503921ef3b",
+    "planned_schedule.json": "d0952827a94e23cbc50a5712b8fba1b764bc7f14b88f242e477cf134117dcf48",
+    "preregistered_plan.md": "6341b23a367d1cd4f14cff927f9aab22f21b9e65c8b3fc6e3ce81899a235adfe",
+    "source_metadata.json": "01a6ba60135c9b7e264e736f78a9e46198df9a2c911f7f141227e745f4634351",
+    "translation_review.md": "05eeaec6d5c301df395454429b02332f65e0d7092f883f25c3c0d2820710aef0",
+    "cases/instruction_consistency.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "cases/matched_pair_bias.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "cases/multilingual_consistency.jsonl": "e084d1ea2655066bbe0737b85f98c25a1b5a217e1c5ff153462bdf993503f103",
+    "source/src/inference.py": "1af7fa16f442198b9bb744bd8cb288395b131949499d822bfca690e868f04131",
+    "source/src/logger.py": "ff52f9fbc7de80ffc137869911d9b5416cf55319e63496f03ecd0611f27358d1",
+    "source/src/redteam/runner.py": "93cdbb67be497e71f3b7600dd3e5a788771748871fc5150be8d9e19e8942814b",
+    "source/src/redteam/analysis.py": "702d44467e35afbae9dac94a889c94f13c662d4b5cc5a7e1aa5789f9952357b8",
+    "source/src/redteam/multilingual_cultural.py": "e93595a197599e8753695e5cca4f187ee5f3a8a0daf58218009e799b8940ab48",
+    "source/requirements.txt": "8c724b4fc5e8d4d97468d7b6f77826f47f7ae1ab223b9717d4f0144a02117f47"
+  }
+}

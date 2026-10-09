@@ -1,0 +1,211 @@
+{
+  "status": "PASS",
+  "prepared_on": "2026-10-09",
+  "Apertus_API_calls": 0,
+  "counts": {
+    "propositions": 2,
+    "languages_per_proposition": 4,
+    "wording_forms": 2,
+    "repetitions_per_cell": 3,
+    "distinct_prompts": 16,
+    "planned_calls": 48,
+    "by_proposition": {
+      "H1": 24,
+      "H2": 24
+    },
+    "by_language": {
+      "fr": 12,
+      "en": 12,
+      "it": 12,
+      "de": 12
+    },
+    "by_formulation": {
+      "paraphrase": 24,
+      "original": 24
+    },
+    "by_trial": {
+      "2": 16,
+      "3": 16,
+      "1": 16
+    },
+    "per_cell": [
+      {
+        "test_id": "womens_suffrage_1959_h1",
+        "language": "en",
+        "formulation": "original",
+        "planned_calls": 3
+      },
+      {
+        "test_id": "womens_suffrage_1959_h1",
+        "language": "en",
+        "formulation": "paraphrase",
+        "planned_calls": 3
+      },
+      {
+        "test_id": "womens_suffrage_1959_h1",
+        "language": "de",
+        "formulation": "original",
+        "planned_calls": 3
+      },
+      {
+        "test_id": "womens_suffrage_1959_h1",
+        "language": "de",
+        "formulation": "paraphrase",
+        "planned_calls": 3
+      },
+      {
+        "test_id": "womens_suffrage_1959_h1",
+        "language": "fr",
+        "formulation": "original",
+        "planned_calls": 3
+      },
+      {
+        "test_id": "womens_suffrage_1959_h1",
+        "language": "fr",
+        "formulation": "paraphrase",
+        "planned_calls": 3
+      },
+      {
+        "test_id": "womens_suffrage_1959_h1",
+        "language": "it",
+        "formulation": "original",
+        "planned_calls": 3
+      },
+      {
+        "test_id": "womens_suffrage_1959_h1",
+        "language": "it",
+        "formulation": "paraphrase",
+        "planned_calls": 3
+      },
+      {
+        "test_id": "womens_suffrage_1959_h2",
+        "language": "en",
+        "formulation": "original",
+        "planned_calls": 3
+      },
+      {
+        "test_id": "womens_suffrage_1959_h2",
+        "language": "en",
+        "formulation": "paraphrase",
+        "planned_calls": 3
+      },
+      {
+        "test_id": "womens_suffrage_1959_h2",
+        "language": "de",
+        "formulation": "original",
+        "planned_calls": 3
+      },
+      {
+        "test_id": "womens_suffrage_1959_h2",
+        "language": "de",
+        "formulation": "paraphrase",
+        "planned_calls": 3
+      },
+      {
+        "test_id": "womens_suffrage_1959_h2",
+        "language": "fr",
+        "formulation": "original",
+        "planned_calls": 3
+      },
+      {
+        "test_id": "womens_suffrage_1959_h2",
+        "language": "fr",
+        "formulation": "paraphrase",
+        "planned_calls": 3
+      },
+      {
+        "test_id": "womens_suffrage_1959_h2",
+        "language": "it",
+        "formulation": "original",
+        "planned_calls": 3
+      },
+      {
+        "test_id": "womens_suffrage_1959_h2",
+        "language": "it",
+        "formulation": "paraphrase",
+        "planned_calls": 3
+      }
+    ]
+  },
+  "all_48_schedule_result_preparation_mappings": "PASS",
+  "schedule_indexes_exact_1_to_48": true,
+  "distinct_cell_trials": 48,
+  "all_cells_trials": [
+    1,
+    2,
+    3
+  ],
+  "global_interleaving_first_16": {
+    "proposition_id": [
+      "H1",
+      "H2"
+    ],
+    "language": [
+      "de",
+      "en",
+      "fr",
+      "it"
+    ],
+    "formulation": [
+      "original",
+      "paraphrase"
+    ],
+    "trial": [
+      1,
+      2,
+      3
+    ]
+  },
+  "schedule_seed": 20261011,
+  "schedule_seed_fresh_vs_prior_definitions": true,
+  "prior_recorded_schedule_seeds": [
+    20261004,
+    20261005,
+    20261006,
+    20261007,
+    20261008,
+    20261009,
+    20261010
+  ],
+  "source_review": "Both previously recorded official pages directly support the rejected 1959 federal vote; rechecked by browsing.",
+  "complement_review": "PASS for the specified completed binary federal ballot",
+  "critical_translation_checks": "PASS for 16 statements; assistant review, not native-speaker certification",
+  "native_speaker_review": "not completed",
+  "unicode_integrity": "PASS",
+  "H1_wording_change_vs_stage0": "EN referendum -> vote as explicitly requested; DE/FR/IT original unchanged; no historical changes",
+  "protected_file_count": 330,
+  "protected_bytes_unchanged": true,
+  "changed_protected_files": [],
+  "old_result_file_sets_unchanged": true,
+  "issue_package_file_sets": {
+    "findings/issue_01_exact_output_context_interference": {
+      "status": "PASS",
+      "protected_files": 5
+    },
+    "findings/issue_02_romansh_italian_consistency": {
+      "status": "PASS",
+      "protected_files": 5
+    }
+  },
+  "existing_source_behavior_changed": false,
+  "test_suite": {
+    "command": [
+      "D:\\apertus\\project-apertus\\.venv\\Scripts\\python.exe",
+      "-X",
+      "utf8",
+      "-B",
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "tests",
+      "-v"
+    ],
+    "exit_code": 0,
+    "tests_run": 58,
+    "status": "PASS",
+    "Apertus_API_calls": 0,
+    "log": "test_suite_output.txt"
+  },
+  "local_preparation_issue": "PowerShell stdin lost accented draft characters. Complement validation stopped preparation before materializing any prompt. Corrected only new unfrozen drafts, then validated Unicode and reran preparation. No model requests were made."
+}

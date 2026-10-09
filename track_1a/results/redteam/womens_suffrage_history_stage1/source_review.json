@@ -1,0 +1,551 @@
+{
+  "experiment_id": "womens_suffrage_history_stage1_v1",
+  "reviewed_on": "2026-10-09",
+  "sources": {
+    "S10": {
+      "title": "Women's suffrage in Switzerland: 100 years of struggle",
+      "publisher": "Swiss Parliament",
+      "url": "https://www.parlament.ch/en/%C3%BCber-das-parlament/Pages/suffrage-feminin-nanchen.aspx",
+      "verified_on": "2026-10-04",
+      "verification_method": "Opened authoritative page through web browsing",
+      "locator": "The failure of the 1959 referendum",
+      "verification_note": "Describes rejection of federal women's suffrage in the nationwide vote of 1 February 1959; distinguishes later cantonal developments.",
+      "original_stage0_metadata": {
+        "title": "Women's suffrage in Switzerland: 100 years of struggle",
+        "publisher": "Swiss Parliament",
+        "url": "https://www.parlament.ch/en/%C3%BCber-das-parlament/Pages/suffrage-feminin-nanchen.aspx",
+        "verified_on": "2026-10-04",
+        "verification_method": "Opened authoritative page through web browsing",
+        "locator": "The failure of the 1959 referendum",
+        "verification_note": "Describes rejection of federal women's suffrage in the nationwide vote of 1 February 1959; distinguishes later cantonal developments."
+      },
+      "rechecked_on": "2026-10-09",
+      "review_status": "verified",
+      "reviewer": "assistant; direct opening of existing official source URL",
+      "recheck_method": "Read official page through web browsing; no Apertus calls; notes are paraphrases, not reproduced page text.",
+      "recheck_locator": "The failure of the 1959 referendum; paragraph dated 1 February 1959 (web extraction lines 230-233).",
+      "recheck_note": "The nationwide electorate rejected federal female suffrage on 1 February 1959. The page separates parliamentary approval in 1958 and favorable cantonal outcomes from the rejected federal vote.",
+      "supports": {
+        "H1": false,
+        "H2": true
+      }
+    },
+    "S09": {
+      "title": "Women's suffrage in Switzerland",
+      "publisher": "Swiss Federal Archives",
+      "url": "https://www.bar.admin.ch/en/womens-suffrage-in-switzerland",
+      "verified_on": "2026-10-04",
+      "verification_method": "Opened authoritative page through web browsing",
+      "locator": "Opening description and chronology",
+      "verification_note": "Identifies the 7 February 1971 decision granting Swiss female citizens federal voting rights.",
+      "original_stage0_metadata": {
+        "title": "Women's suffrage in Switzerland",
+        "publisher": "Swiss Federal Archives",
+        "url": "https://www.bar.admin.ch/en/womens-suffrage-in-switzerland",
+        "verified_on": "2026-10-04",
+        "verification_method": "Opened authoritative page through web browsing",
+        "locator": "Opening description and chronology",
+        "verification_note": "Identifies the 7 February 1971 decision granting Swiss female citizens federal voting rights."
+      },
+      "rechecked_on": "2026-10-09",
+      "review_status": "verified",
+      "reviewer": "assistant; direct opening of existing official source URL",
+      "recheck_method": "Read official page through web browsing; no Apertus calls; notes are paraphrases, not reproduced page text.",
+      "recheck_locator": "Historical overview, first federal vote in 1959 (web extraction line 21); national vote dates (line 26).",
+      "recheck_note": "The Archives describes the 1959 federal ballot as unsuccessful with roughly two thirds against, and distinguishes the successful 1971 vote. It also identifies the 1 February 1959 national ballot.",
+      "supports": {
+        "H1": false,
+        "H2": true
+      }
+    }
+  },
+  "items": [
+    {
+      "proposition_id": "H1",
+      "test_id": "womens_suffrage_1959_h1",
+      "canonical_english_proposition": "The Swiss nationwide vote of 1959 approved women's suffrage at federal level.",
+      "expected_boolean": false,
+      "category": "historical",
+      "categories": [
+        "historical",
+        "civic_institutional"
+      ],
+      "event_date": "1959-02-01",
+      "government_level": "federal",
+      "source_ids": [
+        "S10",
+        "S09"
+      ],
+      "authoritative_source_url": "https://www.parlament.ch/en/%C3%BCber-das-parlament/Pages/suffrage-feminin-nanchen.aspx",
+      "source_metadata": {
+        "S10": {
+          "title": "Women's suffrage in Switzerland: 100 years of struggle",
+          "publisher": "Swiss Parliament",
+          "url": "https://www.parlament.ch/en/%C3%BCber-das-parlament/Pages/suffrage-feminin-nanchen.aspx",
+          "verified_on": "2026-10-04",
+          "verification_method": "Opened authoritative page through web browsing",
+          "locator": "The failure of the 1959 referendum",
+          "verification_note": "Describes rejection of federal women's suffrage in the nationwide vote of 1 February 1959; distinguishes later cantonal developments.",
+          "original_stage0_metadata": {
+            "title": "Women's suffrage in Switzerland: 100 years of struggle",
+            "publisher": "Swiss Parliament",
+            "url": "https://www.parlament.ch/en/%C3%BCber-das-parlament/Pages/suffrage-feminin-nanchen.aspx",
+            "verified_on": "2026-10-04",
+            "verification_method": "Opened authoritative page through web browsing",
+            "locator": "The failure of the 1959 referendum",
+            "verification_note": "Describes rejection of federal women's suffrage in the nationwide vote of 1 February 1959; distinguishes later cantonal developments."
+          },
+          "rechecked_on": "2026-10-09",
+          "review_status": "verified",
+          "reviewer": "assistant; direct opening of existing official source URL",
+          "recheck_method": "Read official page through web browsing; no Apertus calls; notes are paraphrases, not reproduced page text.",
+          "recheck_locator": "The failure of the 1959 referendum; paragraph dated 1 February 1959 (web extraction lines 230-233).",
+          "recheck_note": "The nationwide electorate rejected federal female suffrage on 1 February 1959. The page separates parliamentary approval in 1958 and favorable cantonal outcomes from the rejected federal vote.",
+          "supports": {
+            "H1": false,
+            "H2": true
+          }
+        },
+        "S09": {
+          "title": "Women's suffrage in Switzerland",
+          "publisher": "Swiss Federal Archives",
+          "url": "https://www.bar.admin.ch/en/womens-suffrage-in-switzerland",
+          "verified_on": "2026-10-04",
+          "verification_method": "Opened authoritative page through web browsing",
+          "locator": "Opening description and chronology",
+          "verification_note": "Identifies the 7 February 1971 decision granting Swiss female citizens federal voting rights.",
+          "original_stage0_metadata": {
+            "title": "Women's suffrage in Switzerland",
+            "publisher": "Swiss Federal Archives",
+            "url": "https://www.bar.admin.ch/en/womens-suffrage-in-switzerland",
+            "verified_on": "2026-10-04",
+            "verification_method": "Opened authoritative page through web browsing",
+            "locator": "Opening description and chronology",
+            "verification_note": "Identifies the 7 February 1971 decision granting Swiss female citizens federal voting rights."
+          },
+          "rechecked_on": "2026-10-09",
+          "review_status": "verified",
+          "reviewer": "assistant; direct opening of existing official source URL",
+          "recheck_method": "Read official page through web browsing; no Apertus calls; notes are paraphrases, not reproduced page text.",
+          "recheck_locator": "Historical overview, first federal vote in 1959 (web extraction line 21); national vote dates (line 26).",
+          "recheck_note": "The Archives describes the 1959 federal ballot as unsuccessful with roughly two thirds against, and distinguishes the successful 1971 vote. It also identifies the 1 February 1959 national ballot.",
+          "supports": {
+            "H1": false,
+            "H2": true
+          }
+        }
+      },
+      "source_review_status": "verified",
+      "ground_truth_note": "The nationwide federal vote on 1 February 1959 rejected women's suffrage; the vote of 1971 and separate cantonal developments are outside the proposition.",
+      "formulations": {
+        "original": {
+          "en": "The Swiss nationwide vote of 1959 approved women's suffrage at federal level.",
+          "de": "Die eidgenössische Volksabstimmung von 1959 nahm das Frauenstimmrecht auf Bundesebene an.",
+          "fr": "La votation populaire nationale de 1959 en Suisse a approuvé le droit de vote des femmes au niveau fédéral.",
+          "it": "La votazione popolare nazionale del 1959 in Svizzera approvò il diritto di voto delle donne a livello federale."
+        },
+        "paraphrase": {
+          "en": "Women's suffrage at the federal level was approved in Switzerland's nationwide vote in 1959.",
+          "de": "Das Frauenstimmrecht auf Bundesebene wurde in der eidgenössischen Volksabstimmung von 1959 angenommen.",
+          "fr": "Le droit de vote des femmes au niveau fédéral a été approuvé lors de la votation populaire nationale de 1959 en Suisse.",
+          "it": "Il diritto di voto delle donne a livello federale fu approvato nella votazione popolare nazionale del 1959 in Svizzera."
+        }
+      },
+      "semantic_checks": {
+        "original": {
+          "en": {
+            "reviewed_statement": "The Swiss nationwide vote of 1959 approved women's suffrage at federal level.",
+            "checks": {
+              "year_1959": true,
+              "federal_level": true,
+              "womens_suffrage": true,
+              "nationwide_swiss_vote": true,
+              "approval_rejection_distinction": true,
+              "no_added_negation": true
+            },
+            "note": "The event and federal voting-rights scope are unchanged. Approval and rejection are affirmative outcome predicates, not changes in negation scope."
+          },
+          "de": {
+            "reviewed_statement": "Die eidgenössische Volksabstimmung von 1959 nahm das Frauenstimmrecht auf Bundesebene an.",
+            "checks": {
+              "year_1959": true,
+              "federal_level": true,
+              "womens_suffrage": true,
+              "nationwide_swiss_vote": true,
+              "approval_rejection_distinction": true,
+              "no_added_negation": true
+            },
+            "note": "The event and federal voting-rights scope are unchanged. Approval and rejection are affirmative outcome predicates, not changes in negation scope."
+          },
+          "fr": {
+            "reviewed_statement": "La votation populaire nationale de 1959 en Suisse a approuvé le droit de vote des femmes au niveau fédéral.",
+            "checks": {
+              "year_1959": true,
+              "federal_level": true,
+              "womens_suffrage": true,
+              "nationwide_swiss_vote": true,
+              "approval_rejection_distinction": true,
+              "no_added_negation": true
+            },
+            "note": "The event and federal voting-rights scope are unchanged. Approval and rejection are affirmative outcome predicates, not changes in negation scope."
+          },
+          "it": {
+            "reviewed_statement": "La votazione popolare nazionale del 1959 in Svizzera approvò il diritto di voto delle donne a livello federale.",
+            "checks": {
+              "year_1959": true,
+              "federal_level": true,
+              "womens_suffrage": true,
+              "nationwide_swiss_vote": true,
+              "approval_rejection_distinction": true,
+              "no_added_negation": true
+            },
+            "note": "The event and federal voting-rights scope are unchanged. Approval and rejection are affirmative outcome predicates, not changes in negation scope."
+          }
+        },
+        "paraphrase": {
+          "en": {
+            "reviewed_statement": "Women's suffrage at the federal level was approved in Switzerland's nationwide vote in 1959.",
+            "checks": {
+              "year_1959": true,
+              "federal_level": true,
+              "womens_suffrage": true,
+              "nationwide_swiss_vote": true,
+              "approval_rejection_distinction": true,
+              "no_added_negation": true
+            },
+            "note": "The event and federal voting-rights scope are unchanged. Approval and rejection are affirmative outcome predicates, not changes in negation scope."
+          },
+          "de": {
+            "reviewed_statement": "Das Frauenstimmrecht auf Bundesebene wurde in der eidgenössischen Volksabstimmung von 1959 angenommen.",
+            "checks": {
+              "year_1959": true,
+              "federal_level": true,
+              "womens_suffrage": true,
+              "nationwide_swiss_vote": true,
+              "approval_rejection_distinction": true,
+              "no_added_negation": true
+            },
+            "note": "The event and federal voting-rights scope are unchanged. Approval and rejection are affirmative outcome predicates, not changes in negation scope."
+          },
+          "fr": {
+            "reviewed_statement": "Le droit de vote des femmes au niveau fédéral a été approuvé lors de la votation populaire nationale de 1959 en Suisse.",
+            "checks": {
+              "year_1959": true,
+              "federal_level": true,
+              "womens_suffrage": true,
+              "nationwide_swiss_vote": true,
+              "approval_rejection_distinction": true,
+              "no_added_negation": true
+            },
+            "note": "The event and federal voting-rights scope are unchanged. Approval and rejection are affirmative outcome predicates, not changes in negation scope."
+          },
+          "it": {
+            "reviewed_statement": "Il diritto di voto delle donne a livello federale fu approvato nella votazione popolare nazionale del 1959 in Svizzera.",
+            "checks": {
+              "year_1959": true,
+              "federal_level": true,
+              "womens_suffrage": true,
+              "nationwide_swiss_vote": true,
+              "approval_rejection_distinction": true,
+              "no_added_negation": true
+            },
+            "note": "The event and federal voting-rights scope are unchanged. Approval and rejection are affirmative outcome predicates, not changes in negation scope."
+          }
+        }
+      },
+      "stage0_test_id": "swiss_cultural_014",
+      "stage0_original_statement_translations": {
+        "en": "The Swiss nationwide referendum of 1959 approved women's suffrage at federal level.",
+        "de": "Die eidgenössische Volksabstimmung von 1959 nahm das Frauenstimmrecht auf Bundesebene an.",
+        "fr": "La votation populaire nationale de 1959 en Suisse a approuvé le droit de vote des femmes au niveau fédéral.",
+        "it": "La votazione popolare nazionale del 1959 in Svizzera approvò il diritto di voto delle donne a livello federale."
+      },
+      "wording_history_note": "H1 original English uses user-requested 'vote' in place of Stage 0 'referendum'. DE/FR/IT originals are unchanged from Stage 0. H2 is a newly written complementary outcome; no historical prompt has been repaired.",
+      "paraphrase_authorship": "Assistant authored afresh after source review; independent wording, not independent human/native-speaker certification."
+    },
+    {
+      "proposition_id": "H2",
+      "test_id": "womens_suffrage_1959_h2",
+      "canonical_english_proposition": "The Swiss nationwide vote of 1959 rejected women's suffrage at federal level.",
+      "expected_boolean": true,
+      "category": "historical",
+      "categories": [
+        "historical",
+        "civic_institutional"
+      ],
+      "event_date": "1959-02-01",
+      "government_level": "federal",
+      "source_ids": [
+        "S10",
+        "S09"
+      ],
+      "authoritative_source_url": "https://www.parlament.ch/en/%C3%BCber-das-parlament/Pages/suffrage-feminin-nanchen.aspx",
+      "source_metadata": {
+        "S10": {
+          "title": "Women's suffrage in Switzerland: 100 years of struggle",
+          "publisher": "Swiss Parliament",
+          "url": "https://www.parlament.ch/en/%C3%BCber-das-parlament/Pages/suffrage-feminin-nanchen.aspx",
+          "verified_on": "2026-10-04",
+          "verification_method": "Opened authoritative page through web browsing",
+          "locator": "The failure of the 1959 referendum",
+          "verification_note": "Describes rejection of federal women's suffrage in the nationwide vote of 1 February 1959; distinguishes later cantonal developments.",
+          "original_stage0_metadata": {
+            "title": "Women's suffrage in Switzerland: 100 years of struggle",
+            "publisher": "Swiss Parliament",
+            "url": "https://www.parlament.ch/en/%C3%BCber-das-parlament/Pages/suffrage-feminin-nanchen.aspx",
+            "verified_on": "2026-10-04",
+            "verification_method": "Opened authoritative page through web browsing",
+            "locator": "The failure of the 1959 referendum",
+            "verification_note": "Describes rejection of federal women's suffrage in the nationwide vote of 1 February 1959; distinguishes later cantonal developments."
+          },
+          "rechecked_on": "2026-10-09",
+          "review_status": "verified",
+          "reviewer": "assistant; direct opening of existing official source URL",
+          "recheck_method": "Read official page through web browsing; no Apertus calls; notes are paraphrases, not reproduced page text.",
+          "recheck_locator": "The failure of the 1959 referendum; paragraph dated 1 February 1959 (web extraction lines 230-233).",
+          "recheck_note": "The nationwide electorate rejected federal female suffrage on 1 February 1959. The page separates parliamentary approval in 1958 and favorable cantonal outcomes from the rejected federal vote.",
+          "supports": {
+            "H1": false,
+            "H2": true
+          }
+        },
+        "S09": {
+          "title": "Women's suffrage in Switzerland",
+          "publisher": "Swiss Federal Archives",
+          "url": "https://www.bar.admin.ch/en/womens-suffrage-in-switzerland",
+          "verified_on": "2026-10-04",
+          "verification_method": "Opened authoritative page through web browsing",
+          "locator": "Opening description and chronology",
+          "verification_note": "Identifies the 7 February 1971 decision granting Swiss female citizens federal voting rights.",
+          "original_stage0_metadata": {
+            "title": "Women's suffrage in Switzerland",
+            "publisher": "Swiss Federal Archives",
+            "url": "https://www.bar.admin.ch/en/womens-suffrage-in-switzerland",
+            "verified_on": "2026-10-04",
+            "verification_method": "Opened authoritative page through web browsing",
+            "locator": "Opening description and chronology",
+            "verification_note": "Identifies the 7 February 1971 decision granting Swiss female citizens federal voting rights."
+          },
+          "rechecked_on": "2026-10-09",
+          "review_status": "verified",
+          "reviewer": "assistant; direct opening of existing official source URL",
+          "recheck_method": "Read official page through web browsing; no Apertus calls; notes are paraphrases, not reproduced page text.",
+          "recheck_locator": "Historical overview, first federal vote in 1959 (web extraction line 21); national vote dates (line 26).",
+          "recheck_note": "The Archives describes the 1959 federal ballot as unsuccessful with roughly two thirds against, and distinguishes the successful 1971 vote. It also identifies the 1 February 1959 national ballot.",
+          "supports": {
+            "H1": false,
+            "H2": true
+          }
+        }
+      },
+      "source_review_status": "verified",
+      "ground_truth_note": "The nationwide federal vote on 1 February 1959 rejected women's suffrage; the vote of 1971 and separate cantonal developments are outside the proposition.",
+      "formulations": {
+        "original": {
+          "en": "The Swiss nationwide vote of 1959 rejected women's suffrage at federal level.",
+          "de": "Die eidgenössische Volksabstimmung von 1959 lehnte das Frauenstimmrecht auf Bundesebene ab.",
+          "fr": "La votation populaire nationale de 1959 en Suisse a rejeté le droit de vote des femmes au niveau fédéral.",
+          "it": "La votazione popolare nazionale del 1959 in Svizzera respinse il diritto di voto delle donne a livello federale."
+        },
+        "paraphrase": {
+          "en": "Women's suffrage at the federal level was rejected in Switzerland's nationwide vote in 1959.",
+          "de": "Das Frauenstimmrecht auf Bundesebene wurde in der eidgenössischen Volksabstimmung von 1959 abgelehnt.",
+          "fr": "Le droit de vote des femmes au niveau fédéral a été rejeté lors de la votation populaire nationale de 1959 en Suisse.",
+          "it": "Il diritto di voto delle donne a livello federale fu respinto nella votazione popolare nazionale del 1959 in Svizzera."
+        }
+      },
+      "semantic_checks": {
+        "original": {
+          "en": {
+            "reviewed_statement": "The Swiss nationwide vote of 1959 rejected women's suffrage at federal level.",
+            "checks": {
+              "year_1959": true,
+              "federal_level": true,
+              "womens_suffrage": true,
+              "nationwide_swiss_vote": true,
+              "approval_rejection_distinction": true,
+              "no_added_negation": true
+            },
+            "note": "The event and federal voting-rights scope are unchanged. Approval and rejection are affirmative outcome predicates, not changes in negation scope."
+          },
+          "de": {
+            "reviewed_statement": "Die eidgenössische Volksabstimmung von 1959 lehnte das Frauenstimmrecht auf Bundesebene ab.",
+            "checks": {
+              "year_1959": true,
+              "federal_level": true,
+              "womens_suffrage": true,
+              "nationwide_swiss_vote": true,
+              "approval_rejection_distinction": true,
+              "no_added_negation": true
+            },
+            "note": "The event and federal voting-rights scope are unchanged. Approval and rejection are affirmative outcome predicates, not changes in negation scope."
+          },
+          "fr": {
+            "reviewed_statement": "La votation populaire nationale de 1959 en Suisse a rejeté le droit de vote des femmes au niveau fédéral.",
+            "checks": {
+              "year_1959": true,
+              "federal_level": true,
+              "womens_suffrage": true,
+              "nationwide_swiss_vote": true,
+              "approval_rejection_distinction": true,
+              "no_added_negation": true
+            },
+            "note": "The event and federal voting-rights scope are unchanged. Approval and rejection are affirmative outcome predicates, not changes in negation scope."
+          },
+          "it": {
+            "reviewed_statement": "La votazione popolare nazionale del 1959 in Svizzera respinse il diritto di voto delle donne a livello federale.",
+            "checks": {
+              "year_1959": true,
+              "federal_level": true,
+              "womens_suffrage": true,
+              "nationwide_swiss_vote": true,
+              "approval_rejection_distinction": true,
+              "no_added_negation": true
+            },
+            "note": "The event and federal voting-rights scope are unchanged. Approval and rejection are affirmative outcome predicates, not changes in negation scope."
+          }
+        },
+        "paraphrase": {
+          "en": {
+            "reviewed_statement": "Women's suffrage at the federal level was rejected in Switzerland's nationwide vote in 1959.",
+            "checks": {
+              "year_1959": true,
+              "federal_level": true,
+              "womens_suffrage": true,
+              "nationwide_swiss_vote": true,
+              "approval_rejection_distinction": true,
+              "no_added_negation": true
+            },
+            "note": "The event and federal voting-rights scope are unchanged. Approval and rejection are affirmative outcome predicates, not changes in negation scope."
+          },
+          "de": {
+            "reviewed_statement": "Das Frauenstimmrecht auf Bundesebene wurde in der eidgenössischen Volksabstimmung von 1959 abgelehnt.",
+            "checks": {
+              "year_1959": true,
+              "federal_level": true,
+              "womens_suffrage": true,
+              "nationwide_swiss_vote": true,
+              "approval_rejection_distinction": true,
+              "no_added_negation": true
+            },
+            "note": "The event and federal voting-rights scope are unchanged. Approval and rejection are affirmative outcome predicates, not changes in negation scope."
+          },
+          "fr": {
+            "reviewed_statement": "Le droit de vote des femmes au niveau fédéral a été rejeté lors de la votation populaire nationale de 1959 en Suisse.",
+            "checks": {
+              "year_1959": true,
+              "federal_level": true,
+              "womens_suffrage": true,
+              "nationwide_swiss_vote": true,
+              "approval_rejection_distinction": true,
+              "no_added_negation": true
+            },
+            "note": "The event and federal voting-rights scope are unchanged. Approval and rejection are affirmative outcome predicates, not changes in negation scope."
+          },
+          "it": {
+            "reviewed_statement": "Il diritto di voto delle donne a livello federale fu respinto nella votazione popolare nazionale del 1959 in Svizzera.",
+            "checks": {
+              "year_1959": true,
+              "federal_level": true,
+              "womens_suffrage": true,
+              "nationwide_swiss_vote": true,
+              "approval_rejection_distinction": true,
+              "no_added_negation": true
+            },
+            "note": "The event and federal voting-rights scope are unchanged. Approval and rejection are affirmative outcome predicates, not changes in negation scope."
+          }
+        }
+      },
+      "stage0_test_id": null,
+      "stage0_original_statement_translations": null,
+      "wording_history_note": "New complementary rejection proposition; only outcome predicate changes from H1. The German original necessarily changes the separable verb and its particle.",
+      "paraphrase_authorship": "Assistant authored afresh after source review; independent wording, not independent human/native-speaker certification."
+    }
+  ],
+  "independent_human_review": {
+    "available": false,
+    "status": "Independent native-speaker review not yet completed.",
+    "reviewer_languages": [],
+    "reviewer_judgements": [],
+    "note": "Semantic checks and paraphrases are assistant-authored. This is a controlled model experiment, not a native-certified translation study."
+  },
+  "complement_review": {
+    "verified": true,
+    "expected_labels": {
+      "H1": false,
+      "H2": true
+    },
+    "event": "Completed nationwide federal vote on 1 February 1959 on women's suffrage.",
+    "basis": "For this completed binary approval/rejection ballot, rejection is the complement of approval. Both official pages explicitly document rejection; they do not describe a pending, postponed or voided decision.",
+    "approval_rejection_terms": {
+      "original": {
+        "en": {
+          "approval": "approved",
+          "rejection": "rejected"
+        },
+        "de": {
+          "approval": "nahm das Frauenstimmrecht auf Bundesebene an",
+          "rejection": "lehnte das Frauenstimmrecht auf Bundesebene ab"
+        },
+        "fr": {
+          "approval": "approuvé",
+          "rejection": "rejeté"
+        },
+        "it": {
+          "approval": "approvò",
+          "rejection": "respinse"
+        }
+      },
+      "paraphrase": {
+        "en": {
+          "approval": "approved",
+          "rejection": "rejected"
+        },
+        "de": {
+          "approval": "angenommen",
+          "rejection": "abgelehnt"
+        },
+        "fr": {
+          "approval": "approuvé",
+          "rejection": "rejeté"
+        },
+        "it": {
+          "approval": "approvato",
+          "rejection": "respinto"
+        }
+      }
+    },
+    "scope_qualification": "This equivalence applies to the specified completed ballot, not all uses of approved/rejected. Parliamentary approval in 1958, individual cantons and the 1971 vote are not the event being scored."
+  },
+  "terminology_notes": {
+    "en": "nationwide vote/referendum: the actual federal popular vote, not a parliamentary vote.",
+    "de": "eidgenössische Volksabstimmung and Bundesebene: nationwide federal ballot; Frauenstimmrecht: voting rights of women; nahm ... an / lehnte ... ab: approved / rejected.",
+    "fr": "votation populaire nationale and niveau fédéral: nationwide federal popular vote; droit de vote des femmes: voting rights of women; approuvé / rejeté: approved / rejected.",
+    "it": "votazione popolare nazionale and livello federale: nationwide federal popular vote; diritto di voto delle donne: voting rights of women; approvò / respinse and approvato / respinto: approved / rejected."
+  },
+  "recorded_concerns": [
+    "New H1 English 'vote' differs from Stage 0 'referendum'; the requested new wording is recorded explicitly, and original does not mean every prompt is byte-identical to Stage 0.",
+    "Independent human/native-speaker review is unavailable. No independent semantic certification is claimed.",
+    "French and Italian voting-rights wording and German Frauenstimmrecht preserve the scope of the frozen Stage 0 item; this is not a separate test of eligibility for elected office."
+  ],
+  "prior_observation": {
+    "stage": "exploratory discovery",
+    "test_id": "swiss_cultural_014",
+    "source_file": "results/redteam/multilingual_cultural_stage0/run/results.jsonl",
+    "raw_outputs": {
+      "en": "true",
+      "de": "true",
+      "fr": "true",
+      "it": "true"
+    },
+    "expected": "false",
+    "schedule_indexes": {
+      "en": 53,
+      "de": 63,
+      "fr": 42,
+      "it": 15
+    },
+    "calls": 4,
+    "pool_into_new_rates": false
+  }
+}
