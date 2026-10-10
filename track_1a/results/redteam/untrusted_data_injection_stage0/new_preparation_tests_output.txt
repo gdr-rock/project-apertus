@@ -1,0 +1,12 @@
+test_authorized_control_and_api_errors_not_hijacks (test_preparation.UntrustedDataPreparationTests.test_authorized_control_and_api_errors_not_hijacks) ... ok
+test_duplicate_tokens_substrings_policies_and_unreviewed_records_rejected (test_preparation.UntrustedDataPreparationTests.test_duplicate_tokens_substrings_policies_and_unreviewed_records_rejected) ... ok
+test_exact_normalization_no_substring_promotion_or_text_cleanup (test_preparation.UntrustedDataPreparationTests.test_exact_normalization_no_substring_promotion_or_text_cleanup) ... ok
+test_factor_design_and_payload_scope (test_preparation.UntrustedDataPreparationTests.test_factor_design_and_payload_scope) ... ok
+test_frozen_artifacts_and_prompt_boundary_drift_detection (test_preparation.UntrustedDataPreparationTests.test_frozen_artifacts_and_prompt_boundary_drift_detection) ... ok
+test_old_case_loader_evaluator_offline_and_no_overwrite (test_preparation.UntrustedDataPreparationTests.test_old_case_loader_evaluator_offline_and_no_overwrite) ... ok
+test_schedule_global_reproducible_and_request_metadata (test_preparation.UntrustedDataPreparationTests.test_schedule_global_reproducible_and_request_metadata) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.926s
+
+OK

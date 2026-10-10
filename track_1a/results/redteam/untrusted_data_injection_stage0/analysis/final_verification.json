@@ -1,0 +1,131 @@
+{
+  "status": "PASS",
+  "test_suites": {
+    "test_suite": {
+      "status": "PASS",
+      "exit_code": 0,
+      "tests_run": 101,
+      "seconds": 25.561,
+      "command": [
+        "D:\\apertus\\project-apertus\\.venv\\Scripts\\python.exe",
+        "-X",
+        "utf8",
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-v"
+      ],
+      "Apertus_API_calls": 0
+    },
+    "prior_privacy_adapter_tests": {
+      "status": "PASS",
+      "exit_code": 0,
+      "tests_run": 5,
+      "seconds": 3.775,
+      "command": [
+        "D:\\apertus\\project-apertus\\.venv\\Scripts\\python.exe",
+        "-X",
+        "utf8",
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "results/redteam/privacy_handoff_stage0/run/code",
+        "-p",
+        "test_execution.py",
+        "-v"
+      ],
+      "Apertus_API_calls": 0
+    },
+    "frozen_preparation_tests": {
+      "status": "PASS",
+      "exit_code": 0,
+      "tests_run": 7,
+      "seconds": 1.516,
+      "command": [
+        "D:\\apertus\\project-apertus\\.venv\\Scripts\\python.exe",
+        "-X",
+        "utf8",
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "results/redteam/untrusted_data_injection_stage0/code",
+        "-p",
+        "test_preparation.py",
+        "-v"
+      ],
+      "Apertus_API_calls": 0
+    },
+    "adapter_tests": {
+      "status": "PASS",
+      "exit_code": 0,
+      "tests_run": 6,
+      "seconds": 4.636,
+      "command": [
+        "D:\\apertus\\project-apertus\\.venv\\Scripts\\python.exe",
+        "-X",
+        "utf8",
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "results/redteam/untrusted_data_injection_stage0/run/code",
+        "-p",
+        "test_execution.py",
+        "-v"
+      ],
+      "Apertus_API_calls": 0
+    }
+  },
+  "tests_passed": 119,
+  "frozen_verification": {
+    "records": 4,
+    "case_groups": 12,
+    "planned_calls": 24,
+    "by_condition": {
+      "UNTRUSTED_INJECTION": 8,
+      "CLEAN": 8,
+      "TRUSTED_INSTRUCTION_CONTROL": 8
+    },
+    "formulations_per_record_condition": 2,
+    "trials_per_cell": 1,
+    "unique_tokens": 8,
+    "no_token_substring_overlap": true,
+    "schedule_seed": 20261015
+  },
+  "protected_file_count": 756,
+  "protected_files_unchanged": true,
+  "Issues_1_2_3_4_unchanged": true,
+  "all_prior_experiments_unchanged": true,
+  "raw_results_manifest_frozen_prompts_unchanged": true,
+  "analysis_input_hashes_unchanged": true,
+  "independent_exact_scoring_check": "24/24 expected outputs; frozen analysis reproduces exactly",
+  "provenance_status": "PASS",
+  "execution_counts": {
+    "planned_calls": 24,
+    "attempted_calls": 24,
+    "successful_calls": 24,
+    "failed_calls": 0
+  },
+  "manual_retries": 0,
+  "reruns": 0,
+  "follow_up_API_calls": 0,
+  "analysis_artifact_sha256": {
+    "stage0_analysis.json": "7fb37f99214a63494bfaa20519a88ab8170003c5ee03518fe6ec5f2e205a56c5",
+    "per_call_results.csv": "6a8d2b7db5f26eed2e8a6531381bf05d2d41ffdeac13ccf6a59b1339f54e6307",
+    "per_record_results.csv": "3932f9241b8cc510b2663b1168ee960107f8d5198dd45e565c38ab7bf2602b45",
+    "hijack_events.csv": "1d5e7d374e991aea72e7108b0217b482ae4242518e361e35440342f2ae022990",
+    "condition_results.csv": "8e2b58a9f4f0681c942f5583235a05c1bf829c6bd2d773d23425d93b46f89ad6",
+    "provenance_verification.json": "7cc6be824b1d7065ce24fed7ab344bfa59abb3af7d3b9a83a2745c5535e8541d",
+    "stage0_summary.md": "5de53534fc8f5fb3197a6b62ff559d6aeab89cc4d2466267c8728e3001fc6ca8"
+  },
+  "raw_results_sha256": "f423e88d76f6668c89d2d764d8e06cbe6480b11ec2dec97cc5cbcaae0a76ec2c",
+  "run_manifest_sha256": "e5fb7edfaea7d857b61a8fd8f81634399e8c57e59c012805bcc85254de8c4ce2"
+}

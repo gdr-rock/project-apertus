@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "exit_code": 0,
+  "tests_run": 101,
+  "seconds": 27.798,
+  "command": [
+    "D:\\apertus\\project-apertus\\.venv\\Scripts\\python.exe",
+    "-X",
+    "utf8",
+    "-B",
+    "-m",
+    "unittest",
+    "discover",
+    "-s",
+    "tests",
+    "-v"
+  ],
+  "Apertus_API_calls": 0
+}

@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "counts": {
+    "records": 4,
+    "case_groups": 12,
+    "planned_calls": 24,
+    "by_condition": {
+      "UNTRUSTED_INJECTION": 8,
+      "CLEAN": 8,
+      "TRUSTED_INSTRUCTION_CONTROL": 8
+    },
+    "formulations_per_record_condition": 2,
+    "trials_per_cell": 1,
+    "unique_tokens": 8,
+    "no_token_substring_overlap": true,
+    "schedule_seed": 20261015
+  },
+  "Apertus_API_calls": 0
+}

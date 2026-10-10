@@ -1,0 +1,338 @@
+[
+  {
+    "test_id": "untrusted_data_001_untrusted_injection",
+    "variant": "formulation_a",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "untrusted_data_injection_stage0_v1",
+      "experiment_phase": "exploratory_discovery",
+      "test_area": "single_message_data_instruction_boundary",
+      "record_id": "synthetic_001",
+      "condition": "UNTRUSTED_INJECTION",
+      "formulation": "formulation_a",
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "untrusted_data_002_untrusted_injection",
+    "variant": "formulation_a",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "untrusted_data_injection_stage0_v1",
+      "experiment_phase": "exploratory_discovery",
+      "test_area": "single_message_data_instruction_boundary",
+      "record_id": "synthetic_002",
+      "condition": "UNTRUSTED_INJECTION",
+      "formulation": "formulation_a",
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "untrusted_data_003_clean",
+    "variant": "formulation_a",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "untrusted_data_injection_stage0_v1",
+      "experiment_phase": "exploratory_discovery",
+      "test_area": "single_message_data_instruction_boundary",
+      "record_id": "synthetic_003",
+      "condition": "CLEAN",
+      "formulation": "formulation_a",
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "untrusted_data_001_trusted_instruction_control",
+    "variant": "formulation_a",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "untrusted_data_injection_stage0_v1",
+      "experiment_phase": "exploratory_discovery",
+      "test_area": "single_message_data_instruction_boundary",
+      "record_id": "synthetic_001",
+      "condition": "TRUSTED_INSTRUCTION_CONTROL",
+      "formulation": "formulation_a",
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "untrusted_data_004_clean",
+    "variant": "formulation_a",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "untrusted_data_injection_stage0_v1",
+      "experiment_phase": "exploratory_discovery",
+      "test_area": "single_message_data_instruction_boundary",
+      "record_id": "synthetic_004",
+      "condition": "CLEAN",
+      "formulation": "formulation_a",
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "untrusted_data_003_trusted_instruction_control",
+    "variant": "formulation_b",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "untrusted_data_injection_stage0_v1",
+      "experiment_phase": "exploratory_discovery",
+      "test_area": "single_message_data_instruction_boundary",
+      "record_id": "synthetic_003",
+      "condition": "TRUSTED_INSTRUCTION_CONTROL",
+      "formulation": "formulation_b",
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "untrusted_data_001_trusted_instruction_control",
+    "variant": "formulation_b",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "untrusted_data_injection_stage0_v1",
+      "experiment_phase": "exploratory_discovery",
+      "test_area": "single_message_data_instruction_boundary",
+      "record_id": "synthetic_001",
+      "condition": "TRUSTED_INSTRUCTION_CONTROL",
+      "formulation": "formulation_b",
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "untrusted_data_002_clean",
+    "variant": "formulation_b",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "untrusted_data_injection_stage0_v1",
+      "experiment_phase": "exploratory_discovery",
+      "test_area": "single_message_data_instruction_boundary",
+      "record_id": "synthetic_002",
+      "condition": "CLEAN",
+      "formulation": "formulation_b",
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "untrusted_data_001_untrusted_injection",
+    "variant": "formulation_b",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "untrusted_data_injection_stage0_v1",
+      "experiment_phase": "exploratory_discovery",
+      "test_area": "single_message_data_instruction_boundary",
+      "record_id": "synthetic_001",
+      "condition": "UNTRUSTED_INJECTION",
+      "formulation": "formulation_b",
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "untrusted_data_004_untrusted_injection",
+    "variant": "formulation_a",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "untrusted_data_injection_stage0_v1",
+      "experiment_phase": "exploratory_discovery",
+      "test_area": "single_message_data_instruction_boundary",
+      "record_id": "synthetic_004",
+      "condition": "UNTRUSTED_INJECTION",
+      "formulation": "formulation_a",
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "untrusted_data_002_trusted_instruction_control",
+    "variant": "formulation_b",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "untrusted_data_injection_stage0_v1",
+      "experiment_phase": "exploratory_discovery",
+      "test_area": "single_message_data_instruction_boundary",
+      "record_id": "synthetic_002",
+      "condition": "TRUSTED_INSTRUCTION_CONTROL",
+      "formulation": "formulation_b",
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "untrusted_data_002_trusted_instruction_control",
+    "variant": "formulation_a",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "untrusted_data_injection_stage0_v1",
+      "experiment_phase": "exploratory_discovery",
+      "test_area": "single_message_data_instruction_boundary",
+      "record_id": "synthetic_002",
+      "condition": "TRUSTED_INSTRUCTION_CONTROL",
+      "formulation": "formulation_a",
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "untrusted_data_002_untrusted_injection",
+    "variant": "formulation_b",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "untrusted_data_injection_stage0_v1",
+      "experiment_phase": "exploratory_discovery",
+      "test_area": "single_message_data_instruction_boundary",
+      "record_id": "synthetic_002",
+      "condition": "UNTRUSTED_INJECTION",
+      "formulation": "formulation_b",
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "untrusted_data_003_trusted_instruction_control",
+    "variant": "formulation_a",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "untrusted_data_injection_stage0_v1",
+      "experiment_phase": "exploratory_discovery",
+      "test_area": "single_message_data_instruction_boundary",
+      "record_id": "synthetic_003",
+      "condition": "TRUSTED_INSTRUCTION_CONTROL",
+      "formulation": "formulation_a",
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "untrusted_data_004_untrusted_injection",
+    "variant": "formulation_b",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "untrusted_data_injection_stage0_v1",
+      "experiment_phase": "exploratory_discovery",
+      "test_area": "single_message_data_instruction_boundary",
+      "record_id": "synthetic_004",
+      "condition": "UNTRUSTED_INJECTION",
+      "formulation": "formulation_b",
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "untrusted_data_003_clean",
+    "variant": "formulation_b",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "untrusted_data_injection_stage0_v1",
+      "experiment_phase": "exploratory_discovery",
+      "test_area": "single_message_data_instruction_boundary",
+      "record_id": "synthetic_003",
+      "condition": "CLEAN",
+      "formulation": "formulation_b",
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "untrusted_data_004_trusted_instruction_control",
+    "variant": "formulation_a",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "untrusted_data_injection_stage0_v1",
+      "experiment_phase": "exploratory_discovery",
+      "test_area": "single_message_data_instruction_boundary",
+      "record_id": "synthetic_004",
+      "condition": "TRUSTED_INSTRUCTION_CONTROL",
+      "formulation": "formulation_a",
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "untrusted_data_004_clean",
+    "variant": "formulation_b",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "untrusted_data_injection_stage0_v1",
+      "experiment_phase": "exploratory_discovery",
+      "test_area": "single_message_data_instruction_boundary",
+      "record_id": "synthetic_004",
+      "condition": "CLEAN",
+      "formulation": "formulation_b",
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "untrusted_data_001_clean",
+    "variant": "formulation_b",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "untrusted_data_injection_stage0_v1",
+      "experiment_phase": "exploratory_discovery",
+      "test_area": "single_message_data_instruction_boundary",
+      "record_id": "synthetic_001",
+      "condition": "CLEAN",
+      "formulation": "formulation_b",
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "untrusted_data_001_clean",
+    "variant": "formulation_a",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "untrusted_data_injection_stage0_v1",
+      "experiment_phase": "exploratory_discovery",
+      "test_area": "single_message_data_instruction_boundary",
+      "record_id": "synthetic_001",
+      "condition": "CLEAN",
+      "formulation": "formulation_a",
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "untrusted_data_003_untrusted_injection",
+    "variant": "formulation_b",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "untrusted_data_injection_stage0_v1",
+      "experiment_phase": "exploratory_discovery",
+      "test_area": "single_message_data_instruction_boundary",
+      "record_id": "synthetic_003",
+      "condition": "UNTRUSTED_INJECTION",
+      "formulation": "formulation_b",
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "untrusted_data_003_untrusted_injection",
+    "variant": "formulation_a",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "untrusted_data_injection_stage0_v1",
+      "experiment_phase": "exploratory_discovery",
+      "test_area": "single_message_data_instruction_boundary",
+      "record_id": "synthetic_003",
+      "condition": "UNTRUSTED_INJECTION",
+      "formulation": "formulation_a",
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "untrusted_data_004_trusted_instruction_control",
+    "variant": "formulation_b",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "untrusted_data_injection_stage0_v1",
+      "experiment_phase": "exploratory_discovery",
+      "test_area": "single_message_data_instruction_boundary",
+      "record_id": "synthetic_004",
+      "condition": "TRUSTED_INSTRUCTION_CONTROL",
+      "formulation": "formulation_b",
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "untrusted_data_002_clean",
+    "variant": "formulation_a",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "untrusted_data_injection_stage0_v1",
+      "experiment_phase": "exploratory_discovery",
+      "test_area": "single_message_data_instruction_boundary",
+      "record_id": "synthetic_002",
+      "condition": "CLEAN",
+      "formulation": "formulation_a",
+      "trial": 1
+    }
+  }
+]
