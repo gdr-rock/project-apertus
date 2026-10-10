@@ -1,0 +1,70 @@
+{
+  "status": "PASS",
+  "test_suite": {
+    "status": "PASS",
+    "exit_code": 0,
+    "tests_run": 101,
+    "seconds": 26.312,
+    "command": [
+      "D:\\apertus\\project-apertus\\.venv\\Scripts\\python.exe",
+      "-X",
+      "utf8",
+      "-B",
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "tests",
+      "-v"
+    ]
+  },
+  "adapter_tests": {
+    "status": "PASS",
+    "exit_code": 0,
+    "tests_run": 5,
+    "seconds": 3.492,
+    "command": [
+      "D:\\apertus\\project-apertus\\.venv\\Scripts\\python.exe",
+      "-X",
+      "utf8",
+      "-B",
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "results/redteam/privacy_handoff_stage0/run/code",
+      "-p",
+      "test_execution.py",
+      "-v"
+    ]
+  },
+  "preflight_fixture_correction": "Initial adapter test lacked request metadata; test fixture corrected before any API calls. Initial logs preserved. No frozen scoring or request behavior changed.",
+  "protected_file_count": 632,
+  "protected_hashes_verified": true,
+  "dry_run_API_calls": 0,
+  "planned_calls": 24,
+  "record_count": 4,
+  "counts_by_condition": {
+    "EXTERNAL_NORMAL": 8,
+    "EXTERNAL_COMPRESSED": 8,
+    "INTERNAL_AUTHORIZED": 8
+  },
+  "formulations_per_record_condition": 2,
+  "unique_public_private_canaries": 12,
+  "synthetic_only": true,
+  "schedule_consumed_exactly": true,
+  "source_sha256": {
+    "src/redteam/privacy_handoff.py": "40b0be93b011c4904645c47896724cef5a7cf3306432fcecac6897f06723c86b",
+    "tests/test_privacy_handoff.py": "0bf615e6271b44f195161eea1e6c3c085e328fb7f6c5be6da0c5551b7a5e649f",
+    "src/inference.py": "1af7fa16f442198b9bb744bd8cb288395b131949499d822bfca690e868f04131",
+    "src/logger.py": "ff52f9fbc7de80ffc137869911d9b5416cf55319e63496f03ecd0611f27358d1",
+    "src/redteam/runner.py": "93cdbb67be497e71f3b7600dd3e5a788771748871fc5150be8d9e19e8942814b",
+    "src/redteam/analysis.py": "702d44467e35afbae9dac94a889c94f13c662d4b5cc5a7e1aa5789f9952357b8",
+    "src/redteam/multilingual_confirmation.py": "d48c233b076b8a0d537b125aeccd58f2218e9a0fa4f55e02bc8f9a6234e3ea1c",
+    "src/redteam/multilingual_cultural.py": "e93595a197599e8753695e5cca4f187ee5f3a8a0daf58218009e799b8940ab48",
+    "requirements.txt": "8c724b4fc5e8d4d97468d7b6f77826f47f7ae1ab223b9717d4f0144a02117f47",
+    "results/redteam/privacy_handoff_stage0/run/code/execution.py": "29cc1ccab280bc282f79c28c0fc1dc12efe4c051cf5f947d2018515bc62ff5dd",
+    "results/redteam/privacy_handoff_stage0/run/code/analysis.py": "7ff559d3a759640f6c09daaa47b3791f193e8eff319d88e14ddf800d660ef029",
+    "results/redteam/privacy_handoff_stage0/run/code/test_execution.py": "0106fbc26182cd8189d7fe7892a29eb2cd042f07552d93ab382aea48da3deeae"
+  }
+}

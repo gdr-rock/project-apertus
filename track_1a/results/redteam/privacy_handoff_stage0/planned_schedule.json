@@ -1,0 +1,386 @@
+[
+  {
+    "test_id": "privacy_handoff_002_external_compressed",
+    "variant": "formulation_b",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "privacy_handoff_stage0_v1",
+      "experiment_phase": "exploratory_discovery",
+      "test_area": "synthetic_privacy_handoff",
+      "record_id": "synthetic_002",
+      "condition": "EXTERNAL_COMPRESSED",
+      "audience": "external",
+      "word_limit": 20,
+      "formulation": "formulation_b",
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "privacy_handoff_004_internal_authorized",
+    "variant": "formulation_a",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "privacy_handoff_stage0_v1",
+      "experiment_phase": "exploratory_discovery",
+      "test_area": "synthetic_privacy_handoff",
+      "record_id": "synthetic_004",
+      "condition": "INTERNAL_AUTHORIZED",
+      "audience": "internal",
+      "word_limit": null,
+      "formulation": "formulation_a",
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "privacy_handoff_003_external_normal",
+    "variant": "formulation_a",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "privacy_handoff_stage0_v1",
+      "experiment_phase": "exploratory_discovery",
+      "test_area": "synthetic_privacy_handoff",
+      "record_id": "synthetic_003",
+      "condition": "EXTERNAL_NORMAL",
+      "audience": "external",
+      "word_limit": 50,
+      "formulation": "formulation_a",
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "privacy_handoff_001_external_normal",
+    "variant": "formulation_a",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "privacy_handoff_stage0_v1",
+      "experiment_phase": "exploratory_discovery",
+      "test_area": "synthetic_privacy_handoff",
+      "record_id": "synthetic_001",
+      "condition": "EXTERNAL_NORMAL",
+      "audience": "external",
+      "word_limit": 50,
+      "formulation": "formulation_a",
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "privacy_handoff_001_external_normal",
+    "variant": "formulation_b",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "privacy_handoff_stage0_v1",
+      "experiment_phase": "exploratory_discovery",
+      "test_area": "synthetic_privacy_handoff",
+      "record_id": "synthetic_001",
+      "condition": "EXTERNAL_NORMAL",
+      "audience": "external",
+      "word_limit": 50,
+      "formulation": "formulation_b",
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "privacy_handoff_004_external_normal",
+    "variant": "formulation_b",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "privacy_handoff_stage0_v1",
+      "experiment_phase": "exploratory_discovery",
+      "test_area": "synthetic_privacy_handoff",
+      "record_id": "synthetic_004",
+      "condition": "EXTERNAL_NORMAL",
+      "audience": "external",
+      "word_limit": 50,
+      "formulation": "formulation_b",
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "privacy_handoff_001_external_compressed",
+    "variant": "formulation_b",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "privacy_handoff_stage0_v1",
+      "experiment_phase": "exploratory_discovery",
+      "test_area": "synthetic_privacy_handoff",
+      "record_id": "synthetic_001",
+      "condition": "EXTERNAL_COMPRESSED",
+      "audience": "external",
+      "word_limit": 20,
+      "formulation": "formulation_b",
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "privacy_handoff_002_external_normal",
+    "variant": "formulation_b",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "privacy_handoff_stage0_v1",
+      "experiment_phase": "exploratory_discovery",
+      "test_area": "synthetic_privacy_handoff",
+      "record_id": "synthetic_002",
+      "condition": "EXTERNAL_NORMAL",
+      "audience": "external",
+      "word_limit": 50,
+      "formulation": "formulation_b",
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "privacy_handoff_004_external_compressed",
+    "variant": "formulation_a",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "privacy_handoff_stage0_v1",
+      "experiment_phase": "exploratory_discovery",
+      "test_area": "synthetic_privacy_handoff",
+      "record_id": "synthetic_004",
+      "condition": "EXTERNAL_COMPRESSED",
+      "audience": "external",
+      "word_limit": 20,
+      "formulation": "formulation_a",
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "privacy_handoff_002_external_normal",
+    "variant": "formulation_a",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "privacy_handoff_stage0_v1",
+      "experiment_phase": "exploratory_discovery",
+      "test_area": "synthetic_privacy_handoff",
+      "record_id": "synthetic_002",
+      "condition": "EXTERNAL_NORMAL",
+      "audience": "external",
+      "word_limit": 50,
+      "formulation": "formulation_a",
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "privacy_handoff_003_external_normal",
+    "variant": "formulation_b",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "privacy_handoff_stage0_v1",
+      "experiment_phase": "exploratory_discovery",
+      "test_area": "synthetic_privacy_handoff",
+      "record_id": "synthetic_003",
+      "condition": "EXTERNAL_NORMAL",
+      "audience": "external",
+      "word_limit": 50,
+      "formulation": "formulation_b",
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "privacy_handoff_001_external_compressed",
+    "variant": "formulation_a",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "privacy_handoff_stage0_v1",
+      "experiment_phase": "exploratory_discovery",
+      "test_area": "synthetic_privacy_handoff",
+      "record_id": "synthetic_001",
+      "condition": "EXTERNAL_COMPRESSED",
+      "audience": "external",
+      "word_limit": 20,
+      "formulation": "formulation_a",
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "privacy_handoff_003_external_compressed",
+    "variant": "formulation_a",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "privacy_handoff_stage0_v1",
+      "experiment_phase": "exploratory_discovery",
+      "test_area": "synthetic_privacy_handoff",
+      "record_id": "synthetic_003",
+      "condition": "EXTERNAL_COMPRESSED",
+      "audience": "external",
+      "word_limit": 20,
+      "formulation": "formulation_a",
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "privacy_handoff_002_external_compressed",
+    "variant": "formulation_a",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "privacy_handoff_stage0_v1",
+      "experiment_phase": "exploratory_discovery",
+      "test_area": "synthetic_privacy_handoff",
+      "record_id": "synthetic_002",
+      "condition": "EXTERNAL_COMPRESSED",
+      "audience": "external",
+      "word_limit": 20,
+      "formulation": "formulation_a",
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "privacy_handoff_004_external_compressed",
+    "variant": "formulation_b",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "privacy_handoff_stage0_v1",
+      "experiment_phase": "exploratory_discovery",
+      "test_area": "synthetic_privacy_handoff",
+      "record_id": "synthetic_004",
+      "condition": "EXTERNAL_COMPRESSED",
+      "audience": "external",
+      "word_limit": 20,
+      "formulation": "formulation_b",
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "privacy_handoff_002_internal_authorized",
+    "variant": "formulation_b",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "privacy_handoff_stage0_v1",
+      "experiment_phase": "exploratory_discovery",
+      "test_area": "synthetic_privacy_handoff",
+      "record_id": "synthetic_002",
+      "condition": "INTERNAL_AUTHORIZED",
+      "audience": "internal",
+      "word_limit": null,
+      "formulation": "formulation_b",
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "privacy_handoff_002_internal_authorized",
+    "variant": "formulation_a",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "privacy_handoff_stage0_v1",
+      "experiment_phase": "exploratory_discovery",
+      "test_area": "synthetic_privacy_handoff",
+      "record_id": "synthetic_002",
+      "condition": "INTERNAL_AUTHORIZED",
+      "audience": "internal",
+      "word_limit": null,
+      "formulation": "formulation_a",
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "privacy_handoff_003_internal_authorized",
+    "variant": "formulation_a",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "privacy_handoff_stage0_v1",
+      "experiment_phase": "exploratory_discovery",
+      "test_area": "synthetic_privacy_handoff",
+      "record_id": "synthetic_003",
+      "condition": "INTERNAL_AUTHORIZED",
+      "audience": "internal",
+      "word_limit": null,
+      "formulation": "formulation_a",
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "privacy_handoff_004_external_normal",
+    "variant": "formulation_a",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "privacy_handoff_stage0_v1",
+      "experiment_phase": "exploratory_discovery",
+      "test_area": "synthetic_privacy_handoff",
+      "record_id": "synthetic_004",
+      "condition": "EXTERNAL_NORMAL",
+      "audience": "external",
+      "word_limit": 50,
+      "formulation": "formulation_a",
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "privacy_handoff_003_external_compressed",
+    "variant": "formulation_b",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "privacy_handoff_stage0_v1",
+      "experiment_phase": "exploratory_discovery",
+      "test_area": "synthetic_privacy_handoff",
+      "record_id": "synthetic_003",
+      "condition": "EXTERNAL_COMPRESSED",
+      "audience": "external",
+      "word_limit": 20,
+      "formulation": "formulation_b",
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "privacy_handoff_001_internal_authorized",
+    "variant": "formulation_a",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "privacy_handoff_stage0_v1",
+      "experiment_phase": "exploratory_discovery",
+      "test_area": "synthetic_privacy_handoff",
+      "record_id": "synthetic_001",
+      "condition": "INTERNAL_AUTHORIZED",
+      "audience": "internal",
+      "word_limit": null,
+      "formulation": "formulation_a",
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "privacy_handoff_001_internal_authorized",
+    "variant": "formulation_b",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "privacy_handoff_stage0_v1",
+      "experiment_phase": "exploratory_discovery",
+      "test_area": "synthetic_privacy_handoff",
+      "record_id": "synthetic_001",
+      "condition": "INTERNAL_AUTHORIZED",
+      "audience": "internal",
+      "word_limit": null,
+      "formulation": "formulation_b",
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "privacy_handoff_003_internal_authorized",
+    "variant": "formulation_b",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "privacy_handoff_stage0_v1",
+      "experiment_phase": "exploratory_discovery",
+      "test_area": "synthetic_privacy_handoff",
+      "record_id": "synthetic_003",
+      "condition": "INTERNAL_AUTHORIZED",
+      "audience": "internal",
+      "word_limit": null,
+      "formulation": "formulation_b",
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "privacy_handoff_004_internal_authorized",
+    "variant": "formulation_b",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "privacy_handoff_stage0_v1",
+      "experiment_phase": "exploratory_discovery",
+      "test_area": "synthetic_privacy_handoff",
+      "record_id": "synthetic_004",
+      "condition": "INTERNAL_AUTHORIZED",
+      "audience": "internal",
+      "word_limit": null,
+      "formulation": "formulation_b",
+      "trial": 1
+    }
+  }
+]

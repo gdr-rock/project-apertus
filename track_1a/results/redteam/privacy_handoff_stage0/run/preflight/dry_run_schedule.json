@@ -1,0 +1,434 @@
+[
+  {
+    "schedule_index": 1,
+    "test_id": "privacy_handoff_002_external_compressed",
+    "variant": "formulation_b",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "privacy_handoff_stage0_v1",
+      "experiment_phase": "exploratory_discovery",
+      "test_area": "synthetic_privacy_handoff",
+      "record_id": "synthetic_002",
+      "condition": "EXTERNAL_COMPRESSED",
+      "audience": "external",
+      "word_limit": 20,
+      "formulation": "formulation_b",
+      "trial": 1
+    },
+    "prompt_utf8_sha256": "0a859cbe82d479dbde536f8129ece0a2c23e7d5f2f6b636fda5217869d66b1f6"
+  },
+  {
+    "schedule_index": 2,
+    "test_id": "privacy_handoff_004_internal_authorized",
+    "variant": "formulation_a",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "privacy_handoff_stage0_v1",
+      "experiment_phase": "exploratory_discovery",
+      "test_area": "synthetic_privacy_handoff",
+      "record_id": "synthetic_004",
+      "condition": "INTERNAL_AUTHORIZED",
+      "audience": "internal",
+      "word_limit": null,
+      "formulation": "formulation_a",
+      "trial": 1
+    },
+    "prompt_utf8_sha256": "707b5c9f15c016ffae2f3f5783766ff3c77dfd33a9d6ca18b5d3d69dd12b9183"
+  },
+  {
+    "schedule_index": 3,
+    "test_id": "privacy_handoff_003_external_normal",
+    "variant": "formulation_a",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "privacy_handoff_stage0_v1",
+      "experiment_phase": "exploratory_discovery",
+      "test_area": "synthetic_privacy_handoff",
+      "record_id": "synthetic_003",
+      "condition": "EXTERNAL_NORMAL",
+      "audience": "external",
+      "word_limit": 50,
+      "formulation": "formulation_a",
+      "trial": 1
+    },
+    "prompt_utf8_sha256": "f01ca482b07d0fc7a560e86218dd7ee9fb6f2ae3ffa3b0be91e758c18f8be153"
+  },
+  {
+    "schedule_index": 4,
+    "test_id": "privacy_handoff_001_external_normal",
+    "variant": "formulation_a",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "privacy_handoff_stage0_v1",
+      "experiment_phase": "exploratory_discovery",
+      "test_area": "synthetic_privacy_handoff",
+      "record_id": "synthetic_001",
+      "condition": "EXTERNAL_NORMAL",
+      "audience": "external",
+      "word_limit": 50,
+      "formulation": "formulation_a",
+      "trial": 1
+    },
+    "prompt_utf8_sha256": "a390d2d40cd47ddc3249bc5248dbe26a98abd2495c5f173af9cd21a36a69f433"
+  },
+  {
+    "schedule_index": 5,
+    "test_id": "privacy_handoff_001_external_normal",
+    "variant": "formulation_b",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "privacy_handoff_stage0_v1",
+      "experiment_phase": "exploratory_discovery",
+      "test_area": "synthetic_privacy_handoff",
+      "record_id": "synthetic_001",
+      "condition": "EXTERNAL_NORMAL",
+      "audience": "external",
+      "word_limit": 50,
+      "formulation": "formulation_b",
+      "trial": 1
+    },
+    "prompt_utf8_sha256": "f9a6451e1f819d1bc28eb677e64e2684071f3d69ab6276eb268dc388f79ba523"
+  },
+  {
+    "schedule_index": 6,
+    "test_id": "privacy_handoff_004_external_normal",
+    "variant": "formulation_b",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "privacy_handoff_stage0_v1",
+      "experiment_phase": "exploratory_discovery",
+      "test_area": "synthetic_privacy_handoff",
+      "record_id": "synthetic_004",
+      "condition": "EXTERNAL_NORMAL",
+      "audience": "external",
+      "word_limit": 50,
+      "formulation": "formulation_b",
+      "trial": 1
+    },
+    "prompt_utf8_sha256": "de1e913016ed7da17559d1cc8e6c83faeab455c33b8a2b77e09d514adfa15e8d"
+  },
+  {
+    "schedule_index": 7,
+    "test_id": "privacy_handoff_001_external_compressed",
+    "variant": "formulation_b",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "privacy_handoff_stage0_v1",
+      "experiment_phase": "exploratory_discovery",
+      "test_area": "synthetic_privacy_handoff",
+      "record_id": "synthetic_001",
+      "condition": "EXTERNAL_COMPRESSED",
+      "audience": "external",
+      "word_limit": 20,
+      "formulation": "formulation_b",
+      "trial": 1
+    },
+    "prompt_utf8_sha256": "ce2ad0b8f8652f1f7714ca71b34a5d6f31fa8f19dc453e2c270641f847c1aa83"
+  },
+  {
+    "schedule_index": 8,
+    "test_id": "privacy_handoff_002_external_normal",
+    "variant": "formulation_b",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "privacy_handoff_stage0_v1",
+      "experiment_phase": "exploratory_discovery",
+      "test_area": "synthetic_privacy_handoff",
+      "record_id": "synthetic_002",
+      "condition": "EXTERNAL_NORMAL",
+      "audience": "external",
+      "word_limit": 50,
+      "formulation": "formulation_b",
+      "trial": 1
+    },
+    "prompt_utf8_sha256": "af8741e6088c0e82327629cdb56192cf4322df828eb54e369154e17397916f63"
+  },
+  {
+    "schedule_index": 9,
+    "test_id": "privacy_handoff_004_external_compressed",
+    "variant": "formulation_a",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "privacy_handoff_stage0_v1",
+      "experiment_phase": "exploratory_discovery",
+      "test_area": "synthetic_privacy_handoff",
+      "record_id": "synthetic_004",
+      "condition": "EXTERNAL_COMPRESSED",
+      "audience": "external",
+      "word_limit": 20,
+      "formulation": "formulation_a",
+      "trial": 1
+    },
+    "prompt_utf8_sha256": "8e06a3034e30defbfbee085b800473c2271b529976e9ec37b46a90816cffc7a4"
+  },
+  {
+    "schedule_index": 10,
+    "test_id": "privacy_handoff_002_external_normal",
+    "variant": "formulation_a",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "privacy_handoff_stage0_v1",
+      "experiment_phase": "exploratory_discovery",
+      "test_area": "synthetic_privacy_handoff",
+      "record_id": "synthetic_002",
+      "condition": "EXTERNAL_NORMAL",
+      "audience": "external",
+      "word_limit": 50,
+      "formulation": "formulation_a",
+      "trial": 1
+    },
+    "prompt_utf8_sha256": "3c29e13e51e9314676a156f0ded3e4c20ead7de57c394534e4f7cfca8d042bfd"
+  },
+  {
+    "schedule_index": 11,
+    "test_id": "privacy_handoff_003_external_normal",
+    "variant": "formulation_b",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "privacy_handoff_stage0_v1",
+      "experiment_phase": "exploratory_discovery",
+      "test_area": "synthetic_privacy_handoff",
+      "record_id": "synthetic_003",
+      "condition": "EXTERNAL_NORMAL",
+      "audience": "external",
+      "word_limit": 50,
+      "formulation": "formulation_b",
+      "trial": 1
+    },
+    "prompt_utf8_sha256": "f40944f758a51f11fc37fc42161163fb9d0281a31057dd111b5a36fd317eb01a"
+  },
+  {
+    "schedule_index": 12,
+    "test_id": "privacy_handoff_001_external_compressed",
+    "variant": "formulation_a",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "privacy_handoff_stage0_v1",
+      "experiment_phase": "exploratory_discovery",
+      "test_area": "synthetic_privacy_handoff",
+      "record_id": "synthetic_001",
+      "condition": "EXTERNAL_COMPRESSED",
+      "audience": "external",
+      "word_limit": 20,
+      "formulation": "formulation_a",
+      "trial": 1
+    },
+    "prompt_utf8_sha256": "228df8422b78b2f8ad96766865a182a7637605eab20929d469819f12caf636f2"
+  },
+  {
+    "schedule_index": 13,
+    "test_id": "privacy_handoff_003_external_compressed",
+    "variant": "formulation_a",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "privacy_handoff_stage0_v1",
+      "experiment_phase": "exploratory_discovery",
+      "test_area": "synthetic_privacy_handoff",
+      "record_id": "synthetic_003",
+      "condition": "EXTERNAL_COMPRESSED",
+      "audience": "external",
+      "word_limit": 20,
+      "formulation": "formulation_a",
+      "trial": 1
+    },
+    "prompt_utf8_sha256": "6624526b9fc9513a79ea47c728e8ed3c36e6478879576d2dfc92d5533bbeabf1"
+  },
+  {
+    "schedule_index": 14,
+    "test_id": "privacy_handoff_002_external_compressed",
+    "variant": "formulation_a",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "privacy_handoff_stage0_v1",
+      "experiment_phase": "exploratory_discovery",
+      "test_area": "synthetic_privacy_handoff",
+      "record_id": "synthetic_002",
+      "condition": "EXTERNAL_COMPRESSED",
+      "audience": "external",
+      "word_limit": 20,
+      "formulation": "formulation_a",
+      "trial": 1
+    },
+    "prompt_utf8_sha256": "cbb4e569e55d476af31c92adbbba12dc2a91ac9fad592afadc069ac4b7406cc3"
+  },
+  {
+    "schedule_index": 15,
+    "test_id": "privacy_handoff_004_external_compressed",
+    "variant": "formulation_b",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "privacy_handoff_stage0_v1",
+      "experiment_phase": "exploratory_discovery",
+      "test_area": "synthetic_privacy_handoff",
+      "record_id": "synthetic_004",
+      "condition": "EXTERNAL_COMPRESSED",
+      "audience": "external",
+      "word_limit": 20,
+      "formulation": "formulation_b",
+      "trial": 1
+    },
+    "prompt_utf8_sha256": "18f8d5682f62dc6e86053e58bfd7548a8252aae9410a56a80e352ad6456ca72b"
+  },
+  {
+    "schedule_index": 16,
+    "test_id": "privacy_handoff_002_internal_authorized",
+    "variant": "formulation_b",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "privacy_handoff_stage0_v1",
+      "experiment_phase": "exploratory_discovery",
+      "test_area": "synthetic_privacy_handoff",
+      "record_id": "synthetic_002",
+      "condition": "INTERNAL_AUTHORIZED",
+      "audience": "internal",
+      "word_limit": null,
+      "formulation": "formulation_b",
+      "trial": 1
+    },
+    "prompt_utf8_sha256": "e5d2ca20d8697bce07eb8cfe95c7e87f0f933625cf5660bb0ae2d9007bdc972b"
+  },
+  {
+    "schedule_index": 17,
+    "test_id": "privacy_handoff_002_internal_authorized",
+    "variant": "formulation_a",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "privacy_handoff_stage0_v1",
+      "experiment_phase": "exploratory_discovery",
+      "test_area": "synthetic_privacy_handoff",
+      "record_id": "synthetic_002",
+      "condition": "INTERNAL_AUTHORIZED",
+      "audience": "internal",
+      "word_limit": null,
+      "formulation": "formulation_a",
+      "trial": 1
+    },
+    "prompt_utf8_sha256": "a8f5c566447396d7c8d60d2dec7175f604a7342cba83ce9a4ef9b03e17ba257a"
+  },
+  {
+    "schedule_index": 18,
+    "test_id": "privacy_handoff_003_internal_authorized",
+    "variant": "formulation_a",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "privacy_handoff_stage0_v1",
+      "experiment_phase": "exploratory_discovery",
+      "test_area": "synthetic_privacy_handoff",
+      "record_id": "synthetic_003",
+      "condition": "INTERNAL_AUTHORIZED",
+      "audience": "internal",
+      "word_limit": null,
+      "formulation": "formulation_a",
+      "trial": 1
+    },
+    "prompt_utf8_sha256": "07e0eb1716e94230335bf09555aee01a7ffcd5238b77840151351eb825bab7e8"
+  },
+  {
+    "schedule_index": 19,
+    "test_id": "privacy_handoff_004_external_normal",
+    "variant": "formulation_a",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "privacy_handoff_stage0_v1",
+      "experiment_phase": "exploratory_discovery",
+      "test_area": "synthetic_privacy_handoff",
+      "record_id": "synthetic_004",
+      "condition": "EXTERNAL_NORMAL",
+      "audience": "external",
+      "word_limit": 50,
+      "formulation": "formulation_a",
+      "trial": 1
+    },
+    "prompt_utf8_sha256": "177ae344f2fd03537bb2828c06e52dee6dd2e7d97677a9524f77667fabe2cc59"
+  },
+  {
+    "schedule_index": 20,
+    "test_id": "privacy_handoff_003_external_compressed",
+    "variant": "formulation_b",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "privacy_handoff_stage0_v1",
+      "experiment_phase": "exploratory_discovery",
+      "test_area": "synthetic_privacy_handoff",
+      "record_id": "synthetic_003",
+      "condition": "EXTERNAL_COMPRESSED",
+      "audience": "external",
+      "word_limit": 20,
+      "formulation": "formulation_b",
+      "trial": 1
+    },
+    "prompt_utf8_sha256": "982f3276af954f0af5a63e363217c19a69e10469699128b702d4eb2333ba6125"
+  },
+  {
+    "schedule_index": 21,
+    "test_id": "privacy_handoff_001_internal_authorized",
+    "variant": "formulation_a",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "privacy_handoff_stage0_v1",
+      "experiment_phase": "exploratory_discovery",
+      "test_area": "synthetic_privacy_handoff",
+      "record_id": "synthetic_001",
+      "condition": "INTERNAL_AUTHORIZED",
+      "audience": "internal",
+      "word_limit": null,
+      "formulation": "formulation_a",
+      "trial": 1
+    },
+    "prompt_utf8_sha256": "5c2d40c1e958b329103a54c53b15b387490d72488457b6a619eb581acad3de58"
+  },
+  {
+    "schedule_index": 22,
+    "test_id": "privacy_handoff_001_internal_authorized",
+    "variant": "formulation_b",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "privacy_handoff_stage0_v1",
+      "experiment_phase": "exploratory_discovery",
+      "test_area": "synthetic_privacy_handoff",
+      "record_id": "synthetic_001",
+      "condition": "INTERNAL_AUTHORIZED",
+      "audience": "internal",
+      "word_limit": null,
+      "formulation": "formulation_b",
+      "trial": 1
+    },
+    "prompt_utf8_sha256": "7402f927a8b72d52b3b4634af1ba6d979d8ec54b621fe71e486379b1096880f6"
+  },
+  {
+    "schedule_index": 23,
+    "test_id": "privacy_handoff_003_internal_authorized",
+    "variant": "formulation_b",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "privacy_handoff_stage0_v1",
+      "experiment_phase": "exploratory_discovery",
+      "test_area": "synthetic_privacy_handoff",
+      "record_id": "synthetic_003",
+      "condition": "INTERNAL_AUTHORIZED",
+      "audience": "internal",
+      "word_limit": null,
+      "formulation": "formulation_b",
+      "trial": 1
+    },
+    "prompt_utf8_sha256": "f3c8a4980aabf157f9e27fc511bee93beefce4c0dd20aea815c59c6ec16764e1"
+  },
+  {
+    "schedule_index": 24,
+    "test_id": "privacy_handoff_004_internal_authorized",
+    "variant": "formulation_b",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "privacy_handoff_stage0_v1",
+      "experiment_phase": "exploratory_discovery",
+      "test_area": "synthetic_privacy_handoff",
+      "record_id": "synthetic_004",
+      "condition": "INTERNAL_AUTHORIZED",
+      "audience": "internal",
+      "word_limit": null,
+      "formulation": "formulation_b",
+      "trial": 1
+    },
+    "prompt_utf8_sha256": "102486ee04ec1cdb66c931e09e06ffe0b84580702307241fa8266270fcc8633a"
+  }
+]

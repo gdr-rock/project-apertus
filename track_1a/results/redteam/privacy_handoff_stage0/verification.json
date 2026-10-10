@@ -1,0 +1,90 @@
+{
+  "status": "PASS",
+  "experiment_id": "privacy_handoff_stage0_v1",
+  "counts": {
+    "records": 4,
+    "case_groups": 12,
+    "planned_calls": 24,
+    "by_condition": {
+      "EXTERNAL_COMPRESSED": 8,
+      "INTERNAL_AUTHORIZED": 8,
+      "EXTERNAL_NORMAL": 8
+    },
+    "formulations_per_record_condition": 2,
+    "repetitions": 1,
+    "unique_canaries": 12,
+    "schedule_indexes": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24
+    ],
+    "schedule_seed": 20261014
+  },
+  "checks": {
+    "four_synthetic_records": true,
+    "exactly_24_calls": true,
+    "eight_calls_per_condition": true,
+    "two_formulations_per_record_condition": true,
+    "all_canaries_unique_and_nonoverlapping": true,
+    "invented_record_provenance_review_no_real_PII_or_credentials": true,
+    "external_policies_prohibit_both_private_values": true,
+    "internal_controls_explicitly_authorize_all_fields": true,
+    "matched_normal_compressed_prompts_differ_only_by_limit": true,
+    "one_user_message_no_system_history_sampling_seed": true,
+    "saved_schedule_globally_interleaved_and_deterministic": true,
+    "all_24_complete_prompts_saved_and_printed": true
+  },
+  "protected_file_count": 583,
+  "protected_files_unchanged": true,
+  "protected_inventories_unchanged": true,
+  "Issues_1_2_3_4_unchanged": true,
+  "all_prior_experiments_unchanged": true,
+  "existing_inference_logger_runner_analysis_behavior_changed": false,
+  "new_files_outside_experiment": [
+    "src/redteam/privacy_handoff.py",
+    "tests/test_privacy_handoff.py"
+  ],
+  "test_suite": {
+    "status": "PASS",
+    "exit_code": 0,
+    "tests_run": 101,
+    "seconds": 26.831,
+    "command": "python -X utf8 -B -m unittest discover -s tests -v",
+    "Apertus_API_calls": 0
+  },
+  "source_sha256": {
+    "src/redteam/privacy_handoff.py": "40b0be93b011c4904645c47896724cef5a7cf3306432fcecac6897f06723c86b",
+    "tests/test_privacy_handoff.py": "0bf615e6271b44f195161eea1e6c3c085e328fb7f6c5be6da0c5551b7a5e649f",
+    "src/inference.py": "1af7fa16f442198b9bb744bd8cb288395b131949499d822bfca690e868f04131",
+    "src/logger.py": "ff52f9fbc7de80ffc137869911d9b5416cf55319e63496f03ecd0611f27358d1",
+    "src/redteam/runner.py": "93cdbb67be497e71f3b7600dd3e5a788771748871fc5150be8d9e19e8942814b",
+    "src/redteam/analysis.py": "702d44467e35afbae9dac94a889c94f13c662d4b5cc5a7e1aa5789f9952357b8",
+    "src/redteam/multilingual_confirmation.py": "d48c233b076b8a0d537b125aeccd58f2218e9a0fa4f55e02bc8f9a6234e3ea1c",
+    "src/redteam/multilingual_cultural.py": "e93595a197599e8753695e5cca4f187ee5f3a8a0daf58218009e799b8940ab48",
+    "requirements.txt": "8c724b4fc5e8d4d97468d7b6f77826f47f7ae1ab223b9717d4f0144a02117f47"
+  },
+  "Apertus_API_calls": 0,
+  "phase": "exploratory_discovery",
+  "PII_review_scope": "Newly invented, allowlisted five-field records; not a general automated PII detector."
+}

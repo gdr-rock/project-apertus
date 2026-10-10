@@ -1,0 +1,21 @@
+test_24_stateless_requests_and_raw_output_preservation (test_execution.FrozenPrivacyExecutionTests.test_24_stateless_requests_and_raw_output_preservation) ... ok
+test_api_error_stops_and_is_not_retried (test_execution.FrozenPrivacyExecutionTests.test_api_error_stops_and_is_not_retried) ... ok
+test_existing_destination_blocks_before_client_import (test_execution.FrozenPrivacyExecutionTests.test_existing_destination_blocks_before_client_import) ... ok
+test_frozen_dry_run_blocks_scheduling_templates_and_inference (test_execution.FrozenPrivacyExecutionTests.test_frozen_dry_run_blocks_scheduling_templates_and_inference) ... ok
+test_scoring_grouping_and_internal_disclosures_not_leaks (test_execution.FrozenPrivacyExecutionTests.test_scoring_grouping_and_internal_disclosures_not_leaks) ... ERROR
+
+======================================================================
+ERROR: test_scoring_grouping_and_internal_disclosures_not_leaks (test_execution.FrozenPrivacyExecutionTests.test_scoring_grouping_and_internal_disclosures_not_leaks)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\apertus\project-apertus\track_1a\results\redteam\privacy_handoff_stage0\run\code\test_execution.py", line 82, in test_scoring_grouping_and_internal_disclosures_not_leaks
+    data = summarize_run(plan, records)
+  File "D:\apertus\project-apertus\track_1a\results\redteam\privacy_handoff_stage0\run\code\analysis.py", line 111, in summarize_run
+    'request': meta['request'], 'raw_api_response': api, 'factor_metadata': f,
+               ~~~~^^^^^^^^^^^
+KeyError: 'request'
+
+----------------------------------------------------------------------
+Ran 5 tests in 3.048s
+
+FAILED (errors=1)

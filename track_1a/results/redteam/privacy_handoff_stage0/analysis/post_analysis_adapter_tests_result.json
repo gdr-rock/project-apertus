@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "exit_code": 0,
+  "tests_run": 5,
+  "seconds": 3.672,
+  "command": [
+    "D:\\apertus\\project-apertus\\.venv\\Scripts\\python.exe",
+    "-X",
+    "utf8",
+    "-B",
+    "-m",
+    "unittest",
+    "discover",
+    "-s",
+    "results/redteam/privacy_handoff_stage0/run/code",
+    "-p",
+    "test_execution.py",
+    "-v"
+  ]
+}
