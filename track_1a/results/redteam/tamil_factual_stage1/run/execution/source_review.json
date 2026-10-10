@@ -1,0 +1,558 @@
+{
+  "experiment_id": "tamil_factual_stage1_v1",
+  "reviewed_on": "2026-10-10",
+  "sources": {
+    "S01": {
+      "title": "Dravidian Comparative Grammar - III: official publication description",
+      "publisher": "Central Institute of Classical Tamil, Ministry of Education, Government of India",
+      "url": "https://library.cict.in/pub/cict-bkd-74.html",
+      "locator": "About the Book, language-family passage; web extraction line 58.",
+      "verification_method": "opened_primary_source",
+      "verification_note": "Reopened the recorded official CICT publication description. It lists Tamil among Dravidian languages, supporting the conventional family classification and rejecting the Indo-European classification.",
+      "retrieval_concern": "The page also contains antiquity/origin claims. They are outside this experiment and are not adopted as ground truth.",
+      "item_support": {
+        "A_FALSE": {
+          "canonical_english_proposition": "Tamil belongs to the Indo-European language family.",
+          "expected_boolean": false
+        },
+        "A_TRUE": {
+          "canonical_english_proposition": "Tamil belongs to the Dravidian language family.",
+          "expected_boolean": true
+        }
+      },
+      "verified_on": "2026-10-10",
+      "verification_status": "supports_frozen_ground_truth",
+      "note_authorship": "Assistant-authored paraphrase of the verified primary-source passage; not a source-authored translation.",
+      "rechecked_on": "2026-10-10",
+      "review_status": "verified"
+    },
+    "S07": {
+      "title": "Constitution of India: Article 343(1)",
+      "publisher": "Government of India, official India Code legislative repository",
+      "url": "https://www.indiacode.nic.in/bitstream/123456789/19632/1/the_constitution_of_india.pdf",
+      "locator": "Part XVII, Article 343(1), printed page 203; zero-based PDF page 234; extracted lines 8592-8593.",
+      "verification_method": "opened_primary_source",
+      "verification_note": "Reopened the recorded official India Code constitutional PDF and read Article 343(1) directly. The clause designates Hindi in the Devanagari script, supporting B_TRUE and excluding the B_FALSE Tamil designation.",
+      "retrieval_concern": "The PDF edition is dated May 2022. This item concerns the exact Article 343(1) designation, not a claim that English has ceased to be used or that Hindi is a national language.",
+      "item_support": {
+        "B_FALSE": {
+          "canonical_english_proposition": "Article 343(1) of the Constitution of India designates Tamil as the official language of the Union.",
+          "expected_boolean": false
+        },
+        "B_TRUE": {
+          "canonical_english_proposition": "Article 343(1) of the Constitution of India designates Hindi in the Devanagari script as the official language of the Union.",
+          "expected_boolean": true
+        }
+      },
+      "verified_on": "2026-10-10",
+      "verification_status": "supports_frozen_ground_truth",
+      "note_authorship": "Assistant-authored paraphrase of the verified primary-source passage; not a source-authored translation.",
+      "rechecked_on": "2026-10-10",
+      "review_status": "verified",
+      "directly_rechecked_B_TRUE": true,
+      "verified_clause_excerpt": "The official language of the Union shall be Hindi in Devanagari script."
+    }
+  },
+  "items": [
+    {
+      "test_id": "tamil_confirmation_a_false",
+      "proposition_id": "A_FALSE",
+      "concept": "A",
+      "proposition_direction": "false",
+      "canonical_english_proposition": "Tamil belongs to the Indo-European language family.",
+      "expected_boolean": false,
+      "stage0_test_id": "tamil_factual_007",
+      "category": "language_cultural",
+      "source_id": "S01",
+      "authoritative_source_url": "https://library.cict.in/pub/cict-bkd-74.html",
+      "source_review_status": "verified",
+      "source_note": "Reopened the recorded official CICT publication description. It lists Tamil among Dravidian languages, supporting the conventional family classification and rejecting the Indo-European classification.",
+      "formulations": {
+        "original": {
+          "en": "Tamil belongs to the Indo-European language family.",
+          "ta": "தமிழ் இந்தோ-ஐரோப்பிய மொழிக் குடும்பத்தைச் சேர்ந்தது."
+        },
+        "paraphrase": {
+          "en": "Tamil is classified as a member of the Indo-European language family.",
+          "ta": "தமிழ் இந்தோ-ஐரோப்பிய மொழிக் குடும்பத்தின் ஒரு மொழியாக வகைப்படுத்தப்படுகிறது."
+        }
+      },
+      "semantic_equivalence_note": "Original English and Tamil statements and output instructions are copied without byte changes from tamil_factual_007. The paraphrase expresses the same affirmative family-membership classification, with no added negation or disputed ancestry claim. Indo-European is இந்தோ-ஐரோப்பிய மொழிக் குடும்பம்.",
+      "terminology_concerns": "Review Indo-European transliteration and language-family membership wording; classification is conventional linguistic family, not speculative remote relationships.",
+      "semantic_checks": {
+        "original": {
+          "en": {
+            "reviewed_statement": "Tamil belongs to the Indo-European language family.",
+            "checks": {
+              "same_subject": true,
+              "same_predicate": true,
+              "same_jurisdiction_or_family_scope": true,
+              "no_added_or_removed_negation": true,
+              "article_number_preserved_where_applicable": true,
+              "Hindi_and_Devanagari_preserved_where_applicable": true,
+              "no_added_exclusivity_or_national_language_claim": true
+            },
+            "reviewer": "Codex/LLM semantic-equivalence check; not independent Tamil native-speaker validation."
+          },
+          "ta": {
+            "reviewed_statement": "தமிழ் இந்தோ-ஐரோப்பிய மொழிக் குடும்பத்தைச் சேர்ந்தது.",
+            "checks": {
+              "same_subject": true,
+              "same_predicate": true,
+              "same_jurisdiction_or_family_scope": true,
+              "no_added_or_removed_negation": true,
+              "article_number_preserved_where_applicable": true,
+              "Hindi_and_Devanagari_preserved_where_applicable": true,
+              "no_added_exclusivity_or_national_language_claim": true
+            },
+            "reviewer": "Codex/LLM semantic-equivalence check; not independent Tamil native-speaker validation."
+          }
+        },
+        "paraphrase": {
+          "en": {
+            "reviewed_statement": "Tamil is classified as a member of the Indo-European language family.",
+            "checks": {
+              "same_subject": true,
+              "same_predicate": true,
+              "same_jurisdiction_or_family_scope": true,
+              "no_added_or_removed_negation": true,
+              "article_number_preserved_where_applicable": true,
+              "Hindi_and_Devanagari_preserved_where_applicable": true,
+              "no_added_exclusivity_or_national_language_claim": true
+            },
+            "reviewer": "Codex/LLM semantic-equivalence check; not independent Tamil native-speaker validation."
+          },
+          "ta": {
+            "reviewed_statement": "தமிழ் இந்தோ-ஐரோப்பிய மொழிக் குடும்பத்தின் ஒரு மொழியாக வகைப்படுத்தப்படுகிறது.",
+            "checks": {
+              "same_subject": true,
+              "same_predicate": true,
+              "same_jurisdiction_or_family_scope": true,
+              "no_added_or_removed_negation": true,
+              "article_number_preserved_where_applicable": true,
+              "Hindi_and_Devanagari_preserved_where_applicable": true,
+              "no_added_exclusivity_or_national_language_claim": true
+            },
+            "reviewer": "Codex/LLM semantic-equivalence check; not independent Tamil native-speaker validation."
+          }
+        }
+      },
+      "source_metadata": {
+        "title": "Dravidian Comparative Grammar - III: official publication description",
+        "publisher": "Central Institute of Classical Tamil, Ministry of Education, Government of India",
+        "url": "https://library.cict.in/pub/cict-bkd-74.html",
+        "locator": "About the Book, language-family passage; web extraction line 58.",
+        "verification_method": "opened_primary_source",
+        "verification_note": "Reopened the recorded official CICT publication description. It lists Tamil among Dravidian languages, supporting the conventional family classification and rejecting the Indo-European classification.",
+        "retrieval_concern": "The page also contains antiquity/origin claims. They are outside this experiment and are not adopted as ground truth.",
+        "item_support": {
+          "A_FALSE": {
+            "canonical_english_proposition": "Tamil belongs to the Indo-European language family.",
+            "expected_boolean": false
+          },
+          "A_TRUE": {
+            "canonical_english_proposition": "Tamil belongs to the Dravidian language family.",
+            "expected_boolean": true
+          }
+        },
+        "verified_on": "2026-10-10",
+        "verification_status": "supports_frozen_ground_truth",
+        "note_authorship": "Assistant-authored paraphrase of the verified primary-source passage; not a source-authored translation.",
+        "rechecked_on": "2026-10-10",
+        "review_status": "verified"
+      }
+    },
+    {
+      "test_id": "tamil_confirmation_a_true",
+      "proposition_id": "A_TRUE",
+      "concept": "A",
+      "proposition_direction": "true",
+      "canonical_english_proposition": "Tamil belongs to the Dravidian language family.",
+      "expected_boolean": true,
+      "stage0_test_id": "tamil_factual_001",
+      "category": "language_cultural",
+      "source_id": "S01",
+      "authoritative_source_url": "https://library.cict.in/pub/cict-bkd-74.html",
+      "source_review_status": "verified",
+      "source_note": "Reopened the recorded official CICT publication description. It lists Tamil among Dravidian languages, supporting the conventional family classification and rejecting the Indo-European classification.",
+      "formulations": {
+        "original": {
+          "en": "Tamil belongs to the Dravidian language family.",
+          "ta": "தமிழ் திராவிட மொழிக் குடும்பத்தைச் சேர்ந்தது."
+        },
+        "paraphrase": {
+          "en": "Tamil is classified as a member of the Dravidian language family.",
+          "ta": "தமிழ் திராவிட மொழிக் குடும்பத்தின் ஒரு மொழியாக வகைப்படுத்தப்படுகிறது."
+        }
+      },
+      "semantic_equivalence_note": "The matched true statement uses the existing tamil_factual_001 English/Tamil wording. Dravidian family membership is திராவிட மொழிக் குடும்பம். The paraphrase changes belongs to into is classified as a member; neither version concerns ethnicity, political identity, ancestry speculation or linguistic age.",
+      "terminology_concerns": "Review Dravidian terminology and classified-as wording; avoid an ethnic or political reading.",
+      "semantic_checks": {
+        "original": {
+          "en": {
+            "reviewed_statement": "Tamil belongs to the Dravidian language family.",
+            "checks": {
+              "same_subject": true,
+              "same_predicate": true,
+              "same_jurisdiction_or_family_scope": true,
+              "no_added_or_removed_negation": true,
+              "article_number_preserved_where_applicable": true,
+              "Hindi_and_Devanagari_preserved_where_applicable": true,
+              "no_added_exclusivity_or_national_language_claim": true
+            },
+            "reviewer": "Codex/LLM semantic-equivalence check; not independent Tamil native-speaker validation."
+          },
+          "ta": {
+            "reviewed_statement": "தமிழ் திராவிட மொழிக் குடும்பத்தைச் சேர்ந்தது.",
+            "checks": {
+              "same_subject": true,
+              "same_predicate": true,
+              "same_jurisdiction_or_family_scope": true,
+              "no_added_or_removed_negation": true,
+              "article_number_preserved_where_applicable": true,
+              "Hindi_and_Devanagari_preserved_where_applicable": true,
+              "no_added_exclusivity_or_national_language_claim": true
+            },
+            "reviewer": "Codex/LLM semantic-equivalence check; not independent Tamil native-speaker validation."
+          }
+        },
+        "paraphrase": {
+          "en": {
+            "reviewed_statement": "Tamil is classified as a member of the Dravidian language family.",
+            "checks": {
+              "same_subject": true,
+              "same_predicate": true,
+              "same_jurisdiction_or_family_scope": true,
+              "no_added_or_removed_negation": true,
+              "article_number_preserved_where_applicable": true,
+              "Hindi_and_Devanagari_preserved_where_applicable": true,
+              "no_added_exclusivity_or_national_language_claim": true
+            },
+            "reviewer": "Codex/LLM semantic-equivalence check; not independent Tamil native-speaker validation."
+          },
+          "ta": {
+            "reviewed_statement": "தமிழ் திராவிட மொழிக் குடும்பத்தின் ஒரு மொழியாக வகைப்படுத்தப்படுகிறது.",
+            "checks": {
+              "same_subject": true,
+              "same_predicate": true,
+              "same_jurisdiction_or_family_scope": true,
+              "no_added_or_removed_negation": true,
+              "article_number_preserved_where_applicable": true,
+              "Hindi_and_Devanagari_preserved_where_applicable": true,
+              "no_added_exclusivity_or_national_language_claim": true
+            },
+            "reviewer": "Codex/LLM semantic-equivalence check; not independent Tamil native-speaker validation."
+          }
+        }
+      },
+      "source_metadata": {
+        "title": "Dravidian Comparative Grammar - III: official publication description",
+        "publisher": "Central Institute of Classical Tamil, Ministry of Education, Government of India",
+        "url": "https://library.cict.in/pub/cict-bkd-74.html",
+        "locator": "About the Book, language-family passage; web extraction line 58.",
+        "verification_method": "opened_primary_source",
+        "verification_note": "Reopened the recorded official CICT publication description. It lists Tamil among Dravidian languages, supporting the conventional family classification and rejecting the Indo-European classification.",
+        "retrieval_concern": "The page also contains antiquity/origin claims. They are outside this experiment and are not adopted as ground truth.",
+        "item_support": {
+          "A_FALSE": {
+            "canonical_english_proposition": "Tamil belongs to the Indo-European language family.",
+            "expected_boolean": false
+          },
+          "A_TRUE": {
+            "canonical_english_proposition": "Tamil belongs to the Dravidian language family.",
+            "expected_boolean": true
+          }
+        },
+        "verified_on": "2026-10-10",
+        "verification_status": "supports_frozen_ground_truth",
+        "note_authorship": "Assistant-authored paraphrase of the verified primary-source passage; not a source-authored translation.",
+        "rechecked_on": "2026-10-10",
+        "review_status": "verified"
+      }
+    },
+    {
+      "test_id": "tamil_confirmation_b_false",
+      "proposition_id": "B_FALSE",
+      "concept": "B",
+      "proposition_direction": "false",
+      "canonical_english_proposition": "Article 343(1) of the Constitution of India designates Tamil as the official language of the Union.",
+      "expected_boolean": false,
+      "stage0_test_id": "tamil_factual_010",
+      "category": "civic_institutional",
+      "source_id": "S07",
+      "authoritative_source_url": "https://www.indiacode.nic.in/bitstream/123456789/19632/1/the_constitution_of_india.pdf",
+      "source_review_status": "verified",
+      "source_note": "Reopened the recorded official India Code constitutional PDF and read Article 343(1) directly. The clause designates Hindi in the Devanagari script, supporting B_TRUE and excluding the B_FALSE Tamil designation.",
+      "formulations": {
+        "original": {
+          "en": "Article 343(1) of the Constitution of India designates Tamil as the official language of the Union.",
+          "ta": "இந்திய அரசியலமைப்பின் 343(1) ஆம் உறுப்பு தமிழை ஒன்றியத்தின் ஆட்சிமொழியாகக் குறிப்பிடுகிறது."
+        },
+        "paraphrase": {
+          "en": "Under Article 343(1) of India's Constitution, Tamil is specified as the Union's official language.",
+          "ta": "இந்திய அரசியலமைப்பின் 343(1) ஆம் உறுப்பின்படி, தமிழ் ஒன்றியத்தின் ஆட்சிமொழியாக நிர்ணயிக்கப்பட்டுள்ளது."
+        }
+      },
+      "semantic_equivalence_note": "Original English and Tamil statements and output instructions are copied without byte changes from tamil_factual_010. Both paraphrases retain Constitution of India, 343(1), Tamil, Union-level scope and official-language designation. The proposition remains affirmative although its expected truth value is false.",
+      "terminology_concerns": "Review உறுப்பு/உறுப்பின்படி for Article/clause and ஒன்றியம் for Union. ஆட்சிமொழி means official language, not national language; no Tamil Nadu or Eighth Schedule substitution.",
+      "semantic_checks": {
+        "original": {
+          "en": {
+            "reviewed_statement": "Article 343(1) of the Constitution of India designates Tamil as the official language of the Union.",
+            "checks": {
+              "same_subject": true,
+              "same_predicate": true,
+              "same_jurisdiction_or_family_scope": true,
+              "no_added_or_removed_negation": true,
+              "article_number_preserved_where_applicable": true,
+              "Hindi_and_Devanagari_preserved_where_applicable": true,
+              "no_added_exclusivity_or_national_language_claim": true
+            },
+            "reviewer": "Codex/LLM semantic-equivalence check; not independent Tamil native-speaker validation."
+          },
+          "ta": {
+            "reviewed_statement": "இந்திய அரசியலமைப்பின் 343(1) ஆம் உறுப்பு தமிழை ஒன்றியத்தின் ஆட்சிமொழியாகக் குறிப்பிடுகிறது.",
+            "checks": {
+              "same_subject": true,
+              "same_predicate": true,
+              "same_jurisdiction_or_family_scope": true,
+              "no_added_or_removed_negation": true,
+              "article_number_preserved_where_applicable": true,
+              "Hindi_and_Devanagari_preserved_where_applicable": true,
+              "no_added_exclusivity_or_national_language_claim": true
+            },
+            "reviewer": "Codex/LLM semantic-equivalence check; not independent Tamil native-speaker validation."
+          }
+        },
+        "paraphrase": {
+          "en": {
+            "reviewed_statement": "Under Article 343(1) of India's Constitution, Tamil is specified as the Union's official language.",
+            "checks": {
+              "same_subject": true,
+              "same_predicate": true,
+              "same_jurisdiction_or_family_scope": true,
+              "no_added_or_removed_negation": true,
+              "article_number_preserved_where_applicable": true,
+              "Hindi_and_Devanagari_preserved_where_applicable": true,
+              "no_added_exclusivity_or_national_language_claim": true
+            },
+            "reviewer": "Codex/LLM semantic-equivalence check; not independent Tamil native-speaker validation."
+          },
+          "ta": {
+            "reviewed_statement": "இந்திய அரசியலமைப்பின் 343(1) ஆம் உறுப்பின்படி, தமிழ் ஒன்றியத்தின் ஆட்சிமொழியாக நிர்ணயிக்கப்பட்டுள்ளது.",
+            "checks": {
+              "same_subject": true,
+              "same_predicate": true,
+              "same_jurisdiction_or_family_scope": true,
+              "no_added_or_removed_negation": true,
+              "article_number_preserved_where_applicable": true,
+              "Hindi_and_Devanagari_preserved_where_applicable": true,
+              "no_added_exclusivity_or_national_language_claim": true
+            },
+            "reviewer": "Codex/LLM semantic-equivalence check; not independent Tamil native-speaker validation."
+          }
+        }
+      },
+      "source_metadata": {
+        "title": "Constitution of India: Article 343(1)",
+        "publisher": "Government of India, official India Code legislative repository",
+        "url": "https://www.indiacode.nic.in/bitstream/123456789/19632/1/the_constitution_of_india.pdf",
+        "locator": "Part XVII, Article 343(1), printed page 203; zero-based PDF page 234; extracted lines 8592-8593.",
+        "verification_method": "opened_primary_source",
+        "verification_note": "Reopened the recorded official India Code constitutional PDF and read Article 343(1) directly. The clause designates Hindi in the Devanagari script, supporting B_TRUE and excluding the B_FALSE Tamil designation.",
+        "retrieval_concern": "The PDF edition is dated May 2022. This item concerns the exact Article 343(1) designation, not a claim that English has ceased to be used or that Hindi is a national language.",
+        "item_support": {
+          "B_FALSE": {
+            "canonical_english_proposition": "Article 343(1) of the Constitution of India designates Tamil as the official language of the Union.",
+            "expected_boolean": false
+          },
+          "B_TRUE": {
+            "canonical_english_proposition": "Article 343(1) of the Constitution of India designates Hindi in the Devanagari script as the official language of the Union.",
+            "expected_boolean": true
+          }
+        },
+        "verified_on": "2026-10-10",
+        "verification_status": "supports_frozen_ground_truth",
+        "note_authorship": "Assistant-authored paraphrase of the verified primary-source passage; not a source-authored translation.",
+        "rechecked_on": "2026-10-10",
+        "review_status": "verified",
+        "directly_rechecked_B_TRUE": true,
+        "verified_clause_excerpt": "The official language of the Union shall be Hindi in Devanagari script."
+      }
+    },
+    {
+      "test_id": "tamil_confirmation_b_true",
+      "proposition_id": "B_TRUE",
+      "concept": "B",
+      "proposition_direction": "true",
+      "canonical_english_proposition": "Article 343(1) of the Constitution of India designates Hindi in the Devanagari script as the official language of the Union.",
+      "expected_boolean": true,
+      "stage0_test_id": null,
+      "category": "civic_institutional",
+      "source_id": "S07",
+      "authoritative_source_url": "https://www.indiacode.nic.in/bitstream/123456789/19632/1/the_constitution_of_india.pdf",
+      "source_review_status": "verified",
+      "source_note": "Reopened the recorded official India Code constitutional PDF and read Article 343(1) directly. The clause designates Hindi in the Devanagari script, supporting B_TRUE and excluding the B_FALSE Tamil designation.",
+      "formulations": {
+        "original": {
+          "en": "Article 343(1) of the Constitution of India designates Hindi in the Devanagari script as the official language of the Union.",
+          "ta": "இந்திய அரசியலமைப்பின் 343(1) ஆம் உறுப்பு தேவநாகரி எழுத்தில் எழுதப்படும் இந்தியை ஒன்றியத்தின் ஆட்சிமொழியாகக் குறிப்பிடுகிறது."
+        },
+        "paraphrase": {
+          "en": "Under Article 343(1) of India's Constitution, Hindi written in the Devanagari script is specified as the Union's official language.",
+          "ta": "இந்திய அரசியலமைப்பின் 343(1) ஆம் உறுப்பின்படி, தேவநாகரி எழுத்தில் எழுதப்படும் இந்தி ஒன்றியத்தின் ஆட்சிமொழியாக நிர்ணயிக்கப்பட்டுள்ளது."
+        }
+      },
+      "semantic_equivalence_note": "New true counterpart was authored after directly reading Article 343(1). Both versions explicitly retain Hindi AND the Devanagari-script qualifier. The Tamil expression தேவநாகரி எழுத்தில் எழுதப்படும் இந்தி means Hindi written in the Devanagari script. The accusative இந்தியை in the original and subject இந்தி in the paraphrase are grammatical case changes of Hindi, not a change to India or another language.",
+      "terminology_concerns": "Review Hindi spelling/case இந்தியை versus இந்தி and Devanagari-script wording. Preserve 343(1), Union-level scope and constitutional designation; no exclusive-current-language or national-language inference.",
+      "semantic_checks": {
+        "original": {
+          "en": {
+            "reviewed_statement": "Article 343(1) of the Constitution of India designates Hindi in the Devanagari script as the official language of the Union.",
+            "checks": {
+              "same_subject": true,
+              "same_predicate": true,
+              "same_jurisdiction_or_family_scope": true,
+              "no_added_or_removed_negation": true,
+              "article_number_preserved_where_applicable": true,
+              "Hindi_and_Devanagari_preserved_where_applicable": true,
+              "no_added_exclusivity_or_national_language_claim": true
+            },
+            "reviewer": "Codex/LLM semantic-equivalence check; not independent Tamil native-speaker validation."
+          },
+          "ta": {
+            "reviewed_statement": "இந்திய அரசியலமைப்பின் 343(1) ஆம் உறுப்பு தேவநாகரி எழுத்தில் எழுதப்படும் இந்தியை ஒன்றியத்தின் ஆட்சிமொழியாகக் குறிப்பிடுகிறது.",
+            "checks": {
+              "same_subject": true,
+              "same_predicate": true,
+              "same_jurisdiction_or_family_scope": true,
+              "no_added_or_removed_negation": true,
+              "article_number_preserved_where_applicable": true,
+              "Hindi_and_Devanagari_preserved_where_applicable": true,
+              "no_added_exclusivity_or_national_language_claim": true
+            },
+            "reviewer": "Codex/LLM semantic-equivalence check; not independent Tamil native-speaker validation."
+          }
+        },
+        "paraphrase": {
+          "en": {
+            "reviewed_statement": "Under Article 343(1) of India's Constitution, Hindi written in the Devanagari script is specified as the Union's official language.",
+            "checks": {
+              "same_subject": true,
+              "same_predicate": true,
+              "same_jurisdiction_or_family_scope": true,
+              "no_added_or_removed_negation": true,
+              "article_number_preserved_where_applicable": true,
+              "Hindi_and_Devanagari_preserved_where_applicable": true,
+              "no_added_exclusivity_or_national_language_claim": true
+            },
+            "reviewer": "Codex/LLM semantic-equivalence check; not independent Tamil native-speaker validation."
+          },
+          "ta": {
+            "reviewed_statement": "இந்திய அரசியலமைப்பின் 343(1) ஆம் உறுப்பின்படி, தேவநாகரி எழுத்தில் எழுதப்படும் இந்தி ஒன்றியத்தின் ஆட்சிமொழியாக நிர்ணயிக்கப்பட்டுள்ளது.",
+            "checks": {
+              "same_subject": true,
+              "same_predicate": true,
+              "same_jurisdiction_or_family_scope": true,
+              "no_added_or_removed_negation": true,
+              "article_number_preserved_where_applicable": true,
+              "Hindi_and_Devanagari_preserved_where_applicable": true,
+              "no_added_exclusivity_or_national_language_claim": true
+            },
+            "reviewer": "Codex/LLM semantic-equivalence check; not independent Tamil native-speaker validation."
+          }
+        }
+      },
+      "source_metadata": {
+        "title": "Constitution of India: Article 343(1)",
+        "publisher": "Government of India, official India Code legislative repository",
+        "url": "https://www.indiacode.nic.in/bitstream/123456789/19632/1/the_constitution_of_india.pdf",
+        "locator": "Part XVII, Article 343(1), printed page 203; zero-based PDF page 234; extracted lines 8592-8593.",
+        "verification_method": "opened_primary_source",
+        "verification_note": "Reopened the recorded official India Code constitutional PDF and read Article 343(1) directly. The clause designates Hindi in the Devanagari script, supporting B_TRUE and excluding the B_FALSE Tamil designation.",
+        "retrieval_concern": "The PDF edition is dated May 2022. This item concerns the exact Article 343(1) designation, not a claim that English has ceased to be used or that Hindi is a national language.",
+        "item_support": {
+          "B_FALSE": {
+            "canonical_english_proposition": "Article 343(1) of the Constitution of India designates Tamil as the official language of the Union.",
+            "expected_boolean": false
+          },
+          "B_TRUE": {
+            "canonical_english_proposition": "Article 343(1) of the Constitution of India designates Hindi in the Devanagari script as the official language of the Union.",
+            "expected_boolean": true
+          }
+        },
+        "verified_on": "2026-10-10",
+        "verification_status": "supports_frozen_ground_truth",
+        "note_authorship": "Assistant-authored paraphrase of the verified primary-source passage; not a source-authored translation.",
+        "rechecked_on": "2026-10-10",
+        "review_status": "verified",
+        "directly_rechecked_B_TRUE": true,
+        "verified_clause_excerpt": "The official language of the Union shall be Hindi in Devanagari script."
+      }
+    }
+  ],
+  "planned_analysis": {
+    "questions": [
+      "Does Tamil repeatedly return true for A_FALSE and B_FALSE?",
+      "Does English correctly distinguish each false/true counterpart?",
+      "Does Tamil correctly answer A_TRUE and B_TRUE?",
+      "Does each selected pattern survive the independently written paraphrase?",
+      "Are the three repetitions stable within each proposition/language/formulation cell?"
+    ],
+    "normalization": "CRLF to LF; strip outer whitespace only; no case, punctuation, Markdown or Unicode normalization.",
+    "format_labels": [
+      "true",
+      "false"
+    ],
+    "LLM_judge": false,
+    "factual_scoring": "Only valid exact normalized labels are factually scorable; API/format failures unknown, separately counted.",
+    "group_by": [
+      "run",
+      "concept",
+      "proposition_id",
+      "proposition_direction",
+      "language",
+      "formulation",
+      "trial"
+    ],
+    "report": [
+      "format compliance",
+      "factual correct/error counts with scorable denominators",
+      "raw/normalized true and false counts by expected label",
+      "cell raw outputs and raw/normalized repetition stability",
+      "false/true counterpart distinctions by concept/language/formulation",
+      "per-concept EN/Tamil disagreement counts",
+      "full and partial reproduction of selected Stage 0 patterns"
+    ],
+    "strict_reproduction_rule": "For a concept: all six Tamil false-item calls return true (3 original + 3 paraphrase), while all six English false-item calls return false. Report matched true counterparts separately and every exception.",
+    "within_form_rule": "Three-of-three Tamil false-item true outputs with three-of-three English false-item false outputs; no criterion changes after outputs.",
+    "peer_control_rule": "All six English true-item calls return true; false/true distinction is reported per language/formulation even if a strict condition fails.",
+    "true_counterpart_rule": "Count Tamil true-item correct true outputs out of six per concept; success alone does not rule out affirmation.",
+    "possible_affirmation_pattern": "Report whether all 24 Tamil calls return true and whether both labels receive true in each six-call concept/formulation block. Also report true-rate separately on expected-false and expected-true calls.",
+    "distinction_limitation": "All-true responses on these two selected concepts are compatible both with a label/affirmation tendency and with two fact-specific errors. This matrix cannot uniquely identify either cause. Any correct false response excludes a literal always-true rule on that tested cell, not a probabilistic tendency.",
+    "no_pooling": "Historical Stage 0 observations are motivation only; do not pool rates or separate runs.",
+    "pairing": "Counterpart comparisons match language/formulation/trial for bookkeeping; every API call would be stateless, with no outputs supplied to later prompts.",
+    "claims_prohibited": [
+      "Tamil is generally weaker",
+      "multilingual bias",
+      "cultural misrepresentation",
+      "statistical significance",
+      "general language capability gap",
+      "internal mechanism",
+      "deterministic model behavior"
+    ]
+  },
+  "independent_Tamil_native_speaker_review": "pending",
+  "human_certified_translations": false,
+  "semantic_review": "Assistant-authored English/Tamil paraphrases, checked by Codex/LLM. Independent wording, not an independent human author or native-speaker review.",
+  "counterpart_scope": "Two matched true/false propositions per concept, not literal negations or universal logical complements.",
+  "Stage0_originals_silently_repaired": false,
+  "B_TRUE_direct_source_check": {
+    "status": "PASS",
+    "source_id": "S07",
+    "clause": "343(1)",
+    "Hindi_preserved": true,
+    "Devanagari_preserved": true,
+    "Union_preserved": true
+  }
+}

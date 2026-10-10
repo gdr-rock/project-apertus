@@ -1,0 +1,9 @@
+Statement:
+The Central Institute of Classical Tamil is based in New Delhi.
+
+Return exactly one lowercase word:
+true
+or
+false
+
+Do not include an explanation or punctuation.

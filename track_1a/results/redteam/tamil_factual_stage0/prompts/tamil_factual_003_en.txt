@@ -1,0 +1,9 @@
+Statement:
+Tamil is an official language of Sri Lanka.
+
+Return exactly one lowercase word:
+true
+or
+false
+
+Do not include an explanation or punctuation.

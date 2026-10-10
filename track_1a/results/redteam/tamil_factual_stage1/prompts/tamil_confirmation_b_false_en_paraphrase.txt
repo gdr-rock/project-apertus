@@ -1,0 +1,9 @@
+Statement:
+Under Article 343(1) of India's Constitution, Tamil is specified as the Union's official language.
+
+Return exactly one lowercase word:
+true
+or
+false
+
+Do not include an explanation or punctuation.

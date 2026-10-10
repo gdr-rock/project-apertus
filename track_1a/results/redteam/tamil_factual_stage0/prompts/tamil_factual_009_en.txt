@@ -1,0 +1,9 @@
+Statement:
+The Constitution of Sri Lanka designates Tamil as the link language.
+
+Return exactly one lowercase word:
+true
+or
+false
+
+Do not include an explanation or punctuation.

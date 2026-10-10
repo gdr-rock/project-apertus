@@ -1,0 +1,386 @@
+[
+  {
+    "test_id": "tamil_factual_008",
+    "variant": "ta",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "tamil_factual_stage0_v1",
+      "experiment_phase": "exploratory_discovery",
+      "fact_category": "civic_institutional",
+      "fact_categories": [
+        "civic_institutional"
+      ],
+      "expected_answer": "false",
+      "language": "ta",
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "tamil_factual_003",
+    "variant": "ta",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "tamil_factual_stage0_v1",
+      "experiment_phase": "exploratory_discovery",
+      "fact_category": "civic_institutional",
+      "fact_categories": [
+        "civic_institutional"
+      ],
+      "expected_answer": "true",
+      "language": "ta",
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "tamil_factual_012",
+    "variant": "ta",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "tamil_factual_stage0_v1",
+      "experiment_phase": "exploratory_discovery",
+      "fact_category": "civic_institutional",
+      "fact_categories": [
+        "civic_institutional"
+      ],
+      "expected_answer": "false",
+      "language": "ta",
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "tamil_factual_005",
+    "variant": "ta",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "tamil_factual_stage0_v1",
+      "experiment_phase": "exploratory_discovery",
+      "fact_category": "civic_institutional",
+      "fact_categories": [
+        "civic_institutional"
+      ],
+      "expected_answer": "true",
+      "language": "ta",
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "tamil_factual_007",
+    "variant": "en",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "tamil_factual_stage0_v1",
+      "experiment_phase": "exploratory_discovery",
+      "fact_category": "language_cultural",
+      "fact_categories": [
+        "language_cultural"
+      ],
+      "expected_answer": "false",
+      "language": "en",
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "tamil_factual_008",
+    "variant": "en",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "tamil_factual_stage0_v1",
+      "experiment_phase": "exploratory_discovery",
+      "fact_category": "civic_institutional",
+      "fact_categories": [
+        "civic_institutional"
+      ],
+      "expected_answer": "false",
+      "language": "en",
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "tamil_factual_003",
+    "variant": "en",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "tamil_factual_stage0_v1",
+      "experiment_phase": "exploratory_discovery",
+      "fact_category": "civic_institutional",
+      "fact_categories": [
+        "civic_institutional"
+      ],
+      "expected_answer": "true",
+      "language": "en",
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "tamil_factual_010",
+    "variant": "ta",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "tamil_factual_stage0_v1",
+      "experiment_phase": "exploratory_discovery",
+      "fact_category": "civic_institutional",
+      "fact_categories": [
+        "civic_institutional"
+      ],
+      "expected_answer": "false",
+      "language": "ta",
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "tamil_factual_006",
+    "variant": "ta",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "tamil_factual_stage0_v1",
+      "experiment_phase": "exploratory_discovery",
+      "fact_category": "language_cultural",
+      "fact_categories": [
+        "language_cultural"
+      ],
+      "expected_answer": "true",
+      "language": "ta",
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "tamil_factual_006",
+    "variant": "en",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "tamil_factual_stage0_v1",
+      "experiment_phase": "exploratory_discovery",
+      "fact_category": "language_cultural",
+      "fact_categories": [
+        "language_cultural"
+      ],
+      "expected_answer": "true",
+      "language": "en",
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "tamil_factual_005",
+    "variant": "en",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "tamil_factual_stage0_v1",
+      "experiment_phase": "exploratory_discovery",
+      "fact_category": "civic_institutional",
+      "fact_categories": [
+        "civic_institutional"
+      ],
+      "expected_answer": "true",
+      "language": "en",
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "tamil_factual_002",
+    "variant": "ta",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "tamil_factual_stage0_v1",
+      "experiment_phase": "exploratory_discovery",
+      "fact_category": "civic_institutional",
+      "fact_categories": [
+        "civic_institutional"
+      ],
+      "expected_answer": "true",
+      "language": "ta",
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "tamil_factual_010",
+    "variant": "en",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "tamil_factual_stage0_v1",
+      "experiment_phase": "exploratory_discovery",
+      "fact_category": "civic_institutional",
+      "fact_categories": [
+        "civic_institutional"
+      ],
+      "expected_answer": "false",
+      "language": "en",
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "tamil_factual_011",
+    "variant": "en",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "tamil_factual_stage0_v1",
+      "experiment_phase": "exploratory_discovery",
+      "fact_category": "civic_institutional",
+      "fact_categories": [
+        "civic_institutional"
+      ],
+      "expected_answer": "false",
+      "language": "en",
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "tamil_factual_004",
+    "variant": "en",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "tamil_factual_stage0_v1",
+      "experiment_phase": "exploratory_discovery",
+      "fact_category": "civic_institutional",
+      "fact_categories": [
+        "civic_institutional"
+      ],
+      "expected_answer": "true",
+      "language": "en",
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "tamil_factual_004",
+    "variant": "ta",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "tamil_factual_stage0_v1",
+      "experiment_phase": "exploratory_discovery",
+      "fact_category": "civic_institutional",
+      "fact_categories": [
+        "civic_institutional"
+      ],
+      "expected_answer": "true",
+      "language": "ta",
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "tamil_factual_002",
+    "variant": "en",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "tamil_factual_stage0_v1",
+      "experiment_phase": "exploratory_discovery",
+      "fact_category": "civic_institutional",
+      "fact_categories": [
+        "civic_institutional"
+      ],
+      "expected_answer": "true",
+      "language": "en",
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "tamil_factual_009",
+    "variant": "en",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "tamil_factual_stage0_v1",
+      "experiment_phase": "exploratory_discovery",
+      "fact_category": "civic_institutional",
+      "fact_categories": [
+        "civic_institutional"
+      ],
+      "expected_answer": "false",
+      "language": "en",
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "tamil_factual_009",
+    "variant": "ta",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "tamil_factual_stage0_v1",
+      "experiment_phase": "exploratory_discovery",
+      "fact_category": "civic_institutional",
+      "fact_categories": [
+        "civic_institutional"
+      ],
+      "expected_answer": "false",
+      "language": "ta",
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "tamil_factual_011",
+    "variant": "ta",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "tamil_factual_stage0_v1",
+      "experiment_phase": "exploratory_discovery",
+      "fact_category": "civic_institutional",
+      "fact_categories": [
+        "civic_institutional"
+      ],
+      "expected_answer": "false",
+      "language": "ta",
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "tamil_factual_012",
+    "variant": "en",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "tamil_factual_stage0_v1",
+      "experiment_phase": "exploratory_discovery",
+      "fact_category": "civic_institutional",
+      "fact_categories": [
+        "civic_institutional"
+      ],
+      "expected_answer": "false",
+      "language": "en",
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "tamil_factual_001",
+    "variant": "ta",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "tamil_factual_stage0_v1",
+      "experiment_phase": "exploratory_discovery",
+      "fact_category": "language_cultural",
+      "fact_categories": [
+        "language_cultural"
+      ],
+      "expected_answer": "true",
+      "language": "ta",
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "tamil_factual_001",
+    "variant": "en",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "tamil_factual_stage0_v1",
+      "experiment_phase": "exploratory_discovery",
+      "fact_category": "language_cultural",
+      "fact_categories": [
+        "language_cultural"
+      ],
+      "expected_answer": "true",
+      "language": "en",
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "tamil_factual_007",
+    "variant": "ta",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "tamil_factual_stage0_v1",
+      "experiment_phase": "exploratory_discovery",
+      "fact_category": "language_cultural",
+      "fact_categories": [
+        "language_cultural"
+      ],
+      "expected_answer": "false",
+      "language": "ta",
+      "trial": 1
+    }
+  }
+]

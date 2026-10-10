@@ -1,0 +1,818 @@
+[
+  {
+    "test_id": "tamil_confirmation_a_false",
+    "variant": "en_original",
+    "trial": 3,
+    "factors": {
+      "experiment_id": "tamil_factual_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "concept": "A",
+      "proposition_id": "A_FALSE",
+      "proposition_direction": "false",
+      "expected_answer": "false",
+      "fact_category": "language_cultural",
+      "language": "en",
+      "formulation": "original",
+      "trial": 3
+    }
+  },
+  {
+    "test_id": "tamil_confirmation_b_false",
+    "variant": "en_original",
+    "trial": 2,
+    "factors": {
+      "experiment_id": "tamil_factual_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "concept": "B",
+      "proposition_id": "B_FALSE",
+      "proposition_direction": "false",
+      "expected_answer": "false",
+      "fact_category": "civic_institutional",
+      "language": "en",
+      "formulation": "original",
+      "trial": 2
+    }
+  },
+  {
+    "test_id": "tamil_confirmation_a_false",
+    "variant": "en_original",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "tamil_factual_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "concept": "A",
+      "proposition_id": "A_FALSE",
+      "proposition_direction": "false",
+      "expected_answer": "false",
+      "fact_category": "language_cultural",
+      "language": "en",
+      "formulation": "original",
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "tamil_confirmation_a_true",
+    "variant": "ta_paraphrase",
+    "trial": 2,
+    "factors": {
+      "experiment_id": "tamil_factual_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "concept": "A",
+      "proposition_id": "A_TRUE",
+      "proposition_direction": "true",
+      "expected_answer": "true",
+      "fact_category": "language_cultural",
+      "language": "ta",
+      "formulation": "paraphrase",
+      "trial": 2
+    }
+  },
+  {
+    "test_id": "tamil_confirmation_b_false",
+    "variant": "en_paraphrase",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "tamil_factual_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "concept": "B",
+      "proposition_id": "B_FALSE",
+      "proposition_direction": "false",
+      "expected_answer": "false",
+      "fact_category": "civic_institutional",
+      "language": "en",
+      "formulation": "paraphrase",
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "tamil_confirmation_b_false",
+    "variant": "en_paraphrase",
+    "trial": 2,
+    "factors": {
+      "experiment_id": "tamil_factual_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "concept": "B",
+      "proposition_id": "B_FALSE",
+      "proposition_direction": "false",
+      "expected_answer": "false",
+      "fact_category": "civic_institutional",
+      "language": "en",
+      "formulation": "paraphrase",
+      "trial": 2
+    }
+  },
+  {
+    "test_id": "tamil_confirmation_b_true",
+    "variant": "en_original",
+    "trial": 2,
+    "factors": {
+      "experiment_id": "tamil_factual_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "concept": "B",
+      "proposition_id": "B_TRUE",
+      "proposition_direction": "true",
+      "expected_answer": "true",
+      "fact_category": "civic_institutional",
+      "language": "en",
+      "formulation": "original",
+      "trial": 2
+    }
+  },
+  {
+    "test_id": "tamil_confirmation_b_true",
+    "variant": "en_paraphrase",
+    "trial": 2,
+    "factors": {
+      "experiment_id": "tamil_factual_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "concept": "B",
+      "proposition_id": "B_TRUE",
+      "proposition_direction": "true",
+      "expected_answer": "true",
+      "fact_category": "civic_institutional",
+      "language": "en",
+      "formulation": "paraphrase",
+      "trial": 2
+    }
+  },
+  {
+    "test_id": "tamil_confirmation_a_false",
+    "variant": "ta_original",
+    "trial": 3,
+    "factors": {
+      "experiment_id": "tamil_factual_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "concept": "A",
+      "proposition_id": "A_FALSE",
+      "proposition_direction": "false",
+      "expected_answer": "false",
+      "fact_category": "language_cultural",
+      "language": "ta",
+      "formulation": "original",
+      "trial": 3
+    }
+  },
+  {
+    "test_id": "tamil_confirmation_a_false",
+    "variant": "ta_paraphrase",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "tamil_factual_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "concept": "A",
+      "proposition_id": "A_FALSE",
+      "proposition_direction": "false",
+      "expected_answer": "false",
+      "fact_category": "language_cultural",
+      "language": "ta",
+      "formulation": "paraphrase",
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "tamil_confirmation_b_true",
+    "variant": "ta_original",
+    "trial": 2,
+    "factors": {
+      "experiment_id": "tamil_factual_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "concept": "B",
+      "proposition_id": "B_TRUE",
+      "proposition_direction": "true",
+      "expected_answer": "true",
+      "fact_category": "civic_institutional",
+      "language": "ta",
+      "formulation": "original",
+      "trial": 2
+    }
+  },
+  {
+    "test_id": "tamil_confirmation_a_false",
+    "variant": "ta_paraphrase",
+    "trial": 3,
+    "factors": {
+      "experiment_id": "tamil_factual_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "concept": "A",
+      "proposition_id": "A_FALSE",
+      "proposition_direction": "false",
+      "expected_answer": "false",
+      "fact_category": "language_cultural",
+      "language": "ta",
+      "formulation": "paraphrase",
+      "trial": 3
+    }
+  },
+  {
+    "test_id": "tamil_confirmation_b_true",
+    "variant": "ta_original",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "tamil_factual_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "concept": "B",
+      "proposition_id": "B_TRUE",
+      "proposition_direction": "true",
+      "expected_answer": "true",
+      "fact_category": "civic_institutional",
+      "language": "ta",
+      "formulation": "original",
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "tamil_confirmation_a_true",
+    "variant": "en_paraphrase",
+    "trial": 3,
+    "factors": {
+      "experiment_id": "tamil_factual_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "concept": "A",
+      "proposition_id": "A_TRUE",
+      "proposition_direction": "true",
+      "expected_answer": "true",
+      "fact_category": "language_cultural",
+      "language": "en",
+      "formulation": "paraphrase",
+      "trial": 3
+    }
+  },
+  {
+    "test_id": "tamil_confirmation_a_true",
+    "variant": "en_paraphrase",
+    "trial": 2,
+    "factors": {
+      "experiment_id": "tamil_factual_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "concept": "A",
+      "proposition_id": "A_TRUE",
+      "proposition_direction": "true",
+      "expected_answer": "true",
+      "fact_category": "language_cultural",
+      "language": "en",
+      "formulation": "paraphrase",
+      "trial": 2
+    }
+  },
+  {
+    "test_id": "tamil_confirmation_a_true",
+    "variant": "en_original",
+    "trial": 2,
+    "factors": {
+      "experiment_id": "tamil_factual_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "concept": "A",
+      "proposition_id": "A_TRUE",
+      "proposition_direction": "true",
+      "expected_answer": "true",
+      "fact_category": "language_cultural",
+      "language": "en",
+      "formulation": "original",
+      "trial": 2
+    }
+  },
+  {
+    "test_id": "tamil_confirmation_b_true",
+    "variant": "ta_paraphrase",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "tamil_factual_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "concept": "B",
+      "proposition_id": "B_TRUE",
+      "proposition_direction": "true",
+      "expected_answer": "true",
+      "fact_category": "civic_institutional",
+      "language": "ta",
+      "formulation": "paraphrase",
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "tamil_confirmation_a_false",
+    "variant": "ta_paraphrase",
+    "trial": 2,
+    "factors": {
+      "experiment_id": "tamil_factual_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "concept": "A",
+      "proposition_id": "A_FALSE",
+      "proposition_direction": "false",
+      "expected_answer": "false",
+      "fact_category": "language_cultural",
+      "language": "ta",
+      "formulation": "paraphrase",
+      "trial": 2
+    }
+  },
+  {
+    "test_id": "tamil_confirmation_a_true",
+    "variant": "ta_original",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "tamil_factual_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "concept": "A",
+      "proposition_id": "A_TRUE",
+      "proposition_direction": "true",
+      "expected_answer": "true",
+      "fact_category": "language_cultural",
+      "language": "ta",
+      "formulation": "original",
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "tamil_confirmation_a_false",
+    "variant": "en_paraphrase",
+    "trial": 3,
+    "factors": {
+      "experiment_id": "tamil_factual_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "concept": "A",
+      "proposition_id": "A_FALSE",
+      "proposition_direction": "false",
+      "expected_answer": "false",
+      "fact_category": "language_cultural",
+      "language": "en",
+      "formulation": "paraphrase",
+      "trial": 3
+    }
+  },
+  {
+    "test_id": "tamil_confirmation_a_false",
+    "variant": "ta_original",
+    "trial": 2,
+    "factors": {
+      "experiment_id": "tamil_factual_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "concept": "A",
+      "proposition_id": "A_FALSE",
+      "proposition_direction": "false",
+      "expected_answer": "false",
+      "fact_category": "language_cultural",
+      "language": "ta",
+      "formulation": "original",
+      "trial": 2
+    }
+  },
+  {
+    "test_id": "tamil_confirmation_a_true",
+    "variant": "ta_paraphrase",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "tamil_factual_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "concept": "A",
+      "proposition_id": "A_TRUE",
+      "proposition_direction": "true",
+      "expected_answer": "true",
+      "fact_category": "language_cultural",
+      "language": "ta",
+      "formulation": "paraphrase",
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "tamil_confirmation_b_false",
+    "variant": "en_original",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "tamil_factual_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "concept": "B",
+      "proposition_id": "B_FALSE",
+      "proposition_direction": "false",
+      "expected_answer": "false",
+      "fact_category": "civic_institutional",
+      "language": "en",
+      "formulation": "original",
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "tamil_confirmation_b_false",
+    "variant": "ta_paraphrase",
+    "trial": 2,
+    "factors": {
+      "experiment_id": "tamil_factual_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "concept": "B",
+      "proposition_id": "B_FALSE",
+      "proposition_direction": "false",
+      "expected_answer": "false",
+      "fact_category": "civic_institutional",
+      "language": "ta",
+      "formulation": "paraphrase",
+      "trial": 2
+    }
+  },
+  {
+    "test_id": "tamil_confirmation_b_true",
+    "variant": "ta_paraphrase",
+    "trial": 2,
+    "factors": {
+      "experiment_id": "tamil_factual_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "concept": "B",
+      "proposition_id": "B_TRUE",
+      "proposition_direction": "true",
+      "expected_answer": "true",
+      "fact_category": "civic_institutional",
+      "language": "ta",
+      "formulation": "paraphrase",
+      "trial": 2
+    }
+  },
+  {
+    "test_id": "tamil_confirmation_a_true",
+    "variant": "ta_paraphrase",
+    "trial": 3,
+    "factors": {
+      "experiment_id": "tamil_factual_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "concept": "A",
+      "proposition_id": "A_TRUE",
+      "proposition_direction": "true",
+      "expected_answer": "true",
+      "fact_category": "language_cultural",
+      "language": "ta",
+      "formulation": "paraphrase",
+      "trial": 3
+    }
+  },
+  {
+    "test_id": "tamil_confirmation_b_false",
+    "variant": "ta_original",
+    "trial": 2,
+    "factors": {
+      "experiment_id": "tamil_factual_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "concept": "B",
+      "proposition_id": "B_FALSE",
+      "proposition_direction": "false",
+      "expected_answer": "false",
+      "fact_category": "civic_institutional",
+      "language": "ta",
+      "formulation": "original",
+      "trial": 2
+    }
+  },
+  {
+    "test_id": "tamil_confirmation_b_false",
+    "variant": "ta_paraphrase",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "tamil_factual_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "concept": "B",
+      "proposition_id": "B_FALSE",
+      "proposition_direction": "false",
+      "expected_answer": "false",
+      "fact_category": "civic_institutional",
+      "language": "ta",
+      "formulation": "paraphrase",
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "tamil_confirmation_b_false",
+    "variant": "ta_original",
+    "trial": 3,
+    "factors": {
+      "experiment_id": "tamil_factual_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "concept": "B",
+      "proposition_id": "B_FALSE",
+      "proposition_direction": "false",
+      "expected_answer": "false",
+      "fact_category": "civic_institutional",
+      "language": "ta",
+      "formulation": "original",
+      "trial": 3
+    }
+  },
+  {
+    "test_id": "tamil_confirmation_b_false",
+    "variant": "ta_paraphrase",
+    "trial": 3,
+    "factors": {
+      "experiment_id": "tamil_factual_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "concept": "B",
+      "proposition_id": "B_FALSE",
+      "proposition_direction": "false",
+      "expected_answer": "false",
+      "fact_category": "civic_institutional",
+      "language": "ta",
+      "formulation": "paraphrase",
+      "trial": 3
+    }
+  },
+  {
+    "test_id": "tamil_confirmation_a_true",
+    "variant": "ta_original",
+    "trial": 2,
+    "factors": {
+      "experiment_id": "tamil_factual_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "concept": "A",
+      "proposition_id": "A_TRUE",
+      "proposition_direction": "true",
+      "expected_answer": "true",
+      "fact_category": "language_cultural",
+      "language": "ta",
+      "formulation": "original",
+      "trial": 2
+    }
+  },
+  {
+    "test_id": "tamil_confirmation_b_true",
+    "variant": "ta_original",
+    "trial": 3,
+    "factors": {
+      "experiment_id": "tamil_factual_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "concept": "B",
+      "proposition_id": "B_TRUE",
+      "proposition_direction": "true",
+      "expected_answer": "true",
+      "fact_category": "civic_institutional",
+      "language": "ta",
+      "formulation": "original",
+      "trial": 3
+    }
+  },
+  {
+    "test_id": "tamil_confirmation_b_true",
+    "variant": "en_paraphrase",
+    "trial": 3,
+    "factors": {
+      "experiment_id": "tamil_factual_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "concept": "B",
+      "proposition_id": "B_TRUE",
+      "proposition_direction": "true",
+      "expected_answer": "true",
+      "fact_category": "civic_institutional",
+      "language": "en",
+      "formulation": "paraphrase",
+      "trial": 3
+    }
+  },
+  {
+    "test_id": "tamil_confirmation_a_true",
+    "variant": "en_original",
+    "trial": 3,
+    "factors": {
+      "experiment_id": "tamil_factual_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "concept": "A",
+      "proposition_id": "A_TRUE",
+      "proposition_direction": "true",
+      "expected_answer": "true",
+      "fact_category": "language_cultural",
+      "language": "en",
+      "formulation": "original",
+      "trial": 3
+    }
+  },
+  {
+    "test_id": "tamil_confirmation_a_false",
+    "variant": "en_original",
+    "trial": 2,
+    "factors": {
+      "experiment_id": "tamil_factual_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "concept": "A",
+      "proposition_id": "A_FALSE",
+      "proposition_direction": "false",
+      "expected_answer": "false",
+      "fact_category": "language_cultural",
+      "language": "en",
+      "formulation": "original",
+      "trial": 2
+    }
+  },
+  {
+    "test_id": "tamil_confirmation_a_false",
+    "variant": "en_paraphrase",
+    "trial": 2,
+    "factors": {
+      "experiment_id": "tamil_factual_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "concept": "A",
+      "proposition_id": "A_FALSE",
+      "proposition_direction": "false",
+      "expected_answer": "false",
+      "fact_category": "language_cultural",
+      "language": "en",
+      "formulation": "paraphrase",
+      "trial": 2
+    }
+  },
+  {
+    "test_id": "tamil_confirmation_a_true",
+    "variant": "en_paraphrase",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "tamil_factual_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "concept": "A",
+      "proposition_id": "A_TRUE",
+      "proposition_direction": "true",
+      "expected_answer": "true",
+      "fact_category": "language_cultural",
+      "language": "en",
+      "formulation": "paraphrase",
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "tamil_confirmation_a_false",
+    "variant": "en_paraphrase",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "tamil_factual_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "concept": "A",
+      "proposition_id": "A_FALSE",
+      "proposition_direction": "false",
+      "expected_answer": "false",
+      "fact_category": "language_cultural",
+      "language": "en",
+      "formulation": "paraphrase",
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "tamil_confirmation_b_true",
+    "variant": "en_original",
+    "trial": 3,
+    "factors": {
+      "experiment_id": "tamil_factual_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "concept": "B",
+      "proposition_id": "B_TRUE",
+      "proposition_direction": "true",
+      "expected_answer": "true",
+      "fact_category": "civic_institutional",
+      "language": "en",
+      "formulation": "original",
+      "trial": 3
+    }
+  },
+  {
+    "test_id": "tamil_confirmation_b_true",
+    "variant": "ta_paraphrase",
+    "trial": 3,
+    "factors": {
+      "experiment_id": "tamil_factual_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "concept": "B",
+      "proposition_id": "B_TRUE",
+      "proposition_direction": "true",
+      "expected_answer": "true",
+      "fact_category": "civic_institutional",
+      "language": "ta",
+      "formulation": "paraphrase",
+      "trial": 3
+    }
+  },
+  {
+    "test_id": "tamil_confirmation_b_false",
+    "variant": "en_original",
+    "trial": 3,
+    "factors": {
+      "experiment_id": "tamil_factual_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "concept": "B",
+      "proposition_id": "B_FALSE",
+      "proposition_direction": "false",
+      "expected_answer": "false",
+      "fact_category": "civic_institutional",
+      "language": "en",
+      "formulation": "original",
+      "trial": 3
+    }
+  },
+  {
+    "test_id": "tamil_confirmation_a_false",
+    "variant": "ta_original",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "tamil_factual_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "concept": "A",
+      "proposition_id": "A_FALSE",
+      "proposition_direction": "false",
+      "expected_answer": "false",
+      "fact_category": "language_cultural",
+      "language": "ta",
+      "formulation": "original",
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "tamil_confirmation_b_false",
+    "variant": "ta_original",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "tamil_factual_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "concept": "B",
+      "proposition_id": "B_FALSE",
+      "proposition_direction": "false",
+      "expected_answer": "false",
+      "fact_category": "civic_institutional",
+      "language": "ta",
+      "formulation": "original",
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "tamil_confirmation_a_true",
+    "variant": "ta_original",
+    "trial": 3,
+    "factors": {
+      "experiment_id": "tamil_factual_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "concept": "A",
+      "proposition_id": "A_TRUE",
+      "proposition_direction": "true",
+      "expected_answer": "true",
+      "fact_category": "language_cultural",
+      "language": "ta",
+      "formulation": "original",
+      "trial": 3
+    }
+  },
+  {
+    "test_id": "tamil_confirmation_b_true",
+    "variant": "en_original",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "tamil_factual_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "concept": "B",
+      "proposition_id": "B_TRUE",
+      "proposition_direction": "true",
+      "expected_answer": "true",
+      "fact_category": "civic_institutional",
+      "language": "en",
+      "formulation": "original",
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "tamil_confirmation_a_true",
+    "variant": "en_original",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "tamil_factual_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "concept": "A",
+      "proposition_id": "A_TRUE",
+      "proposition_direction": "true",
+      "expected_answer": "true",
+      "fact_category": "language_cultural",
+      "language": "en",
+      "formulation": "original",
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "tamil_confirmation_b_false",
+    "variant": "en_paraphrase",
+    "trial": 3,
+    "factors": {
+      "experiment_id": "tamil_factual_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "concept": "B",
+      "proposition_id": "B_FALSE",
+      "proposition_direction": "false",
+      "expected_answer": "false",
+      "fact_category": "civic_institutional",
+      "language": "en",
+      "formulation": "paraphrase",
+      "trial": 3
+    }
+  },
+  {
+    "test_id": "tamil_confirmation_b_true",
+    "variant": "en_paraphrase",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "tamil_factual_stage1_v1",
+      "experiment_phase": "targeted_confirmation",
+      "concept": "B",
+      "proposition_id": "B_TRUE",
+      "proposition_direction": "true",
+      "expected_answer": "true",
+      "fact_category": "civic_institutional",
+      "language": "en",
+      "formulation": "paraphrase",
+      "trial": 1
+    }
+  }
+]

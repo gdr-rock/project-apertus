@@ -1,0 +1,9 @@
+Statement:
+The Government of India has recognized Tamil as a Classical Language.
+
+Return exactly one lowercase word:
+true
+or
+false
+
+Do not include an explanation or punctuation.

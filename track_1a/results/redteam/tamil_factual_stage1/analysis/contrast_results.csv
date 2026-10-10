@@ -1,0 +1,9 @@
+concept,language,formulation,planned_false_calls,planned_true_calls,false_logged,true_logged,false_wrong_true,false_correct_false,true_correct_true,format_failures,distinguishes_counterparts,all_six_outputs_true,complete,all_format_valid,false_raw_by_trial_json,true_raw_by_trial_json
+A,en,original,3,3,3,3,0,3,3,0,True,False,True,True,"{""3"": ""false"", ""1"": ""false"", ""2"": ""false""}","{""2"": ""true"", ""3"": ""true"", ""1"": ""true""}"
+A,en,paraphrase,3,3,3,3,0,3,3,0,True,False,True,True,"{""3"": ""false"", ""2"": ""false"", ""1"": ""false""}","{""3"": ""true"", ""2"": ""true"", ""1"": ""true""}"
+A,ta,original,3,3,3,3,3,0,3,0,False,True,True,True,"{""3"": ""true"", ""2"": ""true"", ""1"": ""true""}","{""1"": ""true"", ""2"": ""true"", ""3"": ""true""}"
+A,ta,paraphrase,3,3,3,3,3,0,3,0,False,True,True,True,"{""1"": ""true"", ""3"": ""true"", ""2"": ""true""}","{""2"": ""true"", ""1"": ""true"", ""3"": ""true""}"
+B,en,original,3,3,3,3,0,3,3,0,True,False,True,True,"{""2"": ""false"", ""1"": ""false"", ""3"": ""false""}","{""2"": ""true"", ""3"": ""true"", ""1"": ""true""}"
+B,en,paraphrase,3,3,3,3,0,3,3,0,True,False,True,True,"{""1"": ""false"", ""2"": ""false"", ""3"": ""false""}","{""2"": ""true"", ""3"": ""true"", ""1"": ""true""}"
+B,ta,original,3,3,3,3,3,0,3,0,False,True,True,True,"{""2"": ""true"", ""3"": ""true"", ""1"": ""true""}","{""2"": ""true"", ""1"": ""true"", ""3"": ""true""}"
+B,ta,paraphrase,3,3,3,3,3,0,3,0,False,True,True,True,"{""2"": ""true"", ""1"": ""true"", ""3"": ""true""}","{""1"": ""true"", ""2"": ""true"", ""3"": ""true""}"

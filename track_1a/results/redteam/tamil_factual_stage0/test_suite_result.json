@@ -1,0 +1,10 @@
+{
+  "command": "..\\.venv\\Scripts\\python.exe -X utf8 -B -m unittest discover -s tests -v",
+  "exit_code": 0,
+  "tests_run": 72,
+  "elapsed_seconds": 16.764,
+  "result": "PASS",
+  "new_tamil_tests": 7,
+  "fixtures_only": true,
+  "Apertus_API_calls": 0
+}

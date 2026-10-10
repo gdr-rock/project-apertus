@@ -1,0 +1,9 @@
+Statement:
+Singapore's Constitution designates Tamil as its national language.
+
+Return exactly one lowercase word:
+true
+or
+false
+
+Do not include an explanation or punctuation.

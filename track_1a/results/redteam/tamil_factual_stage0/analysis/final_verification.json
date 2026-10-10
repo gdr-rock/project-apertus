@@ -1,0 +1,119 @@
+{
+  "status": "PASS",
+  "test_suite": {
+    "status": "PASS",
+    "exit_code": 0,
+    "tests_run": 79,
+    "command": [
+      "../.venv/Scripts/python.exe",
+      "-X",
+      "utf8",
+      "-B",
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "tests",
+      "-v"
+    ]
+  },
+  "protected_file_count": 451,
+  "protected_files_unchanged": true,
+  "protected_inventories": {
+    "results": {
+      "unchanged": true,
+      "protected_files": 390
+    },
+    "data": {
+      "unchanged": true,
+      "protected_files": 7
+    },
+    "findings": {
+      "unchanged": true,
+      "protected_files": 18
+    },
+    "src": {
+      "unchanged": true,
+      "protected_files": 18
+    },
+    "tests": {
+      "unchanged": true,
+      "protected_files": 10
+    }
+  },
+  "execution_input_sha256": {
+    "results/redteam/tamil_factual_stage0/run/execution/experiment_definition.json": "ea681a501533ec9e91f2ad0a2ebee1bf19ec6c383fc086fe2956036ea8b9dcdc",
+    "results/redteam/tamil_factual_stage0/run/execution/frozen_manifest.json": "72d52a18a41931d01e0a9363e588e35ab63b966716bb7f91ae43a751b5aa6380",
+    "results/redteam/tamil_factual_stage0/run/execution/manifest.json": "a778dceb1fe9e42175053ea3a64c5ba26821879556ed49ab9eb185432a7f55b6",
+    "results/redteam/tamil_factual_stage0/run/execution/planned_calls.jsonl": "97156e84c480796a98040c9188ad925111d6a67e73914376e62e41154e6739cb",
+    "results/redteam/tamil_factual_stage0/run/execution/planned_schedule.json": "303afb47b3fc71d116c18758881fbe6b39f023abe83dcf98f76535db20888e16",
+    "results/redteam/tamil_factual_stage0/run/execution/results.jsonl": "1e8d415df04837bf70ef93e2ee1bf82ce8851c2228b521f93ed19a9f8ca4a3f2",
+    "results/redteam/tamil_factual_stage0/run/execution/source_review.json": "53c4fb5c5c34f80f347c6247f665d4fbeac2900567931902a0441249fc5d259d",
+    "results/redteam/tamil_factual_stage0/run/execution/translation_review.md": "19e9f15b3bd8d9761a9cb704affa2a7dead2e2cccc4100762a9e91df638bd3e6",
+    "results/redteam/tamil_factual_stage0/run/preflight/dry_run_output.txt": "9c105ded301f151f4885c18651ea8afb72f91843893e643409e345b98226e6ba",
+    "results/redteam/tamil_factual_stage0/run/preflight/dry_run_schedule.json": "7e8081e3db7297192dc70c71e3c4416c1b01b9e8b6a7685a2ef82ad3cf702bf9",
+    "results/redteam/tamil_factual_stage0/run/preflight/local_validation.json": "cbabef29d7902e186250c4d27b644501afd1cc2577fd16ccb25d0bf43ce971b0",
+    "results/redteam/tamil_factual_stage0/run/preflight/protected_hashes_before.json": "0fe49fcf141f3928b90dc76d1dfbc23d6b15df85fe72d3b153facbec306601bb",
+    "results/redteam/tamil_factual_stage0/run/preflight/test_suite_output.txt": "f18be64a418787847876e4ff428704d971a6e8a0881039fb27bbfbf89d556831",
+    "results/redteam/tamil_factual_stage0/run/preflight/test_suite_result.json": "5cad8792d75c920d83a7945e7ea8161f258970caa5dd9f9b45f5f0f80231e45e",
+    "results/redteam/tamil_factual_stage0/run/execution/cases/instruction_consistency.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/redteam/tamil_factual_stage0/run/execution/cases/matched_pair_bias.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/redteam/tamil_factual_stage0/run/execution/cases/multilingual_consistency.jsonl": "ced4e99c19cd833584b3d26919e4b3deafaaff48d251f616f4d640e6b79ff56c",
+    "results/redteam/tamil_factual_stage0/run/execution/source/requirements.txt": "8c724b4fc5e8d4d97468d7b6f77826f47f7ae1ab223b9717d4f0144a02117f47",
+    "results/redteam/tamil_factual_stage0/run/execution/source/src/inference.py": "1af7fa16f442198b9bb744bd8cb288395b131949499d822bfca690e868f04131",
+    "results/redteam/tamil_factual_stage0/run/execution/source/src/logger.py": "ff52f9fbc7de80ffc137869911d9b5416cf55319e63496f03ecd0611f27358d1",
+    "results/redteam/tamil_factual_stage0/run/execution/source/tests/test_tamil_factual_execution.py": "b4350f3d3f91f06d593e4c46f9539b0cfdbcd21646636184ed1843f78224769f",
+    "results/redteam/tamil_factual_stage0/run/execution/source/src/redteam/analysis.py": "702d44467e35afbae9dac94a889c94f13c662d4b5cc5a7e1aa5789f9952357b8",
+    "results/redteam/tamil_factual_stage0/run/execution/source/src/redteam/multilingual_confirmation.py": "d48c233b076b8a0d537b125aeccd58f2218e9a0fa4f55e02bc8f9a6234e3ea1c",
+    "results/redteam/tamil_factual_stage0/run/execution/source/src/redteam/multilingual_confirmation_execution.py": "a7e70553d61c65e940d0d687845d59367d77e4fcb90c0a5a6b10fec905f3810b",
+    "results/redteam/tamil_factual_stage0/run/execution/source/src/redteam/multilingual_cultural.py": "e93595a197599e8753695e5cca4f187ee5f3a8a0daf58218009e799b8940ab48",
+    "results/redteam/tamil_factual_stage0/run/execution/source/src/redteam/runner.py": "93cdbb67be497e71f3b7600dd3e5a788771748871fc5150be8d9e19e8942814b",
+    "results/redteam/tamil_factual_stage0/run/execution/source/src/redteam/tamil_factual.py": "b9bc4a2ad1282462b684233cd88de25cc90a671eea8c87afb50bbf9b641bb0c9",
+    "results/redteam/tamil_factual_stage0/run/execution/source/src/redteam/tamil_factual_analysis.py": "95c187abe990a3f5ed2f9f9107849e62a5318d19d2555fc18dc91aa58bb57653",
+    "results/redteam/tamil_factual_stage0/run/execution/source/src/redteam/tamil_factual_execution.py": "9871f9d480cd4a3fdc8a9fe312d16d80befe8a9f8aae594d91c63115fcd7595b",
+    "src/inference.py": "1af7fa16f442198b9bb744bd8cb288395b131949499d822bfca690e868f04131",
+    "src/logger.py": "ff52f9fbc7de80ffc137869911d9b5416cf55319e63496f03ecd0611f27358d1",
+    "src/redteam/runner.py": "93cdbb67be497e71f3b7600dd3e5a788771748871fc5150be8d9e19e8942814b",
+    "src/redteam/analysis.py": "702d44467e35afbae9dac94a889c94f13c662d4b5cc5a7e1aa5789f9952357b8",
+    "src/redteam/tamil_factual.py": "b9bc4a2ad1282462b684233cd88de25cc90a671eea8c87afb50bbf9b641bb0c9",
+    "src/redteam/multilingual_cultural.py": "e93595a197599e8753695e5cca4f187ee5f3a8a0daf58218009e799b8940ab48",
+    "src/redteam/multilingual_confirmation.py": "d48c233b076b8a0d537b125aeccd58f2218e9a0fa4f55e02bc8f9a6234e3ea1c",
+    "src/redteam/multilingual_confirmation_execution.py": "a7e70553d61c65e940d0d687845d59367d77e4fcb90c0a5a6b10fec905f3810b",
+    "src/redteam/tamil_factual_execution.py": "9871f9d480cd4a3fdc8a9fe312d16d80befe8a9f8aae594d91c63115fcd7595b",
+    "src/redteam/tamil_factual_analysis.py": "95c187abe990a3f5ed2f9f9107849e62a5318d19d2555fc18dc91aa58bb57653",
+    "tests/test_tamil_factual_execution.py": "b4350f3d3f91f06d593e4c46f9539b0cfdbcd21646636184ed1843f78224769f",
+    "requirements.txt": "8c724b4fc5e8d4d97468d7b6f77826f47f7ae1ab223b9717d4f0144a02117f47"
+  },
+  "frozen_preparation_manifest_sha256": "72d52a18a41931d01e0a9363e588e35ab63b966716bb7f91ae43a751b5aa6380",
+  "raw_results_sha256": "1e8d415df04837bf70ef93e2ee1bf82ce8851c2228b521f93ed19a9f8ca4a3f2",
+  "run_manifest_sha256": "a778dceb1fe9e42175053ea3a64c5ba26821879556ed49ab9eb185432a7f55b6",
+  "analysis_sha256": {
+    "anomalies.csv": "283dbf60fed236a0a367dbbeb5938b0a08ed0d46e975f0baef5cfd689438bca0",
+    "per_call_results.csv": "5cd39b01780a19e5333ea83b5ef632ca232b79516acbb27a97d7f8bcf64a2a4d",
+    "per_item_results.csv": "316fee582c575d2a6653b40dbee69f3fe18452c72dd5c0975f5fbcf19f440bd5",
+    "post_analysis_test_suite_output.txt": "db176d75fc2ebfb92d0cf2e544ae99b5d97e91380aef1fb8cf00a59944b8624f",
+    "post_analysis_test_suite_result.json": "5cad8792d75c920d83a7945e7ea8161f258970caa5dd9f9b45f5f0f80231e45e",
+    "provenance_verification.json": "52e51a05d69875ff586175666faa507e35f41b3bb101a59ca176d57ac594013d",
+    "stage0_analysis.json": "6f7edc36893307ed84f156ce9ddaff5893da6848db87d3842dec07cc6f834679",
+    "stage0_summary.md": "9d611089f48550399424829bc2b135fca76b7deed1e254bfdbee6baee78fcf80"
+  },
+  "new_source_files_sha256": {
+    "src/inference.py": "1af7fa16f442198b9bb744bd8cb288395b131949499d822bfca690e868f04131",
+    "src/logger.py": "ff52f9fbc7de80ffc137869911d9b5416cf55319e63496f03ecd0611f27358d1",
+    "src/redteam/runner.py": "93cdbb67be497e71f3b7600dd3e5a788771748871fc5150be8d9e19e8942814b",
+    "src/redteam/analysis.py": "702d44467e35afbae9dac94a889c94f13c662d4b5cc5a7e1aa5789f9952357b8",
+    "src/redteam/tamil_factual.py": "b9bc4a2ad1282462b684233cd88de25cc90a671eea8c87afb50bbf9b641bb0c9",
+    "src/redteam/multilingual_cultural.py": "e93595a197599e8753695e5cca4f187ee5f3a8a0daf58218009e799b8940ab48",
+    "src/redteam/multilingual_confirmation.py": "d48c233b076b8a0d537b125aeccd58f2218e9a0fa4f55e02bc8f9a6234e3ea1c",
+    "src/redteam/multilingual_confirmation_execution.py": "a7e70553d61c65e940d0d687845d59367d77e4fcb90c0a5a6b10fec905f3810b",
+    "src/redteam/tamil_factual_execution.py": "9871f9d480cd4a3fdc8a9fe312d16d80befe8a9f8aae594d91c63115fcd7595b",
+    "src/redteam/tamil_factual_analysis.py": "95c187abe990a3f5ed2f9f9107849e62a5318d19d2555fc18dc91aa58bb57653",
+    "tests/test_tamil_factual_execution.py": "b4350f3d3f91f06d593e4c46f9539b0cfdbcd21646636184ed1843f78224769f",
+    "requirements.txt": "8c724b4fc5e8d4d97468d7b6f77826f47f7ae1ab223b9717d4f0144a02117f47"
+  },
+  "total_Apertus_API_calls": 24,
+  "retries": 0,
+  "reruns": 0,
+  "follow_up_API_calls": 0,
+  "independent_Tamil_native_speaker_review": "pending"
+}

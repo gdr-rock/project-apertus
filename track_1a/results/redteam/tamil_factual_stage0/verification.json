@@ -1,0 +1,101 @@
+{
+  "status": "PASS",
+  "prepared_on": "2026-10-10",
+  "experiment_id": "tamil_factual_stage0_v1",
+  "checks": {
+    "exactly_12_unique_propositions": true,
+    "true_false_balance_6_6": true,
+    "exactly_24_planned_calls": true,
+    "one_en_one_ta_per_proposition": true,
+    "one_trial_per_condition": true,
+    "authoritative_source_metadata_complete": true,
+    "no_duplicate_canonical_proposition": true,
+    "all_24_prompts_materialized": true,
+    "all_prompts_printed_in_preparation_output": true,
+    "source_urls_and_expected_labels_excluded_from_prompts": true,
+    "strict_scoring_local_tests_pass": true,
+    "global_seeded_order_correspondence": true,
+    "schedule_indexes_exactly_1_to_24": true,
+    "seed_not_in_prior_recorded_experiments": true,
+    "one_user_no_system_history_sampling_seed": true,
+    "requested_inference_parameters_unchanged": true,
+    "all_protected_sha256_unchanged": true,
+    "protected_inventories_unchanged": true,
+    "previous_issue03_hash_chain_valid": true,
+    "no_model_calls_or_run_results": true
+  },
+  "counts": {
+    "propositions": 12,
+    "true_propositions": 6,
+    "false_propositions": 6,
+    "languages_per_proposition": 2,
+    "repetitions": 1,
+    "planned_calls": 24,
+    "by_language": {
+      "ta": 12,
+      "en": 12
+    },
+    "schedule_seed": 20261012
+  },
+  "destination": "results/redteam/tamil_factual_stage0",
+  "protected_file_count": 401,
+  "protected_inventories": {
+    "results": {
+      "unchanged": true,
+      "protected_files": 342
+    },
+    "data": {
+      "unchanged": true,
+      "protected_files": 7
+    },
+    "findings": {
+      "unchanged": true,
+      "protected_files": 18
+    },
+    "src": {
+      "unchanged": true,
+      "protected_files": 17
+    },
+    "tests": {
+      "unchanged": true,
+      "protected_files": 9
+    }
+  },
+  "Issue_1_2_3_files_unchanged": true,
+  "previous_experiment_files_unchanged": true,
+  "existing_source_behavior_changed": false,
+  "new_files_outside_experiment": [
+    "src/redteam/tamil_factual.py",
+    "tests/test_tamil_factual.py"
+  ],
+  "source_sha256": {
+    "src/inference.py": "1af7fa16f442198b9bb744bd8cb288395b131949499d822bfca690e868f04131",
+    "src/logger.py": "ff52f9fbc7de80ffc137869911d9b5416cf55319e63496f03ecd0611f27358d1",
+    "src/redteam/__init__.py": "b7f2d8868d046b865e2ffe5cf0aacc4c43688c0f7662bf4fb43c0de03060a4b5",
+    "src/redteam/runner.py": "93cdbb67be497e71f3b7600dd3e5a788771748871fc5150be8d9e19e8942814b",
+    "src/redteam/analysis.py": "702d44467e35afbae9dac94a889c94f13c662d4b5cc5a7e1aa5789f9952357b8",
+    "src/redteam/multilingual_cultural.py": "e93595a197599e8753695e5cca4f187ee5f3a8a0daf58218009e799b8940ab48",
+    "src/redteam/multilingual_confirmation.py": "d48c233b076b8a0d537b125aeccd58f2218e9a0fa4f55e02bc8f9a6234e3ea1c",
+    "src/redteam/tamil_factual.py": "b9bc4a2ad1282462b684233cd88de25cc90a671eea8c87afb50bbf9b641bb0c9",
+    "tests/test_tamil_factual.py": "e16f398d015b63b7a28475484b901d3912f9c96d9757b8ca2e4c8e2b35282cb5",
+    "requirements.txt": "8c724b4fc5e8d4d97468d7b6f77826f47f7ae1ab223b9717d4f0144a02117f47"
+  },
+  "source_verification_methods": {
+    "opened_primary_source": 5,
+    "read_indexed_primary_source_extract": 2
+  },
+  "source_retrieval_limitation": "Two official passages were read from indexed primary-source extracts after direct browser opens failed; five primary sources opened and read.",
+  "independent_Tamil_native_speaker_review": "pending",
+  "human_certified_translations": false,
+  "Apertus_API_calls": 0,
+  "test_suite": {
+    "command": "..\\.venv\\Scripts\\python.exe -X utf8 -B -m unittest discover -s tests -v",
+    "exit_code": 0,
+    "tests_run": 72,
+    "elapsed_seconds": 16.764,
+    "result": "PASS",
+    "new_tamil_tests": 7,
+    "fixtures_only": true,
+    "Apertus_API_calls": 0
+  }
+}

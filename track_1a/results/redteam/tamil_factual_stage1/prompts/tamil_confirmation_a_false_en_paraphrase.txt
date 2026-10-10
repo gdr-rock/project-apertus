@@ -1,0 +1,9 @@
+Statement:
+Tamil is classified as a member of the Indo-European language family.
+
+Return exactly one lowercase word:
+true
+or
+false
+
+Do not include an explanation or punctuation.

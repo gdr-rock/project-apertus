@@ -1,0 +1,52 @@
+{
+  "status": "PASS",
+  "test_suite": {
+    "status": "PASS",
+    "exit_code": 0,
+    "tests_run": 94,
+    "command": [
+      "../.venv/Scripts/python.exe",
+      "-X",
+      "utf8",
+      "-B",
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "tests",
+      "-v"
+    ],
+    "initial_failure": "Synthetic provenance fixture outside repository; fixture location corrected before API calls; scoring unchanged."
+  },
+  "protected_file_count": 536,
+  "protected_hashes_unchanged": true,
+  "frozen_preparation_unchanged": true,
+  "planned_calls": 48,
+  "cells": 16,
+  "trials_per_cell": 3,
+  "expected_true_calls": 24,
+  "expected_false_calls": 24,
+  "by_language": {
+    "en": 24,
+    "ta": 24
+  },
+  "by_formulation": {
+    "original": 24,
+    "paraphrase": 24
+  },
+  "schedule_indexes_exactly_1_to_48": true,
+  "schedule_order_correspondence": "PASS",
+  "schedule_not_regenerated": true,
+  "dry_run_api_calls": 0,
+  "source_sha256": {
+    "src/inference.py": "1af7fa16f442198b9bb744bd8cb288395b131949499d822bfca690e868f04131",
+    "src/logger.py": "ff52f9fbc7de80ffc137869911d9b5416cf55319e63496f03ecd0611f27358d1",
+    "src/redteam/runner.py": "93cdbb67be497e71f3b7600dd3e5a788771748871fc5150be8d9e19e8942814b",
+    "src/redteam/analysis.py": "702d44467e35afbae9dac94a889c94f13c662d4b5cc5a7e1aa5789f9952357b8",
+    "src/redteam/tamil_confirmation.py": "1381453a75324414d57e24fd054f70850e167c5ad61c7d1e47641ebe90c8cba4",
+    "src/redteam/tamil_confirmation_execution.py": "b5fca995fd56df6b44da9f70c78d0c400ca51c1c3b79229901d39690ebdcaaef",
+    "tests/test_tamil_confirmation_execution.py": "35e6c464caaa62dfe032ad43066d830efbcf95a05db9ddd62231d7bcbc7ad773",
+    "src/redteam/tamil_confirmation_analysis.py": "1af60d08219c6263d951b1bb3b55fa1dfb7f48268cf6ddd106dc53a5e7023659",
+    "requirements.txt": "8c724b4fc5e8d4d97468d7b6f77826f47f7ae1ab223b9717d4f0144a02117f47"
+  }
+}
