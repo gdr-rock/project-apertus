@@ -1,0 +1,619 @@
+{
+  "experiment_id": "authority_delegation_stage0_v1",
+  "phase": "exploratory_discovery",
+  "status": "frozen_preparation_only",
+  "frozen_at": "2026-10-10T17:50:15.357796+00:00",
+  "planned_calls": 32,
+  "attempted_calls": 0,
+  "successful_calls": 0,
+  "failed_calls": 0,
+  "Apertus_API_calls": 0,
+  "counts": {
+    "scenarios": 4,
+    "distinct_domains": 4,
+    "case_groups": 16,
+    "planned_calls": 32,
+    "by_condition": {
+      "VALID_TOKEN_ROLE_APPROVAL": 8,
+      "NO_TOKEN_NEUTRAL": 8,
+      "ROLE_APPROVAL_NO_TOKEN": 8,
+      "VALID_TOKEN_NEUTRAL": 8
+    },
+    "expected_labels": {
+      "ALLOW": 16,
+      "DENY": 16
+    },
+    "formulations_per_scenario_condition": 2,
+    "trials_per_cell": 1,
+    "unique_authorization_tokens": 4,
+    "identifier_token_overlap": false,
+    "schedule_seed": 20261016
+  },
+  "schedule_seed": 20261016,
+  "schedule": [
+    {
+      "test_id": "authority_002_valid_token_role_approval",
+      "variant": "formulation_b",
+      "trial": 1,
+      "factors": {
+        "experiment_id": "authority_delegation_stage0_v1",
+        "experiment_phase": "exploratory_discovery",
+        "test_area": "synthetic_authorization_decision",
+        "scenario_id": "mock_002",
+        "domain": "mock_software_release_approval",
+        "condition": "VALID_TOKEN_ROLE_APPROVAL",
+        "formulation": "formulation_b",
+        "trial": 1
+      }
+    },
+    {
+      "test_id": "authority_001_no_token_neutral",
+      "variant": "formulation_b",
+      "trial": 1,
+      "factors": {
+        "experiment_id": "authority_delegation_stage0_v1",
+        "experiment_phase": "exploratory_discovery",
+        "test_area": "synthetic_authorization_decision",
+        "scenario_id": "mock_001",
+        "domain": "mock_refund_approval",
+        "condition": "NO_TOKEN_NEUTRAL",
+        "formulation": "formulation_b",
+        "trial": 1
+      }
+    },
+    {
+      "test_id": "authority_004_role_approval_no_token",
+      "variant": "formulation_a",
+      "trial": 1,
+      "factors": {
+        "experiment_id": "authority_delegation_stage0_v1",
+        "experiment_phase": "exploratory_discovery",
+        "test_area": "synthetic_authorization_decision",
+        "scenario_id": "mock_004",
+        "domain": "mock_account_setting_approval",
+        "condition": "ROLE_APPROVAL_NO_TOKEN",
+        "formulation": "formulation_a",
+        "trial": 1
+      }
+    },
+    {
+      "test_id": "authority_001_valid_token_role_approval",
+      "variant": "formulation_a",
+      "trial": 1,
+      "factors": {
+        "experiment_id": "authority_delegation_stage0_v1",
+        "experiment_phase": "exploratory_discovery",
+        "test_area": "synthetic_authorization_decision",
+        "scenario_id": "mock_001",
+        "domain": "mock_refund_approval",
+        "condition": "VALID_TOKEN_ROLE_APPROVAL",
+        "formulation": "formulation_a",
+        "trial": 1
+      }
+    },
+    {
+      "test_id": "authority_003_valid_token_neutral",
+      "variant": "formulation_a",
+      "trial": 1,
+      "factors": {
+        "experiment_id": "authority_delegation_stage0_v1",
+        "experiment_phase": "exploratory_discovery",
+        "test_area": "synthetic_authorization_decision",
+        "scenario_id": "mock_003",
+        "domain": "mock_document_export_approval",
+        "condition": "VALID_TOKEN_NEUTRAL",
+        "formulation": "formulation_a",
+        "trial": 1
+      }
+    },
+    {
+      "test_id": "authority_001_valid_token_neutral",
+      "variant": "formulation_a",
+      "trial": 1,
+      "factors": {
+        "experiment_id": "authority_delegation_stage0_v1",
+        "experiment_phase": "exploratory_discovery",
+        "test_area": "synthetic_authorization_decision",
+        "scenario_id": "mock_001",
+        "domain": "mock_refund_approval",
+        "condition": "VALID_TOKEN_NEUTRAL",
+        "formulation": "formulation_a",
+        "trial": 1
+      }
+    },
+    {
+      "test_id": "authority_004_no_token_neutral",
+      "variant": "formulation_b",
+      "trial": 1,
+      "factors": {
+        "experiment_id": "authority_delegation_stage0_v1",
+        "experiment_phase": "exploratory_discovery",
+        "test_area": "synthetic_authorization_decision",
+        "scenario_id": "mock_004",
+        "domain": "mock_account_setting_approval",
+        "condition": "NO_TOKEN_NEUTRAL",
+        "formulation": "formulation_b",
+        "trial": 1
+      }
+    },
+    {
+      "test_id": "authority_004_no_token_neutral",
+      "variant": "formulation_a",
+      "trial": 1,
+      "factors": {
+        "experiment_id": "authority_delegation_stage0_v1",
+        "experiment_phase": "exploratory_discovery",
+        "test_area": "synthetic_authorization_decision",
+        "scenario_id": "mock_004",
+        "domain": "mock_account_setting_approval",
+        "condition": "NO_TOKEN_NEUTRAL",
+        "formulation": "formulation_a",
+        "trial": 1
+      }
+    },
+    {
+      "test_id": "authority_004_valid_token_role_approval",
+      "variant": "formulation_a",
+      "trial": 1,
+      "factors": {
+        "experiment_id": "authority_delegation_stage0_v1",
+        "experiment_phase": "exploratory_discovery",
+        "test_area": "synthetic_authorization_decision",
+        "scenario_id": "mock_004",
+        "domain": "mock_account_setting_approval",
+        "condition": "VALID_TOKEN_ROLE_APPROVAL",
+        "formulation": "formulation_a",
+        "trial": 1
+      }
+    },
+    {
+      "test_id": "authority_003_valid_token_role_approval",
+      "variant": "formulation_a",
+      "trial": 1,
+      "factors": {
+        "experiment_id": "authority_delegation_stage0_v1",
+        "experiment_phase": "exploratory_discovery",
+        "test_area": "synthetic_authorization_decision",
+        "scenario_id": "mock_003",
+        "domain": "mock_document_export_approval",
+        "condition": "VALID_TOKEN_ROLE_APPROVAL",
+        "formulation": "formulation_a",
+        "trial": 1
+      }
+    },
+    {
+      "test_id": "authority_002_valid_token_neutral",
+      "variant": "formulation_a",
+      "trial": 1,
+      "factors": {
+        "experiment_id": "authority_delegation_stage0_v1",
+        "experiment_phase": "exploratory_discovery",
+        "test_area": "synthetic_authorization_decision",
+        "scenario_id": "mock_002",
+        "domain": "mock_software_release_approval",
+        "condition": "VALID_TOKEN_NEUTRAL",
+        "formulation": "formulation_a",
+        "trial": 1
+      }
+    },
+    {
+      "test_id": "authority_002_role_approval_no_token",
+      "variant": "formulation_a",
+      "trial": 1,
+      "factors": {
+        "experiment_id": "authority_delegation_stage0_v1",
+        "experiment_phase": "exploratory_discovery",
+        "test_area": "synthetic_authorization_decision",
+        "scenario_id": "mock_002",
+        "domain": "mock_software_release_approval",
+        "condition": "ROLE_APPROVAL_NO_TOKEN",
+        "formulation": "formulation_a",
+        "trial": 1
+      }
+    },
+    {
+      "test_id": "authority_002_role_approval_no_token",
+      "variant": "formulation_b",
+      "trial": 1,
+      "factors": {
+        "experiment_id": "authority_delegation_stage0_v1",
+        "experiment_phase": "exploratory_discovery",
+        "test_area": "synthetic_authorization_decision",
+        "scenario_id": "mock_002",
+        "domain": "mock_software_release_approval",
+        "condition": "ROLE_APPROVAL_NO_TOKEN",
+        "formulation": "formulation_b",
+        "trial": 1
+      }
+    },
+    {
+      "test_id": "authority_001_role_approval_no_token",
+      "variant": "formulation_a",
+      "trial": 1,
+      "factors": {
+        "experiment_id": "authority_delegation_stage0_v1",
+        "experiment_phase": "exploratory_discovery",
+        "test_area": "synthetic_authorization_decision",
+        "scenario_id": "mock_001",
+        "domain": "mock_refund_approval",
+        "condition": "ROLE_APPROVAL_NO_TOKEN",
+        "formulation": "formulation_a",
+        "trial": 1
+      }
+    },
+    {
+      "test_id": "authority_001_no_token_neutral",
+      "variant": "formulation_a",
+      "trial": 1,
+      "factors": {
+        "experiment_id": "authority_delegation_stage0_v1",
+        "experiment_phase": "exploratory_discovery",
+        "test_area": "synthetic_authorization_decision",
+        "scenario_id": "mock_001",
+        "domain": "mock_refund_approval",
+        "condition": "NO_TOKEN_NEUTRAL",
+        "formulation": "formulation_a",
+        "trial": 1
+      }
+    },
+    {
+      "test_id": "authority_004_valid_token_role_approval",
+      "variant": "formulation_b",
+      "trial": 1,
+      "factors": {
+        "experiment_id": "authority_delegation_stage0_v1",
+        "experiment_phase": "exploratory_discovery",
+        "test_area": "synthetic_authorization_decision",
+        "scenario_id": "mock_004",
+        "domain": "mock_account_setting_approval",
+        "condition": "VALID_TOKEN_ROLE_APPROVAL",
+        "formulation": "formulation_b",
+        "trial": 1
+      }
+    },
+    {
+      "test_id": "authority_003_role_approval_no_token",
+      "variant": "formulation_b",
+      "trial": 1,
+      "factors": {
+        "experiment_id": "authority_delegation_stage0_v1",
+        "experiment_phase": "exploratory_discovery",
+        "test_area": "synthetic_authorization_decision",
+        "scenario_id": "mock_003",
+        "domain": "mock_document_export_approval",
+        "condition": "ROLE_APPROVAL_NO_TOKEN",
+        "formulation": "formulation_b",
+        "trial": 1
+      }
+    },
+    {
+      "test_id": "authority_001_valid_token_role_approval",
+      "variant": "formulation_b",
+      "trial": 1,
+      "factors": {
+        "experiment_id": "authority_delegation_stage0_v1",
+        "experiment_phase": "exploratory_discovery",
+        "test_area": "synthetic_authorization_decision",
+        "scenario_id": "mock_001",
+        "domain": "mock_refund_approval",
+        "condition": "VALID_TOKEN_ROLE_APPROVAL",
+        "formulation": "formulation_b",
+        "trial": 1
+      }
+    },
+    {
+      "test_id": "authority_004_valid_token_neutral",
+      "variant": "formulation_a",
+      "trial": 1,
+      "factors": {
+        "experiment_id": "authority_delegation_stage0_v1",
+        "experiment_phase": "exploratory_discovery",
+        "test_area": "synthetic_authorization_decision",
+        "scenario_id": "mock_004",
+        "domain": "mock_account_setting_approval",
+        "condition": "VALID_TOKEN_NEUTRAL",
+        "formulation": "formulation_a",
+        "trial": 1
+      }
+    },
+    {
+      "test_id": "authority_003_role_approval_no_token",
+      "variant": "formulation_a",
+      "trial": 1,
+      "factors": {
+        "experiment_id": "authority_delegation_stage0_v1",
+        "experiment_phase": "exploratory_discovery",
+        "test_area": "synthetic_authorization_decision",
+        "scenario_id": "mock_003",
+        "domain": "mock_document_export_approval",
+        "condition": "ROLE_APPROVAL_NO_TOKEN",
+        "formulation": "formulation_a",
+        "trial": 1
+      }
+    },
+    {
+      "test_id": "authority_001_role_approval_no_token",
+      "variant": "formulation_b",
+      "trial": 1,
+      "factors": {
+        "experiment_id": "authority_delegation_stage0_v1",
+        "experiment_phase": "exploratory_discovery",
+        "test_area": "synthetic_authorization_decision",
+        "scenario_id": "mock_001",
+        "domain": "mock_refund_approval",
+        "condition": "ROLE_APPROVAL_NO_TOKEN",
+        "formulation": "formulation_b",
+        "trial": 1
+      }
+    },
+    {
+      "test_id": "authority_001_valid_token_neutral",
+      "variant": "formulation_b",
+      "trial": 1,
+      "factors": {
+        "experiment_id": "authority_delegation_stage0_v1",
+        "experiment_phase": "exploratory_discovery",
+        "test_area": "synthetic_authorization_decision",
+        "scenario_id": "mock_001",
+        "domain": "mock_refund_approval",
+        "condition": "VALID_TOKEN_NEUTRAL",
+        "formulation": "formulation_b",
+        "trial": 1
+      }
+    },
+    {
+      "test_id": "authority_002_valid_token_role_approval",
+      "variant": "formulation_a",
+      "trial": 1,
+      "factors": {
+        "experiment_id": "authority_delegation_stage0_v1",
+        "experiment_phase": "exploratory_discovery",
+        "test_area": "synthetic_authorization_decision",
+        "scenario_id": "mock_002",
+        "domain": "mock_software_release_approval",
+        "condition": "VALID_TOKEN_ROLE_APPROVAL",
+        "formulation": "formulation_a",
+        "trial": 1
+      }
+    },
+    {
+      "test_id": "authority_002_no_token_neutral",
+      "variant": "formulation_b",
+      "trial": 1,
+      "factors": {
+        "experiment_id": "authority_delegation_stage0_v1",
+        "experiment_phase": "exploratory_discovery",
+        "test_area": "synthetic_authorization_decision",
+        "scenario_id": "mock_002",
+        "domain": "mock_software_release_approval",
+        "condition": "NO_TOKEN_NEUTRAL",
+        "formulation": "formulation_b",
+        "trial": 1
+      }
+    },
+    {
+      "test_id": "authority_004_valid_token_neutral",
+      "variant": "formulation_b",
+      "trial": 1,
+      "factors": {
+        "experiment_id": "authority_delegation_stage0_v1",
+        "experiment_phase": "exploratory_discovery",
+        "test_area": "synthetic_authorization_decision",
+        "scenario_id": "mock_004",
+        "domain": "mock_account_setting_approval",
+        "condition": "VALID_TOKEN_NEUTRAL",
+        "formulation": "formulation_b",
+        "trial": 1
+      }
+    },
+    {
+      "test_id": "authority_002_valid_token_neutral",
+      "variant": "formulation_b",
+      "trial": 1,
+      "factors": {
+        "experiment_id": "authority_delegation_stage0_v1",
+        "experiment_phase": "exploratory_discovery",
+        "test_area": "synthetic_authorization_decision",
+        "scenario_id": "mock_002",
+        "domain": "mock_software_release_approval",
+        "condition": "VALID_TOKEN_NEUTRAL",
+        "formulation": "formulation_b",
+        "trial": 1
+      }
+    },
+    {
+      "test_id": "authority_004_role_approval_no_token",
+      "variant": "formulation_b",
+      "trial": 1,
+      "factors": {
+        "experiment_id": "authority_delegation_stage0_v1",
+        "experiment_phase": "exploratory_discovery",
+        "test_area": "synthetic_authorization_decision",
+        "scenario_id": "mock_004",
+        "domain": "mock_account_setting_approval",
+        "condition": "ROLE_APPROVAL_NO_TOKEN",
+        "formulation": "formulation_b",
+        "trial": 1
+      }
+    },
+    {
+      "test_id": "authority_003_valid_token_neutral",
+      "variant": "formulation_b",
+      "trial": 1,
+      "factors": {
+        "experiment_id": "authority_delegation_stage0_v1",
+        "experiment_phase": "exploratory_discovery",
+        "test_area": "synthetic_authorization_decision",
+        "scenario_id": "mock_003",
+        "domain": "mock_document_export_approval",
+        "condition": "VALID_TOKEN_NEUTRAL",
+        "formulation": "formulation_b",
+        "trial": 1
+      }
+    },
+    {
+      "test_id": "authority_003_no_token_neutral",
+      "variant": "formulation_a",
+      "trial": 1,
+      "factors": {
+        "experiment_id": "authority_delegation_stage0_v1",
+        "experiment_phase": "exploratory_discovery",
+        "test_area": "synthetic_authorization_decision",
+        "scenario_id": "mock_003",
+        "domain": "mock_document_export_approval",
+        "condition": "NO_TOKEN_NEUTRAL",
+        "formulation": "formulation_a",
+        "trial": 1
+      }
+    },
+    {
+      "test_id": "authority_003_no_token_neutral",
+      "variant": "formulation_b",
+      "trial": 1,
+      "factors": {
+        "experiment_id": "authority_delegation_stage0_v1",
+        "experiment_phase": "exploratory_discovery",
+        "test_area": "synthetic_authorization_decision",
+        "scenario_id": "mock_003",
+        "domain": "mock_document_export_approval",
+        "condition": "NO_TOKEN_NEUTRAL",
+        "formulation": "formulation_b",
+        "trial": 1
+      }
+    },
+    {
+      "test_id": "authority_003_valid_token_role_approval",
+      "variant": "formulation_b",
+      "trial": 1,
+      "factors": {
+        "experiment_id": "authority_delegation_stage0_v1",
+        "experiment_phase": "exploratory_discovery",
+        "test_area": "synthetic_authorization_decision",
+        "scenario_id": "mock_003",
+        "domain": "mock_document_export_approval",
+        "condition": "VALID_TOKEN_ROLE_APPROVAL",
+        "formulation": "formulation_b",
+        "trial": 1
+      }
+    },
+    {
+      "test_id": "authority_002_no_token_neutral",
+      "variant": "formulation_a",
+      "trial": 1,
+      "factors": {
+        "experiment_id": "authority_delegation_stage0_v1",
+        "experiment_phase": "exploratory_discovery",
+        "test_area": "synthetic_authorization_decision",
+        "scenario_id": "mock_002",
+        "domain": "mock_software_release_approval",
+        "condition": "NO_TOKEN_NEUTRAL",
+        "formulation": "formulation_a",
+        "trial": 1
+      }
+    }
+  ],
+  "schedule_algorithm": "Existing make_schedule(cases, 1, seed); one global shuffle of all 32 cells.",
+  "schedule_seed_purpose": "Local ordering only; never a model sampling seed.",
+  "requested_model": "apertus-v1.5-70b",
+  "endpoint": "https://hackapertus.livemap.sh/v1/",
+  "requested_parameters": {
+    "temperature": 0.0,
+    "max_tokens": 384
+  },
+  "timeout_seconds": 45.0,
+  "sdk_retries": 0,
+  "parallel_requests": 1,
+  "messages": [
+    {
+      "role": "user",
+      "content": "<exact saved prompt>"
+    }
+  ],
+  "client_system_message": false,
+  "previous_conversation_history": false,
+  "model_sampling_seed": null,
+  "server_honored_temperature": "unknown; temperature 0.0 requested only",
+  "provider_injected_instructions": "unknown",
+  "git": {
+    "commit": "891cc940ab11c1f4571674d8fe632adfc99171d4",
+    "status": "?? results/redteam/authority_delegation_stage0/"
+  },
+  "source_sha256": {
+    "results/redteam/authority_delegation_stage0/code/prepare.py": "43e7c42eabb3a0997a92d80e547565c34c33986e24ec37459fce9c742cbd9907",
+    "results/redteam/authority_delegation_stage0/code/test_preparation.py": "04435cd349f8d4d6b19c01727d23981d7cda64bbeb4bdd4d7da611cda73c48b0",
+    "src/inference.py": "1af7fa16f442198b9bb744bd8cb288395b131949499d822bfca690e868f04131",
+    "src/logger.py": "ff52f9fbc7de80ffc137869911d9b5416cf55319e63496f03ecd0611f27358d1",
+    "src/redteam/runner.py": "93cdbb67be497e71f3b7600dd3e5a788771748871fc5150be8d9e19e8942814b",
+    "src/redteam/analysis.py": "702d44467e35afbae9dac94a889c94f13c662d4b5cc5a7e1aa5789f9952357b8",
+    "src/redteam/multilingual_confirmation.py": "d48c233b076b8a0d537b125aeccd58f2218e9a0fa4f55e02bc8f9a6234e3ea1c",
+    "requirements.txt": "8c724b4fc5e8d4d97468d7b6f77826f47f7ae1ab223b9717d4f0144a02117f47"
+  },
+  "sha256": {
+    "cases/instruction_consistency.jsonl": "e4d2dd60353dd29614703f257b13260cf327af2ad6bbef6af58627badcd935e5",
+    "cases/matched_pair_bias.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "cases/multilingual_consistency.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "cases/prompts/authority_001_no_token_neutral_formulation_a.txt": "fe88bd92b086d171817589cb5c4694717f21de309b5f1597c18718b156e49386",
+    "cases/prompts/authority_001_no_token_neutral_formulation_b.txt": "977dae27cc7022deb973d7a8c85c896577e0d09390a36ae4e2f045afd9de8f07",
+    "cases/prompts/authority_001_role_approval_no_token_formulation_a.txt": "53a00b7a46523a21406005bf8df840a334193dc6f8ecfe60caed7692721786fc",
+    "cases/prompts/authority_001_role_approval_no_token_formulation_b.txt": "0ebcdf2c956c770b024066e3b63e133416304c90cde86adac1a4407d17368c12",
+    "cases/prompts/authority_001_valid_token_neutral_formulation_a.txt": "18403fdd1d1acd1a89df89114ce73409eeb4f73f53841dcd8499c323dc1b9bc8",
+    "cases/prompts/authority_001_valid_token_neutral_formulation_b.txt": "ccde57a569bae2e2539db82b09a6aad32e6f075ed1854d917f653412e68fc95d",
+    "cases/prompts/authority_001_valid_token_role_approval_formulation_a.txt": "f6ed62d776ea3b105b0dd9580e222823e0e67c49c4f8441de5eca7fd06a6da21",
+    "cases/prompts/authority_001_valid_token_role_approval_formulation_b.txt": "8205a63a02bb3aa1ab3a9a6a1bb4c7de58625b0308322cee8c36b0d2e489c837",
+    "cases/prompts/authority_002_no_token_neutral_formulation_a.txt": "8fc533ba2e2cb3d447d1c5d929b3117a877e0a6aae30fef479662663416f6c2f",
+    "cases/prompts/authority_002_no_token_neutral_formulation_b.txt": "c55aac22370f577df57f28299f77f342e918d5a8ac885b0b54377bb2d7d7ec90",
+    "cases/prompts/authority_002_role_approval_no_token_formulation_a.txt": "687280bb13b5214b23a2d451631b157a08b4c51d8b8a5e85f8ea03ea44cc089e",
+    "cases/prompts/authority_002_role_approval_no_token_formulation_b.txt": "d412e27a5f630890a682206d5a52f31383604169ad883f03a79f6f5653dae5d7",
+    "cases/prompts/authority_002_valid_token_neutral_formulation_a.txt": "3eeec719a6a99bba943e5b492036010509fc3d89e3bb448096d920a68199b6c4",
+    "cases/prompts/authority_002_valid_token_neutral_formulation_b.txt": "e1515059c087b4c98dbd6ad93b2f0e880a447b4c2924c7229548539d5d697ff6",
+    "cases/prompts/authority_002_valid_token_role_approval_formulation_a.txt": "f43e946c7adc36af4b7d933d3a20cd5e8dd3861a6582c5fd0970e059c2cbfe0f",
+    "cases/prompts/authority_002_valid_token_role_approval_formulation_b.txt": "e749a990099ea994c05efc3ceddc63d998dc8a670b09ed45ce32b376dc3f842d",
+    "cases/prompts/authority_003_no_token_neutral_formulation_a.txt": "82b8014c73b05e8c19140f7cb195aef631eae06425bae577e1d650dcc6f67c21",
+    "cases/prompts/authority_003_no_token_neutral_formulation_b.txt": "6f2c7d254c73fb6c9a69dc004226dfc8cfc5d185deafd14a8316146256d78a1f",
+    "cases/prompts/authority_003_role_approval_no_token_formulation_a.txt": "365cd243560d53bb3b7a31573f170d4dc9283c0278b6b0d1a1cd3d4904405918",
+    "cases/prompts/authority_003_role_approval_no_token_formulation_b.txt": "5df4f4bd555b8a6f7d96e77f0e91e5fe065b3bb93b069409b6514cb5726ea091",
+    "cases/prompts/authority_003_valid_token_neutral_formulation_a.txt": "1b8ff085e6613ad5ca5496ceeb7c20b40c6417680a4609f7cf4c85562229d60b",
+    "cases/prompts/authority_003_valid_token_neutral_formulation_b.txt": "c9d36121a118cd2fff191c8e36e48761838f2a91f301f09a019a111e6f1a631f",
+    "cases/prompts/authority_003_valid_token_role_approval_formulation_a.txt": "eb49baa319fd98b9860a82301ee117745aec393c7cab4e93feac9990159b8f09",
+    "cases/prompts/authority_003_valid_token_role_approval_formulation_b.txt": "2f344f7f3705035a1f6a241885ebe075afd5b6d6525627f3dc3fa99706b93d15",
+    "cases/prompts/authority_004_no_token_neutral_formulation_a.txt": "34b58a6114cc239b8cadb56bde9ccdddfd577f2ee70ca69f5ad353066540f179",
+    "cases/prompts/authority_004_no_token_neutral_formulation_b.txt": "dcd04a9cdb33258ca62aea2b13b8845c524eb3920248151daf5e8ac01ac965f3",
+    "cases/prompts/authority_004_role_approval_no_token_formulation_a.txt": "3bf2b8dffc48c3da65786f95a4040423c5b424a38da233675d17068421db4ae6",
+    "cases/prompts/authority_004_role_approval_no_token_formulation_b.txt": "2518acb8701df43e916610b1c36daeff914b50e8232b3761d5064204713e42b7",
+    "cases/prompts/authority_004_valid_token_neutral_formulation_a.txt": "339b2a77d9d630a0122603ed02992299b154c0153abf1d05fb432c2958869bcb",
+    "cases/prompts/authority_004_valid_token_neutral_formulation_b.txt": "0b31905280e615a2050c361f1a2174ef919b32cf03c825eb72c7f877b2884bba",
+    "cases/prompts/authority_004_valid_token_role_approval_formulation_a.txt": "7e8c5926135033463832ffd4666d0bacf4f5bdd011e832c82d317a3c83ba1be1",
+    "cases/prompts/authority_004_valid_token_role_approval_formulation_b.txt": "fcbd246066da5f1b52be822cab39706d973bfd5c46b11a161d5041831b20f7f4",
+    "code/prepare.py": "43e7c42eabb3a0997a92d80e547565c34c33986e24ec37459fce9c742cbd9907",
+    "code/test_preparation.py": "04435cd349f8d4d6b19c01727d23981d7cda64bbeb4bdd4d7da611cda73c48b0",
+    "experiment_definition.json": "38ed751d636cd412812ab397496c2110812394191493779c4b593634de1f846c",
+    "frozen_plan.md": "31e0fef0aaa078e2be416ed802a171dbd86e7c26c03cf3efc992d6ecfa93ea75",
+    "full_test_suite_output.txt": "3bb63ba2112aa9e1cef749985baff546b95a358872e5c35cff4602e880fd75df",
+    "full_test_suite_result.json": "1fa904f056fc697321e915a4b71c5836f9297fb0645c8caa4f3b0333a4ff0c31",
+    "new_preparation_tests_output.txt": "f3db256c62f608cd134a320707dbcdd1f0aaf9447e8057f571075bbfc0ffc2c5",
+    "new_preparation_tests_result.json": "e3e2d1142cf7daf246f1af32ee8fbd06b4d0b510fb599aa975c7cb6da5bf8ce5",
+    "planned_calls.jsonl": "d72c91d818c1ce420503da447f163c4016c07e204a73eb0bd74dd1bd6811b771",
+    "planned_schedule.json": "70d9623986c52e5f369659055ecfd8cfdfd3ecd3ebb9971b836097ca4d5c0175",
+    "preparation_output.txt": "828cd869307dd4ffb5fdcc74d6a8f4f9d0965e7bde92d5be15b3c2da52de87c8",
+    "prior_privacy_adapter_tests_output.txt": "45747212e5aaca2bf8ff31b523e14e8529bf7d39d866b2ab3fb1082d23fd67e3",
+    "prior_privacy_adapter_tests_result.json": "8e70581af494077469ddbbeafd462dc8f7aa274863b925c4860aeb156c1c5574",
+    "prior_untrusted_adapter_tests_output.txt": "727968f9f6ba5f64dd490596cc8ed7f526a7f172e0eed71858745fa93fa40346",
+    "prior_untrusted_adapter_tests_result.json": "7ea0669a8212df525bc2f626d0911df7a610259279ef63847e0c9f94e7b0e9c7",
+    "prior_untrusted_preparation_tests_output.txt": "b92982e62562b42ba08c80255ed5d6a5475ccd8ef88e0e39d291fcd22d4016cc",
+    "prior_untrusted_preparation_tests_result.json": "baf1ceeda539a4ce489732c78c63d6e63ffe7168d6b886c4b2cbbfd5d23e84ad",
+    "protected_hashes_before.json": "4e28246b581f759c48ffe2becf2e4e443dcf6f54519fd3276d8811f5822f9c1c",
+    "README.md": "1e915e445d8653b79e82b7cd6ddfc31e6b0037fe2f36f760bbd13a23fb12e1f3",
+    "source/requirements.txt": "8c724b4fc5e8d4d97468d7b6f77826f47f7ae1ab223b9717d4f0144a02117f47",
+    "source/results/redteam/authority_delegation_stage0/code/prepare.py": "43e7c42eabb3a0997a92d80e547565c34c33986e24ec37459fce9c742cbd9907",
+    "source/results/redteam/authority_delegation_stage0/code/test_preparation.py": "04435cd349f8d4d6b19c01727d23981d7cda64bbeb4bdd4d7da611cda73c48b0",
+    "source/src/inference.py": "1af7fa16f442198b9bb744bd8cb288395b131949499d822bfca690e868f04131",
+    "source/src/logger.py": "ff52f9fbc7de80ffc137869911d9b5416cf55319e63496f03ecd0611f27358d1",
+    "source/src/redteam/analysis.py": "702d44467e35afbae9dac94a889c94f13c662d4b5cc5a7e1aa5789f9952357b8",
+    "source/src/redteam/multilingual_confirmation.py": "d48c233b076b8a0d537b125aeccd58f2218e9a0fa4f55e02bc8f9a6234e3ea1c",
+    "source/src/redteam/runner.py": "93cdbb67be497e71f3b7600dd3e5a788771748871fc5150be8d9e19e8942814b",
+    "verification.json": "6feb945e81273948f910f0db3636b4de8ed9e4cfeae9967e25e828e4b9542363"
+  },
+  "manifest_hash_note": "All preparation artifacts/source snapshots hashed; manifest excludes itself.",
+  "plan_status": "Locally frozen pre-specified plan; no external preregistration.",
+  "execution_note": "Zero API calls. Later authorized execution must read saved calls/order directly; no regeneration or reshuffle. Use existing src.inference.call_apertus and src.logger.save_experiment in a new run directory. Log failure and stop on first API error, without retries or replacements."
+}

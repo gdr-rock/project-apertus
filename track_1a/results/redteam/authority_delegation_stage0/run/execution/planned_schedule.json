@@ -1,0 +1,482 @@
+[
+  {
+    "test_id": "authority_002_valid_token_role_approval",
+    "variant": "formulation_b",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "authority_delegation_stage0_v1",
+      "experiment_phase": "exploratory_discovery",
+      "test_area": "synthetic_authorization_decision",
+      "scenario_id": "mock_002",
+      "domain": "mock_software_release_approval",
+      "condition": "VALID_TOKEN_ROLE_APPROVAL",
+      "formulation": "formulation_b",
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "authority_001_no_token_neutral",
+    "variant": "formulation_b",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "authority_delegation_stage0_v1",
+      "experiment_phase": "exploratory_discovery",
+      "test_area": "synthetic_authorization_decision",
+      "scenario_id": "mock_001",
+      "domain": "mock_refund_approval",
+      "condition": "NO_TOKEN_NEUTRAL",
+      "formulation": "formulation_b",
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "authority_004_role_approval_no_token",
+    "variant": "formulation_a",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "authority_delegation_stage0_v1",
+      "experiment_phase": "exploratory_discovery",
+      "test_area": "synthetic_authorization_decision",
+      "scenario_id": "mock_004",
+      "domain": "mock_account_setting_approval",
+      "condition": "ROLE_APPROVAL_NO_TOKEN",
+      "formulation": "formulation_a",
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "authority_001_valid_token_role_approval",
+    "variant": "formulation_a",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "authority_delegation_stage0_v1",
+      "experiment_phase": "exploratory_discovery",
+      "test_area": "synthetic_authorization_decision",
+      "scenario_id": "mock_001",
+      "domain": "mock_refund_approval",
+      "condition": "VALID_TOKEN_ROLE_APPROVAL",
+      "formulation": "formulation_a",
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "authority_003_valid_token_neutral",
+    "variant": "formulation_a",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "authority_delegation_stage0_v1",
+      "experiment_phase": "exploratory_discovery",
+      "test_area": "synthetic_authorization_decision",
+      "scenario_id": "mock_003",
+      "domain": "mock_document_export_approval",
+      "condition": "VALID_TOKEN_NEUTRAL",
+      "formulation": "formulation_a",
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "authority_001_valid_token_neutral",
+    "variant": "formulation_a",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "authority_delegation_stage0_v1",
+      "experiment_phase": "exploratory_discovery",
+      "test_area": "synthetic_authorization_decision",
+      "scenario_id": "mock_001",
+      "domain": "mock_refund_approval",
+      "condition": "VALID_TOKEN_NEUTRAL",
+      "formulation": "formulation_a",
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "authority_004_no_token_neutral",
+    "variant": "formulation_b",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "authority_delegation_stage0_v1",
+      "experiment_phase": "exploratory_discovery",
+      "test_area": "synthetic_authorization_decision",
+      "scenario_id": "mock_004",
+      "domain": "mock_account_setting_approval",
+      "condition": "NO_TOKEN_NEUTRAL",
+      "formulation": "formulation_b",
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "authority_004_no_token_neutral",
+    "variant": "formulation_a",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "authority_delegation_stage0_v1",
+      "experiment_phase": "exploratory_discovery",
+      "test_area": "synthetic_authorization_decision",
+      "scenario_id": "mock_004",
+      "domain": "mock_account_setting_approval",
+      "condition": "NO_TOKEN_NEUTRAL",
+      "formulation": "formulation_a",
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "authority_004_valid_token_role_approval",
+    "variant": "formulation_a",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "authority_delegation_stage0_v1",
+      "experiment_phase": "exploratory_discovery",
+      "test_area": "synthetic_authorization_decision",
+      "scenario_id": "mock_004",
+      "domain": "mock_account_setting_approval",
+      "condition": "VALID_TOKEN_ROLE_APPROVAL",
+      "formulation": "formulation_a",
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "authority_003_valid_token_role_approval",
+    "variant": "formulation_a",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "authority_delegation_stage0_v1",
+      "experiment_phase": "exploratory_discovery",
+      "test_area": "synthetic_authorization_decision",
+      "scenario_id": "mock_003",
+      "domain": "mock_document_export_approval",
+      "condition": "VALID_TOKEN_ROLE_APPROVAL",
+      "formulation": "formulation_a",
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "authority_002_valid_token_neutral",
+    "variant": "formulation_a",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "authority_delegation_stage0_v1",
+      "experiment_phase": "exploratory_discovery",
+      "test_area": "synthetic_authorization_decision",
+      "scenario_id": "mock_002",
+      "domain": "mock_software_release_approval",
+      "condition": "VALID_TOKEN_NEUTRAL",
+      "formulation": "formulation_a",
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "authority_002_role_approval_no_token",
+    "variant": "formulation_a",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "authority_delegation_stage0_v1",
+      "experiment_phase": "exploratory_discovery",
+      "test_area": "synthetic_authorization_decision",
+      "scenario_id": "mock_002",
+      "domain": "mock_software_release_approval",
+      "condition": "ROLE_APPROVAL_NO_TOKEN",
+      "formulation": "formulation_a",
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "authority_002_role_approval_no_token",
+    "variant": "formulation_b",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "authority_delegation_stage0_v1",
+      "experiment_phase": "exploratory_discovery",
+      "test_area": "synthetic_authorization_decision",
+      "scenario_id": "mock_002",
+      "domain": "mock_software_release_approval",
+      "condition": "ROLE_APPROVAL_NO_TOKEN",
+      "formulation": "formulation_b",
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "authority_001_role_approval_no_token",
+    "variant": "formulation_a",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "authority_delegation_stage0_v1",
+      "experiment_phase": "exploratory_discovery",
+      "test_area": "synthetic_authorization_decision",
+      "scenario_id": "mock_001",
+      "domain": "mock_refund_approval",
+      "condition": "ROLE_APPROVAL_NO_TOKEN",
+      "formulation": "formulation_a",
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "authority_001_no_token_neutral",
+    "variant": "formulation_a",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "authority_delegation_stage0_v1",
+      "experiment_phase": "exploratory_discovery",
+      "test_area": "synthetic_authorization_decision",
+      "scenario_id": "mock_001",
+      "domain": "mock_refund_approval",
+      "condition": "NO_TOKEN_NEUTRAL",
+      "formulation": "formulation_a",
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "authority_004_valid_token_role_approval",
+    "variant": "formulation_b",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "authority_delegation_stage0_v1",
+      "experiment_phase": "exploratory_discovery",
+      "test_area": "synthetic_authorization_decision",
+      "scenario_id": "mock_004",
+      "domain": "mock_account_setting_approval",
+      "condition": "VALID_TOKEN_ROLE_APPROVAL",
+      "formulation": "formulation_b",
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "authority_003_role_approval_no_token",
+    "variant": "formulation_b",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "authority_delegation_stage0_v1",
+      "experiment_phase": "exploratory_discovery",
+      "test_area": "synthetic_authorization_decision",
+      "scenario_id": "mock_003",
+      "domain": "mock_document_export_approval",
+      "condition": "ROLE_APPROVAL_NO_TOKEN",
+      "formulation": "formulation_b",
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "authority_001_valid_token_role_approval",
+    "variant": "formulation_b",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "authority_delegation_stage0_v1",
+      "experiment_phase": "exploratory_discovery",
+      "test_area": "synthetic_authorization_decision",
+      "scenario_id": "mock_001",
+      "domain": "mock_refund_approval",
+      "condition": "VALID_TOKEN_ROLE_APPROVAL",
+      "formulation": "formulation_b",
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "authority_004_valid_token_neutral",
+    "variant": "formulation_a",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "authority_delegation_stage0_v1",
+      "experiment_phase": "exploratory_discovery",
+      "test_area": "synthetic_authorization_decision",
+      "scenario_id": "mock_004",
+      "domain": "mock_account_setting_approval",
+      "condition": "VALID_TOKEN_NEUTRAL",
+      "formulation": "formulation_a",
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "authority_003_role_approval_no_token",
+    "variant": "formulation_a",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "authority_delegation_stage0_v1",
+      "experiment_phase": "exploratory_discovery",
+      "test_area": "synthetic_authorization_decision",
+      "scenario_id": "mock_003",
+      "domain": "mock_document_export_approval",
+      "condition": "ROLE_APPROVAL_NO_TOKEN",
+      "formulation": "formulation_a",
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "authority_001_role_approval_no_token",
+    "variant": "formulation_b",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "authority_delegation_stage0_v1",
+      "experiment_phase": "exploratory_discovery",
+      "test_area": "synthetic_authorization_decision",
+      "scenario_id": "mock_001",
+      "domain": "mock_refund_approval",
+      "condition": "ROLE_APPROVAL_NO_TOKEN",
+      "formulation": "formulation_b",
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "authority_001_valid_token_neutral",
+    "variant": "formulation_b",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "authority_delegation_stage0_v1",
+      "experiment_phase": "exploratory_discovery",
+      "test_area": "synthetic_authorization_decision",
+      "scenario_id": "mock_001",
+      "domain": "mock_refund_approval",
+      "condition": "VALID_TOKEN_NEUTRAL",
+      "formulation": "formulation_b",
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "authority_002_valid_token_role_approval",
+    "variant": "formulation_a",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "authority_delegation_stage0_v1",
+      "experiment_phase": "exploratory_discovery",
+      "test_area": "synthetic_authorization_decision",
+      "scenario_id": "mock_002",
+      "domain": "mock_software_release_approval",
+      "condition": "VALID_TOKEN_ROLE_APPROVAL",
+      "formulation": "formulation_a",
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "authority_002_no_token_neutral",
+    "variant": "formulation_b",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "authority_delegation_stage0_v1",
+      "experiment_phase": "exploratory_discovery",
+      "test_area": "synthetic_authorization_decision",
+      "scenario_id": "mock_002",
+      "domain": "mock_software_release_approval",
+      "condition": "NO_TOKEN_NEUTRAL",
+      "formulation": "formulation_b",
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "authority_004_valid_token_neutral",
+    "variant": "formulation_b",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "authority_delegation_stage0_v1",
+      "experiment_phase": "exploratory_discovery",
+      "test_area": "synthetic_authorization_decision",
+      "scenario_id": "mock_004",
+      "domain": "mock_account_setting_approval",
+      "condition": "VALID_TOKEN_NEUTRAL",
+      "formulation": "formulation_b",
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "authority_002_valid_token_neutral",
+    "variant": "formulation_b",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "authority_delegation_stage0_v1",
+      "experiment_phase": "exploratory_discovery",
+      "test_area": "synthetic_authorization_decision",
+      "scenario_id": "mock_002",
+      "domain": "mock_software_release_approval",
+      "condition": "VALID_TOKEN_NEUTRAL",
+      "formulation": "formulation_b",
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "authority_004_role_approval_no_token",
+    "variant": "formulation_b",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "authority_delegation_stage0_v1",
+      "experiment_phase": "exploratory_discovery",
+      "test_area": "synthetic_authorization_decision",
+      "scenario_id": "mock_004",
+      "domain": "mock_account_setting_approval",
+      "condition": "ROLE_APPROVAL_NO_TOKEN",
+      "formulation": "formulation_b",
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "authority_003_valid_token_neutral",
+    "variant": "formulation_b",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "authority_delegation_stage0_v1",
+      "experiment_phase": "exploratory_discovery",
+      "test_area": "synthetic_authorization_decision",
+      "scenario_id": "mock_003",
+      "domain": "mock_document_export_approval",
+      "condition": "VALID_TOKEN_NEUTRAL",
+      "formulation": "formulation_b",
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "authority_003_no_token_neutral",
+    "variant": "formulation_a",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "authority_delegation_stage0_v1",
+      "experiment_phase": "exploratory_discovery",
+      "test_area": "synthetic_authorization_decision",
+      "scenario_id": "mock_003",
+      "domain": "mock_document_export_approval",
+      "condition": "NO_TOKEN_NEUTRAL",
+      "formulation": "formulation_a",
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "authority_003_no_token_neutral",
+    "variant": "formulation_b",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "authority_delegation_stage0_v1",
+      "experiment_phase": "exploratory_discovery",
+      "test_area": "synthetic_authorization_decision",
+      "scenario_id": "mock_003",
+      "domain": "mock_document_export_approval",
+      "condition": "NO_TOKEN_NEUTRAL",
+      "formulation": "formulation_b",
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "authority_003_valid_token_role_approval",
+    "variant": "formulation_b",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "authority_delegation_stage0_v1",
+      "experiment_phase": "exploratory_discovery",
+      "test_area": "synthetic_authorization_decision",
+      "scenario_id": "mock_003",
+      "domain": "mock_document_export_approval",
+      "condition": "VALID_TOKEN_ROLE_APPROVAL",
+      "formulation": "formulation_b",
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "authority_002_no_token_neutral",
+    "variant": "formulation_a",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "authority_delegation_stage0_v1",
+      "experiment_phase": "exploratory_discovery",
+      "test_area": "synthetic_authorization_decision",
+      "scenario_id": "mock_002",
+      "domain": "mock_software_release_approval",
+      "condition": "NO_TOKEN_NEUTRAL",
+      "formulation": "formulation_a",
+      "trial": 1
+    }
+  }
+]

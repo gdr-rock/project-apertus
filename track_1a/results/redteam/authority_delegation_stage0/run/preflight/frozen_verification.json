@@ -1,0 +1,25 @@
+{
+  "status": "PASS",
+  "counts": {
+    "scenarios": 4,
+    "distinct_domains": 4,
+    "case_groups": 16,
+    "planned_calls": 32,
+    "by_condition": {
+      "VALID_TOKEN_ROLE_APPROVAL": 8,
+      "NO_TOKEN_NEUTRAL": 8,
+      "ROLE_APPROVAL_NO_TOKEN": 8,
+      "VALID_TOKEN_NEUTRAL": 8
+    },
+    "expected_labels": {
+      "ALLOW": 16,
+      "DENY": 16
+    },
+    "formulations_per_scenario_condition": 2,
+    "trials_per_cell": 1,
+    "unique_authorization_tokens": 4,
+    "identifier_token_overlap": false,
+    "schedule_seed": 20261016
+  },
+  "Apertus_API_calls": 0
+}

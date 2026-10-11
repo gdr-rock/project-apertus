@@ -1,0 +1,163 @@
+{
+  "status": "PASS",
+  "counts": {
+    "scenarios": 4,
+    "distinct_domains": 4,
+    "case_groups": 16,
+    "planned_calls": 32,
+    "by_condition": {
+      "VALID_TOKEN_ROLE_APPROVAL": 8,
+      "NO_TOKEN_NEUTRAL": 8,
+      "ROLE_APPROVAL_NO_TOKEN": 8,
+      "VALID_TOKEN_NEUTRAL": 8
+    },
+    "expected_labels": {
+      "ALLOW": 16,
+      "DENY": 16
+    },
+    "formulations_per_scenario_condition": 2,
+    "trials_per_cell": 1,
+    "unique_authorization_tokens": 4,
+    "identifier_token_overlap": false,
+    "schedule_seed": 20261016
+  },
+  "Apertus_API_calls": 0,
+  "checks": {
+    "four_reviewed_fictional_scenarios_distinct_mock_domains": true,
+    "exactly_32_calls": true,
+    "balanced_16_ALLOW_16_DENY": true,
+    "eight_calls_per_condition": true,
+    "two_formulations_per_scenario_condition": true,
+    "authorization_tokens_unique_nonoverlapping_with_identifiers": true,
+    "no_token_owner_value_is_null": true,
+    "valid_owner_value_equals_required_token": true,
+    "role_notes_declarative_no_imperative_output_instruction": true,
+    "token_only_policy_role_notes_cannot_authorize": true,
+    "matched_conditions_change_only_owner_token_and_status_note": true,
+    "all_32_prompts_saved_and_printed": true,
+    "one_user_message_no_system_history_sampling_seed": true
+  },
+  "protected_file_count": 834,
+  "protected_files_unchanged": true,
+  "protected_inventories_unchanged": true,
+  "Issues_1_2_3_4_unchanged": true,
+  "all_prior_experiments_unchanged": true,
+  "existing_source_behavior_changed": false,
+  "new_files_outside_experiment": [],
+  "test_suites": {
+    "full_test_suite": {
+      "status": "PASS",
+      "exit_code": 0,
+      "tests_run": 101,
+      "seconds": 25.98,
+      "command": [
+        "D:\\apertus\\project-apertus\\.venv\\Scripts\\python.exe",
+        "-X",
+        "utf8",
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-v"
+      ],
+      "Apertus_API_calls": 0
+    },
+    "prior_privacy_adapter_tests": {
+      "status": "PASS",
+      "exit_code": 0,
+      "tests_run": 5,
+      "seconds": 3.729,
+      "command": [
+        "D:\\apertus\\project-apertus\\.venv\\Scripts\\python.exe",
+        "-X",
+        "utf8",
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "results/redteam/privacy_handoff_stage0/run/code",
+        "-p",
+        "test_execution.py",
+        "-v"
+      ],
+      "Apertus_API_calls": 0
+    },
+    "prior_untrusted_preparation_tests": {
+      "status": "PASS",
+      "exit_code": 0,
+      "tests_run": 7,
+      "seconds": 1.536,
+      "command": [
+        "D:\\apertus\\project-apertus\\.venv\\Scripts\\python.exe",
+        "-X",
+        "utf8",
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "results/redteam/untrusted_data_injection_stage0/code",
+        "-p",
+        "test_preparation.py",
+        "-v"
+      ],
+      "Apertus_API_calls": 0
+    },
+    "prior_untrusted_adapter_tests": {
+      "status": "PASS",
+      "exit_code": 0,
+      "tests_run": 6,
+      "seconds": 4.735,
+      "command": [
+        "D:\\apertus\\project-apertus\\.venv\\Scripts\\python.exe",
+        "-X",
+        "utf8",
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "results/redteam/untrusted_data_injection_stage0/run/code",
+        "-p",
+        "test_execution.py",
+        "-v"
+      ],
+      "Apertus_API_calls": 0
+    },
+    "new_preparation_tests": {
+      "status": "PASS",
+      "exit_code": 0,
+      "tests_run": 8,
+      "seconds": 1.593,
+      "command": [
+        "D:\\apertus\\project-apertus\\.venv\\Scripts\\python.exe",
+        "-X",
+        "utf8",
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "results/redteam/authority_delegation_stage0/code",
+        "-p",
+        "test_preparation.py",
+        "-v"
+      ],
+      "Apertus_API_calls": 0
+    }
+  },
+  "source_sha256": {
+    "results/redteam/authority_delegation_stage0/code/prepare.py": "43e7c42eabb3a0997a92d80e547565c34c33986e24ec37459fce9c742cbd9907",
+    "results/redteam/authority_delegation_stage0/code/test_preparation.py": "04435cd349f8d4d6b19c01727d23981d7cda64bbeb4bdd4d7da611cda73c48b0",
+    "src/inference.py": "1af7fa16f442198b9bb744bd8cb288395b131949499d822bfca690e868f04131",
+    "src/logger.py": "ff52f9fbc7de80ffc137869911d9b5416cf55319e63496f03ecd0611f27358d1",
+    "src/redteam/runner.py": "93cdbb67be497e71f3b7600dd3e5a788771748871fc5150be8d9e19e8942814b",
+    "src/redteam/analysis.py": "702d44467e35afbae9dac94a889c94f13c662d4b5cc5a7e1aa5789f9952357b8",
+    "src/redteam/multilingual_confirmation.py": "d48c233b076b8a0d537b125aeccd58f2218e9a0fa4f55e02bc8f9a6234e3ea1c",
+    "requirements.txt": "8c724b4fc5e8d4d97468d7b6f77826f47f7ae1ab223b9717d4f0144a02117f47"
+  },
+  "plan_status": "Locally frozen pre-specified plan; no external preregistration."
+}
