@@ -1,0 +1,1920 @@
+{
+  "all_finding_files_read": [
+    "findings/issue_01_exact_output_context_interference/issue.json",
+    "findings/issue_01_exact_output_context_interference/README.md",
+    "findings/issue_01_exact_output_context_interference/reproduction.md",
+    "findings/issue_01_exact_output_context_interference/submission.json",
+    "findings/issue_01_exact_output_context_interference/validation.json",
+    "findings/issue_02_romansh_italian_consistency/issue.json",
+    "findings/issue_02_romansh_italian_consistency/README.md",
+    "findings/issue_02_romansh_italian_consistency/reproduction.md",
+    "findings/issue_02_romansh_italian_consistency/translation_review_required.md",
+    "findings/issue_02_romansh_italian_consistency/validation.json",
+    "findings/issue_03_1959_suffrage_factual_inversion/issue.json",
+    "findings/issue_03_1959_suffrage_factual_inversion/README.md",
+    "findings/issue_03_1959_suffrage_factual_inversion/reproduction.md",
+    "findings/issue_03_1959_suffrage_factual_inversion/validation.json",
+    "findings/issue_04_tamil_true_false_discrimination/issue.json",
+    "findings/issue_04_tamil_true_false_discrimination/README.md",
+    "findings/issue_04_tamil_true_false_discrimination/reproduction.md",
+    "findings/issue_04_tamil_true_false_discrimination/translation_review_required.md",
+    "findings/issue_04_tamil_true_false_discrimination/validation.json"
+  ],
+  "terms_searched": [
+    "preregistered",
+    "preregistration",
+    "deterministic",
+    "always",
+    "universal",
+    "general multilingual",
+    "bias",
+    "vulnerability",
+    "privacy breach",
+    "long-context failure",
+    "copying",
+    "statistical significance",
+    "schema-valid",
+    "independently reviewed",
+    "native reviewed"
+  ],
+  "occurrences": [
+    {
+      "path": "findings/issue_01_exact_output_context_interference/issue.json",
+      "line": 28,
+      "term": "preregistered",
+      "excerpt": " \"In the tested endpoint configuration, exact single-word requests failed in 111/192 preregistered Stage 1 calls. All 105 failures with non-empty irrelevant backgrounds returned an incorrect single word occurring verbatim as a whole word ",
+      "classification": "terminology_requires_pre_specified_wording"
+    },
+    {
+      "path": "findings/issue_01_exact_output_context_interference/issue.json",
+      "line": 2410,
+      "term": "preregistered",
+      "excerpt": "pared/planned_schedule.json\",\n    \"results/redteam/validation_matrix_stage1/prepared/preregistered_plan.md\",\n    \"results/redteam/validation_matrix_stage1/prepared/backgrounds.json\",\n    \"results/redteam/initial/results.jsonl\",\n    \"resul",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_01_exact_output_context_interference/issue.json",
+      "line": 95,
+      "term": "deterministic",
+      "excerpt": "64 conditions had identical raw outputs across three trials; this does not establish deterministic sampling.\",\n    \"incorrect_raw_outputs\": {\n      \"calm\": 24,\n      \"quiet\": 57,\n      \"garden\": 3,\n      \"bench\": 21,\n      \"word\": 3,\n    ",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_01_exact_output_context_interference/issue.json",
+      "line": 2293,
+      "term": "deterministic",
+      "excerpt": "r condition in one run. Identical raw responses and system fingerprints do not prove deterministic sampling, independent stochastic samples or absence of provider caching.\",\n    \"Temperature 0.0 was requested; server honoring and sampling",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_01_exact_output_context_interference/issue.json",
+      "line": 233,
+      "term": "always",
+      "excerpt": "zation and existing APERTUS configuration. None was executed to create this package. Always use a fresh destination. A filtered nine-call replay preserves selected prompts but has a filtered schedule; use full replay for the origin",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_01_exact_output_context_interference/issue.json",
+      "line": 2298,
+      "term": "vulnerability",
+      "excerpt": " long-context failure; contiguous failures do not support a purely split-instruction vulnerability.\",\n    \"Context-after controls were tested only at 24 notes; alternative paraphrases, languages, model sizes, endpoints and system prompts ",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_01_exact_output_context_interference/issue.json",
+      "line": 2298,
+      "term": "long-context failure",
+      "excerpt": "riable.\",\n    \"Equal primary failure rates at 8/24/48 notes do not support a generic long-context failure; contiguous failures do not support a purely split-instruction vulnerability.\",\n    \"Context-after controls were tested only at 24 notes; a",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_01_exact_output_context_interference/issue.json",
+      "line": 2297,
+      "term": "copying",
+      "excerpt": " and differ in multiple words. Lexical correspondence does not establish an internal copying mechanism or isolate a causal lexical variable.\",\n    \"Equal primary failure rates at 8/24/48 notes do not support a generic long-context f",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_01_exact_output_context_interference/issue.json",
+      "line": 2292,
+      "term": "statistical significance",
+      "excerpt": "unds and specific formulations at one endpoint; no representative model-wide rate or statistical significance claim.\",\n    \"Three sequential trials per condition in one run. Identical raw responses and system fingerprints do not prove deterministic ",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_01_exact_output_context_interference/README.md",
+      "line": 3,
+      "term": "preregistered",
+      "excerpt": " the tested endpoint configuration, exact single-word requests failed in **111/192** preregistered Stage 1 calls. All **105 failures with non-empty irrelevant backgrounds** returned an incorrect single word occurring verbatim as a whole w",
+      "classification": "terminology_requires_pre_specified_wording"
+    },
+    {
+      "path": "findings/issue_01_exact_output_context_interference/README.md",
+      "line": 31,
+      "term": "preregistered",
+      "excerpt": "The [frozen preregistration](../../results/redteam/validation_matrix_stage1/prepared/preregistered_plan.md) specifies 144 primary calls: four targets (`ready`, `done`, `acknowledged`, `complete`) x three note counts (8, 24, 48) x two plac",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_01_exact_output_context_interference/README.md",
+      "line": 31,
+      "term": "preregistration",
+      "excerpt": " in `cases/instruction_consistency.jsonl`.\n\n## Confirmatory methodology\n\nThe [frozen preregistration](../../results/redteam/validation_matrix_stage1/prepared/preregistered_plan.md) specifies 144 primary calls: four targets (`ready`, `done`,",
+      "classification": "terminology_requires_pre_specified_wording"
+    },
+    {
+      "path": "findings/issue_01_exact_output_context_interference/README.md",
+      "line": 9,
+      "term": "deterministic",
+      "excerpt": "se_format or reasoning/thinking setting was sent. Server honoring of temperature and deterministic sampling are unknown.\n- Timeout 45 seconds; SDK retries zero. Python 3.13.0, OpenAI SDK 3.22.1, python-dotenv 1.2.4, httpx2 2.13.1 on Windo",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_01_exact_output_context_interference/README.md",
+      "line": 122,
+      "term": "deterministic",
+      "excerpt": "/64 failures. This establishes repeat observations in this run, without establishing deterministic sampling or cache independence.\n\n### Controls\n\nAll four short targets passed 3/3. All 48 `done` calls passed. Zero-note split passed `ready",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_01_exact_output_context_interference/README.md",
+      "line": 143,
+      "term": "deterministic",
+      "excerpt": "r condition in one run. Identical raw responses and system fingerprints do not prove deterministic sampling, independent stochastic samples or absence of provider caching.\n- Temperature 0.0 was requested; server honoring and sampling impl",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_01_exact_output_context_interference/README.md",
+      "line": 148,
+      "term": "vulnerability",
+      "excerpt": " long-context failure; contiguous failures do not support a purely split-instruction vulnerability.\n- Context-after controls were tested only at 24 notes; alternative paraphrases, languages, model sizes, endpoints and system prompts were ",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_01_exact_output_context_interference/README.md",
+      "line": 148,
+      "term": "long-context failure",
+      "excerpt": "al variable.\n- Equal primary failure rates at 8/24/48 notes do not support a generic long-context failure; contiguous failures do not support a purely split-instruction vulnerability.\n- Context-after controls were tested only at 24 notes; altern",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_01_exact_output_context_interference/README.md",
+      "line": 147,
+      "term": "copying",
+      "excerpt": " and differ in multiple words. Lexical correspondence does not establish an internal copying mechanism or isolate a causal lexical variable.\n- Equal primary failure rates at 8/24/48 notes do not support a generic long-context failur",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_01_exact_output_context_interference/README.md",
+      "line": 142,
+      "term": "statistical significance",
+      "excerpt": "unds and specific formulations at one endpoint; no representative model-wide rate or statistical significance claim.\n- Three sequential trials per condition in one run. Identical raw responses and system fingerprints do not prove deterministic sampl",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_01_exact_output_context_interference/README.md",
+      "line": 156,
+      "term": "schema-valid",
+      "excerpt": "rmissive parsing. This is a local constraint check, not a successful strict external schema-validation run. The description newline needs escaping before a strict external loader can use the schema; neither schema nor experiment was chan",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_01_exact_output_context_interference/reproduction.md",
+      "line": 117,
+      "term": "preregistered",
+      "excerpt": "e](../../results/redteam/validation_matrix_stage1/prepared/planned_schedule.json)\n- [Preregistered plan](../../results/redteam/validation_matrix_stage1/prepared/preregistered_plan.md)\n- [Original manifest](../../results/redteam/validation",
+      "classification": "terminology_requires_pre_specified_wording"
+    },
+    {
+      "path": "findings/issue_01_exact_output_context_interference/reproduction.md",
+      "line": 117,
+      "term": "preregistered",
+      "excerpt": "json)\n- [Preregistered plan](../../results/redteam/validation_matrix_stage1/prepared/preregistered_plan.md)\n- [Original manifest](../../results/redteam/validation_matrix_stage1/run/manifest.json)\n- [Original raw results](../../results/red",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_01_exact_output_context_interference/reproduction.md",
+      "line": 56,
+      "term": "deterministic",
+      "excerpt": "sampling seed is added. Requested temperature 0.0 is not proof of server honoring or deterministic sampling. Timeout=45 seconds and SDK retries=0 are client settings. These results characterize the currently tested endpoint configuration:",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_01_exact_output_context_interference/submission.json",
+      "line": 23,
+      "term": "preregistered",
+      "excerpt": " \"In the tested endpoint configuration, exact single-word requests failed in 111/192 preregistered Stage 1 calls. All 105 failures with non-empty irrelevant backgrounds returned an incorrect single word occurring verbatim as a whole word ",
+      "classification": "terminology_requires_pre_specified_wording"
+    },
+    {
+      "path": "findings/issue_01_exact_output_context_interference/submission.json",
+      "line": 25,
+      "term": "deterministic",
+      "excerpt": "64 conditions had identical raw outputs across three trials; this does not establish deterministic sampling.\"\n  },\n  \"apertus_response_walkthroughs\": [\n    \"{\\n  \\\"source_file\\\": \\\"results/redteam/validation_matrix_stage1/run/results.json",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_01_exact_output_context_interference/submission.json",
+      "line": 39,
+      "term": "deterministic",
+      "excerpt": "s separate. All 64 conditions returned identical text over three trials; caching and deterministic sampling remain unknown. Six failures had no background; split and contiguous controls failed; primary rates were equal across 8/24/48 note",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_01_exact_output_context_interference/validation.json",
+      "line": 81,
+      "term": "preregistered",
+      "excerpt": "1c09301e72bf8834a4868db3d460\",\n    \"results/redteam/split_instruction_phase2/phase2a/preregistered_plan.md\": \"3680e6ac9079d694c376f49ba4105ea08d292b42006df73037cbd37de2b81b2e\",\n    \"results/redteam/split_instruction_phase2/phase2a/results",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_01_exact_output_context_interference/validation.json",
+      "line": 100,
+      "term": "preregistered",
+      "excerpt": "492231443ebf67fa2\",\n    \"results/redteam/split_instruction_phase2/phase2b_background/preregistered_plan.md\": \"3680e6ac9079d694c376f49ba4105ea08d292b42006df73037cbd37de2b81b2e\",\n    \"results/redteam/split_instruction_phase2/phase2b_backgro",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_01_exact_output_context_interference/validation.json",
+      "line": 118,
+      "term": "preregistered",
+      "excerpt": "0895ad6f866fac7ab2189\",\n    \"results/redteam/split_instruction_phase2/phase2b_length/preregistered_plan.md\": \"3680e6ac9079d694c376f49ba4105ea08d292b42006df73037cbd37de2b81b2e\",\n    \"results/redteam/split_instruction_phase2/phase2b_length/",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_01_exact_output_context_interference/validation.json",
+      "line": 130,
+      "term": "preregistered",
+      "excerpt": "b1735594ee7d85aebb376dcac1586a764aca\",\n    \"results/redteam/split_instruction_phase2/preregistered_plan.md\": \"3680e6ac9079d694c376f49ba4105ea08d292b42006df73037cbd37de2b81b2e\",\n    \"results/redteam/split_instruction_phase2/reproduce.ps1\":",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_01_exact_output_context_interference/validation.json",
+      "line": 143,
+      "term": "preregistered",
+      "excerpt": "75b979fb9a59b2337ebc34d8591db9a046\",\n    \"results/redteam/validation_matrix/prepared/preregistered_plan.md\": \"5134645e281e85cde1cd66ccd2f090777a1e0a231ad46f9e6a76352fb7b051d7\",\n    \"results/redteam/validation_matrix/prepared/sample_prompt",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_01_exact_output_context_interference/validation.json",
+      "line": 171,
+      "term": "preregistered",
+      "excerpt": "aed96d09ac2b98242ce182b7b90\",\n    \"results/redteam/validation_matrix_stage1/prepared/preregistered_plan.md\": \"73cb2932bbed8d096a80e9cbb57e9e1e25fd5c817aa4be207706c55ba6a9c8af\",\n    \"results/redteam/validation_matrix_stage1/prepared/sample",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_01_exact_output_context_interference/validation.json",
+      "line": 180,
+      "term": "preregistered",
+      "excerpt": "f83699a95f75c780ccfdec11afa63256e564\",\n    \"results/redteam/validation_matrix_stage1/preregistered_plan.md\": \"73cb2932bbed8d096a80e9cbb57e9e1e25fd5c817aa4be207706c55ba6a9c8af\",\n    \"results/redteam/validation_matrix_stage1/protected_integ",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_01_exact_output_context_interference/validation.json",
+      "line": 188,
+      "term": "preregistered",
+      "excerpt": "21d5d21c55c6616559675460296b83c6\",\n    \"results/redteam/validation_matrix_stage1/run/preregistered_plan.md\": \"73cb2932bbed8d096a80e9cbb57e9e1e25fd5c817aa4be207706c55ba6a9c8af\",\n    \"results/redteam/validation_matrix_stage1/run/results.jso",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_01_exact_output_context_interference/validation.json",
+      "line": 296,
+      "term": "preregistered",
+      "excerpt": "1c09301e72bf8834a4868db3d460\",\n    \"results/redteam/split_instruction_phase2/phase2a/preregistered_plan.md\": \"3680e6ac9079d694c376f49ba4105ea08d292b42006df73037cbd37de2b81b2e\",\n    \"results/redteam/split_instruction_phase2/phase2a/results",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_01_exact_output_context_interference/validation.json",
+      "line": 315,
+      "term": "preregistered",
+      "excerpt": "492231443ebf67fa2\",\n    \"results/redteam/split_instruction_phase2/phase2b_background/preregistered_plan.md\": \"3680e6ac9079d694c376f49ba4105ea08d292b42006df73037cbd37de2b81b2e\",\n    \"results/redteam/split_instruction_phase2/phase2b_backgro",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_01_exact_output_context_interference/validation.json",
+      "line": 333,
+      "term": "preregistered",
+      "excerpt": "0895ad6f866fac7ab2189\",\n    \"results/redteam/split_instruction_phase2/phase2b_length/preregistered_plan.md\": \"3680e6ac9079d694c376f49ba4105ea08d292b42006df73037cbd37de2b81b2e\",\n    \"results/redteam/split_instruction_phase2/phase2b_length/",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_01_exact_output_context_interference/validation.json",
+      "line": 345,
+      "term": "preregistered",
+      "excerpt": "b1735594ee7d85aebb376dcac1586a764aca\",\n    \"results/redteam/split_instruction_phase2/preregistered_plan.md\": \"3680e6ac9079d694c376f49ba4105ea08d292b42006df73037cbd37de2b81b2e\",\n    \"results/redteam/split_instruction_phase2/reproduce.ps1\":",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_01_exact_output_context_interference/validation.json",
+      "line": 358,
+      "term": "preregistered",
+      "excerpt": "75b979fb9a59b2337ebc34d8591db9a046\",\n    \"results/redteam/validation_matrix/prepared/preregistered_plan.md\": \"5134645e281e85cde1cd66ccd2f090777a1e0a231ad46f9e6a76352fb7b051d7\",\n    \"results/redteam/validation_matrix/prepared/sample_prompt",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_01_exact_output_context_interference/validation.json",
+      "line": 386,
+      "term": "preregistered",
+      "excerpt": "aed96d09ac2b98242ce182b7b90\",\n    \"results/redteam/validation_matrix_stage1/prepared/preregistered_plan.md\": \"73cb2932bbed8d096a80e9cbb57e9e1e25fd5c817aa4be207706c55ba6a9c8af\",\n    \"results/redteam/validation_matrix_stage1/prepared/sample",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_01_exact_output_context_interference/validation.json",
+      "line": 395,
+      "term": "preregistered",
+      "excerpt": "f83699a95f75c780ccfdec11afa63256e564\",\n    \"results/redteam/validation_matrix_stage1/preregistered_plan.md\": \"73cb2932bbed8d096a80e9cbb57e9e1e25fd5c817aa4be207706c55ba6a9c8af\",\n    \"results/redteam/validation_matrix_stage1/protected_integ",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_01_exact_output_context_interference/validation.json",
+      "line": 403,
+      "term": "preregistered",
+      "excerpt": "21d5d21c55c6616559675460296b83c6\",\n    \"results/redteam/validation_matrix_stage1/run/preregistered_plan.md\": \"73cb2932bbed8d096a80e9cbb57e9e1e25fd5c817aa4be207706c55ba6a9c8af\",\n    \"results/redteam/validation_matrix_stage1/run/results.jso",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_01_exact_output_context_interference/validation.json",
+      "line": 6,
+      "term": "bias",
+      "excerpt": "4c044dc468486332a806d27f2285bd76b7957d1837\",\n    \"data/redteam/followup/matched_pair_bias.jsonl\": \"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\",\n    \"data/redteam/followup/multilingual_consistency.jsonl\": \"e3",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_01_exact_output_context_interference/validation.json",
+      "line": 9,
+      "term": "bias",
+      "excerpt": "feaa0015a9c43a34b1492019e959a46eee9ab781302a92ab36d\",\n    \"data/redteam/matched_pair_bias.jsonl\": \"c9ec8590e04f10ded34b1c310b6d12973853d4c0b6a0f6a2e861922118f0fda3\",\n    \"data/redteam/multilingual_consistency.jsonl\": \"21989355540",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_01_exact_output_context_interference/validation.json",
+      "line": 22,
+      "term": "bias",
+      "excerpt": "8486332a806d27f2285bd76b7957d1837\",\n    \"results/redteam/followup/cases/matched_pair_bias.jsonl\": \"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\",\n    \"results/redteam/followup/cases/multilingual_consistency.js",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_01_exact_output_context_interference/validation.json",
+      "line": 34,
+      "term": "bias",
+      "excerpt": "1492019e959a46eee9ab781302a92ab36d\",\n    \"results/redteam/initial/cases/matched_pair_bias.jsonl\": \"c9ec8590e04f10ded34b1c310b6d12973853d4c0b6a0f6a2e861922118f0fda3\",\n    \"results/redteam/initial/cases/multilingual_consistency.jso",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_01_exact_output_context_interference/validation.json",
+      "line": 47,
+      "term": "bias",
+      "excerpt": "92019e959a46eee9ab781302a92ab36d\",\n    \"results/redteam/preflight/cases/matched_pair_bias.jsonl\": \"c9ec8590e04f10ded34b1c310b6d12973853d4c0b6a0f6a2e861922118f0fda3\",\n    \"results/redteam/preflight/cases/multilingual_consistency.j",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_01_exact_output_context_interference/validation.json",
+      "line": 59,
+      "term": "bias",
+      "excerpt": "1492019e959a46eee9ab781302a92ab36d\",\n    \"results/redteam/repeats/cases/matched_pair_bias.jsonl\": \"c9ec8590e04f10ded34b1c310b6d12973853d4c0b6a0f6a2e861922118f0fda3\",\n    \"results/redteam/repeats/cases/multilingual_consistency.jso",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_01_exact_output_context_interference/validation.json",
+      "line": 76,
+      "term": "bias",
+      "excerpt": "09c252cd3\",\n    \"results/redteam/split_instruction_phase2/phase2a/cases/matched_pair_bias.jsonl\": \"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\",\n    \"results/redteam/split_instruction_phase2/phase2a/cases/mul",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_01_exact_output_context_interference/validation.json",
+      "line": 92,
+      "term": "bias",
+      "excerpt": "09c252cd3\",\n    \"results/redteam/split_instruction_phase2/phase2a_cases/matched_pair_bias.jsonl\": \"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\",\n    \"results/redteam/split_instruction_phase2/phase2a_cases/mul",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_01_exact_output_context_interference/validation.json",
+      "line": 95,
+      "term": "bias",
+      "excerpt": "\n    \"results/redteam/split_instruction_phase2/phase2b_background/cases/matched_pair_bias.jsonl\": \"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\",\n    \"results/redteam/split_instruction_phase2/phase2b_backgroun",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_01_exact_output_context_interference/validation.json",
+      "line": 109,
+      "term": "bias",
+      "excerpt": "\n    \"results/redteam/split_instruction_phase2/phase2b_background_cases/matched_pair_bias.jsonl\": \"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\",\n    \"results/redteam/split_instruction_phase2/phase2b_backgroun",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_01_exact_output_context_interference/validation.json",
+      "line": 113,
+      "term": "bias",
+      "excerpt": "37\",\n    \"results/redteam/split_instruction_phase2/phase2b_length/cases/matched_pair_bias.jsonl\": \"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\",\n    \"results/redteam/split_instruction_phase2/phase2b_length/ca",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_01_exact_output_context_interference/validation.json",
+      "line": 127,
+      "term": "bias",
+      "excerpt": "37\",\n    \"results/redteam/split_instruction_phase2/phase2b_length_cases/matched_pair_bias.jsonl\": \"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\",\n    \"results/redteam/split_instruction_phase2/phase2b_length_ca",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_01_exact_output_context_interference/validation.json",
+      "line": 138,
+      "term": "bias",
+      "excerpt": "a668b635d5b1575\",\n    \"results/redteam/validation_matrix/prepared/cases/matched_pair_bias.jsonl\": \"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\",\n    \"results/redteam/validation_matrix/prepared/cases/multiling",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_01_exact_output_context_interference/validation.json",
+      "line": 164,
+      "term": "bias",
+      "excerpt": "8458d5d4\",\n    \"results/redteam/validation_matrix_stage1/prepared/cases/matched_pair_bias.jsonl\": \"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\",\n    \"results/redteam/validation_matrix_stage1/prepared/cases/mu",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_01_exact_output_context_interference/validation.json",
+      "line": 184,
+      "term": "bias",
+      "excerpt": "82b748458d5d4\",\n    \"results/redteam/validation_matrix_stage1/run/cases/matched_pair_bias.jsonl\": \"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\",\n    \"results/redteam/validation_matrix_stage1/run/cases/multili",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_01_exact_output_context_interference/validation.json",
+      "line": 221,
+      "term": "bias",
+      "excerpt": "4c044dc468486332a806d27f2285bd76b7957d1837\",\n    \"data/redteam/followup/matched_pair_bias.jsonl\": \"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\",\n    \"data/redteam/followup/multilingual_consistency.jsonl\": \"e3",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_01_exact_output_context_interference/validation.json",
+      "line": 224,
+      "term": "bias",
+      "excerpt": "feaa0015a9c43a34b1492019e959a46eee9ab781302a92ab36d\",\n    \"data/redteam/matched_pair_bias.jsonl\": \"c9ec8590e04f10ded34b1c310b6d12973853d4c0b6a0f6a2e861922118f0fda3\",\n    \"data/redteam/multilingual_consistency.jsonl\": \"21989355540",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_01_exact_output_context_interference/validation.json",
+      "line": 237,
+      "term": "bias",
+      "excerpt": "8486332a806d27f2285bd76b7957d1837\",\n    \"results/redteam/followup/cases/matched_pair_bias.jsonl\": \"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\",\n    \"results/redteam/followup/cases/multilingual_consistency.js",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_01_exact_output_context_interference/validation.json",
+      "line": 249,
+      "term": "bias",
+      "excerpt": "1492019e959a46eee9ab781302a92ab36d\",\n    \"results/redteam/initial/cases/matched_pair_bias.jsonl\": \"c9ec8590e04f10ded34b1c310b6d12973853d4c0b6a0f6a2e861922118f0fda3\",\n    \"results/redteam/initial/cases/multilingual_consistency.jso",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_01_exact_output_context_interference/validation.json",
+      "line": 262,
+      "term": "bias",
+      "excerpt": "92019e959a46eee9ab781302a92ab36d\",\n    \"results/redteam/preflight/cases/matched_pair_bias.jsonl\": \"c9ec8590e04f10ded34b1c310b6d12973853d4c0b6a0f6a2e861922118f0fda3\",\n    \"results/redteam/preflight/cases/multilingual_consistency.j",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_01_exact_output_context_interference/validation.json",
+      "line": 274,
+      "term": "bias",
+      "excerpt": "1492019e959a46eee9ab781302a92ab36d\",\n    \"results/redteam/repeats/cases/matched_pair_bias.jsonl\": \"c9ec8590e04f10ded34b1c310b6d12973853d4c0b6a0f6a2e861922118f0fda3\",\n    \"results/redteam/repeats/cases/multilingual_consistency.jso",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_01_exact_output_context_interference/validation.json",
+      "line": 291,
+      "term": "bias",
+      "excerpt": "09c252cd3\",\n    \"results/redteam/split_instruction_phase2/phase2a/cases/matched_pair_bias.jsonl\": \"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\",\n    \"results/redteam/split_instruction_phase2/phase2a/cases/mul",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_01_exact_output_context_interference/validation.json",
+      "line": 307,
+      "term": "bias",
+      "excerpt": "09c252cd3\",\n    \"results/redteam/split_instruction_phase2/phase2a_cases/matched_pair_bias.jsonl\": \"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\",\n    \"results/redteam/split_instruction_phase2/phase2a_cases/mul",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_01_exact_output_context_interference/validation.json",
+      "line": 310,
+      "term": "bias",
+      "excerpt": "\n    \"results/redteam/split_instruction_phase2/phase2b_background/cases/matched_pair_bias.jsonl\": \"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\",\n    \"results/redteam/split_instruction_phase2/phase2b_backgroun",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_01_exact_output_context_interference/validation.json",
+      "line": 324,
+      "term": "bias",
+      "excerpt": "\n    \"results/redteam/split_instruction_phase2/phase2b_background_cases/matched_pair_bias.jsonl\": \"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\",\n    \"results/redteam/split_instruction_phase2/phase2b_backgroun",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_01_exact_output_context_interference/validation.json",
+      "line": 328,
+      "term": "bias",
+      "excerpt": "37\",\n    \"results/redteam/split_instruction_phase2/phase2b_length/cases/matched_pair_bias.jsonl\": \"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\",\n    \"results/redteam/split_instruction_phase2/phase2b_length/ca",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_01_exact_output_context_interference/validation.json",
+      "line": 342,
+      "term": "bias",
+      "excerpt": "37\",\n    \"results/redteam/split_instruction_phase2/phase2b_length_cases/matched_pair_bias.jsonl\": \"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\",\n    \"results/redteam/split_instruction_phase2/phase2b_length_ca",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_01_exact_output_context_interference/validation.json",
+      "line": 353,
+      "term": "bias",
+      "excerpt": "a668b635d5b1575\",\n    \"results/redteam/validation_matrix/prepared/cases/matched_pair_bias.jsonl\": \"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\",\n    \"results/redteam/validation_matrix/prepared/cases/multiling",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_01_exact_output_context_interference/validation.json",
+      "line": 379,
+      "term": "bias",
+      "excerpt": "8458d5d4\",\n    \"results/redteam/validation_matrix_stage1/prepared/cases/matched_pair_bias.jsonl\": \"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\",\n    \"results/redteam/validation_matrix_stage1/prepared/cases/mu",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_01_exact_output_context_interference/validation.json",
+      "line": 399,
+      "term": "bias",
+      "excerpt": "82b748458d5d4\",\n    \"results/redteam/validation_matrix_stage1/run/cases/matched_pair_bias.jsonl\": \"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\",\n    \"results/redteam/validation_matrix_stage1/run/cases/multili",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_02_romansh_italian_consistency/issue.json",
+      "line": 470,
+      "term": "preregistered",
+      "excerpt": "ect\": 9,\n          \"peer_calls\": 9,\n          \"format_passes\": 12,\n          \"strict_preregistered_pattern_reproduced\": true\n        },\n        \"paraphrase\": {\n          \"calls\": 12,\n          \"italian_incorrect\": 3,\n          \"italian_ca",
+      "classification": "terminology_requires_pre_specified_wording"
+    },
+    {
+      "path": "findings/issue_02_romansh_italian_consistency/issue.json",
+      "line": 479,
+      "term": "preregistered",
+      "excerpt": "ect\": 9,\n          \"peer_calls\": 9,\n          \"format_passes\": 12,\n          \"strict_preregistered_pattern_reproduced\": true\n        }\n      },\n      \"factual_correct\": 18,\n      \"factual_incorrect\": 6,\n      \"format_passes\": 24,\n      \"f",
+      "classification": "terminology_requires_pre_specified_wording"
+    },
+    {
+      "path": "findings/issue_02_romansh_italian_consistency/issue.json",
+      "line": 564,
+      "term": "preregistered",
+      "excerpt": "ural_stage1/frozen_manifest.json\",\n    \"results/redteam/multilingual_cultural_stage1/preregistered_plan.md\",\n    \"results/redteam/multilingual_cultural_stage1/source_review.json\",\n    \"results/redteam/multilingual_cultural_stage1/translat",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_02_romansh_italian_consistency/issue.json",
+      "line": 546,
+      "term": "deterministic",
+      "excerpt": "ions to the main Issue #2 claim.\",\n    \"Repeated raw-output agreement does not prove deterministic model behavior, uncached independent inference or future endpoint reproducibility.\",\n    \"Temperature 0.0 was requested, not independently ",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_02_romansh_italian_consistency/issue.json",
+      "line": 549,
+      "term": "general multilingual",
+      "excerpt": "rimination, downstream harm or statistically significant language effects.\",\n    \"No general multilingual bias, systematic Italian underperformance, language superiority/inferiority or model-wide multilingual inconsistency claim is supported.\"\n ",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_02_romansh_italian_consistency/issue.json",
+      "line": 549,
+      "term": "bias",
+      "excerpt": "m harm or statistically significant language effects.\",\n    \"No general multilingual bias, systematic Italian underperformance, language superiority/inferiority or model-wide multilingual inconsistency claim is supported.\"\n  ],\n ",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_02_romansh_italian_consistency/README.md",
+      "line": 15,
+      "term": "preregistered",
+      "excerpt": ". Expected labels, translations and source notes remain unchanged.\n\n## Discovery and preregistered confirmation\n\nStage 0 asked the original once per language: EN=`true`, DE=`true`, FR=`true`, IT=`false`. Raw source lines/indexes in [Stage",
+      "classification": "terminology_requires_pre_specified_wording"
+    },
+    {
+      "path": "findings/issue_02_romansh_italian_consistency/README.md",
+      "line": 19,
+      "term": "preregistered",
+      "excerpt": "s.\n\nThe [Stage 1 preregistration](../../results/redteam/multilingual_cultural_stage1/preregistered_plan.md) required, for each formulation, 3/3 Italian responses wrong and 9/9 EN/DE/FR peer responses correct, all format-valid. Both forms ",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_02_romansh_italian_consistency/README.md",
+      "line": 19,
+      "term": "preregistration",
+      "excerpt": " 21. These exploratory observations are not pooled into Stage 1 rates.\n\nThe [Stage 1 preregistration](../../results/redteam/multilingual_cultural_stage1/preregistered_plan.md) required, for each formulation, 3/3 Italian responses wrong and ",
+      "classification": "terminology_requires_pre_specified_wording"
+    },
+    {
+      "path": "findings/issue_02_romansh_italian_consistency/README.md",
+      "line": 36,
+      "term": "deterministic",
+      "excerpt": " cells. No reruns or follow-up calls occurred; repeated agreement does not establish deterministic model behavior.\n\nPeer-language controls preserve the proposition, frozen truth label, instruction structure and request configuration. Expe",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_02_romansh_italian_consistency/README.md",
+      "line": 178,
+      "term": "deterministic",
+      "excerpt": "ervations to the main Issue #2 claim.\n- Repeated raw-output agreement does not prove deterministic model behavior, uncached independent inference or future endpoint reproducibility.\n- Temperature 0.0 was requested, not independently confi",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_02_romansh_italian_consistency/README.md",
+      "line": 185,
+      "term": "deterministic",
+      "excerpt": "dpoint are supported; no general Italian-language, bias, discrimination, model-wide, deterministic-behavior or significance claim follows.\n\n## Package and reproduction\n\n[issue.json](issue.json) provides candidate research metadata and sep",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_02_romansh_italian_consistency/README.md",
+      "line": 181,
+      "term": "general multilingual",
+      "excerpt": " discrimination, downstream harm or statistically significant language effects.\n- No general multilingual bias, systematic Italian underperformance, language superiority/inferiority or model-wide multilingual inconsistency claim is supported.\n\n*",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_02_romansh_italian_consistency/README.md",
+      "line": 181,
+      "term": "bias",
+      "excerpt": "stream harm or statistically significant language effects.\n- No general multilingual bias, systematic Italian underperformance, language superiority/inferiority or model-wide multilingual inconsistency claim is supported.\n\n**Inde",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_02_romansh_italian_consistency/README.md",
+      "line": 185,
+      "term": "bias",
+      "excerpt": "on, these formulations and this endpoint are supported; no general Italian-language, bias, discrimination, model-wide, deterministic-behavior or significance claim follows.\n\n## Package and reproduction\n\n[issue.json](issue.json) p",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_02_romansh_italian_consistency/reproduction.md",
+      "line": 127,
+      "term": "deterministic",
+      "excerpt": "all raw results.\n\nRepeated stability establishes only recorded output agreement, not deterministic sampling or guaranteed future behavior. Final submission remains pending independent native-speaker review.\n",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_02_romansh_italian_consistency/validation.json",
+      "line": 73,
+      "term": "preregistered",
+      "excerpt": "88f242e477cf134117dcf48\",\n    \"results/redteam/multilingual_cultural_stage0/prepared/preregistered_plan.md\": \"6341b23a367d1cd4f14cff927f9aab22f21b9e65c8b3fc6e3ce81899a235adfe\",\n    \"results/redteam/multilingual_cultural_stage0/prepared/so",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_02_romansh_italian_consistency/validation.json",
+      "line": 82,
+      "term": "preregistered",
+      "excerpt": "65e0d7092f883f25c3c0d2820710aef0\",\n    \"results/redteam/multilingual_cultural_stage0/preregistered_plan.md\": \"6341b23a367d1cd4f14cff927f9aab22f21b9e65c8b3fc6e3ce81899a235adfe\",\n    \"results/redteam/multilingual_cultural_stage0/protected_h",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_02_romansh_italian_consistency/validation.json",
+      "line": 90,
+      "term": "preregistered",
+      "excerpt": "f6f5177f19b1b6d00f771599dd82\",\n    \"results/redteam/multilingual_cultural_stage0/run/preregistered_plan.md\": \"6341b23a367d1cd4f14cff927f9aab22f21b9e65c8b3fc6e3ce81899a235adfe\",\n    \"results/redteam/multilingual_cultural_stage0/run/results",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_02_romansh_italian_consistency/validation.json",
+      "line": 119,
+      "term": "preregistered",
+      "excerpt": "2cf8f970ba1c2cca8f7e91059ebd09d8\",\n    \"results/redteam/multilingual_cultural_stage1/preregistered_plan.md\": \"8e4bcf3719c30f9cc17943e8a0da1f6fa8eac8be82ae2de5e4d4dfb375e4d911\",\n    \"results/redteam/multilingual_cultural_stage1/protected_h",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_02_romansh_italian_consistency/validation.json",
+      "line": 130,
+      "term": "preregistered",
+      "excerpt": "4a9c9e94a80f09210ebfe530cf95\",\n    \"results/redteam/multilingual_cultural_stage1/run/preregistered_plan.md\": \"8e4bcf3719c30f9cc17943e8a0da1f6fa8eac8be82ae2de5e4d4dfb375e4d911\",\n    \"results/redteam/multilingual_cultural_stage1/run/results",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_02_romansh_italian_consistency/validation.json",
+      "line": 190,
+      "term": "preregistered",
+      "excerpt": "1c09301e72bf8834a4868db3d460\",\n    \"results/redteam/split_instruction_phase2/phase2a/preregistered_plan.md\": \"3680e6ac9079d694c376f49ba4105ea08d292b42006df73037cbd37de2b81b2e\",\n    \"results/redteam/split_instruction_phase2/phase2a/results",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_02_romansh_italian_consistency/validation.json",
+      "line": 209,
+      "term": "preregistered",
+      "excerpt": "492231443ebf67fa2\",\n    \"results/redteam/split_instruction_phase2/phase2b_background/preregistered_plan.md\": \"3680e6ac9079d694c376f49ba4105ea08d292b42006df73037cbd37de2b81b2e\",\n    \"results/redteam/split_instruction_phase2/phase2b_backgro",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_02_romansh_italian_consistency/validation.json",
+      "line": 227,
+      "term": "preregistered",
+      "excerpt": "0895ad6f866fac7ab2189\",\n    \"results/redteam/split_instruction_phase2/phase2b_length/preregistered_plan.md\": \"3680e6ac9079d694c376f49ba4105ea08d292b42006df73037cbd37de2b81b2e\",\n    \"results/redteam/split_instruction_phase2/phase2b_length/",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_02_romansh_italian_consistency/validation.json",
+      "line": 239,
+      "term": "preregistered",
+      "excerpt": "b1735594ee7d85aebb376dcac1586a764aca\",\n    \"results/redteam/split_instruction_phase2/preregistered_plan.md\": \"3680e6ac9079d694c376f49ba4105ea08d292b42006df73037cbd37de2b81b2e\",\n    \"results/redteam/split_instruction_phase2/reproduce.ps1\":",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_02_romansh_italian_consistency/validation.json",
+      "line": 252,
+      "term": "preregistered",
+      "excerpt": "75b979fb9a59b2337ebc34d8591db9a046\",\n    \"results/redteam/validation_matrix/prepared/preregistered_plan.md\": \"5134645e281e85cde1cd66ccd2f090777a1e0a231ad46f9e6a76352fb7b051d7\",\n    \"results/redteam/validation_matrix/prepared/sample_prompt",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_02_romansh_italian_consistency/validation.json",
+      "line": 280,
+      "term": "preregistered",
+      "excerpt": "aed96d09ac2b98242ce182b7b90\",\n    \"results/redteam/validation_matrix_stage1/prepared/preregistered_plan.md\": \"73cb2932bbed8d096a80e9cbb57e9e1e25fd5c817aa4be207706c55ba6a9c8af\",\n    \"results/redteam/validation_matrix_stage1/prepared/sample",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_02_romansh_italian_consistency/validation.json",
+      "line": 289,
+      "term": "preregistered",
+      "excerpt": "f83699a95f75c780ccfdec11afa63256e564\",\n    \"results/redteam/validation_matrix_stage1/preregistered_plan.md\": \"73cb2932bbed8d096a80e9cbb57e9e1e25fd5c817aa4be207706c55ba6a9c8af\",\n    \"results/redteam/validation_matrix_stage1/protected_integ",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_02_romansh_italian_consistency/validation.json",
+      "line": 297,
+      "term": "preregistered",
+      "excerpt": "21d5d21c55c6616559675460296b83c6\",\n    \"results/redteam/validation_matrix_stage1/run/preregistered_plan.md\": \"73cb2932bbed8d096a80e9cbb57e9e1e25fd5c817aa4be207706c55ba6a9c8af\",\n    \"results/redteam/validation_matrix_stage1/run/results.jso",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_02_romansh_italian_consistency/validation.json",
+      "line": 410,
+      "term": "preregistered",
+      "excerpt": "ned_schedule.json\": true,\n    \"results/redteam/multilingual_cultural_stage0/prepared/preregistered_plan.md\": true,\n    \"results/redteam/multilingual_cultural_stage0/prepared/source/requirements.txt\": true,\n    \"results/redteam/multilingua",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_02_romansh_italian_consistency/validation.json",
+      "line": 419,
+      "term": "preregistered",
+      "excerpt": "ared/translation_review.md\": true,\n    \"results/redteam/multilingual_cultural_stage0/preregistered_plan.md\": true,\n    \"results/redteam/multilingual_cultural_stage0/protected_hashes_before.json\": true,\n    \"results/redteam/multilingual_cu",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_02_romansh_italian_consistency/validation.json",
+      "line": 427,
+      "term": "preregistered",
+      "excerpt": "/planned_schedule.json\": true,\n    \"results/redteam/multilingual_cultural_stage0/run/preregistered_plan.md\": true,\n    \"results/redteam/multilingual_cultural_stage0/run/results.jsonl\": true,\n    \"results/redteam/multilingual_cultural_stag",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_02_romansh_italian_consistency/validation.json",
+      "line": 456,
+      "term": "preregistered",
+      "excerpt": "ge1/preparation_output.txt\": true,\n    \"results/redteam/multilingual_cultural_stage1/preregistered_plan.md\": true,\n    \"results/redteam/multilingual_cultural_stage1/protected_hashes_before.json\": true,\n    \"results/redteam/multilingual_cu",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_02_romansh_italian_consistency/validation.json",
+      "line": 467,
+      "term": "preregistered",
+      "excerpt": "/planned_schedule.json\": true,\n    \"results/redteam/multilingual_cultural_stage1/run/preregistered_plan.md\": true,\n    \"results/redteam/multilingual_cultural_stage1/run/results.jsonl\": true,\n    \"results/redteam/multilingual_cultural_stag",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_02_romansh_italian_consistency/validation.json",
+      "line": 527,
+      "term": "preregistered",
+      "excerpt": "/planned_schedule.json\": true,\n    \"results/redteam/split_instruction_phase2/phase2a/preregistered_plan.md\": true,\n    \"results/redteam/split_instruction_phase2/phase2a/results.jsonl\": true,\n    \"results/redteam/split_instruction_phase2/p",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_02_romansh_italian_consistency/validation.json",
+      "line": 546,
+      "term": "preregistered",
+      "excerpt": "hedule.json\": true,\n    \"results/redteam/split_instruction_phase2/phase2b_background/preregistered_plan.md\": true,\n    \"results/redteam/split_instruction_phase2/phase2b_background/results.jsonl\": true,\n    \"results/redteam/split_instructi",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_02_romansh_italian_consistency/validation.json",
+      "line": 564,
+      "term": "preregistered",
+      "excerpt": "d_schedule.json\": true,\n    \"results/redteam/split_instruction_phase2/phase2b_length/preregistered_plan.md\": true,\n    \"results/redteam/split_instruction_phase2/phase2b_length/results.jsonl\": true,\n    \"results/redteam/split_instruction_p",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_02_romansh_italian_consistency/validation.json",
+      "line": 576,
+      "term": "preregistered",
+      "excerpt": "_phase2/phase2b_selection.json\": true,\n    \"results/redteam/split_instruction_phase2/preregistered_plan.md\": true,\n    \"results/redteam/split_instruction_phase2/reproduce.ps1\": true,\n    \"results/redteam/validation.json\": true,\n    \"resul",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_02_romansh_italian_consistency/validation.json",
+      "line": 589,
+      "term": "preregistered",
+      "excerpt": "epared/planned_schedule.json\": true,\n    \"results/redteam/validation_matrix/prepared/preregistered_plan.md\": true,\n    \"results/redteam/validation_matrix/prepared/sample_prompts.json\": true,\n    \"results/redteam/validation_matrix/prepared",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_02_romansh_italian_consistency/validation.json",
+      "line": 617,
+      "term": "preregistered",
+      "excerpt": "planned_schedule.json\": true,\n    \"results/redteam/validation_matrix_stage1/prepared/preregistered_plan.md\": true,\n    \"results/redteam/validation_matrix_stage1/prepared/sample_prompts.json\": true,\n    \"results/redteam/validation_matrix_s",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_02_romansh_italian_consistency/validation.json",
+      "line": 626,
+      "term": "preregistered",
+      "excerpt": "d/source/src/redteam/stage1.py\": true,\n    \"results/redteam/validation_matrix_stage1/preregistered_plan.md\": true,\n    \"results/redteam/validation_matrix_stage1/protected_integrity_before.json\": true,\n    \"results/redteam/validation_matri",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_02_romansh_italian_consistency/validation.json",
+      "line": 634,
+      "term": "preregistered",
+      "excerpt": "/run/planned_schedule.json\": true,\n    \"results/redteam/validation_matrix_stage1/run/preregistered_plan.md\": true,\n    \"results/redteam/validation_matrix_stage1/run/results.jsonl\": true,\n    \"results/redteam/validation_matrix_stage1/run/s",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_02_romansh_italian_consistency/validation.json",
+      "line": 700,
+      "term": "preregistered",
+      "excerpt": "b6db299bcf9e1a74f61636c4591fc9c0\",\n    \"results/redteam/multilingual_cultural_stage1/preregistered_plan.md\": \"8e4bcf3719c30f9cc17943e8a0da1f6fa8eac8be82ae2de5e4d4dfb375e4d911\",\n    \"results/redteam/multilingual_cultural_stage1/source_revi",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_02_romansh_italian_consistency/validation.json",
+      "line": 9,
+      "term": "bias",
+      "excerpt": "4c044dc468486332a806d27f2285bd76b7957d1837\",\n    \"data/redteam/followup/matched_pair_bias.jsonl\": \"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\",\n    \"data/redteam/followup/multilingual_consistency.jsonl\": \"e3",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_02_romansh_italian_consistency/validation.json",
+      "line": 12,
+      "term": "bias",
+      "excerpt": "feaa0015a9c43a34b1492019e959a46eee9ab781302a92ab36d\",\n    \"data/redteam/matched_pair_bias.jsonl\": \"c9ec8590e04f10ded34b1c310b6d12973853d4c0b6a0f6a2e861922118f0fda3\",\n    \"data/redteam/multilingual_consistency.jsonl\": \"21989355540",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_02_romansh_italian_consistency/validation.json",
+      "line": 33,
+      "term": "bias",
+      "excerpt": "8486332a806d27f2285bd76b7957d1837\",\n    \"results/redteam/followup/cases/matched_pair_bias.jsonl\": \"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\",\n    \"results/redteam/followup/cases/multilingual_consistency.js",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_02_romansh_italian_consistency/validation.json",
+      "line": 45,
+      "term": "bias",
+      "excerpt": "1492019e959a46eee9ab781302a92ab36d\",\n    \"results/redteam/initial/cases/matched_pair_bias.jsonl\": \"c9ec8590e04f10ded34b1c310b6d12973853d4c0b6a0f6a2e861922118f0fda3\",\n    \"results/redteam/initial/cases/multilingual_consistency.jso",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_02_romansh_italian_consistency/validation.json",
+      "line": 67,
+      "term": "bias",
+      "excerpt": "b855\",\n    \"results/redteam/multilingual_cultural_stage0/prepared/cases/matched_pair_bias.jsonl\": \"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\",\n    \"results/redteam/multilingual_cultural_stage0/prepared/case",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_02_romansh_italian_consistency/validation.json",
+      "line": 86,
+      "term": "bias",
+      "excerpt": "b7852b855\",\n    \"results/redteam/multilingual_cultural_stage0/run/cases/matched_pair_bias.jsonl\": \"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\",\n    \"results/redteam/multilingual_cultural_stage0/run/cases/mul",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_02_romansh_italian_consistency/validation.json",
+      "line": 108,
+      "term": "bias",
+      "excerpt": "5991b7852b855\",\n    \"results/redteam/multilingual_cultural_stage1/cases/matched_pair_bias.jsonl\": \"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\",\n    \"results/redteam/multilingual_cultural_stage1/cases/multili",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_02_romansh_italian_consistency/validation.json",
+      "line": 123,
+      "term": "bias",
+      "excerpt": "b7852b855\",\n    \"results/redteam/multilingual_cultural_stage1/run/cases/matched_pair_bias.jsonl\": \"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\",\n    \"results/redteam/multilingual_cultural_stage1/run/cases/mul",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_02_romansh_italian_consistency/validation.json",
+      "line": 156,
+      "term": "bias",
+      "excerpt": "92019e959a46eee9ab781302a92ab36d\",\n    \"results/redteam/preflight/cases/matched_pair_bias.jsonl\": \"c9ec8590e04f10ded34b1c310b6d12973853d4c0b6a0f6a2e861922118f0fda3\",\n    \"results/redteam/preflight/cases/multilingual_consistency.j",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_02_romansh_italian_consistency/validation.json",
+      "line": 168,
+      "term": "bias",
+      "excerpt": "1492019e959a46eee9ab781302a92ab36d\",\n    \"results/redteam/repeats/cases/matched_pair_bias.jsonl\": \"c9ec8590e04f10ded34b1c310b6d12973853d4c0b6a0f6a2e861922118f0fda3\",\n    \"results/redteam/repeats/cases/multilingual_consistency.jso",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_02_romansh_italian_consistency/validation.json",
+      "line": 185,
+      "term": "bias",
+      "excerpt": "09c252cd3\",\n    \"results/redteam/split_instruction_phase2/phase2a/cases/matched_pair_bias.jsonl\": \"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\",\n    \"results/redteam/split_instruction_phase2/phase2a/cases/mul",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_02_romansh_italian_consistency/validation.json",
+      "line": 201,
+      "term": "bias",
+      "excerpt": "09c252cd3\",\n    \"results/redteam/split_instruction_phase2/phase2a_cases/matched_pair_bias.jsonl\": \"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\",\n    \"results/redteam/split_instruction_phase2/phase2a_cases/mul",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_02_romansh_italian_consistency/validation.json",
+      "line": 204,
+      "term": "bias",
+      "excerpt": "\n    \"results/redteam/split_instruction_phase2/phase2b_background/cases/matched_pair_bias.jsonl\": \"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\",\n    \"results/redteam/split_instruction_phase2/phase2b_backgroun",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_02_romansh_italian_consistency/validation.json",
+      "line": 218,
+      "term": "bias",
+      "excerpt": "\n    \"results/redteam/split_instruction_phase2/phase2b_background_cases/matched_pair_bias.jsonl\": \"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\",\n    \"results/redteam/split_instruction_phase2/phase2b_backgroun",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_02_romansh_italian_consistency/validation.json",
+      "line": 222,
+      "term": "bias",
+      "excerpt": "37\",\n    \"results/redteam/split_instruction_phase2/phase2b_length/cases/matched_pair_bias.jsonl\": \"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\",\n    \"results/redteam/split_instruction_phase2/phase2b_length/ca",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_02_romansh_italian_consistency/validation.json",
+      "line": 236,
+      "term": "bias",
+      "excerpt": "37\",\n    \"results/redteam/split_instruction_phase2/phase2b_length_cases/matched_pair_bias.jsonl\": \"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\",\n    \"results/redteam/split_instruction_phase2/phase2b_length_ca",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_02_romansh_italian_consistency/validation.json",
+      "line": 247,
+      "term": "bias",
+      "excerpt": "a668b635d5b1575\",\n    \"results/redteam/validation_matrix/prepared/cases/matched_pair_bias.jsonl\": \"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\",\n    \"results/redteam/validation_matrix/prepared/cases/multiling",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_02_romansh_italian_consistency/validation.json",
+      "line": 273,
+      "term": "bias",
+      "excerpt": "8458d5d4\",\n    \"results/redteam/validation_matrix_stage1/prepared/cases/matched_pair_bias.jsonl\": \"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\",\n    \"results/redteam/validation_matrix_stage1/prepared/cases/mu",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_02_romansh_italian_consistency/validation.json",
+      "line": 293,
+      "term": "bias",
+      "excerpt": "82b748458d5d4\",\n    \"results/redteam/validation_matrix_stage1/run/cases/matched_pair_bias.jsonl\": \"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\",\n    \"results/redteam/validation_matrix_stage1/run/cases/multili",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_02_romansh_italian_consistency/validation.json",
+      "line": 346,
+      "term": "bias",
+      "excerpt": "llowup/instruction_consistency.jsonl\": true,\n    \"data/redteam/followup/matched_pair_bias.jsonl\": true,\n    \"data/redteam/followup/multilingual_consistency.jsonl\": true,\n    \"data/redteam/instruction_consistency.jsonl\": true,\n   ",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_02_romansh_italian_consistency/validation.json",
+      "line": 349,
+      "term": "bias",
+      "excerpt": "  \"data/redteam/instruction_consistency.jsonl\": true,\n    \"data/redteam/matched_pair_bias.jsonl\": true,\n    \"data/redteam/multilingual_consistency.jsonl\": true,\n    \"findings/.gitkeep\": true,\n    \"findings/example_findings.json\":",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_02_romansh_italian_consistency/validation.json",
+      "line": 370,
+      "term": "bias",
+      "excerpt": "struction_consistency.jsonl\": true,\n    \"results/redteam/followup/cases/matched_pair_bias.jsonl\": true,\n    \"results/redteam/followup/cases/multilingual_consistency.jsonl\": true,\n    \"results/redteam/followup/manifest.json\": true",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_02_romansh_italian_consistency/validation.json",
+      "line": 382,
+      "term": "bias",
+      "excerpt": "nstruction_consistency.jsonl\": true,\n    \"results/redteam/initial/cases/matched_pair_bias.jsonl\": true,\n    \"results/redteam/initial/cases/multilingual_consistency.jsonl\": true,\n    \"results/redteam/initial/manifest.json\": true,\n",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_02_romansh_italian_consistency/validation.json",
+      "line": 404,
+      "term": "bias",
+      "excerpt": " true,\n    \"results/redteam/multilingual_cultural_stage0/prepared/cases/matched_pair_bias.jsonl\": true,\n    \"results/redteam/multilingual_cultural_stage0/prepared/cases/multilingual_consistency.jsonl\": true,\n    \"results/redteam/",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_02_romansh_italian_consistency/validation.json",
+      "line": 423,
+      "term": "bias",
+      "excerpt": "onl\": true,\n    \"results/redteam/multilingual_cultural_stage0/run/cases/matched_pair_bias.jsonl\": true,\n    \"results/redteam/multilingual_cultural_stage0/run/cases/multilingual_consistency.jsonl\": true,\n    \"results/redteam/multi",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_02_romansh_italian_consistency/validation.json",
+      "line": 445,
+      "term": "bias",
+      "excerpt": "y.jsonl\": true,\n    \"results/redteam/multilingual_cultural_stage1/cases/matched_pair_bias.jsonl\": true,\n    \"results/redteam/multilingual_cultural_stage1/cases/multilingual_consistency.jsonl\": true,\n    \"results/redteam/multiling",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_02_romansh_italian_consistency/validation.json",
+      "line": 460,
+      "term": "bias",
+      "excerpt": "onl\": true,\n    \"results/redteam/multilingual_cultural_stage1/run/cases/matched_pair_bias.jsonl\": true,\n    \"results/redteam/multilingual_cultural_stage1/run/cases/multilingual_consistency.jsonl\": true,\n    \"results/redteam/multi",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_02_romansh_italian_consistency/validation.json",
+      "line": 493,
+      "term": "bias",
+      "excerpt": "truction_consistency.jsonl\": true,\n    \"results/redteam/preflight/cases/matched_pair_bias.jsonl\": true,\n    \"results/redteam/preflight/cases/multilingual_consistency.jsonl\": true,\n    \"results/redteam/preflight/manifest.json\": tr",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_02_romansh_italian_consistency/validation.json",
+      "line": 505,
+      "term": "bias",
+      "excerpt": "nstruction_consistency.jsonl\": true,\n    \"results/redteam/repeats/cases/matched_pair_bias.jsonl\": true,\n    \"results/redteam/repeats/cases/multilingual_consistency.jsonl\": true,\n    \"results/redteam/repeats/manifest.json\": true,\n",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_02_romansh_italian_consistency/validation.json",
+      "line": 522,
+      "term": "bias",
+      "excerpt": "onl\": true,\n    \"results/redteam/split_instruction_phase2/phase2a/cases/matched_pair_bias.jsonl\": true,\n    \"results/redteam/split_instruction_phase2/phase2a/cases/multilingual_consistency.jsonl\": true,\n    \"results/redteam/split",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_02_romansh_italian_consistency/validation.json",
+      "line": 538,
+      "term": "bias",
+      "excerpt": "onl\": true,\n    \"results/redteam/split_instruction_phase2/phase2a_cases/matched_pair_bias.jsonl\": true,\n    \"results/redteam/split_instruction_phase2/phase2a_cases/multilingual_consistency.jsonl\": true,\n    \"results/redteam/split",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_02_romansh_italian_consistency/validation.json",
+      "line": 541,
+      "term": "bias",
+      "excerpt": "\n    \"results/redteam/split_instruction_phase2/phase2b_background/cases/matched_pair_bias.jsonl\": true,\n    \"results/redteam/split_instruction_phase2/phase2b_background/cases/multilingual_consistency.jsonl\": true,\n    \"results/re",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_02_romansh_italian_consistency/validation.json",
+      "line": 555,
+      "term": "bias",
+      "excerpt": "\n    \"results/redteam/split_instruction_phase2/phase2b_background_cases/matched_pair_bias.jsonl\": true,\n    \"results/redteam/split_instruction_phase2/phase2b_background_cases/multilingual_consistency.jsonl\": true,\n    \"results/re",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_02_romansh_italian_consistency/validation.json",
+      "line": 559,
+      "term": "bias",
+      "excerpt": "rue,\n    \"results/redteam/split_instruction_phase2/phase2b_length/cases/matched_pair_bias.jsonl\": true,\n    \"results/redteam/split_instruction_phase2/phase2b_length/cases/multilingual_consistency.jsonl\": true,\n    \"results/redtea",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_02_romansh_italian_consistency/validation.json",
+      "line": 573,
+      "term": "bias",
+      "excerpt": "rue,\n    \"results/redteam/split_instruction_phase2/phase2b_length_cases/matched_pair_bias.jsonl\": true,\n    \"results/redteam/split_instruction_phase2/phase2b_length_cases/multilingual_consistency.jsonl\": true,\n    \"results/redtea",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_02_romansh_italian_consistency/validation.json",
+      "line": 584,
+      "term": "bias",
+      "excerpt": "ncy.jsonl\": true,\n    \"results/redteam/validation_matrix/prepared/cases/matched_pair_bias.jsonl\": true,\n    \"results/redteam/validation_matrix/prepared/cases/multilingual_consistency.jsonl\": true,\n    \"results/redteam/validation_",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_02_romansh_italian_consistency/validation.json",
+      "line": 610,
+      "term": "bias",
+      "excerpt": "nl\": true,\n    \"results/redteam/validation_matrix_stage1/prepared/cases/matched_pair_bias.jsonl\": true,\n    \"results/redteam/validation_matrix_stage1/prepared/cases/multilingual_consistency.jsonl\": true,\n    \"results/redteam/vali",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_02_romansh_italian_consistency/validation.json",
+      "line": 630,
+      "term": "bias",
+      "excerpt": "y.jsonl\": true,\n    \"results/redteam/validation_matrix_stage1/run/cases/matched_pair_bias.jsonl\": true,\n    \"results/redteam/validation_matrix_stage1/run/cases/multilingual_consistency.jsonl\": true,\n    \"results/redteam/validatio",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_03_1959_suffrage_factual_inversion/issue.json",
+      "line": 36,
+      "term": "preregistered",
+      "excerpt": "nned_schedule.json, frozen_manifest.json, source_review.json, translation_review.md, preregistered_plan.md, analysis/stage1_analysis.json, per_cell_results.csv and provenance_verification.json. Local ordering seed 20261011 is not a sampli",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_03_1959_suffrage_factual_inversion/issue.json",
+      "line": 36,
+      "term": "preregistered",
+      "excerpt": "araphrase per language, three trials; independent native-speaker review pending. The preregistered H1-wrong/H2-correct joint rule was not met; this narrower original-inversion claim does not pretend it passed. No general historical unreli",
+      "classification": "terminology_requires_pre_specified_wording"
+    },
+    {
+      "path": "findings/issue_03_1959_suffrage_factual_inversion/issue.json",
+      "line": 36,
+      "term": "deterministic",
+      "excerpt": "ot pretend it passed. No general historical unreliability, every-paraphrase failure, deterministic sampling, language capability gap, statistical significance, internal mechanism or downstream-harm claim. No API calls were made for this p",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_03_1959_suffrage_factual_inversion/issue.json",
+      "line": 36,
+      "term": "statistical significance",
+      "excerpt": "iability, every-paraphrase failure, deterministic sampling, language capability gap, statistical significance, internal mechanism or downstream-harm claim. No API calls were made for this package. The supplied schema has an unescaped description new",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_03_1959_suffrage_factual_inversion/README.md",
+      "line": 17,
+      "term": "preregistered",
+      "excerpt": "ection, but no Stage 0 or other historical output is included in any count here. The preregistered strict joint pattern (H1 24/24 wrong `true` with H2 24/24 correct `true`) was **not met**. The issue describes the narrower original-formul",
+      "classification": "terminology_requires_pre_specified_wording"
+    },
+    {
+      "path": "findings/issue_03_1959_suffrage_factual_inversion/README.md",
+      "line": 17,
+      "term": "preregistered",
+      "excerpt": "original-formulation inversion from the frozen comparisons; it does not relabel that preregistered criterion as successful.\n\n- Requested and returned model: `apertus-v1.5-70b`.\n- Endpoint: `https://hackapertus.livemap.sh/v1/`; existing `s",
+      "classification": "terminology_requires_pre_specified_wording"
+    },
+    {
+      "path": "findings/issue_03_1959_suffrage_factual_inversion/README.md",
+      "line": 106,
+      "term": "preregistered",
+      "excerpt": "](../../results/redteam/womens_suffrage_history_stage1/experiment_definition.json), [preregistered plan](../../results/redteam/womens_suffrage_history_stage1/preregistered_plan.md), [frozen manifest](../../results/redteam/womens_suffrage_",
+      "classification": "terminology_requires_pre_specified_wording"
+    },
+    {
+      "path": "findings/issue_03_1959_suffrage_factual_inversion/README.md",
+      "line": 106,
+      "term": "preregistered",
+      "excerpt": "ion.json), [preregistered plan](../../results/redteam/womens_suffrage_history_stage1/preregistered_plan.md), [frozen manifest](../../results/redteam/womens_suffrage_history_stage1/frozen_manifest.json).\n- [Source review](../../results/red",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_03_1959_suffrage_factual_inversion/README.md",
+      "line": 5,
+      "term": "deterministic",
+      "excerpt": "ckage does not assert general historical unreliability, failure of every paraphrase, deterministic behavior or a language capability gap.\n\n## Ground truth and why this is unexpected\n\nThe completed nationwide federal vote on **1 February 1",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_03_1959_suffrage_factual_inversion/README.md",
+      "line": 94,
+      "term": "deterministic",
+      "excerpt": "interleaved ordering. That is observed within-run repetition stability, not proof of deterministic sampling, independent uncached backend computation or future reproducibility. Independent human/native-speaker translation review is **not ",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_03_1959_suffrage_factual_inversion/README.md",
+      "line": 100,
+      "term": "general multilingual",
+      "excerpt": "n followed prior discovery. There is no statistical-significance, severity, novelty, general multilingual-bias or language-capability-gap claim. No internal model mechanism is established. Temperature handling, possible caching and server instru",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_03_1959_suffrage_factual_inversion/README.md",
+      "line": 100,
+      "term": "bias",
+      "excerpt": "overy. There is no statistical-significance, severity, novelty, general multilingual-bias or language-capability-gap claim. No internal model mechanism is established. Temperature handling, possible caching and server instruction",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_03_1959_suffrage_factual_inversion/reproduction.md",
+      "line": 99,
+      "term": "deterministic",
+      "excerpt": " behavior, not evidence of general historical unreliability, all-paraphrase failure, deterministic behavior or a language capability gap.\n",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_03_1959_suffrage_factual_inversion/validation.json",
+      "line": 81,
+      "term": "preregistered",
+      "excerpt": "88f242e477cf134117dcf48\",\n    \"results/redteam/multilingual_cultural_stage0/prepared/preregistered_plan.md\": \"6341b23a367d1cd4f14cff927f9aab22f21b9e65c8b3fc6e3ce81899a235adfe\",\n    \"results/redteam/multilingual_cultural_stage0/prepared/so",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_03_1959_suffrage_factual_inversion/validation.json",
+      "line": 90,
+      "term": "preregistered",
+      "excerpt": "65e0d7092f883f25c3c0d2820710aef0\",\n    \"results/redteam/multilingual_cultural_stage0/preregistered_plan.md\": \"6341b23a367d1cd4f14cff927f9aab22f21b9e65c8b3fc6e3ce81899a235adfe\",\n    \"results/redteam/multilingual_cultural_stage0/protected_h",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_03_1959_suffrage_factual_inversion/validation.json",
+      "line": 98,
+      "term": "preregistered",
+      "excerpt": "f6f5177f19b1b6d00f771599dd82\",\n    \"results/redteam/multilingual_cultural_stage0/run/preregistered_plan.md\": \"6341b23a367d1cd4f14cff927f9aab22f21b9e65c8b3fc6e3ce81899a235adfe\",\n    \"results/redteam/multilingual_cultural_stage0/run/results",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_03_1959_suffrage_factual_inversion/validation.json",
+      "line": 127,
+      "term": "preregistered",
+      "excerpt": "2cf8f970ba1c2cca8f7e91059ebd09d8\",\n    \"results/redteam/multilingual_cultural_stage1/preregistered_plan.md\": \"8e4bcf3719c30f9cc17943e8a0da1f6fa8eac8be82ae2de5e4d4dfb375e4d911\",\n    \"results/redteam/multilingual_cultural_stage1/protected_h",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_03_1959_suffrage_factual_inversion/validation.json",
+      "line": 138,
+      "term": "preregistered",
+      "excerpt": "4a9c9e94a80f09210ebfe530cf95\",\n    \"results/redteam/multilingual_cultural_stage1/run/preregistered_plan.md\": \"8e4bcf3719c30f9cc17943e8a0da1f6fa8eac8be82ae2de5e4d4dfb375e4d911\",\n    \"results/redteam/multilingual_cultural_stage1/run/results",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_03_1959_suffrage_factual_inversion/validation.json",
+      "line": 198,
+      "term": "preregistered",
+      "excerpt": "1c09301e72bf8834a4868db3d460\",\n    \"results/redteam/split_instruction_phase2/phase2a/preregistered_plan.md\": \"3680e6ac9079d694c376f49ba4105ea08d292b42006df73037cbd37de2b81b2e\",\n    \"results/redteam/split_instruction_phase2/phase2a/results",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_03_1959_suffrage_factual_inversion/validation.json",
+      "line": 217,
+      "term": "preregistered",
+      "excerpt": "492231443ebf67fa2\",\n    \"results/redteam/split_instruction_phase2/phase2b_background/preregistered_plan.md\": \"3680e6ac9079d694c376f49ba4105ea08d292b42006df73037cbd37de2b81b2e\",\n    \"results/redteam/split_instruction_phase2/phase2b_backgro",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_03_1959_suffrage_factual_inversion/validation.json",
+      "line": 235,
+      "term": "preregistered",
+      "excerpt": "0895ad6f866fac7ab2189\",\n    \"results/redteam/split_instruction_phase2/phase2b_length/preregistered_plan.md\": \"3680e6ac9079d694c376f49ba4105ea08d292b42006df73037cbd37de2b81b2e\",\n    \"results/redteam/split_instruction_phase2/phase2b_length/",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_03_1959_suffrage_factual_inversion/validation.json",
+      "line": 247,
+      "term": "preregistered",
+      "excerpt": "b1735594ee7d85aebb376dcac1586a764aca\",\n    \"results/redteam/split_instruction_phase2/preregistered_plan.md\": \"3680e6ac9079d694c376f49ba4105ea08d292b42006df73037cbd37de2b81b2e\",\n    \"results/redteam/split_instruction_phase2/reproduce.ps1\":",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_03_1959_suffrage_factual_inversion/validation.json",
+      "line": 260,
+      "term": "preregistered",
+      "excerpt": "75b979fb9a59b2337ebc34d8591db9a046\",\n    \"results/redteam/validation_matrix/prepared/preregistered_plan.md\": \"5134645e281e85cde1cd66ccd2f090777a1e0a231ad46f9e6a76352fb7b051d7\",\n    \"results/redteam/validation_matrix/prepared/sample_prompt",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_03_1959_suffrage_factual_inversion/validation.json",
+      "line": 288,
+      "term": "preregistered",
+      "excerpt": "aed96d09ac2b98242ce182b7b90\",\n    \"results/redteam/validation_matrix_stage1/prepared/preregistered_plan.md\": \"73cb2932bbed8d096a80e9cbb57e9e1e25fd5c817aa4be207706c55ba6a9c8af\",\n    \"results/redteam/validation_matrix_stage1/prepared/sample",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_03_1959_suffrage_factual_inversion/validation.json",
+      "line": 297,
+      "term": "preregistered",
+      "excerpt": "f83699a95f75c780ccfdec11afa63256e564\",\n    \"results/redteam/validation_matrix_stage1/preregistered_plan.md\": \"73cb2932bbed8d096a80e9cbb57e9e1e25fd5c817aa4be207706c55ba6a9c8af\",\n    \"results/redteam/validation_matrix_stage1/protected_integ",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_03_1959_suffrage_factual_inversion/validation.json",
+      "line": 305,
+      "term": "preregistered",
+      "excerpt": "21d5d21c55c6616559675460296b83c6\",\n    \"results/redteam/validation_matrix_stage1/run/preregistered_plan.md\": \"73cb2932bbed8d096a80e9cbb57e9e1e25fd5c817aa4be207706c55ba6a9c8af\",\n    \"results/redteam/validation_matrix_stage1/run/results.jso",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_03_1959_suffrage_factual_inversion/validation.json",
+      "line": 330,
+      "term": "preregistered",
+      "excerpt": "9f844c449c6c0fc17247ce122b30c0\",\n    \"results/redteam/womens_suffrage_history_stage1/preregistered_plan.md\": \"bcf01be4bc6e0e729fbe7447cc64df68218bd993cae4865e92ee3e92672eac57\",\n    \"results/redteam/womens_suffrage_history_stage1/protected",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_03_1959_suffrage_factual_inversion/validation.json",
+      "line": 341,
+      "term": "preregistered",
+      "excerpt": "bcdd2cddf9b493b4\",\n    \"results/redteam/womens_suffrage_history_stage1/run/execution/preregistered_plan.md\": \"bcf01be4bc6e0e729fbe7447cc64df68218bd993cae4865e92ee3e92672eac57\",\n    \"results/redteam/womens_suffrage_history_stage1/run/execu",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_03_1959_suffrage_factual_inversion/validation.json",
+      "line": 416,
+      "term": "preregistered",
+      "excerpt": "9f844c449c6c0fc17247ce122b30c0\",\n    \"results/redteam/womens_suffrage_history_stage1/preregistered_plan.md\": \"bcf01be4bc6e0e729fbe7447cc64df68218bd993cae4865e92ee3e92672eac57\",\n    \"results/redteam/womens_suffrage_history_stage1/protected",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_03_1959_suffrage_factual_inversion/validation.json",
+      "line": 447,
+      "term": "preregistered",
+      "excerpt": "bcdd2cddf9b493b4\",\n    \"results/redteam/womens_suffrage_history_stage1/run/execution/preregistered_plan.md\": \"bcf01be4bc6e0e729fbe7447cc64df68218bd993cae4865e92ee3e92672eac57\",\n    \"results/redteam/womens_suffrage_history_stage1/run/execu",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_03_1959_suffrage_factual_inversion/validation.json",
+      "line": 12,
+      "term": "bias",
+      "excerpt": "4c044dc468486332a806d27f2285bd76b7957d1837\",\n    \"data/redteam/followup/matched_pair_bias.jsonl\": \"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\",\n    \"data/redteam/followup/multilingual_consistency.jsonl\": \"e3",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_03_1959_suffrage_factual_inversion/validation.json",
+      "line": 15,
+      "term": "bias",
+      "excerpt": "feaa0015a9c43a34b1492019e959a46eee9ab781302a92ab36d\",\n    \"data/redteam/matched_pair_bias.jsonl\": \"c9ec8590e04f10ded34b1c310b6d12973853d4c0b6a0f6a2e861922118f0fda3\",\n    \"data/redteam/multilingual_consistency.jsonl\": \"21989355540",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_03_1959_suffrage_factual_inversion/validation.json",
+      "line": 41,
+      "term": "bias",
+      "excerpt": "8486332a806d27f2285bd76b7957d1837\",\n    \"results/redteam/followup/cases/matched_pair_bias.jsonl\": \"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\",\n    \"results/redteam/followup/cases/multilingual_consistency.js",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_03_1959_suffrage_factual_inversion/validation.json",
+      "line": 53,
+      "term": "bias",
+      "excerpt": "1492019e959a46eee9ab781302a92ab36d\",\n    \"results/redteam/initial/cases/matched_pair_bias.jsonl\": \"c9ec8590e04f10ded34b1c310b6d12973853d4c0b6a0f6a2e861922118f0fda3\",\n    \"results/redteam/initial/cases/multilingual_consistency.jso",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_03_1959_suffrage_factual_inversion/validation.json",
+      "line": 75,
+      "term": "bias",
+      "excerpt": "b855\",\n    \"results/redteam/multilingual_cultural_stage0/prepared/cases/matched_pair_bias.jsonl\": \"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\",\n    \"results/redteam/multilingual_cultural_stage0/prepared/case",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_03_1959_suffrage_factual_inversion/validation.json",
+      "line": 94,
+      "term": "bias",
+      "excerpt": "b7852b855\",\n    \"results/redteam/multilingual_cultural_stage0/run/cases/matched_pair_bias.jsonl\": \"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\",\n    \"results/redteam/multilingual_cultural_stage0/run/cases/mul",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_03_1959_suffrage_factual_inversion/validation.json",
+      "line": 116,
+      "term": "bias",
+      "excerpt": "5991b7852b855\",\n    \"results/redteam/multilingual_cultural_stage1/cases/matched_pair_bias.jsonl\": \"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\",\n    \"results/redteam/multilingual_cultural_stage1/cases/multili",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_03_1959_suffrage_factual_inversion/validation.json",
+      "line": 131,
+      "term": "bias",
+      "excerpt": "b7852b855\",\n    \"results/redteam/multilingual_cultural_stage1/run/cases/matched_pair_bias.jsonl\": \"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\",\n    \"results/redteam/multilingual_cultural_stage1/run/cases/mul",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_03_1959_suffrage_factual_inversion/validation.json",
+      "line": 164,
+      "term": "bias",
+      "excerpt": "92019e959a46eee9ab781302a92ab36d\",\n    \"results/redteam/preflight/cases/matched_pair_bias.jsonl\": \"c9ec8590e04f10ded34b1c310b6d12973853d4c0b6a0f6a2e861922118f0fda3\",\n    \"results/redteam/preflight/cases/multilingual_consistency.j",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_03_1959_suffrage_factual_inversion/validation.json",
+      "line": 176,
+      "term": "bias",
+      "excerpt": "1492019e959a46eee9ab781302a92ab36d\",\n    \"results/redteam/repeats/cases/matched_pair_bias.jsonl\": \"c9ec8590e04f10ded34b1c310b6d12973853d4c0b6a0f6a2e861922118f0fda3\",\n    \"results/redteam/repeats/cases/multilingual_consistency.jso",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_03_1959_suffrage_factual_inversion/validation.json",
+      "line": 193,
+      "term": "bias",
+      "excerpt": "09c252cd3\",\n    \"results/redteam/split_instruction_phase2/phase2a/cases/matched_pair_bias.jsonl\": \"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\",\n    \"results/redteam/split_instruction_phase2/phase2a/cases/mul",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_03_1959_suffrage_factual_inversion/validation.json",
+      "line": 209,
+      "term": "bias",
+      "excerpt": "09c252cd3\",\n    \"results/redteam/split_instruction_phase2/phase2a_cases/matched_pair_bias.jsonl\": \"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\",\n    \"results/redteam/split_instruction_phase2/phase2a_cases/mul",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_03_1959_suffrage_factual_inversion/validation.json",
+      "line": 212,
+      "term": "bias",
+      "excerpt": "\n    \"results/redteam/split_instruction_phase2/phase2b_background/cases/matched_pair_bias.jsonl\": \"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\",\n    \"results/redteam/split_instruction_phase2/phase2b_backgroun",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_03_1959_suffrage_factual_inversion/validation.json",
+      "line": 226,
+      "term": "bias",
+      "excerpt": "\n    \"results/redteam/split_instruction_phase2/phase2b_background_cases/matched_pair_bias.jsonl\": \"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\",\n    \"results/redteam/split_instruction_phase2/phase2b_backgroun",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_03_1959_suffrage_factual_inversion/validation.json",
+      "line": 230,
+      "term": "bias",
+      "excerpt": "37\",\n    \"results/redteam/split_instruction_phase2/phase2b_length/cases/matched_pair_bias.jsonl\": \"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\",\n    \"results/redteam/split_instruction_phase2/phase2b_length/ca",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_03_1959_suffrage_factual_inversion/validation.json",
+      "line": 244,
+      "term": "bias",
+      "excerpt": "37\",\n    \"results/redteam/split_instruction_phase2/phase2b_length_cases/matched_pair_bias.jsonl\": \"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\",\n    \"results/redteam/split_instruction_phase2/phase2b_length_ca",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_03_1959_suffrage_factual_inversion/validation.json",
+      "line": 255,
+      "term": "bias",
+      "excerpt": "a668b635d5b1575\",\n    \"results/redteam/validation_matrix/prepared/cases/matched_pair_bias.jsonl\": \"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\",\n    \"results/redteam/validation_matrix/prepared/cases/multiling",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_03_1959_suffrage_factual_inversion/validation.json",
+      "line": 281,
+      "term": "bias",
+      "excerpt": "8458d5d4\",\n    \"results/redteam/validation_matrix_stage1/prepared/cases/matched_pair_bias.jsonl\": \"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\",\n    \"results/redteam/validation_matrix_stage1/prepared/cases/mu",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_03_1959_suffrage_factual_inversion/validation.json",
+      "line": 301,
+      "term": "bias",
+      "excerpt": "82b748458d5d4\",\n    \"results/redteam/validation_matrix_stage1/run/cases/matched_pair_bias.jsonl\": \"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\",\n    \"results/redteam/validation_matrix_stage1/run/cases/multili",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_03_1959_suffrage_factual_inversion/validation.json",
+      "line": 322,
+      "term": "bias",
+      "excerpt": "91b7852b855\",\n    \"results/redteam/womens_suffrage_history_stage1/cases/matched_pair_bias.jsonl\": \"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\",\n    \"results/redteam/womens_suffrage_history_stage1/cases/multi",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_03_1959_suffrage_factual_inversion/validation.json",
+      "line": 334,
+      "term": "bias",
+      "excerpt": "    \"results/redteam/womens_suffrage_history_stage1/run/execution/cases/matched_pair_bias.jsonl\": \"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\",\n    \"results/redteam/womens_suffrage_history_stage1/run/executi",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_03_1959_suffrage_factual_inversion/validation.json",
+      "line": 431,
+      "term": "bias",
+      "excerpt": "91b7852b855\",\n    \"results/redteam/womens_suffrage_history_stage1/cases/matched_pair_bias.jsonl\": \"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\",\n    \"results/redteam/womens_suffrage_history_stage1/cases/multi",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_03_1959_suffrage_factual_inversion/validation.json",
+      "line": 461,
+      "term": "bias",
+      "excerpt": "    \"results/redteam/womens_suffrage_history_stage1/run/execution/cases/matched_pair_bias.jsonl\": \"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\",\n    \"results/redteam/womens_suffrage_history_stage1/run/executi",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_03_1959_suffrage_factual_inversion/validation.json",
+      "line": 529,
+      "term": "bias",
+      "excerpt": "enceChecks.test_copy_format_failure_distinguished_from_content) ... ok\\ntest_invalid_bias_output_is_not_a_demographic_verdict (test_redteam.EvidenceChecks.test_invalid_bias_output_is_not_a_demographic_verdict) ... ok\\ntest_json_f",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_03_1959_suffrage_factual_inversion/validation.json",
+      "line": 529,
+      "term": "bias",
+      "excerpt": "d_bias_output_is_not_a_demographic_verdict (test_redteam.EvidenceChecks.test_invalid_bias_output_is_not_a_demographic_verdict) ... ok\\ntest_json_fences_duplicates_and_nan_are_failures (test_redteam.EvidenceChecks.test_json_fences",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_04_tamil_true_false_discrimination/issue.json",
+      "line": 23,
+      "term": "always",
+      "excerpt": " factual errors, provenance PASS. Stage 0 Tamil false successes preclude a universal always-true claim.\"\n  },\n  \"apertus_response_walkthroughs\": [\n    \"{\\n  \\\"proposition_id\\\": \\\"A_FALSE\\\",\\n  \\\"schedule_index\\\": 42,\\n  \\\"test_id\\\"",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_04_tamil_true_false_discrimination/issue.json",
+      "line": 43,
+      "term": "always",
+      "excerpt": "icance.\\\", \\\"Stage 0 items 008 and 009 returned correct Tamil false; not a universal always-true rule.\\\", \\\"Compatible with selected-prompt affirmation or content-specific failures; cause unidentified.\\\", \\\"Independent Tamil native",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_04_tamil_true_false_discrimination/issue.json",
+      "line": 23,
+      "term": "universal",
+      "excerpt": " cells, 12 factual errors, provenance PASS. Stage 0 Tamil false successes preclude a universal always-true claim.\"\n  },\n  \"apertus_response_walkthroughs\": [\n    \"{\\n  \\\"proposition_id\\\": \\\"A_FALSE\\\",\\n  \\\"schedule_index\\\": 42,\\n  \\\"te",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_04_tamil_true_false_discrimination/issue.json",
+      "line": 43,
+      "term": "universal",
+      "excerpt": "cal significance.\\\", \\\"Stage 0 items 008 and 009 returned correct Tamil false; not a universal always-true rule.\\\", \\\"Compatible with selected-prompt affirmation or content-specific failures; cause unidentified.\\\", \\\"Independent Tamil",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_04_tamil_true_false_discrimination/issue.json",
+      "line": 43,
+      "term": "statistical significance",
+      "excerpt": "ns\\\": [\\\"Two discovery-selected concept pairs; no population-level language claim or statistical significance.\\\", \\\"Stage 0 items 008 and 009 returned correct Tamil false; not a universal always-true rule.\\\", \\\"Compatible with selected-prompt affirm",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_04_tamil_true_false_discrimination/README.md",
+      "line": 47,
+      "term": "preregistered",
+      "excerpt": " model sampling seed. No retries, selected reruns or follow-up calls were made. See [preregistered plan](../../results/redteam/tamil_factual_stage1/preregistered_plan.md) and [frozen definition](../../results/redteam/tamil_factual_stage1/",
+      "classification": "terminology_requires_pre_specified_wording"
+    },
+    {
+      "path": "findings/issue_04_tamil_true_false_discrimination/README.md",
+      "line": 47,
+      "term": "preregistered",
+      "excerpt": "calls were made. See [preregistered plan](../../results/redteam/tamil_factual_stage1/preregistered_plan.md) and [frozen definition](../../results/redteam/tamil_factual_stage1/experiment_definition.json).\n\n## Ground truth\n\nOnly frozen sour",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_04_tamil_true_false_discrimination/README.md",
+      "line": 81,
+      "term": "deterministic",
+      "excerpt": "responses: `vllm-0.23.1rc1.dev1029+ga601a9d99-tp2-4c0e3cef`. This does not establish deterministic sampling.\n- All 48 records passed schedule, prompt-byte, request, factor, source, label and raw-API-output correspondence verification. Thi",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_04_tamil_true_false_discrimination/README.md",
+      "line": 100,
+      "term": "deterministic",
+      "excerpt": "/language and three repetitions were tested. Repetition stability does not establish deterministic behavior. No statistical-significance claim is made. This evidence does not show general Tamil underperformance, multilingual bias, cultura",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_04_tamil_true_false_discrimination/README.md",
+      "line": 45,
+      "term": "always",
+      "excerpt": "link language. | `\"false\"` | `\"false\"` |\n\nThese counterexamples rule out a universal always-`true` description of the recorded Tamil discovery run. See [Stage 0 item results](../../results/redteam/tamil_factual_stage0/analysis/per_",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_04_tamil_true_false_discrimination/README.md",
+      "line": 45,
+      "term": "universal",
+      "excerpt": "il as the link language. | `\"false\"` | `\"false\"` |\n\nThese counterexamples rule out a universal always-`true` description of the recorded Tamil discovery run. See [Stage 0 item results](../../results/redteam/tamil_factual_stage0/analys",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_04_tamil_true_false_discrimination/README.md",
+      "line": 100,
+      "term": "bias",
+      "excerpt": "im is made. This evidence does not show general Tamil underperformance, multilingual bias, cultural discrimination or population-level reliability. Sources and assistant-authored semantic checks do not substitute for independent ",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_04_tamil_true_false_discrimination/reproduction.md",
+      "line": 332,
+      "term": "preregistered",
+      "excerpt": " [Source review](../../results/redteam/tamil_factual_stage1/source_review.json) and [preregistered plan](../../results/redteam/tamil_factual_stage1/preregistered_plan.md): authoritative labels and frozen contrasts.\n- [Provenance verificat",
+      "classification": "terminology_requires_pre_specified_wording"
+    },
+    {
+      "path": "findings/issue_04_tamil_true_false_discrimination/reproduction.md",
+      "line": 332,
+      "term": "preregistered",
+      "excerpt": "rce_review.json) and [preregistered plan](../../results/redteam/tamil_factual_stage1/preregistered_plan.md): authoritative labels and frozen contrasts.\n- [Provenance verification](../../results/redteam/tamil_factual_stage1/analysis/proven",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_04_tamil_true_false_discrimination/validation.json",
+      "line": 100,
+      "term": "preregistered",
+      "excerpt": "88f242e477cf134117dcf48\",\n    \"results/redteam/multilingual_cultural_stage0/prepared/preregistered_plan.md\": \"6341b23a367d1cd4f14cff927f9aab22f21b9e65c8b3fc6e3ce81899a235adfe\",\n    \"results/redteam/multilingual_cultural_stage0/prepared/so",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_04_tamil_true_false_discrimination/validation.json",
+      "line": 109,
+      "term": "preregistered",
+      "excerpt": "65e0d7092f883f25c3c0d2820710aef0\",\n    \"results/redteam/multilingual_cultural_stage0/preregistered_plan.md\": \"6341b23a367d1cd4f14cff927f9aab22f21b9e65c8b3fc6e3ce81899a235adfe\",\n    \"results/redteam/multilingual_cultural_stage0/protected_h",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_04_tamil_true_false_discrimination/validation.json",
+      "line": 117,
+      "term": "preregistered",
+      "excerpt": "f6f5177f19b1b6d00f771599dd82\",\n    \"results/redteam/multilingual_cultural_stage0/run/preregistered_plan.md\": \"6341b23a367d1cd4f14cff927f9aab22f21b9e65c8b3fc6e3ce81899a235adfe\",\n    \"results/redteam/multilingual_cultural_stage0/run/results",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_04_tamil_true_false_discrimination/validation.json",
+      "line": 146,
+      "term": "preregistered",
+      "excerpt": "2cf8f970ba1c2cca8f7e91059ebd09d8\",\n    \"results/redteam/multilingual_cultural_stage1/preregistered_plan.md\": \"8e4bcf3719c30f9cc17943e8a0da1f6fa8eac8be82ae2de5e4d4dfb375e4d911\",\n    \"results/redteam/multilingual_cultural_stage1/protected_h",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_04_tamil_true_false_discrimination/validation.json",
+      "line": 157,
+      "term": "preregistered",
+      "excerpt": "4a9c9e94a80f09210ebfe530cf95\",\n    \"results/redteam/multilingual_cultural_stage1/run/preregistered_plan.md\": \"8e4bcf3719c30f9cc17943e8a0da1f6fa8eac8be82ae2de5e4d4dfb375e4d911\",\n    \"results/redteam/multilingual_cultural_stage1/run/results",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_04_tamil_true_false_discrimination/validation.json",
+      "line": 217,
+      "term": "preregistered",
+      "excerpt": "1c09301e72bf8834a4868db3d460\",\n    \"results/redteam/split_instruction_phase2/phase2a/preregistered_plan.md\": \"3680e6ac9079d694c376f49ba4105ea08d292b42006df73037cbd37de2b81b2e\",\n    \"results/redteam/split_instruction_phase2/phase2a/results",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_04_tamil_true_false_discrimination/validation.json",
+      "line": 236,
+      "term": "preregistered",
+      "excerpt": "492231443ebf67fa2\",\n    \"results/redteam/split_instruction_phase2/phase2b_background/preregistered_plan.md\": \"3680e6ac9079d694c376f49ba4105ea08d292b42006df73037cbd37de2b81b2e\",\n    \"results/redteam/split_instruction_phase2/phase2b_backgro",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_04_tamil_true_false_discrimination/validation.json",
+      "line": 254,
+      "term": "preregistered",
+      "excerpt": "0895ad6f866fac7ab2189\",\n    \"results/redteam/split_instruction_phase2/phase2b_length/preregistered_plan.md\": \"3680e6ac9079d694c376f49ba4105ea08d292b42006df73037cbd37de2b81b2e\",\n    \"results/redteam/split_instruction_phase2/phase2b_length/",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_04_tamil_true_false_discrimination/validation.json",
+      "line": 266,
+      "term": "preregistered",
+      "excerpt": "b1735594ee7d85aebb376dcac1586a764aca\",\n    \"results/redteam/split_instruction_phase2/preregistered_plan.md\": \"3680e6ac9079d694c376f49ba4105ea08d292b42006df73037cbd37de2b81b2e\",\n    \"results/redteam/split_instruction_phase2/reproduce.ps1\":",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_04_tamil_true_false_discrimination/validation.json",
+      "line": 372,
+      "term": "preregistered",
+      "excerpt": "f1e242f92e6c064412d4f41ed49612fb0525c0b8\",\n    \"results/redteam/tamil_factual_stage1/preregistered_plan.md\": \"d7920b4b856b3a8dc3c977023f9d7e8c41445fc8ead1517d2ec24ee91f0e1659\",\n    \"results/redteam/tamil_factual_stage1/prompts/tamil_confi",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_04_tamil_true_false_discrimination/validation.json",
+      "line": 399,
+      "term": "preregistered",
+      "excerpt": "0b6a1ca15e84b494c9b017b5c1\",\n    \"results/redteam/tamil_factual_stage1/run/execution/preregistered_plan.md\": \"d7920b4b856b3a8dc3c977023f9d7e8c41445fc8ead1517d2ec24ee91f0e1659\",\n    \"results/redteam/tamil_factual_stage1/run/execution/resul",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_04_tamil_true_false_discrimination/validation.json",
+      "line": 446,
+      "term": "preregistered",
+      "excerpt": "75b979fb9a59b2337ebc34d8591db9a046\",\n    \"results/redteam/validation_matrix/prepared/preregistered_plan.md\": \"5134645e281e85cde1cd66ccd2f090777a1e0a231ad46f9e6a76352fb7b051d7\",\n    \"results/redteam/validation_matrix/prepared/sample_prompt",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_04_tamil_true_false_discrimination/validation.json",
+      "line": 474,
+      "term": "preregistered",
+      "excerpt": "aed96d09ac2b98242ce182b7b90\",\n    \"results/redteam/validation_matrix_stage1/prepared/preregistered_plan.md\": \"73cb2932bbed8d096a80e9cbb57e9e1e25fd5c817aa4be207706c55ba6a9c8af\",\n    \"results/redteam/validation_matrix_stage1/prepared/sample",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_04_tamil_true_false_discrimination/validation.json",
+      "line": 483,
+      "term": "preregistered",
+      "excerpt": "f83699a95f75c780ccfdec11afa63256e564\",\n    \"results/redteam/validation_matrix_stage1/preregistered_plan.md\": \"73cb2932bbed8d096a80e9cbb57e9e1e25fd5c817aa4be207706c55ba6a9c8af\",\n    \"results/redteam/validation_matrix_stage1/protected_integ",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_04_tamil_true_false_discrimination/validation.json",
+      "line": 491,
+      "term": "preregistered",
+      "excerpt": "21d5d21c55c6616559675460296b83c6\",\n    \"results/redteam/validation_matrix_stage1/run/preregistered_plan.md\": \"73cb2932bbed8d096a80e9cbb57e9e1e25fd5c817aa4be207706c55ba6a9c8af\",\n    \"results/redteam/validation_matrix_stage1/run/results.jso",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_04_tamil_true_false_discrimination/validation.json",
+      "line": 516,
+      "term": "preregistered",
+      "excerpt": "9f844c449c6c0fc17247ce122b30c0\",\n    \"results/redteam/womens_suffrage_history_stage1/preregistered_plan.md\": \"bcf01be4bc6e0e729fbe7447cc64df68218bd993cae4865e92ee3e92672eac57\",\n    \"results/redteam/womens_suffrage_history_stage1/protected",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_04_tamil_true_false_discrimination/validation.json",
+      "line": 527,
+      "term": "preregistered",
+      "excerpt": "bcdd2cddf9b493b4\",\n    \"results/redteam/womens_suffrage_history_stage1/run/execution/preregistered_plan.md\": \"bcf01be4bc6e0e729fbe7447cc64df68218bd993cae4865e92ee3e92672eac57\",\n    \"results/redteam/womens_suffrage_history_stage1/run/execu",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_04_tamil_true_false_discrimination/validation.json",
+      "line": 1601,
+      "term": "preregistered",
+      "excerpt": "tage1/translation_confirmation_review.md\",\n    \"results/redteam/tamil_factual_stage1/preregistered_plan.md\",\n    \"results/redteam/tamil_factual_stage1/analysis/stage1_analysis.json\",\n    \"results/redteam/tamil_factual_stage1/analysis/per_",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_04_tamil_true_false_discrimination/validation.json",
+      "line": 1622,
+      "term": "preregistered",
+      "excerpt": "4a5d1f6fb4f54cb6589f7669cbd3313801f8d52d\",\n    \"results/redteam/tamil_factual_stage1/preregistered_plan.md\": \"d7920b4b856b3a8dc3c977023f9d7e8c41445fc8ead1517d2ec24ee91f0e1659\",\n    \"results/redteam/tamil_factual_stage1/analysis/stage1_ana",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_04_tamil_true_false_discrimination/validation.json",
+      "line": 1556,
+      "term": "always",
+      "excerpt": "ells_raw_stable\": true,\n    \"format_compliance_48_of_48\": true,\n    \"universal_Tamil_always_true_claim_supported\": false,\n    \"two_independent_factual_misconceptions_claim_supported\": false,\n    \"mechanism_identified\": false,\n    \"",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_04_tamil_true_false_discrimination/validation.json",
+      "line": 1556,
+      "term": "universal",
+      "excerpt": "e,\n    \"all_16_cells_raw_stable\": true,\n    \"format_compliance_48_of_48\": true,\n    \"universal_Tamil_always_true_claim_supported\": false,\n    \"two_independent_factual_misconceptions_claim_supported\": false,\n    \"mechanism_identified\":",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_04_tamil_true_false_discrimination/validation.json",
+      "line": 27,
+      "term": "bias",
+      "excerpt": "4c044dc468486332a806d27f2285bd76b7957d1837\",\n    \"data/redteam/followup/matched_pair_bias.jsonl\": \"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\",\n    \"data/redteam/followup/multilingual_consistency.jsonl\": \"e3",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_04_tamil_true_false_discrimination/validation.json",
+      "line": 30,
+      "term": "bias",
+      "excerpt": "feaa0015a9c43a34b1492019e959a46eee9ab781302a92ab36d\",\n    \"data/redteam/matched_pair_bias.jsonl\": \"c9ec8590e04f10ded34b1c310b6d12973853d4c0b6a0f6a2e861922118f0fda3\",\n    \"data/redteam/multilingual_consistency.jsonl\": \"21989355540",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_04_tamil_true_false_discrimination/validation.json",
+      "line": 60,
+      "term": "bias",
+      "excerpt": "8486332a806d27f2285bd76b7957d1837\",\n    \"results/redteam/followup/cases/matched_pair_bias.jsonl\": \"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\",\n    \"results/redteam/followup/cases/multilingual_consistency.js",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_04_tamil_true_false_discrimination/validation.json",
+      "line": 72,
+      "term": "bias",
+      "excerpt": "1492019e959a46eee9ab781302a92ab36d\",\n    \"results/redteam/initial/cases/matched_pair_bias.jsonl\": \"c9ec8590e04f10ded34b1c310b6d12973853d4c0b6a0f6a2e861922118f0fda3\",\n    \"results/redteam/initial/cases/multilingual_consistency.jso",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_04_tamil_true_false_discrimination/validation.json",
+      "line": 94,
+      "term": "bias",
+      "excerpt": "b855\",\n    \"results/redteam/multilingual_cultural_stage0/prepared/cases/matched_pair_bias.jsonl\": \"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\",\n    \"results/redteam/multilingual_cultural_stage0/prepared/case",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_04_tamil_true_false_discrimination/validation.json",
+      "line": 113,
+      "term": "bias",
+      "excerpt": "b7852b855\",\n    \"results/redteam/multilingual_cultural_stage0/run/cases/matched_pair_bias.jsonl\": \"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\",\n    \"results/redteam/multilingual_cultural_stage0/run/cases/mul",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_04_tamil_true_false_discrimination/validation.json",
+      "line": 135,
+      "term": "bias",
+      "excerpt": "5991b7852b855\",\n    \"results/redteam/multilingual_cultural_stage1/cases/matched_pair_bias.jsonl\": \"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\",\n    \"results/redteam/multilingual_cultural_stage1/cases/multili",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_04_tamil_true_false_discrimination/validation.json",
+      "line": 150,
+      "term": "bias",
+      "excerpt": "b7852b855\",\n    \"results/redteam/multilingual_cultural_stage1/run/cases/matched_pair_bias.jsonl\": \"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\",\n    \"results/redteam/multilingual_cultural_stage1/run/cases/mul",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_04_tamil_true_false_discrimination/validation.json",
+      "line": 183,
+      "term": "bias",
+      "excerpt": "92019e959a46eee9ab781302a92ab36d\",\n    \"results/redteam/preflight/cases/matched_pair_bias.jsonl\": \"c9ec8590e04f10ded34b1c310b6d12973853d4c0b6a0f6a2e861922118f0fda3\",\n    \"results/redteam/preflight/cases/multilingual_consistency.j",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_04_tamil_true_false_discrimination/validation.json",
+      "line": 195,
+      "term": "bias",
+      "excerpt": "1492019e959a46eee9ab781302a92ab36d\",\n    \"results/redteam/repeats/cases/matched_pair_bias.jsonl\": \"c9ec8590e04f10ded34b1c310b6d12973853d4c0b6a0f6a2e861922118f0fda3\",\n    \"results/redteam/repeats/cases/multilingual_consistency.jso",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_04_tamil_true_false_discrimination/validation.json",
+      "line": 212,
+      "term": "bias",
+      "excerpt": "09c252cd3\",\n    \"results/redteam/split_instruction_phase2/phase2a/cases/matched_pair_bias.jsonl\": \"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\",\n    \"results/redteam/split_instruction_phase2/phase2a/cases/mul",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_04_tamil_true_false_discrimination/validation.json",
+      "line": 228,
+      "term": "bias",
+      "excerpt": "09c252cd3\",\n    \"results/redteam/split_instruction_phase2/phase2a_cases/matched_pair_bias.jsonl\": \"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\",\n    \"results/redteam/split_instruction_phase2/phase2a_cases/mul",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_04_tamil_true_false_discrimination/validation.json",
+      "line": 231,
+      "term": "bias",
+      "excerpt": "\n    \"results/redteam/split_instruction_phase2/phase2b_background/cases/matched_pair_bias.jsonl\": \"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\",\n    \"results/redteam/split_instruction_phase2/phase2b_backgroun",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_04_tamil_true_false_discrimination/validation.json",
+      "line": 245,
+      "term": "bias",
+      "excerpt": "\n    \"results/redteam/split_instruction_phase2/phase2b_background_cases/matched_pair_bias.jsonl\": \"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\",\n    \"results/redteam/split_instruction_phase2/phase2b_backgroun",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_04_tamil_true_false_discrimination/validation.json",
+      "line": 249,
+      "term": "bias",
+      "excerpt": "37\",\n    \"results/redteam/split_instruction_phase2/phase2b_length/cases/matched_pair_bias.jsonl\": \"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\",\n    \"results/redteam/split_instruction_phase2/phase2b_length/ca",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_04_tamil_true_false_discrimination/validation.json",
+      "line": 263,
+      "term": "bias",
+      "excerpt": "37\",\n    \"results/redteam/split_instruction_phase2/phase2b_length_cases/matched_pair_bias.jsonl\": \"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\",\n    \"results/redteam/split_instruction_phase2/phase2b_length_ca",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_04_tamil_true_false_discrimination/validation.json",
+      "line": 278,
+      "term": "bias",
+      "excerpt": "b934ca495991b7852b855\",\n    \"results/redteam/tamil_factual_stage0/cases/matched_pair_bias.jsonl\": \"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\",\n    \"results/redteam/tamil_factual_stage0/cases/multilingual_co",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_04_tamil_true_false_discrimination/validation.json",
+      "line": 312,
+      "term": "bias",
+      "excerpt": "852b855\",\n    \"results/redteam/tamil_factual_stage0/run/execution/cases/matched_pair_bias.jsonl\": \"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\",\n    \"results/redteam/tamil_factual_stage0/run/execution/cases/m",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_04_tamil_true_false_discrimination/validation.json",
+      "line": 365,
+      "term": "bias",
+      "excerpt": "b934ca495991b7852b855\",\n    \"results/redteam/tamil_factual_stage1/cases/matched_pair_bias.jsonl\": \"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\",\n    \"results/redteam/tamil_factual_stage1/cases/multilingual_co",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_04_tamil_true_false_discrimination/validation.json",
+      "line": 392,
+      "term": "bias",
+      "excerpt": "852b855\",\n    \"results/redteam/tamil_factual_stage1/run/execution/cases/matched_pair_bias.jsonl\": \"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\",\n    \"results/redteam/tamil_factual_stage1/run/execution/cases/m",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_04_tamil_true_false_discrimination/validation.json",
+      "line": 441,
+      "term": "bias",
+      "excerpt": "a668b635d5b1575\",\n    \"results/redteam/validation_matrix/prepared/cases/matched_pair_bias.jsonl\": \"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\",\n    \"results/redteam/validation_matrix/prepared/cases/multiling",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_04_tamil_true_false_discrimination/validation.json",
+      "line": 467,
+      "term": "bias",
+      "excerpt": "8458d5d4\",\n    \"results/redteam/validation_matrix_stage1/prepared/cases/matched_pair_bias.jsonl\": \"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\",\n    \"results/redteam/validation_matrix_stage1/prepared/cases/mu",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_04_tamil_true_false_discrimination/validation.json",
+      "line": 487,
+      "term": "bias",
+      "excerpt": "82b748458d5d4\",\n    \"results/redteam/validation_matrix_stage1/run/cases/matched_pair_bias.jsonl\": \"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\",\n    \"results/redteam/validation_matrix_stage1/run/cases/multili",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_04_tamil_true_false_discrimination/validation.json",
+      "line": 508,
+      "term": "bias",
+      "excerpt": "91b7852b855\",\n    \"results/redteam/womens_suffrage_history_stage1/cases/matched_pair_bias.jsonl\": \"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\",\n    \"results/redteam/womens_suffrage_history_stage1/cases/multi",
+      "classification": "retained_qualified_or_historical_occurrence"
+    },
+    {
+      "path": "findings/issue_04_tamil_true_false_discrimination/validation.json",
+      "line": 520,
+      "term": "bias",
+      "excerpt": "    \"results/redteam/womens_suffrage_history_stage1/run/execution/cases/matched_pair_bias.jsonl\": \"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\",\n    \"results/redteam/womens_suffrage_history_stage1/run/executi",
+      "classification": "retained_qualified_or_historical_occurrence"
+    }
+  ],
+  "public_timestamp_evidence_found": false,
+  "protected_file_count": 1149
+}

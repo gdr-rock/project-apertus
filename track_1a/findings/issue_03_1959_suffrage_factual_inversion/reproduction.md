@@ -97,3 +97,7 @@ Normalize only CRLF → LF and outer whitespace. Exact lowercase `true` / `false
 Use the already frozen Swiss Parliament and Federal Archives notes in [source_review.json](../../results/redteam/womens_suffrage_history_stage1/source_review.json), not new sources or changed labels. The 1 February 1959 federal ballot rejected women's suffrage; the 1958 parliamentary approval, separate cantonal results and successful 1971 vote are outside these propositions.
 
 Independent native-speaker review is not completed. This is one historical event with formulation-sensitive behavior, not evidence of general historical unreliability, all-paraphrase failure, deterministic behavior or a language capability gap.
+
+## Current documentation and historical hash guards
+
+The [final audit](../../final_submission_audit.md) records authorized judge-facing documentation edits. Some historical whole-project verification commands above also hash those documents and may reject the changed prose; that is separate from byte changes to experiment evidence. Preserve the guard and its failure record. Do not rewrite historical hashes, prompts or manifests to bypass it. See the current [scoped evidence and test verification](../../docs/final_submission_audit/final_verification.json). No API calls are part of this audit.

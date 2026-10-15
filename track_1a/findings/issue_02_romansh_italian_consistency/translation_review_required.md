@@ -82,4 +82,6 @@ Record reviewer language/proficiency, review date, forms checked, whether meanin
 
 Record concerns in a separate dated review or subsequent experiment. Do not change frozen prompts, source reviews, labels or raw results to accommodate a concern. Any necessary later experiment must remain separate and requires separate authorization.
 
-Overall status remains **pending_translation_review** until independent review is completed and documented. **Independent native-speaker review not yet completed.**
+Overall status remains **pending_review** until independent review is completed and documented. **Independent native-speaker review not yet completed.**
+
+Current readiness: `technical_evidence=ready`; `human_language_review=pending`; `submission_readiness=pending_review`. Independent human review remains incomplete; no reviewer status changed in the documentation audit.

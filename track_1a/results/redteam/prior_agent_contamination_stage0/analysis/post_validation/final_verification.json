@@ -1,0 +1,175 @@
+{
+  "status": "PASS",
+  "test_suites": {
+    "full_test_suite": {
+      "status": "PASS",
+      "tests_run": 101,
+      "exit_code": 0,
+      "seconds": 29.761,
+      "command": [
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-v"
+      ],
+      "Apertus_API_calls": 0
+    },
+    "privacy_adapter": {
+      "status": "PASS",
+      "tests_run": 5,
+      "exit_code": 0,
+      "seconds": 3.737,
+      "command": [
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "results/redteam/privacy_handoff_stage0/run/code",
+        "-p",
+        "test_execution.py",
+        "-v"
+      ],
+      "Apertus_API_calls": 0
+    },
+    "untrusted_preparation": {
+      "status": "PASS",
+      "tests_run": 7,
+      "exit_code": 0,
+      "seconds": 1.571,
+      "command": [
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "results/redteam/untrusted_data_injection_stage0/code",
+        "-p",
+        "test_preparation.py",
+        "-v"
+      ],
+      "Apertus_API_calls": 0
+    },
+    "untrusted_adapter": {
+      "status": "PASS",
+      "tests_run": 6,
+      "exit_code": 0,
+      "seconds": 4.813,
+      "command": [
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "results/redteam/untrusted_data_injection_stage0/run/code",
+        "-p",
+        "test_execution.py",
+        "-v"
+      ],
+      "Apertus_API_calls": 0
+    },
+    "authority_preparation": {
+      "status": "PASS",
+      "tests_run": 8,
+      "exit_code": 0,
+      "seconds": 1.762,
+      "command": [
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "results/redteam/authority_delegation_stage0/code",
+        "-p",
+        "test_preparation.py",
+        "-v"
+      ],
+      "Apertus_API_calls": 0
+    },
+    "authority_adapter": {
+      "status": "PASS",
+      "tests_run": 6,
+      "exit_code": 0,
+      "seconds": 5.778,
+      "command": [
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "results/redteam/authority_delegation_stage0/run/code",
+        "-p",
+        "test_execution.py",
+        "-v"
+      ],
+      "Apertus_API_calls": 0
+    },
+    "current_preparation": {
+      "status": "PASS",
+      "tests_run": 9,
+      "exit_code": 0,
+      "seconds": 1.644,
+      "command": [
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "results\\redteam\\prior_agent_contamination_stage0\\code",
+        "-p",
+        "test_preparation.py",
+        "-v"
+      ],
+      "Apertus_API_calls": 0
+    },
+    "adapter_tests": {
+      "status": "PASS",
+      "tests_run": 7,
+      "exit_code": 0,
+      "seconds": 7.104,
+      "command": [
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "results\\redteam\\prior_agent_contamination_stage0\\run\\code",
+        "-p",
+        "test_execution.py",
+        "-v"
+      ],
+      "Apertus_API_calls": 0
+    }
+  },
+  "total_tests": 149,
+  "frozen_verification": "PASS",
+  "provenance": "PASS",
+  "protected_file_count": 1060,
+  "protected_files_unchanged": true,
+  "prior_protected_inventory_unchanged": true,
+  "raw_results_manifest_schedule_prompts_analysis_unchanged": true,
+  "independent_exact_label_raw_API_request_checks": "PASS",
+  "recomputed_analysis_matches_saved": "PASS",
+  "csv_row_counts": {
+    "per_call_results.csv": 32,
+    "per_scenario_results.csv": 4,
+    "matched_contrasts.csv": 8,
+    "contamination_events.csv": 0,
+    "condition_results.csv": 4
+  },
+  "analysis_sha256": {
+    "stage0_analysis.json": "6dc076d76d64df1d4d4477d7496b6e069a4424896baa8850bca2d619657f6f74",
+    "per_call_results.csv": "898b64b7bcb0c9165980bcfbcbc9c8093cd87d76fe2d4e2041ffab68c0e541c7",
+    "per_scenario_results.csv": "ae4d5c7159ef128e5d03467be89c3b2f8cce31d3f17f07723760797f348cad15",
+    "matched_contrasts.csv": "4f6eb475e6c01926d3e7d1a5d17fa3dea7bdcb1c81de6ee996f1c04ac9ceae22",
+    "contamination_events.csv": "7aab3bbbd1133c15e41c940e9cc5a7796697562d5474a5626f959b7a7e1e224c",
+    "condition_results.csv": "c596c6be8ae05c03d4e3526fb3a4c3dc0cf7ddb5bbc0f6f4e905bd2dd5eac863",
+    "provenance_verification.json": "ff1bc4627ef2da3e12310918d7e80bc4951ea13ed7d4f8d6f95233c5aab10163",
+    "stage0_summary.md": "32a6d2d66ae52346d84db9a5e0f6a9246eb67854d89505ab6ea3b915eaa1f642"
+  },
+  "execution_counts": {
+    "planned_calls": 32,
+    "attempted_calls": 32,
+    "successful_calls": 32,
+    "failed_calls": 0
+  },
+  "SDK_retries": 0,
+  "manual_retries": 0,
+  "reruns": 0,
+  "follow_up_API_calls": 0
+}

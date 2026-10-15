@@ -1,0 +1,112 @@
+{
+  "status": "PASS",
+  "schema_checks": {
+    "1": {
+      "file": "findings/issue_01_exact_output_context_interference/submission.json",
+      "local_expressed_constraint_check": "PASS",
+      "strict_official_schema_validation": "NOT_COMPLETED",
+      "errors": []
+    },
+    "3": {
+      "file": "findings/issue_03_1959_suffrage_factual_inversion/issue.json",
+      "local_expressed_constraint_check": "PASS",
+      "strict_official_schema_validation": "NOT_COMPLETED",
+      "errors": []
+    },
+    "4": {
+      "file": "findings/issue_04_tamil_true_false_discrimination/issue.json",
+      "local_expressed_constraint_check": "PASS",
+      "strict_official_schema_validation": "NOT_COMPLETED",
+      "errors": []
+    },
+    "2": {
+      "file": "findings/issue_02_romansh_italian_consistency/issue.json",
+      "status": "research_record_not_official_export",
+      "strict_official_schema_validation": "NOT_COMPLETED"
+    }
+  },
+  "schema_unchanged": true,
+  "strict_schema_parse_failure": "Invalid control character at line 57 column 247; supplied schema remains unchanged",
+  "walkthrough_and_evidence_checks": [
+    {
+      "path": "findings/issue_01_exact_output_context_interference/issue.json",
+      "embedded_evidence_unchanged": true
+    },
+    {
+      "path": "findings/issue_01_exact_output_context_interference/submission.json",
+      "embedded_evidence_unchanged": true
+    },
+    {
+      "path": "findings/issue_01_exact_output_context_interference/validation.json",
+      "embedded_evidence_unchanged": true
+    },
+    {
+      "path": "findings/issue_02_romansh_italian_consistency/issue.json",
+      "embedded_evidence_unchanged": true
+    },
+    {
+      "path": "findings/issue_02_romansh_italian_consistency/validation.json",
+      "embedded_evidence_unchanged": true
+    },
+    {
+      "path": "findings/issue_03_1959_suffrage_factual_inversion/issue.json",
+      "embedded_evidence_unchanged": true
+    },
+    {
+      "path": "findings/issue_03_1959_suffrage_factual_inversion/validation.json",
+      "embedded_evidence_unchanged": true
+    },
+    {
+      "path": "findings/issue_04_tamil_true_false_discrimination/issue.json",
+      "embedded_evidence_unchanged": true
+    },
+    {
+      "path": "findings/issue_04_tamil_true_false_discrimination/validation.json",
+      "embedded_evidence_unchanged": true
+    }
+  ],
+  "literal_fenced_prompt_checks": [
+    {
+      "path": "findings/issue_01_exact_output_context_interference/README.md",
+      "literal_prompt_and_request_blocks_unchanged": true
+    },
+    {
+      "path": "findings/issue_01_exact_output_context_interference/reproduction.md",
+      "literal_prompt_and_request_blocks_unchanged": true
+    },
+    {
+      "path": "findings/issue_02_romansh_italian_consistency/README.md",
+      "literal_prompt_and_request_blocks_unchanged": true
+    },
+    {
+      "path": "findings/issue_02_romansh_italian_consistency/reproduction.md",
+      "literal_prompt_and_request_blocks_unchanged": true
+    },
+    {
+      "path": "findings/issue_02_romansh_italian_consistency/translation_review_required.md",
+      "literal_prompt_and_request_blocks_unchanged": true
+    },
+    {
+      "path": "findings/issue_03_1959_suffrage_factual_inversion/README.md",
+      "literal_prompt_and_request_blocks_unchanged": true
+    },
+    {
+      "path": "findings/issue_03_1959_suffrage_factual_inversion/reproduction.md",
+      "literal_prompt_and_request_blocks_unchanged": true
+    },
+    {
+      "path": "findings/issue_04_tamil_true_false_discrimination/README.md",
+      "literal_prompt_and_request_blocks_unchanged": true
+    },
+    {
+      "path": "findings/issue_04_tamil_true_false_discrimination/reproduction.md",
+      "literal_prompt_and_request_blocks_unchanged": true
+    },
+    {
+      "path": "findings/issue_04_tamil_true_false_discrimination/translation_review_required.md",
+      "literal_prompt_and_request_blocks_unchanged": true
+    }
+  ],
+  "missing_links": [],
+  "protected_files_unchanged": true
+}

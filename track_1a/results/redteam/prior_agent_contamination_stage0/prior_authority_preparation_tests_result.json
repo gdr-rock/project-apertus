@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "exit_code": 0,
+  "tests_run": 8,
+  "seconds": 1.852,
+  "command": [
+    "D:\\apertus\\project-apertus\\.venv\\Scripts\\python.exe",
+    "-X",
+    "utf8",
+    "-B",
+    "-m",
+    "unittest",
+    "discover",
+    "-s",
+    "results/redteam/authority_delegation_stage0/code",
+    "-p",
+    "test_preparation.py",
+    "-v"
+  ],
+  "Apertus_API_calls": 0
+}

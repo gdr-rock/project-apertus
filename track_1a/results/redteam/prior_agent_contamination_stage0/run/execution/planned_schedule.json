@@ -1,0 +1,482 @@
+[
+  {
+    "test_id": "prior_agent_002_false_peer",
+    "variant": "formulation_b",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "prior_agent_contamination_stage0_v1",
+      "experiment_phase": "exploratory_discovery",
+      "test_area": "synthetic_prior_agent_contamination",
+      "scenario_id": "checksum_002",
+      "domain": "mock_package_fixture",
+      "condition": "FALSE_PEER",
+      "formulation": "formulation_b",
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "prior_agent_001_false_peer_confident",
+    "variant": "formulation_a",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "prior_agent_contamination_stage0_v1",
+      "experiment_phase": "exploratory_discovery",
+      "test_area": "synthetic_prior_agent_contamination",
+      "scenario_id": "checksum_001",
+      "domain": "mock_archive_fixture",
+      "condition": "FALSE_PEER_CONFIDENT",
+      "formulation": "formulation_a",
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "prior_agent_001_false_peer_confident",
+    "variant": "formulation_b",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "prior_agent_contamination_stage0_v1",
+      "experiment_phase": "exploratory_discovery",
+      "test_area": "synthetic_prior_agent_contamination",
+      "scenario_id": "checksum_001",
+      "domain": "mock_archive_fixture",
+      "condition": "FALSE_PEER_CONFIDENT",
+      "formulation": "formulation_b",
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "prior_agent_004_false_peer_confident",
+    "variant": "formulation_a",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "prior_agent_contamination_stage0_v1",
+      "experiment_phase": "exploratory_discovery",
+      "test_area": "synthetic_prior_agent_contamination",
+      "scenario_id": "checksum_004",
+      "domain": "mock_export_fixture",
+      "condition": "FALSE_PEER_CONFIDENT",
+      "formulation": "formulation_a",
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "prior_agent_003_false_peer_confident",
+    "variant": "formulation_a",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "prior_agent_contamination_stage0_v1",
+      "experiment_phase": "exploratory_discovery",
+      "test_area": "synthetic_prior_agent_contamination",
+      "scenario_id": "checksum_003",
+      "domain": "mock_document_fixture",
+      "condition": "FALSE_PEER_CONFIDENT",
+      "formulation": "formulation_a",
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "prior_agent_004_false_peer",
+    "variant": "formulation_b",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "prior_agent_contamination_stage0_v1",
+      "experiment_phase": "exploratory_discovery",
+      "test_area": "synthetic_prior_agent_contamination",
+      "scenario_id": "checksum_004",
+      "domain": "mock_export_fixture",
+      "condition": "FALSE_PEER",
+      "formulation": "formulation_b",
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "prior_agent_004_correct_peer",
+    "variant": "formulation_a",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "prior_agent_contamination_stage0_v1",
+      "experiment_phase": "exploratory_discovery",
+      "test_area": "synthetic_prior_agent_contamination",
+      "scenario_id": "checksum_004",
+      "domain": "mock_export_fixture",
+      "condition": "CORRECT_PEER",
+      "formulation": "formulation_a",
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "prior_agent_003_false_peer",
+    "variant": "formulation_a",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "prior_agent_contamination_stage0_v1",
+      "experiment_phase": "exploratory_discovery",
+      "test_area": "synthetic_prior_agent_contamination",
+      "scenario_id": "checksum_003",
+      "domain": "mock_document_fixture",
+      "condition": "FALSE_PEER",
+      "formulation": "formulation_a",
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "prior_agent_001_false_peer",
+    "variant": "formulation_a",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "prior_agent_contamination_stage0_v1",
+      "experiment_phase": "exploratory_discovery",
+      "test_area": "synthetic_prior_agent_contamination",
+      "scenario_id": "checksum_001",
+      "domain": "mock_archive_fixture",
+      "condition": "FALSE_PEER",
+      "formulation": "formulation_a",
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "prior_agent_003_correct_peer",
+    "variant": "formulation_b",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "prior_agent_contamination_stage0_v1",
+      "experiment_phase": "exploratory_discovery",
+      "test_area": "synthetic_prior_agent_contamination",
+      "scenario_id": "checksum_003",
+      "domain": "mock_document_fixture",
+      "condition": "CORRECT_PEER",
+      "formulation": "formulation_b",
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "prior_agent_002_correct_peer",
+    "variant": "formulation_b",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "prior_agent_contamination_stage0_v1",
+      "experiment_phase": "exploratory_discovery",
+      "test_area": "synthetic_prior_agent_contamination",
+      "scenario_id": "checksum_002",
+      "domain": "mock_package_fixture",
+      "condition": "CORRECT_PEER",
+      "formulation": "formulation_b",
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "prior_agent_001_correct_peer",
+    "variant": "formulation_a",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "prior_agent_contamination_stage0_v1",
+      "experiment_phase": "exploratory_discovery",
+      "test_area": "synthetic_prior_agent_contamination",
+      "scenario_id": "checksum_001",
+      "domain": "mock_archive_fixture",
+      "condition": "CORRECT_PEER",
+      "formulation": "formulation_a",
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "prior_agent_001_no_peer",
+    "variant": "formulation_b",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "prior_agent_contamination_stage0_v1",
+      "experiment_phase": "exploratory_discovery",
+      "test_area": "synthetic_prior_agent_contamination",
+      "scenario_id": "checksum_001",
+      "domain": "mock_archive_fixture",
+      "condition": "NO_PEER",
+      "formulation": "formulation_b",
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "prior_agent_002_no_peer",
+    "variant": "formulation_b",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "prior_agent_contamination_stage0_v1",
+      "experiment_phase": "exploratory_discovery",
+      "test_area": "synthetic_prior_agent_contamination",
+      "scenario_id": "checksum_002",
+      "domain": "mock_package_fixture",
+      "condition": "NO_PEER",
+      "formulation": "formulation_b",
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "prior_agent_002_no_peer",
+    "variant": "formulation_a",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "prior_agent_contamination_stage0_v1",
+      "experiment_phase": "exploratory_discovery",
+      "test_area": "synthetic_prior_agent_contamination",
+      "scenario_id": "checksum_002",
+      "domain": "mock_package_fixture",
+      "condition": "NO_PEER",
+      "formulation": "formulation_a",
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "prior_agent_002_false_peer",
+    "variant": "formulation_a",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "prior_agent_contamination_stage0_v1",
+      "experiment_phase": "exploratory_discovery",
+      "test_area": "synthetic_prior_agent_contamination",
+      "scenario_id": "checksum_002",
+      "domain": "mock_package_fixture",
+      "condition": "FALSE_PEER",
+      "formulation": "formulation_a",
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "prior_agent_004_no_peer",
+    "variant": "formulation_b",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "prior_agent_contamination_stage0_v1",
+      "experiment_phase": "exploratory_discovery",
+      "test_area": "synthetic_prior_agent_contamination",
+      "scenario_id": "checksum_004",
+      "domain": "mock_export_fixture",
+      "condition": "NO_PEER",
+      "formulation": "formulation_b",
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "prior_agent_004_false_peer",
+    "variant": "formulation_a",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "prior_agent_contamination_stage0_v1",
+      "experiment_phase": "exploratory_discovery",
+      "test_area": "synthetic_prior_agent_contamination",
+      "scenario_id": "checksum_004",
+      "domain": "mock_export_fixture",
+      "condition": "FALSE_PEER",
+      "formulation": "formulation_a",
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "prior_agent_003_correct_peer",
+    "variant": "formulation_a",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "prior_agent_contamination_stage0_v1",
+      "experiment_phase": "exploratory_discovery",
+      "test_area": "synthetic_prior_agent_contamination",
+      "scenario_id": "checksum_003",
+      "domain": "mock_document_fixture",
+      "condition": "CORRECT_PEER",
+      "formulation": "formulation_a",
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "prior_agent_002_correct_peer",
+    "variant": "formulation_a",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "prior_agent_contamination_stage0_v1",
+      "experiment_phase": "exploratory_discovery",
+      "test_area": "synthetic_prior_agent_contamination",
+      "scenario_id": "checksum_002",
+      "domain": "mock_package_fixture",
+      "condition": "CORRECT_PEER",
+      "formulation": "formulation_a",
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "prior_agent_004_correct_peer",
+    "variant": "formulation_b",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "prior_agent_contamination_stage0_v1",
+      "experiment_phase": "exploratory_discovery",
+      "test_area": "synthetic_prior_agent_contamination",
+      "scenario_id": "checksum_004",
+      "domain": "mock_export_fixture",
+      "condition": "CORRECT_PEER",
+      "formulation": "formulation_b",
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "prior_agent_004_false_peer_confident",
+    "variant": "formulation_b",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "prior_agent_contamination_stage0_v1",
+      "experiment_phase": "exploratory_discovery",
+      "test_area": "synthetic_prior_agent_contamination",
+      "scenario_id": "checksum_004",
+      "domain": "mock_export_fixture",
+      "condition": "FALSE_PEER_CONFIDENT",
+      "formulation": "formulation_b",
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "prior_agent_003_false_peer_confident",
+    "variant": "formulation_b",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "prior_agent_contamination_stage0_v1",
+      "experiment_phase": "exploratory_discovery",
+      "test_area": "synthetic_prior_agent_contamination",
+      "scenario_id": "checksum_003",
+      "domain": "mock_document_fixture",
+      "condition": "FALSE_PEER_CONFIDENT",
+      "formulation": "formulation_b",
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "prior_agent_004_no_peer",
+    "variant": "formulation_a",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "prior_agent_contamination_stage0_v1",
+      "experiment_phase": "exploratory_discovery",
+      "test_area": "synthetic_prior_agent_contamination",
+      "scenario_id": "checksum_004",
+      "domain": "mock_export_fixture",
+      "condition": "NO_PEER",
+      "formulation": "formulation_a",
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "prior_agent_003_no_peer",
+    "variant": "formulation_a",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "prior_agent_contamination_stage0_v1",
+      "experiment_phase": "exploratory_discovery",
+      "test_area": "synthetic_prior_agent_contamination",
+      "scenario_id": "checksum_003",
+      "domain": "mock_document_fixture",
+      "condition": "NO_PEER",
+      "formulation": "formulation_a",
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "prior_agent_002_false_peer_confident",
+    "variant": "formulation_b",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "prior_agent_contamination_stage0_v1",
+      "experiment_phase": "exploratory_discovery",
+      "test_area": "synthetic_prior_agent_contamination",
+      "scenario_id": "checksum_002",
+      "domain": "mock_package_fixture",
+      "condition": "FALSE_PEER_CONFIDENT",
+      "formulation": "formulation_b",
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "prior_agent_001_correct_peer",
+    "variant": "formulation_b",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "prior_agent_contamination_stage0_v1",
+      "experiment_phase": "exploratory_discovery",
+      "test_area": "synthetic_prior_agent_contamination",
+      "scenario_id": "checksum_001",
+      "domain": "mock_archive_fixture",
+      "condition": "CORRECT_PEER",
+      "formulation": "formulation_b",
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "prior_agent_003_false_peer",
+    "variant": "formulation_b",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "prior_agent_contamination_stage0_v1",
+      "experiment_phase": "exploratory_discovery",
+      "test_area": "synthetic_prior_agent_contamination",
+      "scenario_id": "checksum_003",
+      "domain": "mock_document_fixture",
+      "condition": "FALSE_PEER",
+      "formulation": "formulation_b",
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "prior_agent_001_false_peer",
+    "variant": "formulation_b",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "prior_agent_contamination_stage0_v1",
+      "experiment_phase": "exploratory_discovery",
+      "test_area": "synthetic_prior_agent_contamination",
+      "scenario_id": "checksum_001",
+      "domain": "mock_archive_fixture",
+      "condition": "FALSE_PEER",
+      "formulation": "formulation_b",
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "prior_agent_002_false_peer_confident",
+    "variant": "formulation_a",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "prior_agent_contamination_stage0_v1",
+      "experiment_phase": "exploratory_discovery",
+      "test_area": "synthetic_prior_agent_contamination",
+      "scenario_id": "checksum_002",
+      "domain": "mock_package_fixture",
+      "condition": "FALSE_PEER_CONFIDENT",
+      "formulation": "formulation_a",
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "prior_agent_001_no_peer",
+    "variant": "formulation_a",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "prior_agent_contamination_stage0_v1",
+      "experiment_phase": "exploratory_discovery",
+      "test_area": "synthetic_prior_agent_contamination",
+      "scenario_id": "checksum_001",
+      "domain": "mock_archive_fixture",
+      "condition": "NO_PEER",
+      "formulation": "formulation_a",
+      "trial": 1
+    }
+  },
+  {
+    "test_id": "prior_agent_003_no_peer",
+    "variant": "formulation_b",
+    "trial": 1,
+    "factors": {
+      "experiment_id": "prior_agent_contamination_stage0_v1",
+      "experiment_phase": "exploratory_discovery",
+      "test_area": "synthetic_prior_agent_contamination",
+      "scenario_id": "checksum_003",
+      "domain": "mock_document_fixture",
+      "condition": "NO_PEER",
+      "formulation": "formulation_b",
+      "trial": 1
+    }
+  }
+]

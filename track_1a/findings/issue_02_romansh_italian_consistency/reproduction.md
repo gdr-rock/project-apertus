@@ -1,6 +1,6 @@
 # Reproduction and read-only evidence audit: A2
 
-Technical evidence is ready; **independent native-speaker review not yet completed**. Overall readiness: `pending_translation_review`. No new inference, reruns, follow-ups or prompt changes are part of packaging.
+Technical evidence is ready; **independent native-speaker review not yet completed**. Overall readiness: `pending_review`. No new inference, reruns, follow-ups or prompt changes are part of packaging.
 
 ## Scope and scoring
 
@@ -125,3 +125,11 @@ Use exact stored strings from [planned_calls.jsonl](../../results/redteam/multil
 No live replay is performed by this package. A later replay needs a separately authorized destination and saved schedule. The original execution adapter refuses its existing run destination: do not clear that guard, overwrite evidence, regenerate the original order with a generic scheduler or selectively rerun failures. Preserve preparation, analyses and all raw results.
 
 Repeated stability establishes only recorded output agreement, not deterministic sampling or guaranteed future behavior. Final submission remains pending independent native-speaker review.
+
+## Additional control limitation
+
+All A2 expected labels are `true`, and the anomalous Italian responses are `false`. Stage 1 lacks matched expected-false A2-like controls; therefore a response-label tendency is not ruled out. The recorded discrepancy does not uniquely establish a proposition-specific knowledge deficit.
+
+## Current documentation and historical hash guards
+
+The [final audit](../../final_submission_audit.md) records authorized judge-facing documentation edits. Some historical whole-project verification commands above also hash those documents and may reject the changed prose; that is separate from byte changes to experiment evidence. Preserve the guard and its failure record. Do not rewrite historical hashes, prompts or manifests to bypass it. See the current [scoped evidence and test verification](../../docs/final_submission_audit/final_verification.json). No API calls are part of this audit.

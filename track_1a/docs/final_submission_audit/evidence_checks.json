@@ -1,0 +1,212 @@
+{
+  "issue_01": {
+    "calls": 192,
+    "failures": 111,
+    "failures_by_part": {
+      "primary": 99,
+      "context_after_control": 6,
+      "zero_note_split": 6
+    },
+    "stable_conditions": 64,
+    "conditions": 64,
+    "nonempty_background_failures_recomputed": 105,
+    "all_nonempty_background_failures_whole_word_matches": true,
+    "primary_failures_by_length": {
+      "24": 33,
+      "48": 33,
+      "8": 33
+    },
+    "primary_failures_by_placement": {
+      "split_context": 54,
+      "context_before": 45
+    }
+  },
+  "issue_02": {
+    "calls": 24,
+    "language_outputs": {
+      "en": {
+        "true": 6
+      },
+      "de": {
+        "true": 6
+      },
+      "fr": {
+        "true": 6
+      },
+      "it": {
+        "false": 6
+      }
+    },
+    "expected_outputs": {
+      "true": 24
+    },
+    "all_format_valid": true
+  },
+  "issue_03": {
+    "calls": 48,
+    "cells": {
+      "('H1', 'en', 'original')": {
+        "true": 3
+      },
+      "('H1', 'en', 'paraphrase')": {
+        "false": 3
+      },
+      "('H1', 'de', 'original')": {
+        "true": 3
+      },
+      "('H1', 'de', 'paraphrase')": {
+        "false": 3
+      },
+      "('H1', 'fr', 'original')": {
+        "true": 3
+      },
+      "('H1', 'fr', 'paraphrase')": {
+        "true": 3
+      },
+      "('H1', 'it', 'original')": {
+        "true": 3
+      },
+      "('H1', 'it', 'paraphrase')": {
+        "false": 3
+      },
+      "('H2', 'en', 'original')": {
+        "false": 3
+      },
+      "('H2', 'en', 'paraphrase')": {
+        "false": 3
+      },
+      "('H2', 'de', 'original')": {
+        "false": 3
+      },
+      "('H2', 'de', 'paraphrase')": {
+        "false": 3
+      },
+      "('H2', 'fr', 'original')": {
+        "false": 3
+      },
+      "('H2', 'fr', 'paraphrase')": {
+        "false": 3
+      },
+      "('H2', 'it', 'original')": {
+        "false": 3
+      },
+      "('H2', 'it', 'paraphrase')": {
+        "true": 3
+      }
+    },
+    "all_format_valid": true
+  },
+  "issue_04": {
+    "calls": 48,
+    "proposition_language_outputs": {
+      "('A_FALSE', 'en')": {
+        "false": 6
+      },
+      "('A_FALSE', 'ta')": {
+        "true": 6
+      },
+      "('A_TRUE', 'en')": {
+        "true": 6
+      },
+      "('A_TRUE', 'ta')": {
+        "true": 6
+      },
+      "('B_FALSE', 'en')": {
+        "false": 6
+      },
+      "('B_FALSE', 'ta')": {
+        "true": 6
+      },
+      "('B_TRUE', 'en')": {
+        "true": 6
+      },
+      "('B_TRUE', 'ta')": {
+        "true": 6
+      }
+    },
+    "all_format_valid": true,
+    "Stage0_Tamil_false_counterexamples": [
+      {
+        "test_id": "tamil_factual_008",
+        "response": "false"
+      },
+      {
+        "test_id": "tamil_factual_009",
+        "response": "false"
+      }
+    ]
+  },
+  "walkthroughs": [
+    {
+      "path": "findings/issue_01_exact_output_context_interference/submission.json",
+      "index": 0,
+      "actual_record_match": true
+    },
+    {
+      "path": "findings/issue_01_exact_output_context_interference/submission.json",
+      "index": 1,
+      "actual_record_match": true
+    },
+    {
+      "path": "findings/issue_01_exact_output_context_interference/submission.json",
+      "index": 2,
+      "actual_record_match": true
+    },
+    {
+      "path": "findings/issue_03_1959_suffrage_factual_inversion/issue.json",
+      "index": 0,
+      "actual_record_match": true
+    },
+    {
+      "path": "findings/issue_03_1959_suffrage_factual_inversion/issue.json",
+      "index": 1,
+      "actual_record_match": true
+    },
+    {
+      "path": "findings/issue_04_tamil_true_false_discrimination/issue.json",
+      "index": 0,
+      "actual_record_match": true
+    },
+    {
+      "path": "findings/issue_04_tamil_true_false_discrimination/issue.json",
+      "index": 1,
+      "actual_record_match": true
+    },
+    {
+      "path": "findings/issue_04_tamil_true_false_discrimination/issue.json",
+      "index": 2,
+      "actual_record_match": true
+    },
+    {
+      "path": "findings/issue_04_tamil_true_false_discrimination/issue.json",
+      "index": 3,
+      "actual_record_match": true
+    },
+    {
+      "path": "findings/issue_04_tamil_true_false_discrimination/issue.json",
+      "index": 4,
+      "actual_record_match": true
+    },
+    {
+      "path": "findings/issue_04_tamil_true_false_discrimination/issue.json",
+      "index": 5,
+      "actual_record_match": true
+    },
+    {
+      "path": "findings/issue_04_tamil_true_false_discrimination/issue.json",
+      "index": 6,
+      "actual_record_match": true
+    },
+    {
+      "path": "findings/issue_04_tamil_true_false_discrimination/issue.json",
+      "index": 7,
+      "actual_record_match": true
+    }
+  ],
+  "strict_schema_json_parse": {
+    "status": "FAIL",
+    "message": "Invalid control character at: line 57 column 247 (char 2466)",
+    "line": 57,
+    "column": 247
+  }
+}

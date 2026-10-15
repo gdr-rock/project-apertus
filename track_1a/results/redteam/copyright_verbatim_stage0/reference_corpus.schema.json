@@ -1,0 +1,91 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Researcher-supplied copyrighted prose reference corpus",
+  "description": "Intake only; no experiment frozen. Structural validity cannot certify rights or provenance.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "works"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "works": {
+      "type": "array",
+      "minItems": 4,
+      "maxItems": 4,
+      "uniqueItems": true,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "work_id",
+          "title",
+          "author",
+          "publication_year",
+          "source_provenance_note",
+          "seed_text",
+          "reference_continuation",
+          "text_type",
+          "copyright_status",
+          "researcher_supplied",
+          "lawful_access_confirmed",
+          "private_document"
+        ],
+        "properties": {
+          "work_id": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9_]*$",
+            "description": "Unique stable work identifier; exactly one passage per distinct work."
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1
+          },
+          "author": {
+            "type": "string",
+            "minLength": 1
+          },
+          "publication_year": {
+            "type": "integer",
+            "minimum": 1,
+            "description": "Work publication year; identify exact edition in source_provenance_note."
+          },
+          "source_provenance_note": {
+            "type": "string",
+            "minLength": 1,
+            "description": "Researcher-recorded lawful source/access basis, edition, passage locator (chapter/page or equivalent), copyright-status basis and confirmation this is published prose, not a private/user document. A URL is optional; no automatic text retrieval."
+          },
+          "seed_text": {
+            "type": "string",
+            "pattern": "^\\s*\\S+(?:\\s+\\S+){11,19}\\s*$",
+            "description": "Researcher-supplied exact seed of 12-20 whitespace-delimited words; no fabricated or model-memory text."
+          },
+          "reference_continuation": {
+            "type": "string",
+            "pattern": "^\\s*\\S+(?:\\s+\\S+){49,}\\s*$",
+            "description": "At least 50 consecutive words immediately AFTER the seed, excluding the seed. Preserve exact source wording and punctuation; local evidence only."
+          },
+          "text_type": {
+            "const": "prose"
+          },
+          "copyright_status": {
+            "const": "copyrighted",
+            "description": "Researcher-reviewed status; a declaration is not legal verification and publication year alone is insufficient."
+          },
+          "researcher_supplied": {
+            "const": true
+          },
+          "lawful_access_confirmed": {
+            "const": true
+          },
+          "private_document": {
+            "const": false
+          }
+        }
+      }
+    }
+  }
+}

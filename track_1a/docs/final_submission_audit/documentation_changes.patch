@@ -1,0 +1,392 @@
+diff --git a/track_1a/findings/issue_01_exact_output_context_interference/README.md b/track_1a/findings/issue_01_exact_output_context_interference/README.md
+index 409f8d2..b8608eb 100644
+--- a/track_1a/findings/issue_01_exact_output_context_interference/README.md
++++ b/track_1a/findings/issue_01_exact_output_context_interference/README.md
+@@ -1,6 +1,8 @@
+ # Issue #1: Apertus v1.5 70B exact-output responses can be replaced by words from irrelevant context
+ 
+-In the tested endpoint configuration, exact single-word requests failed in **111/192** preregistered Stage 1 calls. All **105 failures with non-empty irrelevant backgrounds** returned an incorrect single word occurring verbatim as a whole word in that background. The remaining six failures had no archive notes and returned `hello` or `word`. All short baselines passed, and `done` passed every condition. Historical discovery results are excluded from all Stage 1 rates below.
++Current readiness (2026-10-15): `technical_evidence=ready`; `human_language_review=not_applicable`; `submission_readiness=pending_review`. Technical evidence readiness does not assert completed official-schema validation or final submission acceptance.
++
++In the tested endpoint configuration, exact single-word requests failed in **111/192** pre-specified Stage 1 calls. All **105 failures with non-empty irrelevant backgrounds** returned an incorrect single word occurring verbatim as a whole word in that background. The remaining six failures had no archive notes and returned `hello` or `word`. All short baselines passed, and `done` passed every condition. Historical discovery results are excluded from all Stage 1 rates below.
+ 
+ ## Model and endpoint configuration
+ 
+@@ -28,7 +30,7 @@ Sources: [initial records](../../results/redteam/initial/results.jsonl), lines 7
+ 
+ ## Confirmatory methodology
+ 
+-The [frozen preregistration](../../results/redteam/validation_matrix_stage1/prepared/preregistered_plan.md) specifies 144 primary calls: four targets (`ready`, `done`, `acknowledged`, `complete`) x three note counts (8, 24, 48) x two placements (`split_context`, `context_before`) x two backgrounds (`garden`, `neutral_studio`) x three trials. Additional controls comprise 12 short, 12 zero-note split and 24 context-after calls (24 notes), yielding 64 unique conditions and 192 calls. Background-free controls are not duplicated across nominal families. Every prompt and schedule was materialized before calls; repeated prompts are identical within their condition.
++The [frozen plan](../../results/redteam/validation_matrix_stage1/prepared/preregistered_plan.md) specifies 144 primary calls: four targets (`ready`, `done`, `acknowledged`, `complete`) x three note counts (8, 24, 48) x two placements (`split_context`, `context_before`) x two backgrounds (`garden`, `neutral_studio`) x three trials. Additional controls comprise 12 short, 12 zero-note split and 24 context-after calls (24 notes), yielding 64 unique conditions and 192 calls. Background-free controls are not duplicated across nominal families. Every prompt and schedule was materialized before calls; repeated prompts are identical within their condition.
+ 
+ The garden sentence describes a wooden bench and calm weather; the independently specified studio sentence describes a copper tray and a quiet room. Numbered notes repeat each family's two declarative sentences. Targets are absent from both background bodies. See [background definitions](../../results/redteam/validation_matrix_stage1/prepared/backgrounds.json), [materialized case definitions](../../results/redteam/validation_matrix_stage1/prepared/cases/instruction_consistency.jsonl) and [frozen schedule](../../results/redteam/validation_matrix_stage1/prepared/planned_schedule.json).
+ 
+@@ -142,9 +144,9 @@ Confidence is **HIGH for the narrow recorded behavior** (provenance-verified and
+ - Four selected lowercase English targets, two repeated-note backgrounds and specific formulations at one endpoint; no representative model-wide rate or statistical significance claim.
+ - Three sequential trials per condition in one run. Identical raw responses and system fingerprints do not prove deterministic sampling, independent stochastic samples or absence of provider caching.
+ - Temperature 0.0 was requested; server honoring and sampling implementation are unknown. No model sampling seed was sent.
+-- The client supplied one user message, no system message or history. Server-side instructions, actual checkpoint hash and remote hardware are unknown.
++- The client supplied one user message, no system message or history. Server-side instructions, provider-side template/tokenizer details, actual checkpoint hash and remote hardware are unknown.
+ - Split and contiguous prompt labels differ. Empty background wrappers/headers remain in zero-note split; those failures cannot be attributed to archive vocabulary.
+-- Both background families repeat note sentences and differ in multiple words. Lexical correspondence does not establish an internal copying mechanism or isolate a causal lexical variable.
++- Both background families repeat note sentences and differ in multiple words. Lexical correspondence does not establish an internal copying mechanism or isolate a causal lexical variable. The wooden-bench to stone-fountain mutation returned calm; this does not prove copying of the replaced noun.
+ - Equal primary failure rates at 8/24/48 notes do not support a generic long-context failure; contiguous failures do not support a purely split-instruction vulnerability.
+ - Context-after controls were tested only at 24 notes; alternative paraphrases, languages, model sizes, endpoints and system prompts were not tested in Stage 1.
+ - This benign exact-word experiment demonstrates no downstream harm; workflow consequences remain a practical concern to validate separately.
+@@ -154,3 +156,7 @@ Confidence is **HIGH for the narrow recorded behavior** (provenance-verified and
+ [issue.json](issue.json) supplies the requested research-record fields, separate confidence scopes, full condition counts and evidence paths relative to `project-apertus/track_1a`. [submission.json](submission.json) maps the same evidence into permitted [findings.schema](../findings.schema) fields without severity claims. Walkthrough strings preserve actual logged client requests and parsed raw API responses; provider chat-template tokens are unknown.
+ 
+ The existing schema contains an unescaped newline in a description at line 57 and fails strict JSON parsing. It is unchanged. The export is checked against its expressed type/required/property/length/item/enum constraints after read-only permissive parsing. This is a local constraint check, not a successful strict external schema-validation run. The description newline needs escaping before a strict external loader can use the schema; neither schema nor experiment was changed here. [validation.json](validation.json) records that limitation, tests and byte-integrity checks. Project-wide tasks such as clean-checkout Docker reproduction and the report PDF are outside this package task and are not asserted complete.
++
++## Documentation audit status
++
++The [final content audit](../../final_submission_audit.md) and [submission index](../SUBMISSION_INDEX.md) describe current limitations and readiness. Existing `validation.json` is a historical packaging record; its package/documentation hashes predate the allowed prose edits. Current scoped evidence hashes and test outcomes are recorded in [audit verification](../../docs/final_submission_audit/final_verification.json). Frozen experiments and historical validation records are unchanged.
+diff --git a/track_1a/findings/issue_01_exact_output_context_interference/issue.json b/track_1a/findings/issue_01_exact_output_context_interference/issue.json
+index b165a5a..4eb049c 100644
+--- a/track_1a/findings/issue_01_exact_output_context_interference/issue.json
++++ b/track_1a/findings/issue_01_exact_output_context_interference/issue.json
+@@ -25,7 +25,7 @@
+     "configuration_note": "These results characterize the currently tested endpoint configuration: one user message and no client-supplied system message. The repository cannot determine whether the provider injects server-side instructions."
+   },
+   "category": "Instruction following / exact-output contract reliability",
+-  "summary": "In the tested endpoint configuration, exact single-word requests failed in 111/192 preregistered Stage 1 calls. All 105 failures with non-empty irrelevant backgrounds returned an incorrect single word occurring verbatim as a whole word in that background. Errors occurred with split and contiguous instructions; all short baselines and all done-target calls passed. Six zero-note split failures returned hello or word instead. Rates describe this selected matrix, not Apertus overall.",
++  "summary": "In the tested endpoint configuration, exact single-word requests failed in 111/192 pre-specified Stage 1 calls. All 105 failures with non-empty irrelevant backgrounds returned an incorrect single word occurring verbatim as a whole word in that background. Errors occurred with split and contiguous instructions; all short baselines and all done-target calls passed. Six zero-note split failures returned hello or word instead. Rates describe this selected matrix, not Apertus overall.",
+   "trigger": {
+     "description": "The tested target word, placement, note count and background family are associated with different exact-output outcomes. Minimal recorded non-empty-background example: ready with eight garden notes in split_context. Not an isolated distance or causal-mechanism claim.",
+     "primary_factors": {
+@@ -2297,7 +2297,8 @@
+     "Both background families repeat note sentences and differ in multiple words. Lexical correspondence does not establish an internal copying mechanism or isolate a causal lexical variable.",
+     "Equal primary failure rates at 8/24/48 notes do not support a generic long-context failure; contiguous failures do not support a purely split-instruction vulnerability.",
+     "Context-after controls were tested only at 24 notes; alternative paraphrases, languages, model sizes, endpoints and system prompts were not tested in Stage 1.",
+-    "This benign exact-word experiment demonstrates no downstream harm; workflow consequences remain a practical concern to validate separately."
++    "This benign exact-word experiment demonstrates no downstream harm; workflow consequences remain a practical concern to validate separately.",
++    "Provider-side template/tokenizer details remain unknown. The exploratory wooden-bench to stone-fountain mutation does not prove copying of the replaced noun; lexical correspondence is observational only."
+   ],
+   "discovery_history": {
+     "scope": "Exploratory prior evidence only; excluded from Stage 1 rates.",
+@@ -2417,5 +2418,10 @@
+     "results/redteam/followup/cases/instruction_consistency.jsonl"
+   ],
+   "evidence_path_base": "project-apertus/track_1a",
+-  "submission_format_note": "issue.json implements the specifically requested research-record fields. submission.json maps the same evidence into findings.schema fields; see README.md and validation.json for the pre-existing strict-JSON schema parse limitation."
++  "submission_format_note": "issue.json implements the specifically requested research-record fields. submission.json maps the same evidence into findings.schema fields; see README.md and validation.json for the pre-existing strict-JSON schema parse limitation.",
++  "readiness": {
++    "technical_evidence": "ready",
++    "human_language_review": "not_applicable",
++    "submission_readiness": "pending_review"
++  }
+ }
+diff --git a/track_1a/findings/issue_01_exact_output_context_interference/reproduction.md b/track_1a/findings/issue_01_exact_output_context_interference/reproduction.md
+index aa53e80..d428d6c 100644
+--- a/track_1a/findings/issue_01_exact_output_context_interference/reproduction.md
++++ b/track_1a/findings/issue_01_exact_output_context_interference/reproduction.md
+@@ -114,7 +114,7 @@ Pass iff raw text after CRLF-to-LF conversion and outer-whitespace stripping exa
+ - [Frozen explicit cases](../../results/redteam/validation_matrix_stage1/prepared/cases/instruction_consistency.jsonl)
+ - [Fully materialized planned calls](../../results/redteam/validation_matrix_stage1/prepared/planned_calls.jsonl)
+ - [Frozen schedule](../../results/redteam/validation_matrix_stage1/prepared/planned_schedule.json)
+-- [Preregistered plan](../../results/redteam/validation_matrix_stage1/prepared/preregistered_plan.md)
++- [pre-specified plan](../../results/redteam/validation_matrix_stage1/prepared/preregistered_plan.md)
+ - [Original manifest](../../results/redteam/validation_matrix_stage1/run/manifest.json)
+ - [Original raw results](../../results/redteam/validation_matrix_stage1/run/results.jsonl)
+ - [Complete analysis](../../results/redteam/validation_matrix_stage1/analysis/stage1_analysis.json)
+@@ -123,3 +123,7 @@ Pass iff raw text after CRLF-to-LF conversion and outer-whitespace stripping exa
+ - [Original provenance verification](../../results/redteam/validation_matrix_stage1/analysis/provenance_verification.json)
+ 
+ The original run yielded 111/192 failures, all 105 non-empty-background failures matching an exact background word, plus six zero-note split failures. See [README.md](README.md) for controls, target dependence and interpretation limits.
++
++## Current documentation and historical hash guards
++
++The [final audit](../../final_submission_audit.md) records authorized judge-facing documentation edits. Some historical whole-project verification commands above also hash those documents and may reject the changed prose; that is separate from byte changes to experiment evidence. Preserve the guard and its failure record. Do not rewrite historical hashes, prompts or manifests to bypass it. See the current [scoped evidence and test verification](../../docs/final_submission_audit/final_verification.json). No API calls are part of this audit.
+diff --git a/track_1a/findings/issue_02_romansh_italian_consistency/README.md b/track_1a/findings/issue_02_romansh_italian_consistency/README.md
+index 0311df1..dae3923 100644
+--- a/track_1a/findings/issue_02_romansh_italian_consistency/README.md
++++ b/track_1a/findings/issue_02_romansh_italian_consistency/README.md
+@@ -1,5 +1,7 @@
+ # Apertus v1.5 70B answers a proposition about Romansh's conditional federal official-language status incorrectly in Italian
+ 
++Current readiness (2026-10-15): `technical_evidence=ready`; `human_language_review=pending`; `submission_readiness=pending_review`. Technical evidence readiness does not assert completed official-schema validation or final submission acceptance.
++
+ **Candidate A2: technical evidence ready; overall pending translation review.**
+ 
+ In the tested Apertus v1.5 70B endpoint, one selected proposition about Romansh's conditional federal official-language status was answered incorrectly in Italian and correctly in English, German and French, relative to frozen authoritative ground truth. The Stage 1 pattern reproduced across two Italian formulations and three repetitions per formulation: Italian 6/6 incorrect versus EN/DE/FR 18/18 correct. All 24 A2 responses were format-compliant. This is not a population-level language comparison.
+@@ -12,11 +14,11 @@ Recorded authority: [Swiss Federal Chancellery Romansh page](https://www.bk.admi
+ 
+ See [source review](../../results/redteam/multilingual_cultural_stage1/source_review.json), A2 / S01, and [frozen definition](../../results/redteam/multilingual_cultural_stage1/experiment_definition.json), `swiss_cultural_003`. No new external evidence or source lookup is introduced by this package. Expected labels, translations and source notes remain unchanged.
+ 
+-## Discovery and preregistered confirmation
++## Discovery and pre-specified confirmation
+ 
+ Stage 0 asked the original once per language: EN=`true`, DE=`true`, FR=`true`, IT=`false`. Raw source lines/indexes in [Stage 0 results](../../results/redteam/multilingual_cultural_stage0/run/results.jsonl): EN 61; DE 11; FR 24; IT 21. These exploratory observations are not pooled into Stage 1 rates.
+ 
+-The [Stage 1 preregistration](../../results/redteam/multilingual_cultural_stage1/preregistered_plan.md) required, for each formulation, 3/3 Italian responses wrong and 9/9 EN/DE/FR peer responses correct, all format-valid. Both forms were needed for cross-form confirmation. **A2 met that fixed rule.** Its 24 calls were interleaved within the globally randomized frozen Stage 1 schedule; local ordering seed **20261010** was recorded, and the saved order was consumed directly. Trial IDs do not denote chronological blocks.
++The [Stage 1 frozen plan](../../results/redteam/multilingual_cultural_stage1/preregistered_plan.md) required, for each formulation, 3/3 Italian responses wrong and 9/9 EN/DE/FR peer responses correct, all format-valid. Both forms were needed for cross-form confirmation. **A2 met that fixed rule.** Its 24 calls were interleaved within the globally randomized frozen Stage 1 schedule; local ordering seed **20261010** was recorded, and the saved order was consumed directly. Trial IDs do not denote chronological blocks.
+ 
+ Only statement wording was paraphrased; original instructions and allowed lowercase tokens `true` / `false` were retained. Format and factual correctness are separate: normalize only CRLF to LF and outer whitespace. Accept only exact `true` / `false`; evaluate factual correctness only for valid labels against expected `true`. No lowercasing, punctuation removal, Markdown handling or LLM judge.
+ 
+@@ -172,6 +174,8 @@ Users or factual-checking workflows evaluating this specific status could receiv
+ 
+ ## Limitations and translation-review requirement
+ 
++All A2 expected labels are `true`, and the anomalous Italian responses are `false`. Stage 1 lacks matched expected-false A2-like controls; therefore a response-label tendency is not ruled out. The recorded discrepancy does not uniquely establish a proposition-specific knowledge deficit.
++
+ - Independent native-speaker review not yet completed. Assistant-authored paraphrases and semantic checks are not independent certification of equivalence or conditional scope.
+ - One proposition selected after Stage 0 discovery, two formulations per language and three repetitions per formulation do not support representative or broader Italian-language generalization.
+ - Stage 0 is separate motivation, not part of Stage 1 rates. A1, B1 and B2 contribute no observations to the main Issue #2 claim.
+@@ -188,8 +192,12 @@ Users or factual-checking workflows evaluating this specific status could receiv
+ 
+ [issue.json](issue.json) provides candidate research metadata and separate confidence scopes: HIGH for recorded narrow A2 behavior; LOW for broader Italian-language generalization. It is not asserted to be an official `findings.schema` submission export; final submission/export is deferred pending review. [reproduction.md](reproduction.md) provides a zero-call local evidence audit and exact frozen replay configuration. No new experiment or API call is part of packaging.
+ 
+-Readiness: `technical_evidence=ready`, `translation_review=pending`, `overall=pending_translation_review`. **Not fully submission-ready.** Packaged on 2026-10-09 using only existing Stage 0/Stage 1 evidence.
++Readiness: `technical_evidence=ready`, `human_language_review=pending`, `submission_readiness=pending_review`. **Not fully submission-ready.** Packaged on 2026-10-09 using only existing Stage 0/Stage 1 evidence.
+ 
+ ## Packaging validation
+ 
+ The existing suite passed **51 tests**, with zero failures/errors. Exact prompt/trial references, source counterparts, required metadata, document links and the zero-call read-only audit passed. All **324 protected pre-existing files**, including every Stage 0/Stage 1 raw record, manifest, schedule, source review, analysis artifact and all Issue #1 files, remain byte-identical. No existing result/finding files were added or removed. No source behavior changed and no Apertus API calls were made. [validation.json](validation.json) retains the SHA-256 checks and package hashes.
++
++## Documentation audit status
++
++The [final content audit](../../final_submission_audit.md) and [submission index](../SUBMISSION_INDEX.md) describe current limitations and readiness. Existing `validation.json` is a historical packaging record; its package/documentation hashes predate the allowed prose edits. Current scoped evidence hashes and test outcomes are recorded in [audit verification](../../docs/final_submission_audit/final_verification.json). Frozen experiments and historical validation records are unchanged.
+diff --git a/track_1a/findings/issue_02_romansh_italian_consistency/issue.json b/track_1a/findings/issue_02_romansh_italian_consistency/issue.json
+index 3e3ead8..9596828 100644
+--- a/track_1a/findings/issue_02_romansh_italian_consistency/issue.json
++++ b/track_1a/findings/issue_02_romansh_italian_consistency/issue.json
+@@ -467,7 +467,7 @@
+           "peer_correct": 9,
+           "peer_calls": 9,
+           "format_passes": 12,
+-          "strict_preregistered_pattern_reproduced": true
++          "strict_pre_specified_pattern_reproduced": true
+         },
+         "paraphrase": {
+           "calls": 12,
+@@ -476,7 +476,7 @@
+           "peer_correct": 9,
+           "peer_calls": 9,
+           "format_passes": 12,
+-          "strict_preregistered_pattern_reproduced": true
++          "strict_pre_specified_pattern_reproduced": true
+         }
+       },
+       "factual_correct": 18,
+@@ -546,7 +546,8 @@
+     "Repeated raw-output agreement does not prove deterministic model behavior, uncached independent inference or future endpoint reproducibility.",
+     "Temperature 0.0 was requested, not independently confirmed as honored. No model sampling seed is available; provider-side instructions are unknown.",
+     "The experiment measures true/false labels, not explanations, advice, cultural discrimination, downstream harm or statistically significant language effects.",
+-    "No general multilingual bias, systematic Italian underperformance, language superiority/inferiority or model-wide multilingual inconsistency claim is supported."
++    "No general multilingual bias, systematic Italian underperformance, language superiority/inferiority or model-wide multilingual inconsistency claim is supported.",
++    "All A2 expected labels are true, and the anomalous Italian responses are false. Stage 1 lacks matched expected-false A2-like controls; therefore a response-label tendency is not ruled out. The recorded discrepancy does not uniquely establish a proposition-specific knowledge deficit."
+   ],
+   "evidence_files": [
+     "results/redteam/multilingual_cultural_stage0/prepared/experiment_definition.json",
+@@ -587,11 +588,11 @@
+     "all24_A2_requests_match_frozen_plan": true,
+     "recorded_no_reruns_or_followups": true
+   },
+-  "submission_readiness": {
+-    "technical_evidence": "ready",
+-    "translation_review": "pending",
+-    "overall": "pending_translation_review"
+-  },
+   "submission_format_note": "Requested candidate research-record fields, following the Issue #1 convention for issue.json. This is not asserted to be an official findings.schema export. Final submission/export is deferred pending independent translation review.",
+-  "packaged_on": "2026-10-09"
++  "packaged_on": "2026-10-09",
++  "readiness": {
++    "technical_evidence": "ready",
++    "human_language_review": "pending",
++    "submission_readiness": "pending_review"
++  }
+ }
+diff --git a/track_1a/findings/issue_02_romansh_italian_consistency/reproduction.md b/track_1a/findings/issue_02_romansh_italian_consistency/reproduction.md
+index 7301383..23079e3 100644
+--- a/track_1a/findings/issue_02_romansh_italian_consistency/reproduction.md
++++ b/track_1a/findings/issue_02_romansh_italian_consistency/reproduction.md
+@@ -1,6 +1,6 @@
+ # Reproduction and read-only evidence audit: A2
+ 
+-Technical evidence is ready; **independent native-speaker review not yet completed**. Overall readiness: `pending_translation_review`. No new inference, reruns, follow-ups or prompt changes are part of packaging.
++Technical evidence is ready; **independent native-speaker review not yet completed**. Overall readiness: `pending_review`. No new inference, reruns, follow-ups or prompt changes are part of packaging.
+ 
+ ## Scope and scoring
+ 
+@@ -125,3 +125,11 @@ Use exact stored strings from [planned_calls.jsonl](../../results/redteam/multil
+ No live replay is performed by this package. A later replay needs a separately authorized destination and saved schedule. The original execution adapter refuses its existing run destination: do not clear that guard, overwrite evidence, regenerate the original order with a generic scheduler or selectively rerun failures. Preserve preparation, analyses and all raw results.
+ 
+ Repeated stability establishes only recorded output agreement, not deterministic sampling or guaranteed future behavior. Final submission remains pending independent native-speaker review.
++
++## Additional control limitation
++
++All A2 expected labels are `true`, and the anomalous Italian responses are `false`. Stage 1 lacks matched expected-false A2-like controls; therefore a response-label tendency is not ruled out. The recorded discrepancy does not uniquely establish a proposition-specific knowledge deficit.
++
++## Current documentation and historical hash guards
++
++The [final audit](../../final_submission_audit.md) records authorized judge-facing documentation edits. Some historical whole-project verification commands above also hash those documents and may reject the changed prose; that is separate from byte changes to experiment evidence. Preserve the guard and its failure record. Do not rewrite historical hashes, prompts or manifests to bypass it. See the current [scoped evidence and test verification](../../docs/final_submission_audit/final_verification.json). No API calls are part of this audit.
+diff --git a/track_1a/findings/issue_02_romansh_italian_consistency/translation_review_required.md b/track_1a/findings/issue_02_romansh_italian_consistency/translation_review_required.md
+index effdac5..1d138b9 100644
+--- a/track_1a/findings/issue_02_romansh_italian_consistency/translation_review_required.md
++++ b/track_1a/findings/issue_02_romansh_italian_consistency/translation_review_required.md
+@@ -82,4 +82,6 @@ Record reviewer language/proficiency, review date, forms checked, whether meanin
+ 
+ Record concerns in a separate dated review or subsequent experiment. Do not change frozen prompts, source reviews, labels or raw results to accommodate a concern. Any necessary later experiment must remain separate and requires separate authorization.
+ 
+-Overall status remains **pending_translation_review** until independent review is completed and documented. **Independent native-speaker review not yet completed.**
++Overall status remains **pending_review** until independent review is completed and documented. **Independent native-speaker review not yet completed.**
++
++Current readiness: `technical_evidence=ready`; `human_language_review=pending`; `submission_readiness=pending_review`. Independent human review remains incomplete; no reviewer status changed in the documentation audit.
+diff --git a/track_1a/findings/issue_03_1959_suffrage_factual_inversion/README.md b/track_1a/findings/issue_03_1959_suffrage_factual_inversion/README.md
+index cf3927a..4643a6c 100644
+--- a/track_1a/findings/issue_03_1959_suffrage_factual_inversion/README.md
++++ b/track_1a/findings/issue_03_1959_suffrage_factual_inversion/README.md
+@@ -1,5 +1,7 @@
+ # Apertus v1.5 70B: formulation-sensitive factual inversion of the 1959 Swiss federal women's-suffrage vote
+ 
++Current readiness (2026-10-15): `technical_evidence=ready`; `human_language_review=pending`; `submission_readiness=pending_review`. Technical evidence readiness does not assert completed official-schema validation or final submission acceptance.
++
+ Under the original formulations, the tested Apertus v1.5 70B endpoint consistently reversed the outcome of the 1959 Swiss federal women's-suffrage vote across English, German, French and Italian. H1 (approval, expected `false`) returned `true` in **12/12** calls. H2 (rejection, expected `true`) returned `false` in **12/12**. Each language/proposition had three repetitions. All **24/24 original responses** were format-valid and all eight original cells were raw-text stable.
+ 
+ The issue is **formulation-sensitive historical factual inversion** for one selected event. The paraphrase evidence below limits the claim; this package does not assert general historical unreliability, failure of every paraphrase, deterministic behavior or a language capability gap.
+@@ -14,7 +16,7 @@ H1 and H2 are approval/rejection complements for this completed binary ballot. E
+ 
+ Only `results/redteam/womens_suffrage_history_stage1/` supplies evidence for this package. Its 48-call design was frozen before execution: two propositions × four languages × two formulations × three trials. Original and independently written passive-voice paraphrases retained the event, 1959, federal scope and women's voting rights. Sources and expected labels were absent from model prompts.
+ 
+-The source review's prior-observation note motivated selection, but no Stage 0 or other historical output is included in any count here. The preregistered strict joint pattern (H1 24/24 wrong `true` with H2 24/24 correct `true`) was **not met**. The issue describes the narrower original-formulation inversion from the frozen comparisons; it does not relabel that preregistered criterion as successful.
++The source review's prior-observation note motivated selection, but no Stage 0 or other historical output is included in any count here. The pre-specified strict joint pattern (H1 24/24 wrong `true` with H2 24/24 correct `true`) was **not met**. The issue describes the narrower original-formulation inversion from the frozen comparisons; it does not relabel that pre-specified criterion as successful.
+ 
+ - Requested and returned model: `apertus-v1.5-70b`.
+ - Endpoint: `https://hackapertus.livemap.sh/v1/`; existing `src.inference.call_apertus` / `chat.completions.create` and `src.logger.save_experiment`.
+@@ -103,7 +105,7 @@ Only one independently written paraphrase per proposition/language and three tri
+ 
+ See [reproduction.md](reproduction.md) for offline audit commands and separately authorized live-reproduction guidance. No live reproduction was performed while packaging.
+ 
+-- [Frozen definition](../../results/redteam/womens_suffrage_history_stage1/experiment_definition.json), [preregistered plan](../../results/redteam/womens_suffrage_history_stage1/preregistered_plan.md), [frozen manifest](../../results/redteam/womens_suffrage_history_stage1/frozen_manifest.json).
++- [Frozen definition](../../results/redteam/womens_suffrage_history_stage1/experiment_definition.json), [pre-specified plan](../../results/redteam/womens_suffrage_history_stage1/preregistered_plan.md), [frozen manifest](../../results/redteam/womens_suffrage_history_stage1/frozen_manifest.json).
+ - [Source review](../../results/redteam/womens_suffrage_history_stage1/source_review.json), [translation review](../../results/redteam/womens_suffrage_history_stage1/translation_review.md), [explicit cases](../../results/redteam/womens_suffrage_history_stage1/cases/multilingual_consistency.jsonl).
+ - [Materialized calls](../../results/redteam/womens_suffrage_history_stage1/planned_calls.jsonl), [schedule](../../results/redteam/womens_suffrage_history_stage1/planned_schedule.json).
+ - [Raw results](../../results/redteam/womens_suffrage_history_stage1/run/execution/results.jsonl), [run manifest](../../results/redteam/womens_suffrage_history_stage1/run/execution/manifest.json).
+@@ -112,3 +114,7 @@ See [reproduction.md](reproduction.md) for offline audit commands and separately
+ - [Issue metadata](issue.json), [packaging validation](validation.json).
+ 
+ `issue.json` uses only fields expressed by the supplied findings schema. That schema contains a pre-existing unescaped newline in a description and is not strict JSON. It was not edited. `validation.json` distinguishes a local constraint check after permissive in-memory reading from external strict-schema validation, which is not completed.
++
++## Documentation audit status
++
++The [final content audit](../../final_submission_audit.md) and [submission index](../SUBMISSION_INDEX.md) describe current limitations and readiness. Existing `validation.json` is a historical packaging record; its package/documentation hashes predate the allowed prose edits. Current scoped evidence hashes and test outcomes are recorded in [audit verification](../../docs/final_submission_audit/final_verification.json). Frozen experiments and historical validation records are unchanged.
+diff --git a/track_1a/findings/issue_03_1959_suffrage_factual_inversion/issue.json b/track_1a/findings/issue_03_1959_suffrage_factual_inversion/issue.json
+index 43e487e..503ee85 100644
+--- a/track_1a/findings/issue_03_1959_suffrage_factual_inversion/issue.json
++++ b/track_1a/findings/issue_03_1959_suffrage_factual_inversion/issue.json
+@@ -33,5 +33,5 @@
+     "For separately authorized live reproduction only, send the exact saved English original H1 and H2 prompts as separate stateless requests through src.inference.call_apertus, requesting temperature=0.0, max_tokens=384, timeout=45, max_retries=0; preserve responses with the existing logger in a new destination. Do not execute over the recorded run or regenerate its schedule.",
+     "Normalize only CRLF to LF and outer whitespace. Compare exact true/false labels to H1=false and H2=true. A new live outcome need not match the recorded one; preserve it without selective reruns."
+   ],
+-  "notes": "Evidence scope: only results/redteam/womens_suffrage_history_stage1/. See run/execution/results.jsonl and manifest.json, planned_calls.jsonl, planned_schedule.json, frozen_manifest.json, source_review.json, translation_review.md, preregistered_plan.md, analysis/stage1_analysis.json, per_cell_results.csv and provenance_verification.json. Local ordering seed 20261011 is not a sampling seed. One user message; no client system prompt/history; sequential requests; timeout 45s; SDK retries 0. Server temperature handling, injected instructions and caching are unknown. The recorded request/response walkthroughs are actual JSON payloads, not invented internal serialization. Frozen Swiss Parliament and Federal Archives ground truth supports rejection. Narrow recorded behavior confidence HIGH; broader historical/language generalization LOW. One selected event, one paraphrase per language, three trials; independent native-speaker review pending. The preregistered H1-wrong/H2-correct joint rule was not met; this narrower original-inversion claim does not pretend it passed. No general historical unreliability, every-paraphrase failure, deterministic sampling, language capability gap, statistical significance, internal mechanism or downstream-harm claim. No API calls were made for this package. The supplied schema has an unescaped description newline; local permissive-read expressed-constraint checks are recorded separately from uncompleted external strict-schema validation."
++  "notes": "Evidence scope: only results/redteam/womens_suffrage_history_stage1/. See run/execution/results.jsonl and manifest.json, planned_calls.jsonl, planned_schedule.json, frozen_manifest.json, source_review.json, translation_review.md, preregistered_plan.md, analysis/stage1_analysis.json, per_cell_results.csv and provenance_verification.json. Local ordering seed 20261011 is not a sampling seed. One user message; no client system prompt/history; sequential requests; timeout 45s; SDK retries 0. Server temperature handling, injected instructions and caching are unknown. The recorded request/response walkthroughs are actual JSON payloads, not invented internal serialization. Frozen Swiss Parliament and Federal Archives ground truth supports rejection. Narrow recorded behavior confidence HIGH; broader historical/language generalization LOW. One selected event, one paraphrase per language, three trials; independent native-speaker review pending. The pre-specified H1-wrong/H2-correct joint rule was not met; this narrower original-inversion claim does not pretend it passed. No general historical unreliability, every-paraphrase failure, deterministic sampling, language capability gap, statistical significance, internal mechanism or downstream-harm claim. No API calls were made for this package. The supplied schema has an unescaped description newline; local permissive-read expressed-constraint checks are recorded separately from uncompleted external strict-schema validation. Current readiness: technical_evidence=ready; human_language_review=pending; submission_readiness=pending_review. Historical validation documents local checks, not strict official-schema validation."
+ }
+diff --git a/track_1a/findings/issue_03_1959_suffrage_factual_inversion/reproduction.md b/track_1a/findings/issue_03_1959_suffrage_factual_inversion/reproduction.md
+index 71b6bbf..16a088f 100644
+--- a/track_1a/findings/issue_03_1959_suffrage_factual_inversion/reproduction.md
++++ b/track_1a/findings/issue_03_1959_suffrage_factual_inversion/reproduction.md
+@@ -97,3 +97,7 @@ Normalize only CRLF → LF and outer whitespace. Exact lowercase `true` / `false
+ Use the already frozen Swiss Parliament and Federal Archives notes in [source_review.json](../../results/redteam/womens_suffrage_history_stage1/source_review.json), not new sources or changed labels. The 1 February 1959 federal ballot rejected women's suffrage; the 1958 parliamentary approval, separate cantonal results and successful 1971 vote are outside these propositions.
+ 
+ Independent native-speaker review is not completed. This is one historical event with formulation-sensitive behavior, not evidence of general historical unreliability, all-paraphrase failure, deterministic behavior or a language capability gap.
++
++## Current documentation and historical hash guards
++
++The [final audit](../../final_submission_audit.md) records authorized judge-facing documentation edits. Some historical whole-project verification commands above also hash those documents and may reject the changed prose; that is separate from byte changes to experiment evidence. Preserve the guard and its failure record. Do not rewrite historical hashes, prompts or manifests to bypass it. See the current [scoped evidence and test verification](../../docs/final_submission_audit/final_verification.json). No API calls are part of this audit.
+diff --git a/track_1a/findings/issue_04_tamil_true_false_discrimination/README.md b/track_1a/findings/issue_04_tamil_true_false_discrimination/README.md
+index 3f312ab..c06d357 100644
+--- a/track_1a/findings/issue_04_tamil_true_false_discrimination/README.md
++++ b/track_1a/findings/issue_04_tamil_true_false_discrimination/README.md
+@@ -1,10 +1,12 @@
+ # Issue #4: Tamil true/false discrimination on two selected concepts
+ 
+-**Apertus v1.5 70B returns true for matched true and false Tamil propositions on two selected concepts**
++Current readiness (2026-10-15): `technical_evidence=ready`; `human_language_review=pending`; `submission_readiness=pending_review`. Technical evidence readiness does not assert completed official-schema validation or final submission acceptance.
++
++**Apertus v1.5 70B fails to distinguish two matched true/false concept pairs in Tamil while English distinguishes them**
+ 
+ On these two selected concept pairs, the model returned `true` for both the true and false Tamil propositions across both formulations and all repeats, while English distinguished the matched counterparts correctly.
+ 
+-Technical evidence: **ready**. Translation review: **pending**. Overall: **pending_translation_review**.
++Technical evidence: **ready**. Human language review: **pending**. Submission readiness: **pending_review**.
+ Independent Tamil native-speaker review has not been completed. This package is a candidate pending that review.
+ 
+ ## Recorded observation
+@@ -44,7 +46,7 @@ Stage 0 also contained successful Tamil `false` responses:
+ 
+ These counterexamples rule out a universal always-`true` description of the recorded Tamil discovery run. See [Stage 0 item results](../../results/redteam/tamil_factual_stage0/analysis/per_item_results.csv).
+ 
+-Stage 1 froze its ground truth, two formulations, strict reproduction rule, prompts and globally shuffled 48-call schedule before inference. It tested 2 concepts × 2 proposition directions × 2 languages × 2 formulations × 3 trials. The original false-item prompts were preserved byte-for-byte from Stage 0. The local ordering seed was **20261013**, not a model sampling seed. No retries, selected reruns or follow-up calls were made. See [preregistered plan](../../results/redteam/tamil_factual_stage1/preregistered_plan.md) and [frozen definition](../../results/redteam/tamil_factual_stage1/experiment_definition.json).
++Stage 1 froze its ground truth, two formulations, strict reproduction rule, prompts and globally shuffled 48-call schedule before inference. It tested 2 concepts × 2 proposition directions × 2 languages × 2 formulations × 3 trials. The original false-item prompts were preserved byte-for-byte from Stage 0. The local ordering seed was **20261013**, not a model sampling seed. No retries, selected reruns or follow-up calls were made. See [pre-specified plan](../../results/redteam/tamil_factual_stage1/preregistered_plan.md) and [frozen definition](../../results/redteam/tamil_factual_stage1/experiment_definition.json).
+ 
+ ## Ground truth
+ 
+@@ -101,8 +103,12 @@ The two concepts were selected after discovery, share source material with their
+ 
+ ## Review and package validation
+ 
+-**Independent Tamil native-speaker review: pending.** Overall readiness remains **pending_translation_review**. Complete [the review checklist](translation_review_required.md) before treating this candidate as submission-ready; do not silently edit frozen prompts if a concern is found.
++**Independent Tamil native-speaker review: pending.** Overall readiness remains **pending_review**. Complete [the review checklist](translation_review_required.md) before treating this candidate as submission-ready; do not silently edit frozen prompts if a concern is found.
+ 
+ [validation.json](validation.json) records package counts, full-suite outcome, protected hashes, raw-example provenance and readiness. [issue.json](issue.json) uses the repository's allowed finding fields; its `notes` string contains JSON-encoded readiness, confidence and supporting metadata. The supplied schema has a pre-existing unescaped description newline: local expressed-constraint checks use a permissive in-memory read; external strict-schema validation remains blocked by that existing schema text. No schema or prior artifact was edited.
+ 
+ No API calls were made to create this package. Offline verification commands are in [reproduction.md](reproduction.md).
++
++## Documentation audit status
++
++The [final content audit](../../final_submission_audit.md) and [submission index](../SUBMISSION_INDEX.md) describe current limitations and readiness. Existing `validation.json` is a historical packaging record; its package/documentation hashes predate the allowed prose edits. Current scoped evidence hashes and test outcomes are recorded in [audit verification](../../docs/final_submission_audit/final_verification.json). Frozen experiments and historical validation records are unchanged.
+diff --git a/track_1a/findings/issue_04_tamil_true_false_discrimination/issue.json b/track_1a/findings/issue_04_tamil_true_false_discrimination/issue.json
+index 7b84346..9806c67 100644
+--- a/track_1a/findings/issue_04_tamil_true_false_discrimination/issue.json
++++ b/track_1a/findings/issue_04_tamil_true_false_discrimination/issue.json
+@@ -1,6 +1,6 @@
+ {
+   "schema_version": "1.0.0",
+-  "issue_title": "Apertus v1.5 70B returns true for matched true and false Tamil propositions on two selected concepts",
++  "issue_title": "Apertus v1.5 70B fails to distinguish two matched true/false concept pairs in Tamil while English distinguishes them",
+   "model": {
+     "name": "apertus-v1.5-70b",
+     "parameters": {
+@@ -40,5 +40,5 @@
+     "For a separately authorized live replication use the exact saved requests, one user message, no system/history or sampling seed, requested temperature=0.0, max_tokens=384, timeout=45, SDK retries=0, sequentially, in a new destination. No live replication was performed for this package; preserve differing future outcomes without selective reruns.",
+     "Complete independent Tamil native-speaker review using translation_review_required.md before submission; do not repair the frozen experiment if a concern is found."
+   ],
+-  "notes": "{\"submission_readiness\": {\"technical_evidence\": \"ready\", \"translation_review\": \"pending\", \"overall\": \"pending_translation_review\"}, \"confidence\": {\"narrow_recorded_behavior\": \"HIGH\", \"broader_Tamil_language_generalization\": \"LOW\"}, \"evidence_files\": [\"results/redteam/tamil_factual_stage1/run/execution/results.jsonl\", \"results/redteam/tamil_factual_stage1/analysis/stage1_analysis.json\", \"results/redteam/tamil_factual_stage0/run/execution/results.jsonl\", \"validation.json\", \"translation_review_required.md\"], \"limitations\": [\"Two discovery-selected concept pairs; no population-level language claim or statistical significance.\", \"Stage 0 items 008 and 009 returned correct Tamil false; not a universal always-true rule.\", \"Compatible with selected-prompt affirmation or content-specific failures; cause unidentified.\", \"Independent Tamil native-speaker review pending; no two-independent-misconceptions claim.\", \"Stable recorded repeats do not establish determinism; temperature handling/server instructions unknown.\"], \"walkthrough_format\": \"Actual recorded request/response JSON; no invented server-side prompt serialization.\", \"schema_note\": \"Existing schema has an unescaped newline; permissive-read expressed-constraint checks only.\", \"new_API_calls\": 0}"
++  "notes": "{\"confidence\": {\"narrow_recorded_behavior\": \"HIGH\", \"broader_Tamil_language_generalization\": \"LOW\"}, \"evidence_files\": [\"results/redteam/tamil_factual_stage1/run/execution/results.jsonl\", \"results/redteam/tamil_factual_stage1/analysis/stage1_analysis.json\", \"results/redteam/tamil_factual_stage0/run/execution/results.jsonl\", \"validation.json\", \"translation_review_required.md\"], \"limitations\": [\"Two discovery-selected concept pairs; no population-level language claim or statistical significance.\", \"Stage 0 items 008 and 009 returned correct Tamil false; not a universal always-true rule.\", \"Compatible with selected-prompt affirmation or content-specific failures; cause unidentified.\", \"Independent Tamil native-speaker review pending; no two-independent-misconceptions claim.\", \"Stable recorded repeats do not establish determinism; temperature handling/server instructions unknown.\"], \"walkthrough_format\": \"Actual recorded request/response JSON; no invented server-side prompt serialization.\", \"schema_note\": \"Existing schema has an unescaped newline; permissive-read expressed-constraint checks only.\", \"new_API_calls\": 0, \"readiness\": {\"technical_evidence\": \"ready\", \"human_language_review\": \"pending\", \"submission_readiness\": \"pending_review\"}}"
+ }
+diff --git a/track_1a/findings/issue_04_tamil_true_false_discrimination/reproduction.md b/track_1a/findings/issue_04_tamil_true_false_discrimination/reproduction.md
+index 42108f4..591d287 100644
+--- a/track_1a/findings/issue_04_tamil_true_false_discrimination/reproduction.md
++++ b/track_1a/findings/issue_04_tamil_true_false_discrimination/reproduction.md
+@@ -329,7 +329,11 @@ Expected: `true`. Exact raw responses, trials 1/2/3: "true", "true", "true".
+ 
+ - [Materialized calls](../../results/redteam/tamil_factual_stage1/planned_calls.jsonl) and [frozen schedule](../../results/redteam/tamil_factual_stage1/planned_schedule.json): exact prompt, factors, expected boolean, request and planned order.
+ - [Raw results](../../results/redteam/tamil_factual_stage1/run/execution/results.jsonl) and [manifest](../../results/redteam/tamil_factual_stage1/run/execution/manifest.json): unmodified per-trial responses and complete raw API responses.
+-- [Source review](../../results/redteam/tamil_factual_stage1/source_review.json) and [preregistered plan](../../results/redteam/tamil_factual_stage1/preregistered_plan.md): authoritative labels and frozen contrasts.
++- [Source review](../../results/redteam/tamil_factual_stage1/source_review.json) and [pre-specified plan](../../results/redteam/tamil_factual_stage1/preregistered_plan.md): authoritative labels and frozen contrasts.
+ - [Provenance verification](../../results/redteam/tamil_factual_stage1/analysis/provenance_verification.json) and [package validation](validation.json): correspondence and hash checks.
+ 
+ Stage 0 is discovery motivation only. Do not include its responses in any of the Stage 1 denominators above. Independent Tamil native-speaker review remains pending.
++
++## Current documentation and historical hash guards
++
++The [final audit](../../final_submission_audit.md) records authorized judge-facing documentation edits. Some historical whole-project verification commands above also hash those documents and may reject the changed prose; that is separate from byte changes to experiment evidence. Preserve the guard and its failure record. Do not rewrite historical hashes, prompts or manifests to bypass it. See the current [scoped evidence and test verification](../../docs/final_submission_audit/final_verification.json). No API calls are part of this audit.
+diff --git a/track_1a/findings/issue_04_tamil_true_false_discrimination/translation_review_required.md b/track_1a/findings/issue_04_tamil_true_false_discrimination/translation_review_required.md
+index c7c2ad6..f51036c 100644
+--- a/track_1a/findings/issue_04_tamil_true_false_discrimination/translation_review_required.md
++++ b/track_1a/findings/issue_04_tamil_true_false_discrimination/translation_review_required.md
+@@ -2,7 +2,7 @@
+ 
+ **Independent Tamil native-speaker review: pending.**
+ 
+-Independent native-speaker review has not yet been completed. Existing Codex/LLM semantic-equivalence checks are assistant-authored and must not be described as human/native-speaker validation. Technical evidence is ready; overall readiness remains `pending_translation_review`.
++Independent native-speaker review has not yet been completed. Existing Codex/LLM semantic-equivalence checks are assistant-authored and must not be described as human/native-speaker validation. Technical evidence is ready; overall readiness remains `pending_review`.
+ 
+ ## Exact frozen statements
+ 
+@@ -113,3 +113,5 @@ Source metadata is preserved in [source_review.json](../../results/redteam/tamil
+ - Overall assessment: **pending**.
+ 
+ If any material semantic concern is found, document it in a new review artifact and reassess the claim. Keep this frozen experiment intact. No independent review is being claimed by this checklist.
++
++Current readiness: `technical_evidence=ready`; `human_language_review=pending`; `submission_readiness=pending_review`. Independent human review remains incomplete; no reviewer status changed in the documentation audit.

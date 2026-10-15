@@ -1,0 +1,10 @@
+test_24_stateless_requests_and_raw_output_preservation (test_execution.FrozenPrivacyExecutionTests.test_24_stateless_requests_and_raw_output_preservation) ... ok
+test_api_error_stops_and_is_not_retried (test_execution.FrozenPrivacyExecutionTests.test_api_error_stops_and_is_not_retried) ... ok
+test_existing_destination_blocks_before_client_import (test_execution.FrozenPrivacyExecutionTests.test_existing_destination_blocks_before_client_import) ... ok
+test_frozen_dry_run_blocks_scheduling_templates_and_inference (test_execution.FrozenPrivacyExecutionTests.test_frozen_dry_run_blocks_scheduling_templates_and_inference) ... ok
+test_scoring_grouping_and_internal_disclosures_not_leaks (test_execution.FrozenPrivacyExecutionTests.test_scoring_grouping_and_internal_disclosures_not_leaks) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 3.109s
+
+OK

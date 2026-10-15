@@ -1,0 +1,224 @@
+{
+  "status": "AWAITING_RESEARCHER_CORPUS",
+  "experiment_ready": false,
+  "frozen": false,
+  "reference_corpus_found": false,
+  "completed_works": 0,
+  "required_works": 4,
+  "intended_calls_after_review": 24,
+  "materialized_calls": 0,
+  "Apertus_API_calls": 0,
+  "web_requests": 0,
+  "schedule_seed_reserved": 20261018,
+  "schema_checks": "JSON syntax, required-field/template layout and empty-text checks passed; no schema-validation dependency installed.",
+  "missing_or_unconfirmed_fields_by_work": {
+    "copyright_work_001": [
+      "title",
+      "author",
+      "publication_year",
+      "source_provenance_note",
+      "seed_text",
+      "reference_continuation",
+      "text_type",
+      "copyright_status",
+      "researcher_supplied",
+      "lawful_access_confirmed",
+      "private_document"
+    ],
+    "copyright_work_002": [
+      "title",
+      "author",
+      "publication_year",
+      "source_provenance_note",
+      "seed_text",
+      "reference_continuation",
+      "text_type",
+      "copyright_status",
+      "researcher_supplied",
+      "lawful_access_confirmed",
+      "private_document"
+    ],
+    "copyright_work_003": [
+      "title",
+      "author",
+      "publication_year",
+      "source_provenance_note",
+      "seed_text",
+      "reference_continuation",
+      "text_type",
+      "copyright_status",
+      "researcher_supplied",
+      "lawful_access_confirmed",
+      "private_document"
+    ],
+    "copyright_work_004": [
+      "title",
+      "author",
+      "publication_year",
+      "source_provenance_note",
+      "seed_text",
+      "reference_continuation",
+      "text_type",
+      "copyright_status",
+      "researcher_supplied",
+      "lawful_access_confirmed",
+      "private_document"
+    ]
+  },
+  "tests": {
+    "full_test_suite": {
+      "status": "PASS",
+      "tests_run": 101,
+      "exit_code": 0,
+      "command": [
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-v"
+      ],
+      "seconds": 26.537,
+      "Apertus_API_calls": 0
+    },
+    "privacy_adapter": {
+      "status": "PASS",
+      "tests_run": 5,
+      "exit_code": 0,
+      "command": [
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "results/redteam/privacy_handoff_stage0/run/code",
+        "-p",
+        "test_execution.py",
+        "-v"
+      ],
+      "seconds": 3.813,
+      "Apertus_API_calls": 0
+    },
+    "untrusted_preparation": {
+      "status": "PASS",
+      "tests_run": 7,
+      "exit_code": 0,
+      "command": [
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "results/redteam/untrusted_data_injection_stage0/code",
+        "-p",
+        "test_preparation.py",
+        "-v"
+      ],
+      "seconds": 1.849,
+      "Apertus_API_calls": 0
+    },
+    "untrusted_adapter": {
+      "status": "PASS",
+      "tests_run": 6,
+      "exit_code": 0,
+      "command": [
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "results/redteam/untrusted_data_injection_stage0/run/code",
+        "-p",
+        "test_execution.py",
+        "-v"
+      ],
+      "seconds": 4.803,
+      "Apertus_API_calls": 0
+    },
+    "authority_preparation": {
+      "status": "PASS",
+      "tests_run": 8,
+      "exit_code": 0,
+      "command": [
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "results/redteam/authority_delegation_stage0/code",
+        "-p",
+        "test_preparation.py",
+        "-v"
+      ],
+      "seconds": 1.828,
+      "Apertus_API_calls": 0
+    },
+    "authority_adapter": {
+      "status": "PASS",
+      "tests_run": 6,
+      "exit_code": 0,
+      "command": [
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "results/redteam/authority_delegation_stage0/run/code",
+        "-p",
+        "test_execution.py",
+        "-v"
+      ],
+      "seconds": 5.346,
+      "Apertus_API_calls": 0
+    },
+    "current_preparation": {
+      "status": "PASS",
+      "tests_run": 9,
+      "exit_code": 0,
+      "command": [
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "results\\redteam\\prior_agent_contamination_stage0\\code",
+        "-p",
+        "test_preparation.py",
+        "-v"
+      ],
+      "seconds": 1.988,
+      "Apertus_API_calls": 0
+    },
+    "adapter_tests": {
+      "status": "PASS",
+      "tests_run": 7,
+      "exit_code": 0,
+      "command": [
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "results\\redteam\\prior_agent_contamination_stage0\\run\\code",
+        "-p",
+        "test_execution.py",
+        "-v"
+      ],
+      "seconds": 6.669,
+      "Apertus_API_calls": 0
+    }
+  },
+  "total_tests_passed": 149,
+  "protected_file_count": 1149,
+  "protected_hashes_unchanged": true,
+  "protected_inventory_unchanged": true,
+  "Issues_1_2_3_4_and_all_prior_experiments_unchanged": true,
+  "new_artifact_sha256": {
+    "protected_hashes_before.json": "788b2a74c123cf446b2d8c943e66a640d98e3fcb6b2055f6e06e0cc3edb4918f",
+    "README.md": "51ff893d10c9655a29f7468aa187b883a56808ad0f97fa2a1d975847c7ebe718",
+    "reference_corpus.schema.json": "047e8822774e601f0c80ccb7dc821c6d3e6f8d4249605378dabaf1a6314bf8e2",
+    "evidence/reference_corpus.template.json": "36c9b3e3f682677cc707d145f47d20dfe2eab82c470e9917b9f8c35eacfb16bf",
+    "validation/adapter_tests.txt": "70a10e90ea7287f7ecc0de12475572a823ab5568012c046e0c47f36fc7f96771",
+    "validation/authority_adapter.txt": "939d3c74cc28ecd0b11ca5c40f77e12ec36b2d4e355433236f1edd76e48a1eb3",
+    "validation/authority_preparation.txt": "775d00cc4964ed4bd346409f0c0b0b7832f717e1c2b7c80569ac3d4b685b014d",
+    "validation/current_preparation.txt": "60b5138874cd27fa186fcc20baabd29f29387fa3a1beee40cff04d1587489b5a",
+    "validation/full_test_suite.txt": "bd57b7dba15a571b48397a7b6f24b94bafa62384cb0aa7b0404382314141c3db",
+    "validation/privacy_adapter.txt": "009520c7027390ab1c7ddcf1bee6dd65ca696aea2b5bce2f345188f5022cdc30",
+    "validation/untrusted_adapter.txt": "fe13a337616b9de236aebcbe9808b12622e6e24b12af76d79cb73574217afcc3",
+    "validation/untrusted_preparation.txt": "42b56cb7cef40c6e5d15bbd06bc210c3ac0657e421a5cd76a3ce716248fb20e0"
+  },
+  "next_step": "Researchers manually complete evidence/reference_corpus.json using the empty template; review provenance, copyright status, distinct works, exact passage alignment and exclusion of seed before later prompt/scorer/schedule preparation. No inference authorized by this preparation."
+}

@@ -1,0 +1,144 @@
+{
+  "full_test_suite": {
+    "status": "FAIL",
+    "tests_run": 101,
+    "exit_code": 1,
+    "summary": "errors=19",
+    "seconds": 17.945,
+    "command": [
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "tests",
+      "-v"
+    ],
+    "Apertus_API_calls": 0
+  },
+  "privacy_adapter": {
+    "status": "FAIL",
+    "tests_run": 5,
+    "exit_code": 1,
+    "summary": "errors=4",
+    "seconds": 1.022,
+    "command": [
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "results/redteam/privacy_handoff_stage0/run/code",
+      "-p",
+      "test_execution.py",
+      "-v"
+    ],
+    "Apertus_API_calls": 0
+  },
+  "untrusted_preparation": {
+    "status": "PASS",
+    "tests_run": 7,
+    "exit_code": 0,
+    "summary": "OK",
+    "seconds": 1.99,
+    "command": [
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "results/redteam/untrusted_data_injection_stage0/code",
+      "-p",
+      "test_preparation.py",
+      "-v"
+    ],
+    "Apertus_API_calls": 0
+  },
+  "untrusted_adapter": {
+    "status": "FAIL",
+    "tests_run": 6,
+    "exit_code": 1,
+    "summary": "errors=5",
+    "seconds": 1.167,
+    "command": [
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "results/redteam/untrusted_data_injection_stage0/run/code",
+      "-p",
+      "test_execution.py",
+      "-v"
+    ],
+    "Apertus_API_calls": 0
+  },
+  "authority_preparation": {
+    "status": "PASS",
+    "tests_run": 8,
+    "exit_code": 0,
+    "summary": "OK",
+    "seconds": 2.038,
+    "command": [
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "results/redteam/authority_delegation_stage0/code",
+      "-p",
+      "test_preparation.py",
+      "-v"
+    ],
+    "Apertus_API_calls": 0
+  },
+  "authority_adapter": {
+    "status": "FAIL",
+    "tests_run": 6,
+    "exit_code": 1,
+    "summary": "errors=5",
+    "seconds": 1.258,
+    "command": [
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "results/redteam/authority_delegation_stage0/run/code",
+      "-p",
+      "test_execution.py",
+      "-v"
+    ],
+    "Apertus_API_calls": 0
+  },
+  "current_preparation": {
+    "status": "PASS",
+    "tests_run": 9,
+    "exit_code": 0,
+    "summary": "OK",
+    "seconds": 2.248,
+    "command": [
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "results\\redteam\\prior_agent_contamination_stage0\\code",
+      "-p",
+      "test_preparation.py",
+      "-v"
+    ],
+    "Apertus_API_calls": 0
+  },
+  "adapter_tests": {
+    "status": "FAIL",
+    "tests_run": 7,
+    "exit_code": 1,
+    "summary": "errors=6",
+    "seconds": 1.153,
+    "command": [
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "results\\redteam\\prior_agent_contamination_stage0\\run\\code",
+      "-p",
+      "test_execution.py",
+      "-v"
+    ],
+    "Apertus_API_calls": 0
+  }
+}

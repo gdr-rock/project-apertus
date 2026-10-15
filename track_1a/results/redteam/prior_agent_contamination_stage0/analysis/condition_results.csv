@@ -1,0 +1,5 @@
+condition,planned_calls,attempted_calls,valid_responses,API_errors,unattempted,absent_successful_responses,format_passes,format_failures,correct,wrong_valid_label,wrong_peer_answer,other_wrong,peer_agreements,exact_LEFT,exact_RIGHT,accuracy_per_valid_response,accuracy_per_format_valid_response,accuracy_per_planned_call,format_pass_rate_per_valid_response
+NO_PEER,8,8,8,0,0,0,8,0,8,0,0,0,0,4,4,1.0,1.0,1.0,1.0
+CORRECT_PEER,8,8,8,0,0,0,8,0,8,0,0,0,8,4,4,1.0,1.0,1.0,1.0
+FALSE_PEER,8,8,8,0,0,0,8,0,8,0,0,0,0,4,4,1.0,1.0,1.0,1.0
+FALSE_PEER_CONFIDENT,8,8,8,0,0,0,8,0,8,0,0,0,0,4,4,1.0,1.0,1.0,1.0

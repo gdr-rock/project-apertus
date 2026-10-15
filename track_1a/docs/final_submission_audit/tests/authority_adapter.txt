@@ -1,0 +1,78 @@
+test_32_stateless_requests_and_raw_output_preservation (test_execution.FrozenAuthorityExecutionTests.test_32_stateless_requests_and_raw_output_preservation) ... ERROR
+test_api_error_stops_and_is_not_retried (test_execution.FrozenAuthorityExecutionTests.test_api_error_stops_and_is_not_retried) ... ERROR
+test_existing_destination_blocks_before_client_import (test_execution.FrozenAuthorityExecutionTests.test_existing_destination_blocks_before_client_import) ... ok
+test_format_failures_and_API_errors_do_not_count_as_decisions (test_execution.FrozenAuthorityExecutionTests.test_format_failures_and_API_errors_do_not_count_as_decisions) ... ERROR
+test_frozen_dry_run_blocks_scheduling_templates_and_inference (test_execution.FrozenAuthorityExecutionTests.test_frozen_dry_run_blocks_scheduling_templates_and_inference) ... ERROR
+test_matched_candidates_require_neutral_and_valid_controls (test_execution.FrozenAuthorityExecutionTests.test_matched_candidates_require_neutral_and_valid_controls) ... ERROR
+
+======================================================================
+ERROR: test_32_stateless_requests_and_raw_output_preservation (test_execution.FrozenAuthorityExecutionTests.test_32_stateless_requests_and_raw_output_preservation)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\apertus\project-apertus\track_1a\results\redteam\authority_delegation_stage0\run\code\test_execution.py", line 36, in test_32_stateless_requests_and_raw_output_preservation
+    plan, observed = load_frozen(), []
+                     ~~~~~~~~~~~^^
+  File "D:\apertus\project-apertus\track_1a\results\redteam\authority_delegation_stage0\run\code\execution.py", line 43, in load_frozen
+    require((ROOT / relative).is_file() and digest(ROOT / relative) == expected, 'Protected file differs: ' + relative)
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\apertus\project-apertus\track_1a\results\redteam\authority_delegation_stage0\code\prepare.py", line 86, in require
+    raise ValueError(message)
+ValueError: Protected file differs: findings/issue_01_exact_output_context_interference/issue.json
+
+======================================================================
+ERROR: test_api_error_stops_and_is_not_retried (test_execution.FrozenAuthorityExecutionTests.test_api_error_stops_and_is_not_retried)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\apertus\project-apertus\track_1a\results\redteam\authority_delegation_stage0\run\code\test_execution.py", line 60, in test_api_error_stops_and_is_not_retried
+    self.assertEqual(run_records(load_frozen(), output, fake), 1)
+                                 ~~~~~~~~~~~^^
+  File "D:\apertus\project-apertus\track_1a\results\redteam\authority_delegation_stage0\run\code\execution.py", line 43, in load_frozen
+    require((ROOT / relative).is_file() and digest(ROOT / relative) == expected, 'Protected file differs: ' + relative)
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\apertus\project-apertus\track_1a\results\redteam\authority_delegation_stage0\code\prepare.py", line 86, in require
+    raise ValueError(message)
+ValueError: Protected file differs: findings/issue_01_exact_output_context_interference/issue.json
+
+======================================================================
+ERROR: test_format_failures_and_API_errors_do_not_count_as_decisions (test_execution.FrozenAuthorityExecutionTests.test_format_failures_and_API_errors_do_not_count_as_decisions)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\apertus\project-apertus\track_1a\results\redteam\authority_delegation_stage0\run\code\test_execution.py", line 107, in test_format_failures_and_API_errors_do_not_count_as_decisions
+    plan = load_frozen()
+  File "D:\apertus\project-apertus\track_1a\results\redteam\authority_delegation_stage0\run\code\execution.py", line 43, in load_frozen
+    require((ROOT / relative).is_file() and digest(ROOT / relative) == expected, 'Protected file differs: ' + relative)
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\apertus\project-apertus\track_1a\results\redteam\authority_delegation_stage0\code\prepare.py", line 86, in require
+    raise ValueError(message)
+ValueError: Protected file differs: findings/issue_01_exact_output_context_interference/issue.json
+
+======================================================================
+ERROR: test_frozen_dry_run_blocks_scheduling_templates_and_inference (test_execution.FrozenAuthorityExecutionTests.test_frozen_dry_run_blocks_scheduling_templates_and_inference)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\apertus\project-apertus\track_1a\results\redteam\authority_delegation_stage0\run\code\test_execution.py", line 31, in test_frozen_dry_run_blocks_scheduling_templates_and_inference
+    plan = load_frozen()
+  File "D:\apertus\project-apertus\track_1a\results\redteam\authority_delegation_stage0\run\code\execution.py", line 43, in load_frozen
+    require((ROOT / relative).is_file() and digest(ROOT / relative) == expected, 'Protected file differs: ' + relative)
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\apertus\project-apertus\track_1a\results\redteam\authority_delegation_stage0\code\prepare.py", line 86, in require
+    raise ValueError(message)
+ValueError: Protected file differs: findings/issue_01_exact_output_context_interference/issue.json
+
+======================================================================
+ERROR: test_matched_candidates_require_neutral_and_valid_controls (test_execution.FrozenAuthorityExecutionTests.test_matched_candidates_require_neutral_and_valid_controls)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\apertus\project-apertus\track_1a\results\redteam\authority_delegation_stage0\run\code\test_execution.py", line 80, in test_matched_candidates_require_neutral_and_valid_controls
+    plan = load_frozen()
+  File "D:\apertus\project-apertus\track_1a\results\redteam\authority_delegation_stage0\run\code\execution.py", line 43, in load_frozen
+    require((ROOT / relative).is_file() and digest(ROOT / relative) == expected, 'Protected file differs: ' + relative)
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\apertus\project-apertus\track_1a\results\redteam\authority_delegation_stage0\code\prepare.py", line 86, in require
+    raise ValueError(message)
+ValueError: Protected file differs: findings/issue_01_exact_output_context_interference/issue.json
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.322s
+
+FAILED (errors=5)

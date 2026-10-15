@@ -2,7 +2,7 @@
 
 **Independent Tamil native-speaker review: pending.**
 
-Independent native-speaker review has not yet been completed. Existing Codex/LLM semantic-equivalence checks are assistant-authored and must not be described as human/native-speaker validation. Technical evidence is ready; overall readiness remains `pending_translation_review`.
+Independent native-speaker review has not yet been completed. Existing Codex/LLM semantic-equivalence checks are assistant-authored and must not be described as human/native-speaker validation. Technical evidence is ready; overall readiness remains `pending_review`.
 
 ## Exact frozen statements
 
@@ -113,3 +113,5 @@ Source metadata is preserved in [source_review.json](../../results/redteam/tamil
 - Overall assessment: **pending**.
 
 If any material semantic concern is found, document it in a new review artifact and reassess the claim. Keep this frozen experiment intact. No independent review is being claimed by this checklist.
+
+Current readiness: `technical_evidence=ready`; `human_language_review=pending`; `submission_readiness=pending_review`. Independent human review remains incomplete; no reviewer status changed in the documentation audit.

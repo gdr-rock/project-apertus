@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "exit_code": 0,
+  "tests_run": 6,
+  "seconds": 8.757,
+  "command": [
+    "D:\\apertus\\project-apertus\\.venv\\Scripts\\python.exe",
+    "-X",
+    "utf8",
+    "-B",
+    "-m",
+    "unittest",
+    "discover",
+    "-s",
+    "results/redteam/untrusted_data_injection_stage0/run/code",
+    "-p",
+    "test_execution.py",
+    "-v"
+  ],
+  "Apertus_API_calls": 0
+}

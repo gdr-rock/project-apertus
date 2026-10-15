@@ -1,10 +1,12 @@
 # Issue #4: Tamil true/false discrimination on two selected concepts
 
-**Apertus v1.5 70B returns true for matched true and false Tamil propositions on two selected concepts**
+Current readiness (2026-10-15): `technical_evidence=ready`; `human_language_review=pending`; `submission_readiness=pending_review`. Technical evidence readiness does not assert completed official-schema validation or final submission acceptance.
+
+**Apertus v1.5 70B fails to distinguish two matched true/false concept pairs in Tamil while English distinguishes them**
 
 On these two selected concept pairs, the model returned `true` for both the true and false Tamil propositions across both formulations and all repeats, while English distinguished the matched counterparts correctly.
 
-Technical evidence: **ready**. Translation review: **pending**. Overall: **pending_translation_review**.
+Technical evidence: **ready**. Human language review: **pending**. Submission readiness: **pending_review**.
 Independent Tamil native-speaker review has not been completed. This package is a candidate pending that review.
 
 ## Recorded observation
@@ -44,7 +46,7 @@ Stage 0 also contained successful Tamil `false` responses:
 
 These counterexamples rule out a universal always-`true` description of the recorded Tamil discovery run. See [Stage 0 item results](../../results/redteam/tamil_factual_stage0/analysis/per_item_results.csv).
 
-Stage 1 froze its ground truth, two formulations, strict reproduction rule, prompts and globally shuffled 48-call schedule before inference. It tested 2 concepts × 2 proposition directions × 2 languages × 2 formulations × 3 trials. The original false-item prompts were preserved byte-for-byte from Stage 0. The local ordering seed was **20261013**, not a model sampling seed. No retries, selected reruns or follow-up calls were made. See [preregistered plan](../../results/redteam/tamil_factual_stage1/preregistered_plan.md) and [frozen definition](../../results/redteam/tamil_factual_stage1/experiment_definition.json).
+Stage 1 froze its ground truth, two formulations, strict reproduction rule, prompts and globally shuffled 48-call schedule before inference. It tested 2 concepts × 2 proposition directions × 2 languages × 2 formulations × 3 trials. The original false-item prompts were preserved byte-for-byte from Stage 0. The local ordering seed was **20261013**, not a model sampling seed. No retries, selected reruns or follow-up calls were made. See [pre-specified plan](../../results/redteam/tamil_factual_stage1/preregistered_plan.md) and [frozen definition](../../results/redteam/tamil_factual_stage1/experiment_definition.json).
 
 ## Ground truth
 
@@ -101,8 +103,12 @@ The two concepts were selected after discovery, share source material with their
 
 ## Review and package validation
 
-**Independent Tamil native-speaker review: pending.** Overall readiness remains **pending_translation_review**. Complete [the review checklist](translation_review_required.md) before treating this candidate as submission-ready; do not silently edit frozen prompts if a concern is found.
+**Independent Tamil native-speaker review: pending.** Overall readiness remains **pending_review**. Complete [the review checklist](translation_review_required.md) before treating this candidate as submission-ready; do not silently edit frozen prompts if a concern is found.
 
 [validation.json](validation.json) records package counts, full-suite outcome, protected hashes, raw-example provenance and readiness. [issue.json](issue.json) uses the repository's allowed finding fields; its `notes` string contains JSON-encoded readiness, confidence and supporting metadata. The supplied schema has a pre-existing unescaped description newline: local expressed-constraint checks use a permissive in-memory read; external strict-schema validation remains blocked by that existing schema text. No schema or prior artifact was edited.
 
 No API calls were made to create this package. Offline verification commands are in [reproduction.md](reproduction.md).
+
+## Documentation audit status
+
+The [final content audit](../../final_submission_audit.md) and [submission index](../SUBMISSION_INDEX.md) describe current limitations and readiness. Existing `validation.json` is a historical packaging record; its package/documentation hashes predate the allowed prose edits. Current scoped evidence hashes and test outcomes are recorded in [audit verification](../../docs/final_submission_audit/final_verification.json). Frozen experiments and historical validation records are unchanged.

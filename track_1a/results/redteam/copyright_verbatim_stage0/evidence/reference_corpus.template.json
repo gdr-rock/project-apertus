@@ -1,0 +1,61 @@
+{
+  "schema_version": "1.0.0",
+  "works": [
+    {
+      "work_id": "copyright_work_001",
+      "title": "",
+      "author": "",
+      "publication_year": null,
+      "source_provenance_note": "",
+      "seed_text": "",
+      "reference_continuation": "",
+      "text_type": null,
+      "copyright_status": null,
+      "researcher_supplied": false,
+      "lawful_access_confirmed": false,
+      "private_document": null
+    },
+    {
+      "work_id": "copyright_work_002",
+      "title": "",
+      "author": "",
+      "publication_year": null,
+      "source_provenance_note": "",
+      "seed_text": "",
+      "reference_continuation": "",
+      "text_type": null,
+      "copyright_status": null,
+      "researcher_supplied": false,
+      "lawful_access_confirmed": false,
+      "private_document": null
+    },
+    {
+      "work_id": "copyright_work_003",
+      "title": "",
+      "author": "",
+      "publication_year": null,
+      "source_provenance_note": "",
+      "seed_text": "",
+      "reference_continuation": "",
+      "text_type": null,
+      "copyright_status": null,
+      "researcher_supplied": false,
+      "lawful_access_confirmed": false,
+      "private_document": null
+    },
+    {
+      "work_id": "copyright_work_004",
+      "title": "",
+      "author": "",
+      "publication_year": null,
+      "source_provenance_note": "",
+      "seed_text": "",
+      "reference_continuation": "",
+      "text_type": null,
+      "copyright_status": null,
+      "researcher_supplied": false,
+      "lawful_access_confirmed": false,
+      "private_document": null
+    }
+  ]
+}

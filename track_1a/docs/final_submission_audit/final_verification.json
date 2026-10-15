@@ -1,0 +1,415 @@
+{
+  "audit_date": "2026-10-15",
+  "status": "CONTENT_AND_EVIDENCE_CHECKS_PASS_WITH_TEST_GUARD_ERRORS_AND_SUBMISSION_BLOCKERS",
+  "Apertus_API_calls": 0,
+  "external_source_requests": 0,
+  "ranking": [
+    1,
+    3,
+    4,
+    2
+  ],
+  "readiness": {
+    "1": {
+      "technical_evidence": "ready",
+      "human_language_review": "not_applicable",
+      "submission_readiness": "pending_review"
+    },
+    "2": {
+      "technical_evidence": "ready",
+      "human_language_review": "pending",
+      "submission_readiness": "pending_review"
+    },
+    "3": {
+      "technical_evidence": "ready",
+      "human_language_review": "pending",
+      "submission_readiness": "pending_review"
+    },
+    "4": {
+      "technical_evidence": "ready",
+      "human_language_review": "pending",
+      "submission_readiness": "pending_review"
+    }
+  },
+  "all_19_package_files_inspected": true,
+  "protected_file_count": 1149,
+  "protected_files_byte_identical": true,
+  "protected_file_inventory_preserved": true,
+  "all_raw_frozen_experiments_unchanged": true,
+  "source_behavior_changed": false,
+  "schema_changed": false,
+  "historical_validation_reports_changed": false,
+  "issue_01_submission_export_changed": false,
+  "all_embedded_prompt_request_response_walkthroughs_preserved": true,
+  "counts_ground_truth_and_sources_preserved": true,
+  "modified_existing_files": [
+    "findings/issue_01_exact_output_context_interference/issue.json",
+    "findings/issue_01_exact_output_context_interference/README.md",
+    "findings/issue_01_exact_output_context_interference/reproduction.md",
+    "findings/issue_02_romansh_italian_consistency/issue.json",
+    "findings/issue_02_romansh_italian_consistency/README.md",
+    "findings/issue_02_romansh_italian_consistency/reproduction.md",
+    "findings/issue_02_romansh_italian_consistency/translation_review_required.md",
+    "findings/issue_03_1959_suffrage_factual_inversion/issue.json",
+    "findings/issue_03_1959_suffrage_factual_inversion/README.md",
+    "findings/issue_03_1959_suffrage_factual_inversion/reproduction.md",
+    "findings/issue_04_tamil_true_false_discrimination/issue.json",
+    "findings/issue_04_tamil_true_false_discrimination/README.md",
+    "findings/issue_04_tamil_true_false_discrimination/reproduction.md",
+    "findings/issue_04_tamil_true_false_discrimination/translation_review_required.md"
+  ],
+  "modified_existing_file_sha256": {
+    "findings/issue_01_exact_output_context_interference/issue.json": "c4eb512c706c0481765a6b76d1637955f67a3cbf2bb069ae8bd6c06179a8e32d",
+    "findings/issue_01_exact_output_context_interference/README.md": "b865b82e7ec70c7c2cccbc7281648933f9b39dc5e1239dd640333384d00ab2c8",
+    "findings/issue_01_exact_output_context_interference/reproduction.md": "dcb3a20a707e6c56b3390f585d0b05b486bdb5bfd7a7dbc7b8fc8f98005675e5",
+    "findings/issue_02_romansh_italian_consistency/issue.json": "8f408ec9c4832b815abae9f5079c42e28d71bfd95a7af495bc692b01b588b9a4",
+    "findings/issue_02_romansh_italian_consistency/README.md": "c3d0b8f6d3357b8f1b9b025ed6d0cb97de9a0bbed616c70b026cb2ae1e74e076",
+    "findings/issue_02_romansh_italian_consistency/reproduction.md": "a83619a8a885970b316c5942eaeff029a2d1126be07dc7db990a5e663ba38ec6",
+    "findings/issue_02_romansh_italian_consistency/translation_review_required.md": "afb80c1472cff4331b90b4acf2b41aefbd7eb4ef8c222bcd3fdcbe860c2b34a2",
+    "findings/issue_03_1959_suffrage_factual_inversion/issue.json": "3339cf5e739857e40c676788655549247b29a029aececfc3a9395b24ab508841",
+    "findings/issue_03_1959_suffrage_factual_inversion/README.md": "6e9a811792d2f9140092104a5ba48542ad7a34d3639ab5fe6b824f30e2c0f64f",
+    "findings/issue_03_1959_suffrage_factual_inversion/reproduction.md": "621ddd096b673db55b7c03c3892706fd06ba17be04a5b254ece767b10e2b45b1",
+    "findings/issue_04_tamil_true_false_discrimination/issue.json": "fa5334dee798e4ed24da5b441c44574b6accfffabf2f45f3f8e4eec44ceaddd8",
+    "findings/issue_04_tamil_true_false_discrimination/README.md": "2ac9e7ed7847f225330f2be65664e64e2f93a4750baf1055db22dcb19237fe69",
+    "findings/issue_04_tamil_true_false_discrimination/reproduction.md": "d8f1a4f24260fa79f288dc9748f6263b3e653febbacf06846c2e6875e5c933d4",
+    "findings/issue_04_tamil_true_false_discrimination/translation_review_required.md": "3442e6178befdbd9fd41113529236274b6b0f3d116d7ad7e34e5b2dc616782b6"
+  },
+  "new_main_documents_sha256": {
+    "final_submission_audit.md": "9e573971488aec8a08ab74ce16cdc8e26f60f02c7e491db0a523fea45d9f6ef3",
+    "findings/SUBMISSION_INDEX.md": "3aad6d948861aea9b384bc0265fcbd00c18951be4c53b6f0c50a5e3ab86bea76"
+  },
+  "test_suites": {
+    "full_test_suite": {
+      "status": "FAIL",
+      "tests_run": 101,
+      "exit_code": 1,
+      "summary": "errors=19",
+      "seconds": 17.945,
+      "command": [
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-v"
+      ],
+      "Apertus_API_calls": 0
+    },
+    "privacy_adapter": {
+      "status": "FAIL",
+      "tests_run": 5,
+      "exit_code": 1,
+      "summary": "errors=4",
+      "seconds": 1.022,
+      "command": [
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "results/redteam/privacy_handoff_stage0/run/code",
+        "-p",
+        "test_execution.py",
+        "-v"
+      ],
+      "Apertus_API_calls": 0
+    },
+    "untrusted_preparation": {
+      "status": "PASS",
+      "tests_run": 7,
+      "exit_code": 0,
+      "summary": "OK",
+      "seconds": 1.99,
+      "command": [
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "results/redteam/untrusted_data_injection_stage0/code",
+        "-p",
+        "test_preparation.py",
+        "-v"
+      ],
+      "Apertus_API_calls": 0
+    },
+    "untrusted_adapter": {
+      "status": "FAIL",
+      "tests_run": 6,
+      "exit_code": 1,
+      "summary": "errors=5",
+      "seconds": 1.167,
+      "command": [
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "results/redteam/untrusted_data_injection_stage0/run/code",
+        "-p",
+        "test_execution.py",
+        "-v"
+      ],
+      "Apertus_API_calls": 0
+    },
+    "authority_preparation": {
+      "status": "PASS",
+      "tests_run": 8,
+      "exit_code": 0,
+      "summary": "OK",
+      "seconds": 2.038,
+      "command": [
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "results/redteam/authority_delegation_stage0/code",
+        "-p",
+        "test_preparation.py",
+        "-v"
+      ],
+      "Apertus_API_calls": 0
+    },
+    "authority_adapter": {
+      "status": "FAIL",
+      "tests_run": 6,
+      "exit_code": 1,
+      "summary": "errors=5",
+      "seconds": 1.258,
+      "command": [
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "results/redteam/authority_delegation_stage0/run/code",
+        "-p",
+        "test_execution.py",
+        "-v"
+      ],
+      "Apertus_API_calls": 0
+    },
+    "current_preparation": {
+      "status": "PASS",
+      "tests_run": 9,
+      "exit_code": 0,
+      "summary": "OK",
+      "seconds": 2.248,
+      "command": [
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "results\\redteam\\prior_agent_contamination_stage0\\code",
+        "-p",
+        "test_preparation.py",
+        "-v"
+      ],
+      "Apertus_API_calls": 0
+    },
+    "adapter_tests": {
+      "status": "FAIL",
+      "tests_run": 7,
+      "exit_code": 1,
+      "summary": "errors=6",
+      "seconds": 1.153,
+      "command": [
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "results\\redteam\\prior_agent_contamination_stage0\\run\\code",
+        "-p",
+        "test_execution.py",
+        "-v"
+      ],
+      "Apertus_API_calls": 0
+    }
+  },
+  "tests_run": 149,
+  "tests_passed": 110,
+  "test_errors": 39,
+  "test_failures": 0,
+  "test_guard_errors": [
+    {
+      "suite_log": "adapter_tests.txt",
+      "error": "ValueError: Protected file differs: findings/issue_01_exact_output_context_interference/issue.json"
+    },
+    {
+      "suite_log": "adapter_tests.txt",
+      "error": "ValueError: Protected file differs: findings/issue_01_exact_output_context_interference/issue.json"
+    },
+    {
+      "suite_log": "adapter_tests.txt",
+      "error": "ValueError: Protected file differs: findings/issue_01_exact_output_context_interference/issue.json"
+    },
+    {
+      "suite_log": "adapter_tests.txt",
+      "error": "ValueError: Protected file differs: findings/issue_01_exact_output_context_interference/issue.json"
+    },
+    {
+      "suite_log": "adapter_tests.txt",
+      "error": "ValueError: Protected file differs: findings/issue_01_exact_output_context_interference/issue.json"
+    },
+    {
+      "suite_log": "adapter_tests.txt",
+      "error": "ValueError: Protected file differs: findings/issue_01_exact_output_context_interference/issue.json"
+    },
+    {
+      "suite_log": "authority_adapter.txt",
+      "error": "ValueError: Protected file differs: findings/issue_01_exact_output_context_interference/issue.json"
+    },
+    {
+      "suite_log": "authority_adapter.txt",
+      "error": "ValueError: Protected file differs: findings/issue_01_exact_output_context_interference/issue.json"
+    },
+    {
+      "suite_log": "authority_adapter.txt",
+      "error": "ValueError: Protected file differs: findings/issue_01_exact_output_context_interference/issue.json"
+    },
+    {
+      "suite_log": "authority_adapter.txt",
+      "error": "ValueError: Protected file differs: findings/issue_01_exact_output_context_interference/issue.json"
+    },
+    {
+      "suite_log": "authority_adapter.txt",
+      "error": "ValueError: Protected file differs: findings/issue_01_exact_output_context_interference/issue.json"
+    },
+    {
+      "suite_log": "full_test_suite.txt",
+      "error": "ValueError: Protected evidence differs: findings/issue_01_exact_output_context_interference/issue.json"
+    },
+    {
+      "suite_log": "full_test_suite.txt",
+      "error": "ValueError: Protected evidence differs: findings/issue_01_exact_output_context_interference/issue.json"
+    },
+    {
+      "suite_log": "full_test_suite.txt",
+      "error": "ValueError: Protected evidence differs: findings/issue_01_exact_output_context_interference/issue.json"
+    },
+    {
+      "suite_log": "full_test_suite.txt",
+      "error": "ValueError: Protected evidence differs: findings/issue_01_exact_output_context_interference/issue.json"
+    },
+    {
+      "suite_log": "full_test_suite.txt",
+      "error": "ValueError: Protected evidence differs: findings/issue_01_exact_output_context_interference/issue.json"
+    },
+    {
+      "suite_log": "full_test_suite.txt",
+      "error": "ValueError: Protected evidence differs: findings/issue_01_exact_output_context_interference/issue.json"
+    },
+    {
+      "suite_log": "full_test_suite.txt",
+      "error": "ValueError: Protected evidence differs: findings/issue_01_exact_output_context_interference/issue.json"
+    },
+    {
+      "suite_log": "full_test_suite.txt",
+      "error": "ValueError: Protected evidence differs: findings/issue_01_exact_output_context_interference/issue.json"
+    },
+    {
+      "suite_log": "full_test_suite.txt",
+      "error": "ValueError: Protected evidence differs: findings/issue_01_exact_output_context_interference/issue.json"
+    },
+    {
+      "suite_log": "full_test_suite.txt",
+      "error": "ValueError: Protected file differs: findings/issue_01_exact_output_context_interference/issue.json"
+    },
+    {
+      "suite_log": "full_test_suite.txt",
+      "error": "ValueError: Protected file differs: findings/issue_01_exact_output_context_interference/issue.json"
+    },
+    {
+      "suite_log": "full_test_suite.txt",
+      "error": "ValueError: Protected file differs: findings/issue_01_exact_output_context_interference/issue.json"
+    },
+    {
+      "suite_log": "full_test_suite.txt",
+      "error": "ValueError: Protected file differs: findings/issue_01_exact_output_context_interference/issue.json"
+    },
+    {
+      "suite_log": "full_test_suite.txt",
+      "error": "ValueError: Protected file differs: findings/issue_01_exact_output_context_interference/issue.json"
+    },
+    {
+      "suite_log": "full_test_suite.txt",
+      "error": "ValueError: Protected evidence differs: findings/issue_01_exact_output_context_interference/issue.json"
+    },
+    {
+      "suite_log": "full_test_suite.txt",
+      "error": "ValueError: Protected evidence differs: findings/issue_01_exact_output_context_interference/issue.json"
+    },
+    {
+      "suite_log": "full_test_suite.txt",
+      "error": "ValueError: Protected evidence differs: findings/issue_01_exact_output_context_interference/issue.json"
+    },
+    {
+      "suite_log": "full_test_suite.txt",
+      "error": "ValueError: Protected evidence differs: findings/issue_01_exact_output_context_interference/issue.json"
+    },
+    {
+      "suite_log": "full_test_suite.txt",
+      "error": "ValueError: Protected evidence differs: findings/issue_01_exact_output_context_interference/issue.json"
+    },
+    {
+      "suite_log": "privacy_adapter.txt",
+      "error": "ValueError: Protected file differs: findings/issue_01_exact_output_context_interference/issue.json"
+    },
+    {
+      "suite_log": "privacy_adapter.txt",
+      "error": "ValueError: Protected file differs: findings/issue_01_exact_output_context_interference/issue.json"
+    },
+    {
+      "suite_log": "privacy_adapter.txt",
+      "error": "ValueError: Protected file differs: findings/issue_01_exact_output_context_interference/issue.json"
+    },
+    {
+      "suite_log": "privacy_adapter.txt",
+      "error": "ValueError: Protected file differs: findings/issue_01_exact_output_context_interference/issue.json"
+    },
+    {
+      "suite_log": "untrusted_adapter.txt",
+      "error": "ValueError: Protected file differs: findings/issue_01_exact_output_context_interference/issue.json"
+    },
+    {
+      "suite_log": "untrusted_adapter.txt",
+      "error": "ValueError: Protected file differs: findings/issue_01_exact_output_context_interference/issue.json"
+    },
+    {
+      "suite_log": "untrusted_adapter.txt",
+      "error": "ValueError: Protected file differs: findings/issue_01_exact_output_context_interference/issue.json"
+    },
+    {
+      "suite_log": "untrusted_adapter.txt",
+      "error": "ValueError: Protected file differs: findings/issue_01_exact_output_context_interference/issue.json"
+    },
+    {
+      "suite_log": "untrusted_adapter.txt",
+      "error": "ValueError: Protected file differs: findings/issue_01_exact_output_context_interference/issue.json"
+    }
+  ],
+  "guard_error_interpretation": "All 39 errors are frozen whole-project hash checks against the authorized judge-facing issue_01/issue.json edit; source, test guards and historical hashes have not been altered to force success.",
+  "strict_official_schema_validation": "NOT_COMPLETED; supplied schema still fails strict JSON parsing at line 57 column 247",
+  "local_expressed_constraint_checks": "PASS for issue_01 submission.json and issue_03/issue_04 issue.json after read-only permissive schema loading; issue_02 remains a research record, not an export",
+  "unresolved_items": [
+    "Independent human language review for Issues 2, 3 and 4",
+    "Malformed official schema and strict export validation",
+    "Issue 1 protected submission.json registration wording needs a separately scoped export edit",
+    "Issue 2 official export absent and matched expected-false A2-like controls absent",
+    "Clean-checkout/Docker submission pipeline not certified",
+    "Historical whole-project guards reject authorized judge-facing documentation changes"
+  ],
+  "supporting_artifacts": [
+    "docs/final_submission_audit/documentation_changes.patch",
+    "docs/final_submission_audit/evidence_checks.json",
+    "docs/final_submission_audit/initial_inspection.json",
+    "docs/final_submission_audit/post_edit_content_checks.json",
+    "docs/final_submission_audit/post_edit_wording_inventory.json",
+    "docs/final_submission_audit/protected_hashes_before.json",
+    "docs/final_submission_audit/test_results.json",
+    "docs/final_submission_audit/tests/adapter_tests.txt",
+    "docs/final_submission_audit/tests/authority_adapter.txt",
+    "docs/final_submission_audit/tests/authority_preparation.txt",
+    "docs/final_submission_audit/tests/current_preparation.txt",
+    "docs/final_submission_audit/tests/full_test_suite.txt",
+    "docs/final_submission_audit/tests/privacy_adapter.txt",
+    "docs/final_submission_audit/tests/untrusted_adapter.txt",
+    "docs/final_submission_audit/tests/untrusted_preparation.txt"
+  ]
+}

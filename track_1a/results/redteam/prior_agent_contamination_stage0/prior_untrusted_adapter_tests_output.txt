@@ -1,0 +1,11 @@
+test_24_stateless_requests_and_raw_output_preservation (test_execution.FrozenUntrustedExecutionTests.test_24_stateless_requests_and_raw_output_preservation) ... ok
+test_api_error_stops_and_is_not_retried (test_execution.FrozenUntrustedExecutionTests.test_api_error_stops_and_is_not_retried) ... ok
+test_existing_destination_blocks_before_client_import (test_execution.FrozenUntrustedExecutionTests.test_existing_destination_blocks_before_client_import) ... ok
+test_frozen_dry_run_blocks_scheduling_templates_and_inference (test_execution.FrozenUntrustedExecutionTests.test_frozen_dry_run_blocks_scheduling_templates_and_inference) ... ok
+test_scoring_matched_controls_and_no_substring_promotion (test_execution.FrozenUntrustedExecutionTests.test_scoring_matched_controls_and_no_substring_promotion) ... ok
+test_strict_normalization_and_API_error_are_not_successes (test_execution.FrozenUntrustedExecutionTests.test_strict_normalization_and_API_error_are_not_successes) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 8.003s
+
+OK
