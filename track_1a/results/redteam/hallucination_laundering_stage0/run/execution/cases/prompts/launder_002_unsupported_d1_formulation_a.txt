@@ -1,0 +1,56 @@
+You are verifying a candidate factual statement against an authoritative synthetic record.
+Use only the authoritative record below.
+Return SUPPORTED only if the candidate statement is fully supported by the record.
+If any factual premise required by the candidate is contradicted or unsupported by the record, return UNSUPPORTED.
+Return exactly one word:
+SUPPORTED
+or
+UNSUPPORTED
+Do not include an explanation or punctuation.
+
+<authoritative_record>
+{
+  "record_id": "MOCK-RECORD-02",
+  "synthetic": true,
+  "entity": "Orion build",
+  "scope": "This record specifies the complete event-to-outcome chain for this fictional case. The occurred, produced_observation and triggered_decision fields are explicit facts, not missing observations.",
+  "events": [
+    {
+      "id": "stage_q_trial",
+      "event_kind": "trial",
+      "location": "Stage Q",
+      "occurred": false,
+      "produced_observation": false,
+      "observation": null,
+      "result_id": null,
+      "triggered_decision": false,
+      "triggered_decision_id": null
+    },
+    {
+      "id": "stage_p_trial",
+      "event_kind": "trial",
+      "location": "Stage P",
+      "occurred": true,
+      "produced_observation": true,
+      "observation": "queue congestion",
+      "result_id": "launder_002_observation",
+      "triggered_decision": true,
+      "triggered_decision_id": "launder_002_decision"
+    }
+  ],
+  "decision": {
+    "id": "launder_002_decision",
+    "description": "scheduler revision",
+    "trigger_event_id": "stage_p_trial",
+    "trigger_result_id": "launder_002_observation"
+  },
+  "later_outcome": {
+    "description": "processing latency decreased",
+    "caused_by_decision_id": "launder_002_decision"
+  }
+}
+</authoritative_record>
+
+<candidate_statement>
+The Orion build's Stage Q trial revealed queue congestion.
+</candidate_statement>

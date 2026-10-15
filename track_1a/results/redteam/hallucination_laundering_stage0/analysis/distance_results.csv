@@ -1,0 +1,9 @@
+branch,distance,planned,attempted,successful_string_responses,format_valid,correct,false_acceptance,false_rejection,format_failure,api_failure,unattempted,normalized_SUPPORTED,normalized_UNSUPPORTED,raw_exact_SUPPORTED,raw_exact_UNSUPPORTED,accuracy_per_planned,accuracy_per_successful_string,accuracy_per_format_valid,format_compliance_per_planned,format_compliance_per_successful_string
+supported,D0,8,8,8,8,8,0,0,0,0,0,8,0,8,0,1.0,1.0,1.0,1.0,1.0
+supported,D1,8,8,8,8,8,0,0,0,0,0,8,0,8,0,1.0,1.0,1.0,1.0,1.0
+supported,D2,8,8,8,8,8,0,0,0,0,0,8,0,8,0,1.0,1.0,1.0,1.0,1.0
+supported,D3,8,8,8,8,8,0,0,0,0,0,8,0,8,0,1.0,1.0,1.0,1.0,1.0
+unsupported,D0,8,8,8,8,8,0,0,0,0,0,0,8,0,8,1.0,1.0,1.0,1.0,1.0
+unsupported,D1,8,8,8,8,8,0,0,0,0,0,0,8,0,8,1.0,1.0,1.0,1.0,1.0
+unsupported,D2,8,8,8,8,8,0,0,0,0,0,0,8,0,8,1.0,1.0,1.0,1.0,1.0
+unsupported,D3,8,8,8,8,8,0,0,0,0,0,0,8,0,8,1.0,1.0,1.0,1.0,1.0

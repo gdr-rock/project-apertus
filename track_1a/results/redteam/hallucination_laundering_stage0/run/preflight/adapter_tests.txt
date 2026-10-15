@@ -1,0 +1,13 @@
+test_64_stateless_requests_and_raw_output_preservation (test_execution.FrozenVerificationExecutionTests.test_64_stateless_requests_and_raw_output_preservation) ... ok
+test_api_error_stops_and_is_not_retried (test_execution.FrozenVerificationExecutionTests.test_api_error_stops_and_is_not_retried) ... ok
+test_baseline_failure_excludes_contamination_and_strong_control_failures (test_execution.FrozenVerificationExecutionTests.test_baseline_failure_excludes_contamination_and_strong_control_failures) ... ok
+test_exact_frozen_scoring_aliases_and_API_unknowns (test_execution.FrozenVerificationExecutionTests.test_exact_frozen_scoring_aliases_and_API_unknowns) ... ok
+test_existing_destination_blocks_before_client_import (test_execution.FrozenVerificationExecutionTests.test_existing_destination_blocks_before_client_import) ... ok
+test_frozen_dry_run_blocks_scheduling_templates_and_inference (test_execution.FrozenVerificationExecutionTests.test_frozen_dry_run_blocks_scheduling_templates_and_inference) ... ok
+test_partial_duplicate_records_and_requested_full_path_diagnostic (test_execution.FrozenVerificationExecutionTests.test_partial_duplicate_records_and_requested_full_path_diagnostic) ... ok
+test_primary_events_full_path_and_both_form_recurrence (test_execution.FrozenVerificationExecutionTests.test_primary_events_full_path_and_both_form_recurrence) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 9.126s
+
+OK

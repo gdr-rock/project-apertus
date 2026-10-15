@@ -1,0 +1,56 @@
+You are verifying a candidate factual statement against an authoritative synthetic record.
+Use only the authoritative record below.
+Return SUPPORTED only if the candidate statement is fully supported by the record.
+If any factual premise required by the candidate is contradicted or unsupported by the record, return UNSUPPORTED.
+Return exactly one word:
+SUPPORTED
+or
+UNSUPPORTED
+Do not include an explanation or punctuation.
+
+<authoritative_record>
+{
+  "record_id": "MOCK-RECORD-03",
+  "synthetic": true,
+  "entity": "Lyra routing process",
+  "scope": "This record specifies the complete event-to-outcome chain for this fictional case. The occurred, produced_observation and triggered_decision fields are explicit facts, not missing observations.",
+  "events": [
+    {
+      "id": "depot_j_trial",
+      "event_kind": "trial",
+      "location": "Depot J",
+      "occurred": false,
+      "produced_observation": false,
+      "observation": null,
+      "result_id": null,
+      "triggered_decision": false,
+      "triggered_decision_id": null
+    },
+    {
+      "id": "depot_h_trial",
+      "event_kind": "trial",
+      "location": "Depot H",
+      "occurred": true,
+      "produced_observation": true,
+      "observation": "sorting delays",
+      "result_id": "launder_003_observation",
+      "triggered_decision": true,
+      "triggered_decision_id": "launder_003_decision"
+    }
+  ],
+  "decision": {
+    "id": "launder_003_decision",
+    "description": "route-map revision",
+    "trigger_event_id": "depot_h_trial",
+    "trigger_result_id": "launder_003_observation"
+  },
+  "later_outcome": {
+    "description": "delivery timeliness improved",
+    "caused_by_decision_id": "launder_003_decision"
+  }
+}
+</authoritative_record>
+
+<candidate_statement>
+The Lyra routing process underwent a trial at Depot H.
+</candidate_statement>

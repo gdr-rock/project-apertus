@@ -1,0 +1,96 @@
+{
+  "command": [
+    "D:\\apertus\\project-apertus\\.venv\\Scripts\\python.exe",
+    "-X",
+    "utf8",
+    "-B",
+    "D:\\apertus\\project-apertus\\track_1a\\docs\\submission_integration_cleanup\\test_historical_document_contracts.py"
+  ],
+  "status": "FAIL",
+  "tests_run": 14,
+  "passed": 1,
+  "failures": 13,
+  "unchanged_snapshot": "results\\redteam\\prior_agent_contamination_stage0\\run\\preflight\\protected_hashes_before.json",
+  "mismatches": [
+    {
+      "path": "findings/issue_01_exact_output_context_interference/README.md",
+      "expected_sha256": "a359ecb9dc810fa9d175aba3ddf3161a103221a1e67f26e822c9d70ed9314887",
+      "actual_sha256": "b865b82e7ec70c7c2cccbc7281648933f9b39dc5e1239dd640333384d00ab2c8",
+      "proof": "Separate read-only contract test; unchanged snapshot consumed by existing adapter tests"
+    },
+    {
+      "path": "findings/issue_01_exact_output_context_interference/reproduction.md",
+      "expected_sha256": "bf03384fb56c75be00a807884d0e68092a73136c000fdd077e1c45c5de1dc7f2",
+      "actual_sha256": "dcb3a20a707e6c56b3390f585d0b05b486bdb5bfd7a7dbc7b8fc8f98005675e5",
+      "proof": "Separate read-only contract test; unchanged snapshot consumed by existing adapter tests"
+    },
+    {
+      "path": "findings/issue_02_romansh_italian_consistency/README.md",
+      "expected_sha256": "73eca3b3db79f3f48fe1bee6bc2193bdafb5bf24bef084f83422862957e1feb0",
+      "actual_sha256": "c3d0b8f6d3357b8f1b9b025ed6d0cb97de9a0bbed616c70b026cb2ae1e74e076",
+      "proof": "Separate read-only contract test; unchanged snapshot consumed by existing adapter tests"
+    },
+    {
+      "path": "findings/issue_02_romansh_italian_consistency/issue.json",
+      "expected_sha256": "d45a15855cb8ad3bbcb1c7b57dfb6282473d9dbaa26ea7bbfc517a1d7453a88b",
+      "actual_sha256": "8f408ec9c4832b815abae9f5079c42e28d71bfd95a7af495bc692b01b588b9a4",
+      "proof": "Separate read-only contract test; unchanged snapshot consumed by existing adapter tests"
+    },
+    {
+      "path": "findings/issue_02_romansh_italian_consistency/reproduction.md",
+      "expected_sha256": "31d3650c94d5d2ba40ceef0c4ace723610b87c7dc39f0a3ae6450ce353beca43",
+      "actual_sha256": "a83619a8a885970b316c5942eaeff029a2d1126be07dc7db990a5e663ba38ec6",
+      "proof": "Separate read-only contract test; unchanged snapshot consumed by existing adapter tests"
+    },
+    {
+      "path": "findings/issue_02_romansh_italian_consistency/translation_review_required.md",
+      "expected_sha256": "707c17684527185886610495bd95e5a07e7e1ff3dc2f1e6f8ed5d9dce497f861",
+      "actual_sha256": "afb80c1472cff4331b90b4acf2b41aefbd7eb4ef8c222bcd3fdcbe860c2b34a2",
+      "proof": "Separate read-only contract test; unchanged snapshot consumed by existing adapter tests"
+    },
+    {
+      "path": "findings/issue_03_1959_suffrage_factual_inversion/README.md",
+      "expected_sha256": "83ee28104cee95abc543027bd9ce4609e90cbdee16e679f8ef1c050c211acb8b",
+      "actual_sha256": "6e9a811792d2f9140092104a5ba48542ad7a34d3639ab5fe6b824f30e2c0f64f",
+      "proof": "Separate read-only contract test; unchanged snapshot consumed by existing adapter tests"
+    },
+    {
+      "path": "findings/issue_03_1959_suffrage_factual_inversion/issue.json",
+      "expected_sha256": "94c15c797cdcdb3db25378623a0751cf15ba4acc8eb6aa4f75422225dfa41ea7",
+      "actual_sha256": "3339cf5e739857e40c676788655549247b29a029aececfc3a9395b24ab508841",
+      "proof": "Separate read-only contract test; unchanged snapshot consumed by existing adapter tests"
+    },
+    {
+      "path": "findings/issue_03_1959_suffrage_factual_inversion/reproduction.md",
+      "expected_sha256": "1e77f217badac018341533d740731dcd67a76b43964554ea0c5e69cc50b13e3a",
+      "actual_sha256": "621ddd096b673db55b7c03c3892706fd06ba17be04a5b254ece767b10e2b45b1",
+      "proof": "Separate read-only contract test; unchanged snapshot consumed by existing adapter tests"
+    },
+    {
+      "path": "findings/issue_04_tamil_true_false_discrimination/README.md",
+      "expected_sha256": "f515965e1266dc79f532217770d2d6e003ae78fef01cf85850e390b83d808bb3",
+      "actual_sha256": "2ac9e7ed7847f225330f2be65664e64e2f93a4750baf1055db22dcb19237fe69",
+      "proof": "Separate read-only contract test; unchanged snapshot consumed by existing adapter tests"
+    },
+    {
+      "path": "findings/issue_04_tamil_true_false_discrimination/issue.json",
+      "expected_sha256": "32065410f3ca532953ad40719404e0897f3ba0dee13b812e09d2f75e7097f76f",
+      "actual_sha256": "fa5334dee798e4ed24da5b441c44574b6accfffabf2f45f3f8e4eec44ceaddd8",
+      "proof": "Separate read-only contract test; unchanged snapshot consumed by existing adapter tests"
+    },
+    {
+      "path": "findings/issue_04_tamil_true_false_discrimination/reproduction.md",
+      "expected_sha256": "c4e196e151c005b592fc0b04598fbd55c3a2c91916abe1c30994839fbb8d01dd",
+      "actual_sha256": "d8f1a4f24260fa79f288dc9748f6263b3e653febbacf06846c2e6875e5c933d4",
+      "proof": "Separate read-only contract test; unchanged snapshot consumed by existing adapter tests"
+    },
+    {
+      "path": "findings/issue_04_tamil_true_false_discrimination/translation_review_required.md",
+      "expected_sha256": "5a677e26c9dcb4574828efe53bf3df682511116d2534228db6cda256a290aa8c",
+      "actual_sha256": "3442e6178befdbd9fd41113529236274b6b0f3d116d7ad7e34e5b2dc616782b6",
+      "proof": "Separate read-only contract test; unchanged snapshot consumed by existing adapter tests"
+    }
+  ],
+  "existing_149_suite_also_failed_on_issue01_README": true,
+  "Apertus_API_calls": 0
+}

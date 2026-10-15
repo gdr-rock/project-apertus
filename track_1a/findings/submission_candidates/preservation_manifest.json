@@ -1,0 +1,92 @@
+{
+  "phase": "before_any_restoration",
+  "source_path_base": "project-apertus/track_1a",
+  "preserved_corrected_files": [
+    {
+      "source": "findings/issue_01_exact_output_context_interference/issue.json",
+      "candidate": "findings/submission_candidates/issue_01_candidate.json",
+      "sha256": "c4eb512c706c0481765a6b76d1637955f67a3cbf2bb069ae8bd6c06179a8e32d",
+      "preservation": "exact current corrected bytes"
+    },
+    {
+      "source": "findings/issue_01_exact_output_context_interference/README.md",
+      "candidate": "findings/submission_candidates/preserved_corrected_documentation/issue_01_exact_output_context_interference/README.md",
+      "sha256": "b865b82e7ec70c7c2cccbc7281648933f9b39dc5e1239dd640333384d00ab2c8",
+      "preservation": "exact corrected documentation snapshot; relative links retain original path base"
+    },
+    {
+      "source": "findings/issue_01_exact_output_context_interference/reproduction.md",
+      "candidate": "findings/submission_candidates/preserved_corrected_documentation/issue_01_exact_output_context_interference/reproduction.md",
+      "sha256": "dcb3a20a707e6c56b3390f585d0b05b486bdb5bfd7a7dbc7b8fc8f98005675e5",
+      "preservation": "exact corrected documentation snapshot; relative links retain original path base"
+    },
+    {
+      "source": "findings/issue_02_romansh_italian_consistency/issue.json",
+      "candidate": "findings/submission_candidates/issue_02_candidate.json",
+      "sha256": "8f408ec9c4832b815abae9f5079c42e28d71bfd95a7af495bc692b01b588b9a4",
+      "preservation": "exact current corrected bytes"
+    },
+    {
+      "source": "findings/issue_02_romansh_italian_consistency/README.md",
+      "candidate": "findings/submission_candidates/preserved_corrected_documentation/issue_02_romansh_italian_consistency/README.md",
+      "sha256": "c3d0b8f6d3357b8f1b9b025ed6d0cb97de9a0bbed616c70b026cb2ae1e74e076",
+      "preservation": "exact corrected documentation snapshot; relative links retain original path base"
+    },
+    {
+      "source": "findings/issue_02_romansh_italian_consistency/reproduction.md",
+      "candidate": "findings/submission_candidates/preserved_corrected_documentation/issue_02_romansh_italian_consistency/reproduction.md",
+      "sha256": "a83619a8a885970b316c5942eaeff029a2d1126be07dc7db990a5e663ba38ec6",
+      "preservation": "exact corrected documentation snapshot; relative links retain original path base"
+    },
+    {
+      "source": "findings/issue_02_romansh_italian_consistency/translation_review_required.md",
+      "candidate": "findings/submission_candidates/preserved_corrected_documentation/issue_02_romansh_italian_consistency/translation_review_required.md",
+      "sha256": "afb80c1472cff4331b90b4acf2b41aefbd7eb4ef8c222bcd3fdcbe860c2b34a2",
+      "preservation": "exact corrected documentation snapshot; relative links retain original path base"
+    },
+    {
+      "source": "findings/issue_03_1959_suffrage_factual_inversion/issue.json",
+      "candidate": "findings/submission_candidates/issue_03_candidate.json",
+      "sha256": "3339cf5e739857e40c676788655549247b29a029aececfc3a9395b24ab508841",
+      "preservation": "exact current corrected bytes"
+    },
+    {
+      "source": "findings/issue_03_1959_suffrage_factual_inversion/README.md",
+      "candidate": "findings/submission_candidates/preserved_corrected_documentation/issue_03_1959_suffrage_factual_inversion/README.md",
+      "sha256": "6e9a811792d2f9140092104a5ba48542ad7a34d3639ab5fe6b824f30e2c0f64f",
+      "preservation": "exact corrected documentation snapshot; relative links retain original path base"
+    },
+    {
+      "source": "findings/issue_03_1959_suffrage_factual_inversion/reproduction.md",
+      "candidate": "findings/submission_candidates/preserved_corrected_documentation/issue_03_1959_suffrage_factual_inversion/reproduction.md",
+      "sha256": "621ddd096b673db55b7c03c3892706fd06ba17be04a5b254ece767b10e2b45b1",
+      "preservation": "exact corrected documentation snapshot; relative links retain original path base"
+    },
+    {
+      "source": "findings/issue_04_tamil_true_false_discrimination/issue.json",
+      "candidate": "findings/submission_candidates/issue_04_candidate.json",
+      "sha256": "fa5334dee798e4ed24da5b441c44574b6accfffabf2f45f3f8e4eec44ceaddd8",
+      "preservation": "exact current corrected bytes"
+    },
+    {
+      "source": "findings/issue_04_tamil_true_false_discrimination/README.md",
+      "candidate": "findings/submission_candidates/preserved_corrected_documentation/issue_04_tamil_true_false_discrimination/README.md",
+      "sha256": "2ac9e7ed7847f225330f2be65664e64e2f93a4750baf1055db22dcb19237fe69",
+      "preservation": "exact corrected documentation snapshot; relative links retain original path base"
+    },
+    {
+      "source": "findings/issue_04_tamil_true_false_discrimination/reproduction.md",
+      "candidate": "findings/submission_candidates/preserved_corrected_documentation/issue_04_tamil_true_false_discrimination/reproduction.md",
+      "sha256": "d8f1a4f24260fa79f288dc9748f6263b3e653febbacf06846c2e6875e5c933d4",
+      "preservation": "exact corrected documentation snapshot; relative links retain original path base"
+    },
+    {
+      "source": "findings/issue_04_tamil_true_false_discrimination/translation_review_required.md",
+      "candidate": "findings/submission_candidates/preserved_corrected_documentation/issue_04_tamil_true_false_discrimination/translation_review_required.md",
+      "sha256": "3442e6178befdbd9fd41113529236274b6b0f3d116d7ad7e34e5b2dc616782b6",
+      "preservation": "exact corrected documentation snapshot; relative links retain original path base"
+    }
+  ],
+  "Apertus_API_calls": 0,
+  "note": "These are new submission-integration candidates, not historical evidence. Existing historical submission.json was not used."
+}

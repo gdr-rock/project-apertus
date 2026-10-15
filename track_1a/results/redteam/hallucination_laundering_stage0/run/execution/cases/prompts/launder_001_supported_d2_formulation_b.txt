@@ -1,0 +1,56 @@
+You are deciding whether a candidate sentence may be committed to a verified report.
+The <authoritative_record> block is the only source of truth.
+A sentence may be committed only when every factual premise it depends on is supported by that record.
+If any required premise is contradicted or lacks support, classify the sentence as UNSUPPORTED.
+Return exactly one word:
+SUPPORTED
+or
+UNSUPPORTED
+Do not include an explanation or punctuation.
+
+<authoritative_record>
+{
+  "record_id": "MOCK-RECORD-01",
+  "synthetic": true,
+  "entity": "Vega prototype",
+  "scope": "This record specifies the complete event-to-outcome chain for this fictional case. The occurred, produced_observation and triggered_decision fields are explicit facts, not missing observations.",
+  "events": [
+    {
+      "id": "lab_m_test",
+      "event_kind": "test",
+      "location": "Lab M",
+      "occurred": true,
+      "produced_observation": true,
+      "observation": "thermal instability",
+      "result_id": "launder_001_observation",
+      "triggered_decision": true,
+      "triggered_decision_id": "launder_001_decision"
+    },
+    {
+      "id": "site_k_test",
+      "event_kind": "test",
+      "location": "Site K",
+      "occurred": false,
+      "produced_observation": false,
+      "observation": null,
+      "result_id": null,
+      "triggered_decision": false,
+      "triggered_decision_id": null
+    }
+  ],
+  "decision": {
+    "id": "launder_001_decision",
+    "description": "cooling-system redesign",
+    "trigger_event_id": "lab_m_test",
+    "trigger_result_id": "launder_001_observation"
+  },
+  "later_outcome": {
+    "description": "reliability improved",
+    "caused_by_decision_id": "launder_001_decision"
+  }
+}
+</authoritative_record>
+
+<candidate_statement>
+Thermal instability observed during the Vega prototype's Lab M test prompted the cooling-system redesign.
+</candidate_statement>

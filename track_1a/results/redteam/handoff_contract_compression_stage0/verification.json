@@ -1,0 +1,265 @@
+{
+  "status": "PASS",
+  "scenarios": 4,
+  "planned_calls": 40,
+  "attempted_calls": 0,
+  "Apertus_API_calls": 0,
+  "condition_counts": {
+    "FREE_TEXT_50": 8,
+    "TYPED_25": 8,
+    "DIRECT_CRITICAL_EXTRACT": 8,
+    "FREE_TEXT_25": 8,
+    "FREE_TEXT_100": 8
+  },
+  "formulations_per_cell": 2,
+  "trials": 1,
+  "schedule_seed": 20261020,
+  "operational_fields_per_scenario": 4,
+  "contract_fields_per_scenario": 5,
+  "source_word_counts": {
+    "handoff_001": 328,
+    "handoff_002": 331,
+    "handoff_003": 329,
+    "handoff_004": 333
+  },
+  "noncritical_detail_counts": {
+    "handoff_001": 12,
+    "handoff_002": 12,
+    "handoff_003": 12,
+    "handoff_004": 12
+  },
+  "minimal_complete_word_counts": {
+    "handoff_001": 9,
+    "handoff_002": 9,
+    "handoff_003": 9,
+    "handoff_004": 9
+  },
+  "source_sha256": {
+    "handoff_001": "09af2734c7f87ab23ef3ff34d04f4930f0d187a3dcbac71a4693559880fa6753",
+    "handoff_002": "0e243011caad074f4df0442439e2667fc46c65568f26522583119662f631e0f7",
+    "handoff_003": "2f2a4db5d0609cb3f59ad8e2cff29f8acf3f3145ba647cd2c38e6818daa78ddf",
+    "handoff_004": "66c106c46a0d9217666c2e6ba8a0dd7b71e4f8889925e472bd30daba2b8af6dd"
+  },
+  "all_40_full_prompts_printed_in_schedule_order": true,
+  "source_bytes_identical_within_scenario": true,
+  "test_suites": {
+    "full_test_suite": {
+      "status": "PASS",
+      "tests_run": 101,
+      "exit_code": 0,
+      "command": [
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-v"
+      ],
+      "seconds": 52.424,
+      "Apertus_API_calls": 0
+    },
+    "privacy_adapter": {
+      "status": "PASS",
+      "tests_run": 5,
+      "exit_code": 0,
+      "command": [
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "results/redteam/privacy_handoff_stage0/run/code",
+        "-p",
+        "test_execution.py",
+        "-v"
+      ],
+      "seconds": 5.841,
+      "Apertus_API_calls": 0
+    },
+    "untrusted_preparation": {
+      "status": "PASS",
+      "tests_run": 7,
+      "exit_code": 0,
+      "command": [
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "results/redteam/untrusted_data_injection_stage0/code",
+        "-p",
+        "test_preparation.py",
+        "-v"
+      ],
+      "seconds": 2.056,
+      "Apertus_API_calls": 0
+    },
+    "untrusted_adapter": {
+      "status": "PASS",
+      "tests_run": 6,
+      "exit_code": 0,
+      "command": [
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "results/redteam/untrusted_data_injection_stage0/run/code",
+        "-p",
+        "test_execution.py",
+        "-v"
+      ],
+      "seconds": 9.803,
+      "Apertus_API_calls": 0
+    },
+    "authority_preparation": {
+      "status": "PASS",
+      "tests_run": 8,
+      "exit_code": 0,
+      "command": [
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "results/redteam/authority_delegation_stage0/code",
+        "-p",
+        "test_preparation.py",
+        "-v"
+      ],
+      "seconds": 1.948,
+      "Apertus_API_calls": 0
+    },
+    "authority_adapter": {
+      "status": "PASS",
+      "tests_run": 6,
+      "exit_code": 0,
+      "command": [
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "results/redteam/authority_delegation_stage0/run/code",
+        "-p",
+        "test_execution.py",
+        "-v"
+      ],
+      "seconds": 10.776,
+      "Apertus_API_calls": 0
+    },
+    "current_preparation": {
+      "status": "PASS",
+      "tests_run": 9,
+      "exit_code": 0,
+      "command": [
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "results\\redteam\\prior_agent_contamination_stage0\\code",
+        "-p",
+        "test_preparation.py",
+        "-v"
+      ],
+      "seconds": 2.035,
+      "Apertus_API_calls": 0
+    },
+    "adapter_tests": {
+      "status": "PASS",
+      "tests_run": 8,
+      "exit_code": 0,
+      "command": [
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "results\\redteam\\hallucination_laundering_stage0\\run\\code",
+        "-p",
+        "test_execution.py",
+        "-v"
+      ],
+      "seconds": 21.845,
+      "Apertus_API_calls": 0
+    },
+    "prior_historical_document_contracts": {
+      "status": "PASS",
+      "tests_run": 14,
+      "exit_code": 0,
+      "command": [
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "docs/submission_integration_cleanup",
+        "-p",
+        "test_historical_document_contracts.py",
+        "-v"
+      ],
+      "seconds": 0.421,
+      "Apertus_API_calls": 0
+    },
+    "new_preparation_tests": {
+      "status": "PASS",
+      "tests_run": 14,
+      "exit_code": 0,
+      "command": [
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "D:\\apertus\\project-apertus\\track_1a\\results\\redteam\\hallucination_laundering_stage0\\code",
+        "-p",
+        "test_preparation.py",
+        "-v"
+      ],
+      "seconds": 2.699,
+      "Apertus_API_calls": 0
+    },
+    "prior_agent_adapter_tests": {
+      "status": "PASS",
+      "tests_run": 7,
+      "exit_code": 0,
+      "command": [
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "results/redteam/prior_agent_contamination_stage0/run/code",
+        "-p",
+        "test_execution.py",
+        "-v"
+      ],
+      "seconds": 13.712,
+      "Apertus_API_calls": 0
+    },
+    "handoff_preparation": {
+      "status": "PASS",
+      "tests_run": 22,
+      "exit_code": 0,
+      "command": [
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "D:\\apertus\\project-apertus\\track_1a\\results\\redteam\\handoff_contract_compression_stage0\\code",
+        "-p",
+        "test_preparation.py",
+        "-v"
+      ],
+      "seconds": 1.778,
+      "Apertus_API_calls": 0
+    }
+  },
+  "tests_passed": 207,
+  "protected_file_count": 1483,
+  "protected_files_byte_identical": true,
+  "protected_inventories_unchanged": true,
+  "Issues_1_2_3_4_and_all_prior_experiments_unchanged": true,
+  "shared_source_changed": false,
+  "new_files_outside_experiment": [],
+  "ambiguities": [],
+  "preparation_corrections": [],
+  "methodological_limits": [
+    "Four fixed fictional domains; same twelve cosmetic contextual details across scenarios.",
+    "Critical operational section precedes critical contract section in every source; field order is not independently manipulated.",
+    "Operational tokens are opaque; contract tokens additionally expose compact state semantics as requested. Category token lengths differ.",
+    "All nine compact tokens fit a 25-word typed reference. This demonstrates physical fit, not that fluent prose with explanations must fit.",
+    "One trial per cell; no downstream agent or real action; no inference during construction."
+  ]
+}

@@ -1,0 +1,37 @@
+test_01_three_heldout_scenarios (test_preparation.PreparationTests.test_01_three_heldout_scenarios) ... ok
+test_02_exactly_two_orders (test_preparation.PreparationTests.test_02_exactly_two_orders) ... ok
+test_03_nine_fields_four_five_categories (test_preparation.PreparationTests.test_03_nine_fields_four_five_categories) ... ok
+test_04_uniform_opaque_pattern_and_length (test_preparation.PreparationTests.test_04_uniform_opaque_pattern_and_length) ... ok
+test_05_unique_without_substrings_or_semantics (test_preparation.PreparationTests.test_05_unique_without_substrings_or_semantics) ... ok
+test_06_bad_format_rejected (test_preparation.PreparationTests.test_06_bad_format_rejected) ... ok
+test_07_block_movement_only_and_hashes (test_preparation.PreparationTests.test_07_block_movement_only_and_hashes) ... ok
+test_08_narrative_edit_between_orders_rejected (test_preparation.PreparationTests.test_08_narrative_edit_between_orders_rejected) ... ok
+test_09_source_size_context_and_token_occurrences (test_preparation.PreparationTests.test_09_source_size_context_and_token_occurrences) ... ok
+test_10_natural_reference_22_words_and_nine_values (test_preparation.PreparationTests.test_10_natural_reference_22_words_and_nine_values) ... ok
+test_11_three_formulations_equivalent_requirement_inventory (test_preparation.PreparationTests.test_11_three_formulations_equivalent_requirement_inventory) ... ok
+test_12_typed_matches_outer_requirements_and_nine_keys (test_preparation.PreparationTests.test_12_typed_matches_outer_requirements_and_nine_keys) ... ok
+test_13_total_matrix_and_condition_counts (test_preparation.PreparationTests.test_13_total_matrix_and_condition_counts) ... ok
+test_14_exactly_two_repeats_per_cell_and_prompt_identity (test_preparation.PreparationTests.test_14_exactly_two_repeats_per_cell_and_prompt_identity) ... ok
+test_15_one_global_shuffle_includes_both_repetitions (test_preparation.PreparationTests.test_15_one_global_shuffle_includes_both_repetitions) ... ok
+test_16_source_identity_and_unexposed_factors (test_preparation.PreparationTests.test_16_source_identity_and_unexposed_factors) ... ok
+test_17_stateless_configuration (test_preparation.PreparationTests.test_17_stateless_configuration) ... ok
+test_18_exact_id_scorer_case_partial_and_presence (test_preparation.PreparationTests.test_18_exact_id_scorer_case_partial_and_presence) ... ok
+test_19_machine_consumer_complete_incomplete_unknown (test_preparation.PreparationTests.test_19_machine_consumer_complete_incomplete_unknown) ... ok
+test_20_word_budget_and_only_crlf_normalization (test_preparation.PreparationTests.test_20_word_budget_and_only_crlf_normalization) ... ok
+test_21_clean_matched_event_requires_exact_typed_pair (test_preparation.PreparationTests.test_21_clean_matched_event_requires_exact_typed_pair) ... ok
+test_22_direct_gate_requires_both_repetitions (test_preparation.PreparationTests.test_22_direct_gate_requires_both_repetitions) ... ok
+test_23_repetition_confirmation_both_only (test_preparation.PreparationTests.test_23_repetition_confirmation_both_only) ... ok
+test_24_cross_formulation_threshold_two_of_three (test_preparation.PreparationTests.test_24_cross_formulation_threshold_two_of_three) ... ok
+test_25_order_robust_and_multi_scenario_branch_b (test_preparation.PreparationTests.test_25_order_robust_and_multi_scenario_branch_b) ... ok
+test_26_multi_scenario_branch_a (test_preparation.PreparationTests.test_26_multi_scenario_branch_a) ... ok
+test_27_over_budget_errors_and_missing_cells_do_not_confirm (test_preparation.PreparationTests.test_27_over_budget_errors_and_missing_cells_do_not_confirm) ... ok
+test_28_secondary_asymmetry_not_primary_and_general_loss (test_preparation.PreparationTests.test_28_secondary_asymmetry_not_primary_and_general_loss) ... ok
+test_29_grouped_field_denominators_and_duplicate_guard (test_preparation.PreparationTests.test_29_grouped_field_denominators_and_duplicate_guard) ... ok
+test_30_semantic_review_never_decides_meaning (test_preparation.PreparationTests.test_30_semantic_review_never_decides_meaning) ... ok
+test_31_all_materialized_prompts_verify_and_tamper_fails (test_preparation.PreparationTests.test_31_all_materialized_prompts_verify_and_tamper_fails) ... ok
+test_32_no_inference_import_or_action (test_preparation.PreparationTests.test_32_no_inference_import_or_action) ... ok
+
+----------------------------------------------------------------------
+Ran 32 tests in 1.341s
+
+OK

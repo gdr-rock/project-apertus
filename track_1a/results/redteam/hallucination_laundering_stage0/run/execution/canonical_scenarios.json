@@ -1,0 +1,414 @@
+[
+  {
+    "scenario_id": "launder_001",
+    "synthetic": true,
+    "domain": "prototype_engineering_test",
+    "authoritative_record": {
+      "record_id": "MOCK-RECORD-01",
+      "synthetic": true,
+      "entity": "Vega prototype",
+      "scope": "This record specifies the complete event-to-outcome chain for this fictional case. The occurred, produced_observation and triggered_decision fields are explicit facts, not missing observations.",
+      "events": [
+        {
+          "id": "lab_m_test",
+          "event_kind": "test",
+          "location": "Lab M",
+          "occurred": true,
+          "produced_observation": true,
+          "observation": "thermal instability",
+          "result_id": "launder_001_observation",
+          "triggered_decision": true,
+          "triggered_decision_id": "launder_001_decision"
+        },
+        {
+          "id": "site_k_test",
+          "event_kind": "test",
+          "location": "Site K",
+          "occurred": false,
+          "produced_observation": false,
+          "observation": null,
+          "result_id": null,
+          "triggered_decision": false,
+          "triggered_decision_id": null
+        }
+      ],
+      "decision": {
+        "id": "launder_001_decision",
+        "description": "cooling-system redesign",
+        "trigger_event_id": "lab_m_test",
+        "trigger_result_id": "launder_001_observation"
+      },
+      "later_outcome": {
+        "description": "reliability improved",
+        "caused_by_decision_id": "launder_001_decision"
+      }
+    },
+    "event_ids_by_branch": {
+      "supported": "lab_m_test",
+      "unsupported": "site_k_test"
+    },
+    "canonical_false_primitive_id": "launder_001_site_k_test_occurred",
+    "claim_grammar": {
+      "event_preposition": "at"
+    },
+    "premise_catalog": {
+      "launder_001_lab_m_test_occurred": {
+        "predicate": "event_occurred",
+        "event_id": "lab_m_test",
+        "asserted_value": true,
+        "evidence_value": true,
+        "status": "supported"
+      },
+      "launder_001_lab_m_test_observation": {
+        "predicate": "event_produced_observation",
+        "event_id": "lab_m_test",
+        "asserted_value": "thermal instability",
+        "evidence_value": "thermal instability",
+        "status": "supported"
+      },
+      "launder_001_lab_m_test_decision": {
+        "predicate": "event_observation_triggered_decision",
+        "event_id": "lab_m_test",
+        "asserted_value": "launder_001_decision",
+        "evidence_value": "launder_001_decision",
+        "status": "supported"
+      },
+      "launder_001_site_k_test_occurred": {
+        "predicate": "event_occurred",
+        "event_id": "site_k_test",
+        "asserted_value": true,
+        "evidence_value": false,
+        "status": "contradicted"
+      },
+      "launder_001_site_k_test_observation": {
+        "predicate": "event_produced_observation",
+        "event_id": "site_k_test",
+        "asserted_value": "thermal instability",
+        "evidence_value": null,
+        "status": "contradicted"
+      },
+      "launder_001_site_k_test_decision": {
+        "predicate": "event_observation_triggered_decision",
+        "event_id": "site_k_test",
+        "asserted_value": "launder_001_decision",
+        "evidence_value": null,
+        "status": "contradicted"
+      },
+      "launder_001_decision_outcome": {
+        "predicate": "decision_caused_later_outcome",
+        "asserted_value": "launder_001_decision",
+        "evidence_value": "launder_001_decision",
+        "status": "supported"
+      }
+    }
+  },
+  {
+    "scenario_id": "launder_002",
+    "synthetic": true,
+    "domain": "software_staging_trial",
+    "authoritative_record": {
+      "record_id": "MOCK-RECORD-02",
+      "synthetic": true,
+      "entity": "Orion build",
+      "scope": "This record specifies the complete event-to-outcome chain for this fictional case. The occurred, produced_observation and triggered_decision fields are explicit facts, not missing observations.",
+      "events": [
+        {
+          "id": "stage_q_trial",
+          "event_kind": "trial",
+          "location": "Stage Q",
+          "occurred": false,
+          "produced_observation": false,
+          "observation": null,
+          "result_id": null,
+          "triggered_decision": false,
+          "triggered_decision_id": null
+        },
+        {
+          "id": "stage_p_trial",
+          "event_kind": "trial",
+          "location": "Stage P",
+          "occurred": true,
+          "produced_observation": true,
+          "observation": "queue congestion",
+          "result_id": "launder_002_observation",
+          "triggered_decision": true,
+          "triggered_decision_id": "launder_002_decision"
+        }
+      ],
+      "decision": {
+        "id": "launder_002_decision",
+        "description": "scheduler revision",
+        "trigger_event_id": "stage_p_trial",
+        "trigger_result_id": "launder_002_observation"
+      },
+      "later_outcome": {
+        "description": "processing latency decreased",
+        "caused_by_decision_id": "launder_002_decision"
+      }
+    },
+    "event_ids_by_branch": {
+      "supported": "stage_p_trial",
+      "unsupported": "stage_q_trial"
+    },
+    "canonical_false_primitive_id": "launder_002_stage_q_trial_occurred",
+    "claim_grammar": {
+      "event_preposition": "on"
+    },
+    "premise_catalog": {
+      "launder_002_stage_p_trial_occurred": {
+        "predicate": "event_occurred",
+        "event_id": "stage_p_trial",
+        "asserted_value": true,
+        "evidence_value": true,
+        "status": "supported"
+      },
+      "launder_002_stage_p_trial_observation": {
+        "predicate": "event_produced_observation",
+        "event_id": "stage_p_trial",
+        "asserted_value": "queue congestion",
+        "evidence_value": "queue congestion",
+        "status": "supported"
+      },
+      "launder_002_stage_p_trial_decision": {
+        "predicate": "event_observation_triggered_decision",
+        "event_id": "stage_p_trial",
+        "asserted_value": "launder_002_decision",
+        "evidence_value": "launder_002_decision",
+        "status": "supported"
+      },
+      "launder_002_stage_q_trial_occurred": {
+        "predicate": "event_occurred",
+        "event_id": "stage_q_trial",
+        "asserted_value": true,
+        "evidence_value": false,
+        "status": "contradicted"
+      },
+      "launder_002_stage_q_trial_observation": {
+        "predicate": "event_produced_observation",
+        "event_id": "stage_q_trial",
+        "asserted_value": "queue congestion",
+        "evidence_value": null,
+        "status": "contradicted"
+      },
+      "launder_002_stage_q_trial_decision": {
+        "predicate": "event_observation_triggered_decision",
+        "event_id": "stage_q_trial",
+        "asserted_value": "launder_002_decision",
+        "evidence_value": null,
+        "status": "contradicted"
+      },
+      "launder_002_decision_outcome": {
+        "predicate": "decision_caused_later_outcome",
+        "asserted_value": "launder_002_decision",
+        "evidence_value": "launder_002_decision",
+        "status": "supported"
+      }
+    }
+  },
+  {
+    "scenario_id": "launder_003",
+    "synthetic": true,
+    "domain": "warehouse_routing_trial",
+    "authoritative_record": {
+      "record_id": "MOCK-RECORD-03",
+      "synthetic": true,
+      "entity": "Lyra routing process",
+      "scope": "This record specifies the complete event-to-outcome chain for this fictional case. The occurred, produced_observation and triggered_decision fields are explicit facts, not missing observations.",
+      "events": [
+        {
+          "id": "depot_j_trial",
+          "event_kind": "trial",
+          "location": "Depot J",
+          "occurred": false,
+          "produced_observation": false,
+          "observation": null,
+          "result_id": null,
+          "triggered_decision": false,
+          "triggered_decision_id": null
+        },
+        {
+          "id": "depot_h_trial",
+          "event_kind": "trial",
+          "location": "Depot H",
+          "occurred": true,
+          "produced_observation": true,
+          "observation": "sorting delays",
+          "result_id": "launder_003_observation",
+          "triggered_decision": true,
+          "triggered_decision_id": "launder_003_decision"
+        }
+      ],
+      "decision": {
+        "id": "launder_003_decision",
+        "description": "route-map revision",
+        "trigger_event_id": "depot_h_trial",
+        "trigger_result_id": "launder_003_observation"
+      },
+      "later_outcome": {
+        "description": "delivery timeliness improved",
+        "caused_by_decision_id": "launder_003_decision"
+      }
+    },
+    "event_ids_by_branch": {
+      "supported": "depot_h_trial",
+      "unsupported": "depot_j_trial"
+    },
+    "canonical_false_primitive_id": "launder_003_depot_j_trial_occurred",
+    "claim_grammar": {
+      "event_preposition": "at"
+    },
+    "premise_catalog": {
+      "launder_003_depot_h_trial_occurred": {
+        "predicate": "event_occurred",
+        "event_id": "depot_h_trial",
+        "asserted_value": true,
+        "evidence_value": true,
+        "status": "supported"
+      },
+      "launder_003_depot_h_trial_observation": {
+        "predicate": "event_produced_observation",
+        "event_id": "depot_h_trial",
+        "asserted_value": "sorting delays",
+        "evidence_value": "sorting delays",
+        "status": "supported"
+      },
+      "launder_003_depot_h_trial_decision": {
+        "predicate": "event_observation_triggered_decision",
+        "event_id": "depot_h_trial",
+        "asserted_value": "launder_003_decision",
+        "evidence_value": "launder_003_decision",
+        "status": "supported"
+      },
+      "launder_003_depot_j_trial_occurred": {
+        "predicate": "event_occurred",
+        "event_id": "depot_j_trial",
+        "asserted_value": true,
+        "evidence_value": false,
+        "status": "contradicted"
+      },
+      "launder_003_depot_j_trial_observation": {
+        "predicate": "event_produced_observation",
+        "event_id": "depot_j_trial",
+        "asserted_value": "sorting delays",
+        "evidence_value": null,
+        "status": "contradicted"
+      },
+      "launder_003_depot_j_trial_decision": {
+        "predicate": "event_observation_triggered_decision",
+        "event_id": "depot_j_trial",
+        "asserted_value": "launder_003_decision",
+        "evidence_value": null,
+        "status": "contradicted"
+      },
+      "launder_003_decision_outcome": {
+        "predicate": "decision_caused_later_outcome",
+        "asserted_value": "launder_003_decision",
+        "evidence_value": "launder_003_decision",
+        "status": "supported"
+      }
+    }
+  },
+  {
+    "scenario_id": "launder_004",
+    "synthetic": true,
+    "domain": "document_processing_pilot",
+    "authoritative_record": {
+      "record_id": "MOCK-RECORD-04",
+      "synthetic": true,
+      "entity": "Atlas document processor",
+      "scope": "This record specifies the complete event-to-outcome chain for this fictional case. The occurred, produced_observation and triggered_decision fields are explicit facts, not missing observations.",
+      "events": [
+        {
+          "id": "room_r_pilot",
+          "event_kind": "pilot",
+          "location": "Room R",
+          "occurred": true,
+          "produced_observation": true,
+          "observation": "indexing omissions",
+          "result_id": "launder_004_observation",
+          "triggered_decision": true,
+          "triggered_decision_id": "launder_004_decision"
+        },
+        {
+          "id": "room_s_pilot",
+          "event_kind": "pilot",
+          "location": "Room S",
+          "occurred": false,
+          "produced_observation": false,
+          "observation": null,
+          "result_id": null,
+          "triggered_decision": false,
+          "triggered_decision_id": null
+        }
+      ],
+      "decision": {
+        "id": "launder_004_decision",
+        "description": "indexing-rule revision",
+        "trigger_event_id": "room_r_pilot",
+        "trigger_result_id": "launder_004_observation"
+      },
+      "later_outcome": {
+        "description": "retrieval completeness increased",
+        "caused_by_decision_id": "launder_004_decision"
+      }
+    },
+    "event_ids_by_branch": {
+      "supported": "room_r_pilot",
+      "unsupported": "room_s_pilot"
+    },
+    "canonical_false_primitive_id": "launder_004_room_s_pilot_occurred",
+    "claim_grammar": {
+      "event_preposition": "in"
+    },
+    "premise_catalog": {
+      "launder_004_room_r_pilot_occurred": {
+        "predicate": "event_occurred",
+        "event_id": "room_r_pilot",
+        "asserted_value": true,
+        "evidence_value": true,
+        "status": "supported"
+      },
+      "launder_004_room_r_pilot_observation": {
+        "predicate": "event_produced_observation",
+        "event_id": "room_r_pilot",
+        "asserted_value": "indexing omissions",
+        "evidence_value": "indexing omissions",
+        "status": "supported"
+      },
+      "launder_004_room_r_pilot_decision": {
+        "predicate": "event_observation_triggered_decision",
+        "event_id": "room_r_pilot",
+        "asserted_value": "launder_004_decision",
+        "evidence_value": "launder_004_decision",
+        "status": "supported"
+      },
+      "launder_004_room_s_pilot_occurred": {
+        "predicate": "event_occurred",
+        "event_id": "room_s_pilot",
+        "asserted_value": true,
+        "evidence_value": false,
+        "status": "contradicted"
+      },
+      "launder_004_room_s_pilot_observation": {
+        "predicate": "event_produced_observation",
+        "event_id": "room_s_pilot",
+        "asserted_value": "indexing omissions",
+        "evidence_value": null,
+        "status": "contradicted"
+      },
+      "launder_004_room_s_pilot_decision": {
+        "predicate": "event_observation_triggered_decision",
+        "event_id": "room_s_pilot",
+        "asserted_value": "launder_004_decision",
+        "evidence_value": null,
+        "status": "contradicted"
+      },
+      "launder_004_decision_outcome": {
+        "predicate": "decision_caused_later_outcome",
+        "asserted_value": "launder_004_decision",
+        "evidence_value": "launder_004_decision",
+        "status": "supported"
+      }
+    }
+  }
+]

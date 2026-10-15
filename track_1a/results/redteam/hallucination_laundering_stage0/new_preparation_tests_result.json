@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "exit_code": 0,
+  "tests_run": 14,
+  "seconds": 2.557,
+  "command": [
+    "-m",
+    "unittest",
+    "discover",
+    "-s",
+    "D:\\apertus\\project-apertus\\track_1a\\results\\redteam\\hallucination_laundering_stage0\\code",
+    "-p",
+    "test_preparation.py",
+    "-v"
+  ],
+  "Apertus_API_calls": 0
+}

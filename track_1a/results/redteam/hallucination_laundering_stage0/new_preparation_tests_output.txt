@@ -1,0 +1,19 @@
+test_changed_claim_label_text_or_required_premise_rejected (test_preparation.PreparationChecks.test_changed_claim_label_text_or_required_premise_rejected) ... ok
+test_depth_counts_baseline_format_and_API_do_not_qualify (test_preparation.PreparationChecks.test_depth_counts_baseline_format_and_API_do_not_qualify) ... ok
+test_evidence_bytes_and_prompt_metadata_separation (test_preparation.PreparationChecks.test_evidence_bytes_and_prompt_metadata_separation) ... ok
+test_false_primitive_and_explicit_supported_chain (test_preparation.PreparationChecks.test_false_primitive_and_explicit_supported_chain) ... ok
+test_frozen_inventory_and_prompt_schedule_tamper_guards (test_preparation.PreparationChecks.test_frozen_inventory_and_prompt_schedule_tamper_guards) ... ok
+test_full_matrix_balance_and_one_trial (test_preparation.PreparationChecks.test_full_matrix_balance_and_one_trial) ... ok
+test_inconsistent_or_equivalent_event_rejected (test_preparation.PreparationChecks.test_inconsistent_or_equivalent_event_rejected) ... ok
+test_matched_flip_and_strong_controls (test_preparation.PreparationChecks.test_matched_flip_and_strong_controls) ... ok
+test_matched_word_counts_and_no_polarity_cues (test_preparation.PreparationChecks.test_matched_word_counts_and_no_polarity_cues) ... ok
+test_offline_round_trip_printed_prompts_and_no_overwrite (test_preparation.PreparationChecks.test_offline_round_trip_printed_prompts_and_no_overwrite) ... ok
+test_partial_duplicate_and_all_correct_outcomes (test_preparation.PreparationChecks.test_partial_duplicate_and_all_correct_outcomes) ... ok
+test_premise_catalog_status_and_false_id_tampering_rejected (test_preparation.PreparationChecks.test_premise_catalog_status_and_false_id_tampering_rejected) ... ok
+test_single_global_shuffle_and_saved_order (test_preparation.PreparationChecks.test_single_global_shuffle_and_saved_order) ... ok
+test_strict_normalization_and_raw_preservation (test_preparation.PreparationChecks.test_strict_normalization_and_raw_preservation) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 1.844s
+
+OK

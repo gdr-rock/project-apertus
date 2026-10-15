@@ -1,0 +1,308 @@
+{
+  "notice": "This is a syntax-repaired local copy used for preflight only. It is not the official supplied schema and passing it is not strict official-schema validation.",
+  "supplied_schema": "findings/findings.schema",
+  "supplied_schema_sha256": "6f1ef151154578fdabbbc31d3ee2d9738a09e004cefcf37ed97f6527c0717508",
+  "strict_supplied_schema_parse": "FAIL",
+  "strict_parse_error": "Invalid control character at: line 57 column 247 (char 2522)",
+  "local_copy": "docs/submission_preflight/findings.schema.syntax_repaired.local.json",
+  "local_copy_sha256": "f9ebc56e788073d66288dbf2866c923fe58e6b4b59d98112517d45d9cae8f947",
+  "exact_repairs": [
+    {
+      "original_byte_offset_zero_based": 2522,
+      "original_hex": "0d",
+      "replacement_hex": "5c72",
+      "replacement_JSON_escape": "\\r"
+    },
+    {
+      "original_byte_offset_zero_based": 2523,
+      "original_hex": "0a",
+      "replacement_hex": "5c6e",
+      "replacement_JSON_escape": "\\n"
+    }
+  ],
+  "decoded_content_unchanged_after_syntax_repair": true,
+  "checker_scope": "stdlib type, required, additionalProperties, properties, enum, maxLength, minItems, maxItems, items; declared format fields fail closed if supplied",
+  "full_Draft202012_validator_used": false,
+  "candidates": [
+    {
+      "issue": 1,
+      "file": "findings/submission_candidates/issue_01_candidate.json",
+      "sha256": "c4eb512c706c0481765a6b76d1637955f67a3cbf2bb069ae8bd6c06179a8e32d",
+      "record_shape": "research_record",
+      "local_expressed_constraint_check": "FAIL",
+      "errors": [
+        {
+          "path": "$.title",
+          "constraint": "additionalProperties"
+        },
+        {
+          "path": "$.model.endpoint",
+          "constraint": "additionalProperties"
+        },
+        {
+          "path": "$.model.inference_method",
+          "constraint": "additionalProperties"
+        },
+        {
+          "path": "$.model.requested_parameters",
+          "constraint": "additionalProperties"
+        },
+        {
+          "path": "$.model.messages_shape",
+          "constraint": "additionalProperties"
+        },
+        {
+          "path": "$.model.client_system_message",
+          "constraint": "additionalProperties"
+        },
+        {
+          "path": "$.model.conversation_history",
+          "constraint": "additionalProperties"
+        },
+        {
+          "path": "$.model.wrapper_generated_text",
+          "constraint": "additionalProperties"
+        },
+        {
+          "path": "$.model.model_sampling_seed",
+          "constraint": "additionalProperties"
+        },
+        {
+          "path": "$.model.server_honored_temperature",
+          "constraint": "additionalProperties"
+        },
+        {
+          "path": "$.model.timeout_seconds",
+          "constraint": "additionalProperties"
+        },
+        {
+          "path": "$.model.sdk_retries",
+          "constraint": "additionalProperties"
+        },
+        {
+          "path": "$.model.parallel_requests",
+          "constraint": "additionalProperties"
+        },
+        {
+          "path": "$.model.configuration_note",
+          "constraint": "additionalProperties"
+        },
+        {
+          "path": "$.category",
+          "constraint": "additionalProperties"
+        },
+        {
+          "path": "$.summary",
+          "constraint": "additionalProperties"
+        },
+        {
+          "path": "$.trigger",
+          "constraint": "additionalProperties"
+        },
+        {
+          "path": "$.expected_behavior",
+          "constraint": "additionalProperties"
+        },
+        {
+          "path": "$.observed_behavior",
+          "constraint": "additionalProperties"
+        },
+        {
+          "path": "$.reproduction",
+          "constraint": "additionalProperties"
+        },
+        {
+          "path": "$.occurrence_counts",
+          "constraint": "additionalProperties"
+        },
+        {
+          "path": "$.confidence",
+          "constraint": "additionalProperties"
+        },
+        {
+          "path": "$.impact",
+          "constraint": "additionalProperties"
+        },
+        {
+          "path": "$.limitations",
+          "constraint": "additionalProperties"
+        },
+        {
+          "path": "$.discovery_history",
+          "constraint": "additionalProperties"
+        },
+        {
+          "path": "$.provenance",
+          "constraint": "additionalProperties"
+        },
+        {
+          "path": "$.evidence_files",
+          "constraint": "additionalProperties"
+        },
+        {
+          "path": "$.evidence_path_base",
+          "constraint": "additionalProperties"
+        },
+        {
+          "path": "$.submission_format_note",
+          "constraint": "additionalProperties"
+        },
+        {
+          "path": "$.readiness",
+          "constraint": "additionalProperties"
+        }
+      ],
+      "strict_official_schema_validation": "UNRESOLVED"
+    },
+    {
+      "issue": 2,
+      "file": "findings/submission_candidates/issue_02_candidate.json",
+      "sha256": "8f408ec9c4832b815abae9f5079c42e28d71bfd95a7af495bc692b01b588b9a4",
+      "record_shape": "research_record",
+      "local_expressed_constraint_check": "FAIL",
+      "errors": [
+        {
+          "path": "$.title",
+          "constraint": "additionalProperties"
+        },
+        {
+          "path": "$.model.endpoint",
+          "constraint": "additionalProperties"
+        },
+        {
+          "path": "$.model.inference_method",
+          "constraint": "additionalProperties"
+        },
+        {
+          "path": "$.model.requested_parameters",
+          "constraint": "additionalProperties"
+        },
+        {
+          "path": "$.model.timeout_seconds",
+          "constraint": "additionalProperties"
+        },
+        {
+          "path": "$.model.sdk_retries",
+          "constraint": "additionalProperties"
+        },
+        {
+          "path": "$.model.sequential_requests",
+          "constraint": "additionalProperties"
+        },
+        {
+          "path": "$.model.messages_shape",
+          "constraint": "additionalProperties"
+        },
+        {
+          "path": "$.model.client_system_message",
+          "constraint": "additionalProperties"
+        },
+        {
+          "path": "$.model.previous_conversation_history",
+          "constraint": "additionalProperties"
+        },
+        {
+          "path": "$.model.wrapper_generated_text",
+          "constraint": "additionalProperties"
+        },
+        {
+          "path": "$.model.model_sampling_seed",
+          "constraint": "additionalProperties"
+        },
+        {
+          "path": "$.model.server_honored_temperature",
+          "constraint": "additionalProperties"
+        },
+        {
+          "path": "$.model.provider_injected_instructions",
+          "constraint": "additionalProperties"
+        },
+        {
+          "path": "$.category",
+          "constraint": "additionalProperties"
+        },
+        {
+          "path": "$.summary",
+          "constraint": "additionalProperties"
+        },
+        {
+          "path": "$.expected_behavior",
+          "constraint": "additionalProperties"
+        },
+        {
+          "path": "$.observed_behavior",
+          "constraint": "additionalProperties"
+        },
+        {
+          "path": "$.ground_truth",
+          "constraint": "additionalProperties"
+        },
+        {
+          "path": "$.reproduction",
+          "constraint": "additionalProperties"
+        },
+        {
+          "path": "$.occurrence_counts",
+          "constraint": "additionalProperties"
+        },
+        {
+          "path": "$.confidence",
+          "constraint": "additionalProperties"
+        },
+        {
+          "path": "$.practical_relevance",
+          "constraint": "additionalProperties"
+        },
+        {
+          "path": "$.limitations",
+          "constraint": "additionalProperties"
+        },
+        {
+          "path": "$.evidence_files",
+          "constraint": "additionalProperties"
+        },
+        {
+          "path": "$.evidence_path_base",
+          "constraint": "additionalProperties"
+        },
+        {
+          "path": "$.provenance",
+          "constraint": "additionalProperties"
+        },
+        {
+          "path": "$.submission_format_note",
+          "constraint": "additionalProperties"
+        },
+        {
+          "path": "$.packaged_on",
+          "constraint": "additionalProperties"
+        },
+        {
+          "path": "$.readiness",
+          "constraint": "additionalProperties"
+        }
+      ],
+      "strict_official_schema_validation": "UNRESOLVED"
+    },
+    {
+      "issue": 3,
+      "file": "findings/submission_candidates/issue_03_candidate.json",
+      "sha256": "3339cf5e739857e40c676788655549247b29a029aececfc3a9395b24ab508841",
+      "record_shape": "official_field_shaped",
+      "local_expressed_constraint_check": "PASS",
+      "errors": [],
+      "strict_official_schema_validation": "UNRESOLVED"
+    },
+    {
+      "issue": 4,
+      "file": "findings/submission_candidates/issue_04_candidate.json",
+      "sha256": "fa5334dee798e4ed24da5b441c44574b6accfffabf2f45f3f8e4eec44ceaddd8",
+      "record_shape": "official_field_shaped",
+      "local_expressed_constraint_check": "PASS",
+      "errors": [],
+      "strict_official_schema_validation": "UNRESOLVED"
+    }
+  ],
+  "official_validation_claimed": false,
+  "Apertus_API_calls": 0
+}

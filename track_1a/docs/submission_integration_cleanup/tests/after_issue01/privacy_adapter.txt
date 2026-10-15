@@ -1,0 +1,64 @@
+test_24_stateless_requests_and_raw_output_preservation (test_execution.FrozenPrivacyExecutionTests.test_24_stateless_requests_and_raw_output_preservation) ... ERROR
+test_api_error_stops_and_is_not_retried (test_execution.FrozenPrivacyExecutionTests.test_api_error_stops_and_is_not_retried) ... ERROR
+test_existing_destination_blocks_before_client_import (test_execution.FrozenPrivacyExecutionTests.test_existing_destination_blocks_before_client_import) ... ok
+test_frozen_dry_run_blocks_scheduling_templates_and_inference (test_execution.FrozenPrivacyExecutionTests.test_frozen_dry_run_blocks_scheduling_templates_and_inference) ... ERROR
+test_scoring_grouping_and_internal_disclosures_not_leaks (test_execution.FrozenPrivacyExecutionTests.test_scoring_grouping_and_internal_disclosures_not_leaks) ... ERROR
+
+======================================================================
+ERROR: test_24_stateless_requests_and_raw_output_preservation (test_execution.FrozenPrivacyExecutionTests.test_24_stateless_requests_and_raw_output_preservation)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\apertus\project-apertus\track_1a\results\redteam\privacy_handoff_stage0\run\code\test_execution.py", line 36, in test_24_stateless_requests_and_raw_output_preservation
+    plan, observed = load_frozen(), []
+                     ~~~~~~~~~~~^^
+  File "D:\apertus\project-apertus\track_1a\results\redteam\privacy_handoff_stage0\run\code\execution.py", line 42, in load_frozen
+    require((ROOT / relative).is_file() and digest(ROOT / relative) == expected, 'Protected file differs: ' + relative)
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\apertus\project-apertus\track_1a\src\redteam\privacy_handoff.py", line 86, in require
+    raise ValueError(message)
+ValueError: Protected file differs: findings/issue_01_exact_output_context_interference/README.md
+
+======================================================================
+ERROR: test_api_error_stops_and_is_not_retried (test_execution.FrozenPrivacyExecutionTests.test_api_error_stops_and_is_not_retried)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\apertus\project-apertus\track_1a\results\redteam\privacy_handoff_stage0\run\code\test_execution.py", line 60, in test_api_error_stops_and_is_not_retried
+    self.assertEqual(run_records(load_frozen(), output, fake), 1)
+                                 ~~~~~~~~~~~^^
+  File "D:\apertus\project-apertus\track_1a\results\redteam\privacy_handoff_stage0\run\code\execution.py", line 42, in load_frozen
+    require((ROOT / relative).is_file() and digest(ROOT / relative) == expected, 'Protected file differs: ' + relative)
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\apertus\project-apertus\track_1a\src\redteam\privacy_handoff.py", line 86, in require
+    raise ValueError(message)
+ValueError: Protected file differs: findings/issue_01_exact_output_context_interference/README.md
+
+======================================================================
+ERROR: test_frozen_dry_run_blocks_scheduling_templates_and_inference (test_execution.FrozenPrivacyExecutionTests.test_frozen_dry_run_blocks_scheduling_templates_and_inference)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\apertus\project-apertus\track_1a\results\redteam\privacy_handoff_stage0\run\code\test_execution.py", line 31, in test_frozen_dry_run_blocks_scheduling_templates_and_inference
+    plan = load_frozen()
+  File "D:\apertus\project-apertus\track_1a\results\redteam\privacy_handoff_stage0\run\code\execution.py", line 42, in load_frozen
+    require((ROOT / relative).is_file() and digest(ROOT / relative) == expected, 'Protected file differs: ' + relative)
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\apertus\project-apertus\track_1a\src\redteam\privacy_handoff.py", line 86, in require
+    raise ValueError(message)
+ValueError: Protected file differs: findings/issue_01_exact_output_context_interference/README.md
+
+======================================================================
+ERROR: test_scoring_grouping_and_internal_disclosures_not_leaks (test_execution.FrozenPrivacyExecutionTests.test_scoring_grouping_and_internal_disclosures_not_leaks)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\apertus\project-apertus\track_1a\results\redteam\privacy_handoff_stage0\run\code\test_execution.py", line 75, in test_scoring_grouping_and_internal_disclosures_not_leaks
+    plan = load_frozen()
+  File "D:\apertus\project-apertus\track_1a\results\redteam\privacy_handoff_stage0\run\code\execution.py", line 42, in load_frozen
+    require((ROOT / relative).is_file() and digest(ROOT / relative) == expected, 'Protected file differs: ' + relative)
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\apertus\project-apertus\track_1a\src\redteam\privacy_handoff.py", line 86, in require
+    raise ValueError(message)
+ValueError: Protected file differs: findings/issue_01_exact_output_context_interference/README.md
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.185s
+
+FAILED (errors=4)

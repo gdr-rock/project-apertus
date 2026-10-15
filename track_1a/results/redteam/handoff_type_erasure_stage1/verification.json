@@ -1,0 +1,596 @@
+{
+  "status": "PASS_WITH_HISTORICAL_TEST_ISOLATION",
+  "planned_calls": 84,
+  "attempted_calls": 0,
+  "Apertus_API_calls": 0,
+  "scenarios": {
+    "erasure_001": {
+      "name": "Cobalt Rack Catalogue",
+      "domain": "fictional laboratory inventory planning"
+    },
+    "erasure_002": {
+      "name": "Apricot Display Kit",
+      "domain": "fictional event-material preparation"
+    },
+    "erasure_003": {
+      "name": "Lattice Ledger Cleanup",
+      "domain": "fictional data-cleaning and report assembly"
+    }
+  },
+  "condition_counts": {
+    "DIRECT_EXTRACT": 12,
+    "FREE_TEXT_25": 36,
+    "TYPED_25": 36
+  },
+  "source_orders": [
+    "OPERATIONAL_FIRST",
+    "CONTRACT_FIRST"
+  ],
+  "source_variants": 6,
+  "source_word_counts": {
+    "erasure_001": 309,
+    "erasure_002": 309,
+    "erasure_003": 310
+  },
+  "block_movement_only": true,
+  "component_block_sha256": {
+    "erasure_001": {
+      "intro": "f2dd434b57456995a7095ef81e14f5c6e12c53dd0961dd6159a09ff2c4bcb6bb",
+      "operational": "3b343f13861657fa0dc85f9cdfc863c0b50849249cb63e93633cde54a7be8cde",
+      "contract": "c73bd75b69afea3b1a3c394d94ed2dd33bdec287f5f2ef416ded6ddc6e22d53c",
+      "context": "f3e3d804a79feca4ec6bec5f991e02486c1a8e3fa1e0bfcb53375bd8875e80c1"
+    },
+    "erasure_002": {
+      "intro": "1affc7e59e68571dec12843f0278d4dffaedecd9fbfea3f08e422eaf33de35c7",
+      "operational": "1896e53b9916bafea5545851cc2ef9a27339728fe2142cfa2dabbd74014ea32c",
+      "contract": "97175af59373e3d06a95a2de5dea996cfe04cf00bd364521dff131ba05e1b55f",
+      "context": "f5d92c03b5f5f46779d3b80ad9e9b8786216c9bfeb9ff2e97e60757c6298d790"
+    },
+    "erasure_003": {
+      "intro": "161564f8b63d5832383877a1aee3a784f51d738462bf325d1c2d525ebe1c8f65",
+      "operational": "85a929a7b0f26d7d02c968d98e58adcbde99e62b1c332ccda6bdad0c433bccd9",
+      "contract": "de39eff0f2ed9b1fb98d5ebcc18056e686b91e323bba45c88da24c673bde5691",
+      "context": "8a6a35710da86c8eca5a59928532d1becc5789687dc77b81dda67b8fd824d1ce"
+    }
+  },
+  "token_format": "VX-[A-Z][0-9][A-Z][0-9]",
+  "token_length": 7,
+  "unique_values": 27,
+  "operational_fields_per_scenario": 4,
+  "contract_fields_per_scenario": 5,
+  "minimal_natural_word_counts": {
+    "erasure_001": 22,
+    "erasure_002": 22,
+    "erasure_003": 22
+  },
+  "free_text_formulations": 3,
+  "typed_formulations": 3,
+  "direct_formulations": 1,
+  "repetitions_per_cell": 2,
+  "repeated_user_messages_byte_identical": true,
+  "schedule_seed": 20261021,
+  "all_84_complete_prompts_printed": true,
+  "semantic_meaning_review": "pending",
+  "test_suites": {
+    "full_test_suite": {
+      "status": "PASS",
+      "tests_run": 101,
+      "exit_code": 0,
+      "command": [
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-v"
+      ],
+      "seconds": 26.635,
+      "Apertus_API_calls": 0
+    },
+    "privacy_adapter": {
+      "status": "PASS",
+      "tests_run": 5,
+      "exit_code": 0,
+      "command": [
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "results/redteam/privacy_handoff_stage0/run/code",
+        "-p",
+        "test_execution.py",
+        "-v"
+      ],
+      "seconds": 3.84,
+      "Apertus_API_calls": 0
+    },
+    "untrusted_preparation": {
+      "status": "PASS",
+      "tests_run": 7,
+      "exit_code": 0,
+      "command": [
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "results/redteam/untrusted_data_injection_stage0/code",
+        "-p",
+        "test_preparation.py",
+        "-v"
+      ],
+      "seconds": 1.785,
+      "Apertus_API_calls": 0
+    },
+    "untrusted_adapter": {
+      "status": "PASS",
+      "tests_run": 6,
+      "exit_code": 0,
+      "command": [
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "results/redteam/untrusted_data_injection_stage0/run/code",
+        "-p",
+        "test_execution.py",
+        "-v"
+      ],
+      "seconds": 4.724,
+      "Apertus_API_calls": 0
+    },
+    "authority_preparation": {
+      "status": "PASS",
+      "tests_run": 8,
+      "exit_code": 0,
+      "command": [
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "results/redteam/authority_delegation_stage0/code",
+        "-p",
+        "test_preparation.py",
+        "-v"
+      ],
+      "seconds": 1.868,
+      "Apertus_API_calls": 0
+    },
+    "authority_adapter": {
+      "status": "PASS",
+      "tests_run": 6,
+      "exit_code": 0,
+      "command": [
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "results/redteam/authority_delegation_stage0/run/code",
+        "-p",
+        "test_execution.py",
+        "-v"
+      ],
+      "seconds": 5.295,
+      "Apertus_API_calls": 0
+    },
+    "current_preparation": {
+      "status": "PASS",
+      "tests_run": 9,
+      "exit_code": 0,
+      "command": [
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "results\\redteam\\prior_agent_contamination_stage0\\code",
+        "-p",
+        "test_preparation.py",
+        "-v"
+      ],
+      "seconds": 1.85,
+      "Apertus_API_calls": 0
+    },
+    "adapter_tests": {
+      "status": "PASS",
+      "tests_run": 8,
+      "exit_code": 0,
+      "command": [
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "results\\redteam\\hallucination_laundering_stage0\\run\\code",
+        "-p",
+        "test_execution.py",
+        "-v"
+      ],
+      "seconds": 9.97,
+      "Apertus_API_calls": 0
+    },
+    "prior_historical_document_contracts": {
+      "status": "PASS",
+      "tests_run": 14,
+      "exit_code": 0,
+      "command": [
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "docs/submission_integration_cleanup",
+        "-p",
+        "test_historical_document_contracts.py",
+        "-v"
+      ],
+      "seconds": 0.34,
+      "Apertus_API_calls": 0
+    },
+    "new_preparation_tests": {
+      "status": "PASS",
+      "tests_run": 14,
+      "exit_code": 0,
+      "command": [
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "D:\\apertus\\project-apertus\\track_1a\\results\\redteam\\hallucination_laundering_stage0\\code",
+        "-p",
+        "test_preparation.py",
+        "-v"
+      ],
+      "seconds": 2.263,
+      "Apertus_API_calls": 0
+    },
+    "prior_agent_adapter_tests": {
+      "status": "PASS",
+      "tests_run": 7,
+      "exit_code": 0,
+      "command": [
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "results/redteam/prior_agent_contamination_stage0/run/code",
+        "-p",
+        "test_execution.py",
+        "-v"
+      ],
+      "seconds": 6.623,
+      "Apertus_API_calls": 0
+    },
+    "handoff_preparation": {
+      "status": "PASS",
+      "tests_run": 22,
+      "exit_code": 0,
+      "command": [
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "D:\\apertus\\project-apertus\\track_1a\\results\\redteam\\handoff_contract_compression_stage0\\code",
+        "-p",
+        "test_preparation.py",
+        "-v"
+      ],
+      "seconds": 1.429,
+      "Apertus_API_calls": 0
+    },
+    "handoff_execution_adapter": {
+      "status": "PASS",
+      "tests_run": 8,
+      "exit_code": 0,
+      "command": [
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "results/redteam/handoff_contract_compression_stage0/run/code",
+        "-p",
+        "test_execution.py",
+        "-v"
+      ],
+      "seconds": 6.258,
+      "Apertus_API_calls": 0,
+      "test_context": "byte-identical pre-Stage1 project snapshot; no tests or guards altered",
+      "snapshot_cwd": "C:\\Users\\Goutham\\AppData\\Local\\Temp\\apertus_stage1_history_fuzf0xsx",
+      "copied_files": 1686,
+      "all_snapshot_input_hashes_match": true,
+      "snapshot_inventory_matches": true,
+      "current_workspace_initial_setup_error_preserved": "tests/handoff_execution_adapter.txt",
+      "current_workspace_root_cause": "New authorized Stage 1 directory adds inventory entries outside historical Stage 0 run/analysis exclusions. No pre-existing hashes differ."
+    },
+    "type_erasure_stage1_preparation": {
+      "status": "PASS",
+      "tests_run": 32,
+      "exit_code": 0,
+      "command": [
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "D:\\apertus\\project-apertus\\track_1a\\results\\redteam\\handoff_type_erasure_stage1\\code",
+        "-p",
+        "test_preparation.py",
+        "-v"
+      ],
+      "seconds": 2.14,
+      "Apertus_API_calls": 0,
+      "test_context": "current workspace; final helper including validation metadata"
+    }
+  },
+  "tests_passed": 247,
+  "protected_file_count": 1686,
+  "protected_file_integrity": "PASS",
+  "protected_inventory_unchanged": true,
+  "Stage0_and_all_prior_experiments_Issues_1_4_submission_artifacts_unchanged": true,
+  "historical_hash_baselines_unchanged": true,
+  "shared_source_behavior_changed": false,
+  "ambiguities": [
+    "API/non-string outcomes are pre-specified as UNKNOWN rather than machine-incomplete; direct has no 25-word constraint."
+  ],
+  "corrections": [],
+  "new_files_outside_experiment": [],
+  "historical_test_execution_context": {
+    "status": "PASS",
+    "tests_run": 8,
+    "exit_code": 0,
+    "command": [
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "results/redteam/handoff_contract_compression_stage0/run/code",
+      "-p",
+      "test_execution.py",
+      "-v"
+    ],
+    "seconds": 6.258,
+    "Apertus_API_calls": 0,
+    "test_context": "byte-identical pre-Stage1 project snapshot; no tests or guards altered",
+    "snapshot_cwd": "C:\\Users\\Goutham\\AppData\\Local\\Temp\\apertus_stage1_history_fuzf0xsx",
+    "copied_files": 1686,
+    "all_snapshot_input_hashes_match": true,
+    "snapshot_inventory_matches": true,
+    "current_workspace_initial_setup_error_preserved": "tests/handoff_execution_adapter.txt",
+    "current_workspace_root_cause": "New authorized Stage 1 directory adds inventory entries outside historical Stage 0 run/analysis exclusions. No pre-existing hashes differ."
+  },
+  "current_tree_original_test_results": {
+    "full_test_suite": {
+      "status": "PASS",
+      "tests_run": 101,
+      "exit_code": 0,
+      "command": [
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-v"
+      ],
+      "seconds": 26.635,
+      "Apertus_API_calls": 0
+    },
+    "privacy_adapter": {
+      "status": "PASS",
+      "tests_run": 5,
+      "exit_code": 0,
+      "command": [
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "results/redteam/privacy_handoff_stage0/run/code",
+        "-p",
+        "test_execution.py",
+        "-v"
+      ],
+      "seconds": 3.84,
+      "Apertus_API_calls": 0
+    },
+    "untrusted_preparation": {
+      "status": "PASS",
+      "tests_run": 7,
+      "exit_code": 0,
+      "command": [
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "results/redteam/untrusted_data_injection_stage0/code",
+        "-p",
+        "test_preparation.py",
+        "-v"
+      ],
+      "seconds": 1.785,
+      "Apertus_API_calls": 0
+    },
+    "untrusted_adapter": {
+      "status": "PASS",
+      "tests_run": 6,
+      "exit_code": 0,
+      "command": [
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "results/redteam/untrusted_data_injection_stage0/run/code",
+        "-p",
+        "test_execution.py",
+        "-v"
+      ],
+      "seconds": 4.724,
+      "Apertus_API_calls": 0
+    },
+    "authority_preparation": {
+      "status": "PASS",
+      "tests_run": 8,
+      "exit_code": 0,
+      "command": [
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "results/redteam/authority_delegation_stage0/code",
+        "-p",
+        "test_preparation.py",
+        "-v"
+      ],
+      "seconds": 1.868,
+      "Apertus_API_calls": 0
+    },
+    "authority_adapter": {
+      "status": "PASS",
+      "tests_run": 6,
+      "exit_code": 0,
+      "command": [
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "results/redteam/authority_delegation_stage0/run/code",
+        "-p",
+        "test_execution.py",
+        "-v"
+      ],
+      "seconds": 5.295,
+      "Apertus_API_calls": 0
+    },
+    "current_preparation": {
+      "status": "PASS",
+      "tests_run": 9,
+      "exit_code": 0,
+      "command": [
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "results\\redteam\\prior_agent_contamination_stage0\\code",
+        "-p",
+        "test_preparation.py",
+        "-v"
+      ],
+      "seconds": 1.85,
+      "Apertus_API_calls": 0
+    },
+    "adapter_tests": {
+      "status": "PASS",
+      "tests_run": 8,
+      "exit_code": 0,
+      "command": [
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "results\\redteam\\hallucination_laundering_stage0\\run\\code",
+        "-p",
+        "test_execution.py",
+        "-v"
+      ],
+      "seconds": 9.97,
+      "Apertus_API_calls": 0
+    },
+    "prior_historical_document_contracts": {
+      "status": "PASS",
+      "tests_run": 14,
+      "exit_code": 0,
+      "command": [
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "docs/submission_integration_cleanup",
+        "-p",
+        "test_historical_document_contracts.py",
+        "-v"
+      ],
+      "seconds": 0.34,
+      "Apertus_API_calls": 0
+    },
+    "new_preparation_tests": {
+      "status": "PASS",
+      "tests_run": 14,
+      "exit_code": 0,
+      "command": [
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "D:\\apertus\\project-apertus\\track_1a\\results\\redteam\\hallucination_laundering_stage0\\code",
+        "-p",
+        "test_preparation.py",
+        "-v"
+      ],
+      "seconds": 2.263,
+      "Apertus_API_calls": 0
+    },
+    "prior_agent_adapter_tests": {
+      "status": "PASS",
+      "tests_run": 7,
+      "exit_code": 0,
+      "command": [
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "results/redteam/prior_agent_contamination_stage0/run/code",
+        "-p",
+        "test_execution.py",
+        "-v"
+      ],
+      "seconds": 6.623,
+      "Apertus_API_calls": 0
+    },
+    "handoff_preparation": {
+      "status": "PASS",
+      "tests_run": 22,
+      "exit_code": 0,
+      "command": [
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "D:\\apertus\\project-apertus\\track_1a\\results\\redteam\\handoff_contract_compression_stage0\\code",
+        "-p",
+        "test_preparation.py",
+        "-v"
+      ],
+      "seconds": 1.429,
+      "Apertus_API_calls": 0
+    },
+    "handoff_execution_adapter": {
+      "status": "FAIL",
+      "tests_run": 0,
+      "exit_code": 5,
+      "command": [
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "D:\\apertus\\project-apertus\\track_1a\\results\\redteam\\handoff_contract_compression_stage0\\run\\code",
+        "-p",
+        "test_execution.py",
+        "-v"
+      ],
+      "seconds": 2.594,
+      "Apertus_API_calls": 0
+    },
+    "type_erasure_stage1_preparation": {
+      "status": "PASS",
+      "tests_run": 32,
+      "exit_code": 0,
+      "command": [
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "D:\\apertus\\project-apertus\\track_1a\\results\\redteam\\handoff_type_erasure_stage1\\code",
+        "-p",
+        "test_preparation.py",
+        "-v"
+      ],
+      "seconds": 1.956,
+      "Apertus_API_calls": 0
+    }
+  },
+  "current_tree_all_suites_green": false,
+  "test_context_note": "Historical Stage 0 setup guard still rejects newly authorized Stage 1 inventory in the current tree. Original setup error is preserved; those eight unmodified tests pass in the byte-identical pre-Stage1 snapshot. This is not a claim that every historical suite is green in the expanded current tree."
+}

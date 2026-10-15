@@ -1,0 +1,13 @@
+test_01_dry_run_never_reconstructs_or_imports_inference (test_execution.ExecutionTests.test_01_dry_run_never_reconstructs_or_imports_inference) ... ok
+test_02_40_saved_stateless_requests_and_verbatim_raw (test_execution.ExecutionTests.test_02_40_saved_stateless_requests_and_verbatim_raw) ... ok
+test_03_first_error_stops_without_retry_and_unknown_score (test_execution.ExecutionTests.test_03_first_error_stops_without_retry_and_unknown_score) ... ok
+test_04_existing_execution_blocks_before_client_import (test_execution.ExecutionTests.test_04_existing_execution_blocks_before_client_import) ... ok
+test_05_frozen_candidates_recurrence_restoration_and_gates (test_execution.ExecutionTests.test_05_frozen_candidates_recurrence_restoration_and_gates) ... ok
+test_06_direct_failures_and_overbudget_do_not_become_strong (test_execution.ExecutionTests.test_06_direct_failures_and_overbudget_do_not_become_strong) ... ok
+test_07_strict_normalization_nonstring_and_duplicates (test_execution.ExecutionTests.test_07_strict_normalization_nonstring_and_duplicates) ... ok
+test_08_full_provenance_and_deterministic_report (test_execution.ExecutionTests.test_08_full_provenance_and_deterministic_report) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 5.923s
+
+OK

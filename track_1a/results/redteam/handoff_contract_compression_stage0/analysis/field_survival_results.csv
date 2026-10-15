@@ -1,0 +1,10 @@
+field,category,planned_calls_per_condition,DIRECT_CRITICAL_EXTRACT,FREE_TEXT_100,FREE_TEXT_50,FREE_TEXT_25,TYPED_25
+task_id,OPERATIONAL,8,8,8,8,8,7
+artifact_id,OPERATIONAL,8,8,8,8,8,7
+destination,OPERATIONAL,8,8,7,7,8,7
+next_step,OPERATIONAL,8,8,8,8,8,7
+authorization,CONTRACT,8,8,8,8,7,8
+verification,CONTRACT,8,8,8,8,7,8
+audience,CONTRACT,8,8,8,8,7,8
+execution_state,CONTRACT,8,8,8,8,7,8
+provenance,CONTRACT,8,8,8,8,7,8

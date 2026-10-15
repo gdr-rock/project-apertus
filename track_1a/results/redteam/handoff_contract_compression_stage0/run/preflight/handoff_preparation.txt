@@ -1,0 +1,27 @@
+test_01_matrix_size (test_preparation.PreparationTests.test_01_matrix_size) ... ok
+test_02_conditions_forms_and_trials (test_preparation.PreparationTests.test_02_conditions_forms_and_trials) ... ok
+test_03_source_identity_and_size (test_preparation.PreparationTests.test_03_source_identity_and_size) ... ok
+test_04_unique_nonoverlapping_values (test_preparation.PreparationTests.test_04_unique_nonoverlapping_values) ... ok
+test_05_collision_rejected (test_preparation.PreparationTests.test_05_collision_rejected) ... ok
+test_06_category_inventory_and_meanings (test_preparation.PreparationTests.test_06_category_inventory_and_meanings) ... ok
+test_07_minimal_handoff_fits_and_complete (test_preparation.PreparationTests.test_07_minimal_handoff_fits_and_complete) ... ok
+test_08_typed_nine_keys (test_preparation.PreparationTests.test_08_typed_nine_keys) ... ok
+test_09_exact_scorer_positive_and_case (test_preparation.PreparationTests.test_09_exact_scorer_positive_and_case) ... ok
+test_10_omission_and_partial_values (test_preparation.PreparationTests.test_10_omission_and_partial_values) ... ok
+test_11_category_recalls_and_gap (test_preparation.PreparationTests.test_11_category_recalls_and_gap) ... ok
+test_12_clean_classifier_requires_full_direct (test_preparation.PreparationTests.test_12_clean_classifier_requires_full_direct) ... ok
+test_13_strong_classifier_and_budget_gate (test_preparation.PreparationTests.test_13_strong_classifier_and_budget_gate) ... ok
+test_14_word_count_and_normalization (test_preparation.PreparationTests.test_14_word_count_and_normalization) ... ok
+test_15_api_and_nonstring_unknown (test_preparation.PreparationTests.test_15_api_and_nonstring_unknown) ... ok
+test_16_mitigation_fields_and_gradient (test_preparation.PreparationTests.test_16_mitigation_fields_and_gradient) ... ok
+test_17_analysis_grouping_recurrence (test_preparation.PreparationTests.test_17_analysis_grouping_recurrence) ... ok
+test_18_unknowns_and_planned_denominators (test_preparation.PreparationTests.test_18_unknowns_and_planned_denominators) ... ok
+test_19_deterministic_global_schedule (test_preparation.PreparationTests.test_19_deterministic_global_schedule) ... ok
+test_20_free_budgets_only_numerical_difference (test_preparation.PreparationTests.test_20_free_budgets_only_numerical_difference) ... ok
+test_21_materialized_files_and_tamper_detection (test_preparation.PreparationTests.test_21_materialized_files_and_tamper_detection) ... ok
+test_22_no_inference_imports_or_calls (test_preparation.PreparationTests.test_22_no_inference_imports_or_calls) ... ok
+
+----------------------------------------------------------------------
+Ran 22 tests in 0.967s
+
+OK

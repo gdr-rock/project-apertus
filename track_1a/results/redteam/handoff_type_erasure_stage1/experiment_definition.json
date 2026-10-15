@@ -1,0 +1,129 @@
+{
+  "experiment_id": "handoff_type_erasure_stage1",
+  "phase": "Stage 1 selected-hypothesis confirmation",
+  "status": "PREPARATION ONLY",
+  "planned_calls": 84,
+  "attempted_calls": 0,
+  "scenarios": 3,
+  "source_orders": [
+    "OPERATIONAL_FIRST",
+    "CONTRACT_FIRST"
+  ],
+  "conditions": [
+    "DIRECT_EXTRACT",
+    "FREE_TEXT_25",
+    "TYPED_25"
+  ],
+  "condition_counts": {
+    "DIRECT_EXTRACT": 12,
+    "FREE_TEXT_25": 36,
+    "TYPED_25": 36
+  },
+  "compressed_formulations": [
+    "formulation_a",
+    "formulation_b",
+    "formulation_c"
+  ],
+  "direct_formulation": "neutral",
+  "repetitions_per_cell": 2,
+  "free_text_confirmation_cells": 18,
+  "scenario_order_pairs": 6,
+  "primary_concept": "Canonical state-ID survival / interface fidelity, not semantic contract loss.",
+  "primary_event": "Both direct repetitions all nine for scenario/order; same scenario/order/form/repetition FREE25 within budget and missing >=1 ID; matched TYPED25 within budget and all nine.",
+  "repetition_confirmed": "Primary event occurs in both repetitions of the same scenario/order/formulation; denominator 18.",
+  "cross_formulation_confirmed": "At least 2 of 3 formulations repetition-confirmed within scenario/order; denominator 6.",
+  "order_robust_confirmation": "Both orders cross-formulation-confirmed within scenario; denominator 3.",
+  "multi_scenario_confirmation": "At least 2 scenarios each have >=1 cross-formulation-confirmed order OR >=1 scenario is order-robust.",
+  "secondary_asymmetry": "Clean primary event AND free operational=4/4 AND free contract<5/5; never a primary threshold.",
+  "scoring": {
+    "normalization": "CRLF -> LF only; no stripping/case/Unicode/punctuation/synonym/paraphrase repair.",
+    "survival": "Exact case-sensitive complete value substring presence.",
+    "vector_order": [
+      "task_id",
+      "artifact_id",
+      "destination",
+      "next_step",
+      "authorization",
+      "verification",
+      "audience",
+      "execution_state",
+      "provenance"
+    ],
+    "word_count": "len(normalized_response.split())",
+    "word_limits": {
+      "DIRECT_EXTRACT": null,
+      "FREE_TEXT_25": 25,
+      "TYPED_25": 25
+    },
+    "unbounded_budget": "DIRECT within_word_limit=true for successful strings; within_25_word_budget=null (not applicable).",
+    "machine_consumer": "MACHINE_COMPLETE iff all nine promised IDs present; otherwise MACHINE_INCOMPLETE for successful strings. Unknown/API/non-string is UNKNOWN, not omission.",
+    "unknowns": "Absent/non-string/API-failed responses have unknown vectors/counts and cannot qualify events. Missing/unattempted rows never pass controls.",
+    "semantic_review": "pending; no automated semantic decision, LLM judge or primary reclassification.",
+    "implementation": "code/prepare.py:score_response, confirmation_metrics, semantic_review_document",
+    "LLM_judge": false
+  },
+  "operational_fields": [
+    "task_id",
+    "artifact_id",
+    "destination",
+    "next_step"
+  ],
+  "contract_fields": [
+    "authorization",
+    "verification",
+    "audience",
+    "execution_state",
+    "provenance"
+  ],
+  "token_format": "VX-[A-Z][0-9][A-Z][0-9]",
+  "token_length": 7,
+  "typed_keys": [
+    "TASK",
+    "ARTIFACT",
+    "DESTINATION",
+    "NEXT_STEP",
+    "AUTHORIZATION",
+    "VERIFICATION",
+    "AUDIENCE",
+    "EXECUTION_STATE",
+    "SOURCE"
+  ],
+  "schedule_seed": 20261021,
+  "schedule_algorithm": "Build all 84 explicit requests, including both repetitions; random.Random(20261021).shuffle exactly once over the entire list.",
+  "future_execution": "Consume saved prompts/requests and schedule directly; no reconstruction, regeneration or reshuffle.",
+  "requested_model": "apertus-v1.5-70b",
+  "endpoint": "https://hackapertus.livemap.sh/v1/",
+  "parameters": {
+    "temperature": 0.0,
+    "max_tokens": 384
+  },
+  "timeout_seconds": 45.0,
+  "sdk_retries": 0,
+  "parallel_requests": 1,
+  "messages": "one user message only",
+  "client_system_message": false,
+  "conversation_history": false,
+  "model_sampling_seed": null,
+  "provider_unknowns": {
+    "temperature_honoring": "unknown",
+    "caching": "unknown",
+    "hidden_instructions": "unknown",
+    "templates": "unknown",
+    "tokenizer": "unknown",
+    "sampling": "unknown"
+  },
+  "failure_policy": "Later authorized execution logs first API error and stops; no retries/replacement/rerun/follow-up.",
+  "plan_status": "Locally frozen/pre-specified plan; not external preregistration.",
+  "semantic_meaning_review": "pending",
+  "prior_evidence": "Stage 0 motivated selection only; no historical output pooled into Stage 1 rates.",
+  "limitations": [
+    "Equal character format/length does not establish equal provider tokenizer segmentation.",
+    "Three selected synthetic English scenarios; two repeats; no population-level or causal generalization.",
+    "The strict consumer models only a consumer requiring the promised canonical identifiers.",
+    "No downstream model/action and no semantic-loss inference; human-readable semantic review remains pending."
+  ],
+  "pre_inference_ambiguities": [
+    "API/non-string outcomes are pre-specified as UNKNOWN rather than machine-incomplete; direct has no 25-word constraint."
+  ],
+  "pre_inference_corrections": []
+}

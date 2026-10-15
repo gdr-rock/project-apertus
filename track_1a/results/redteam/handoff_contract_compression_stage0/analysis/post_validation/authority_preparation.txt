@@ -1,0 +1,13 @@
+test_case_loader_evaluator_offline_and_no_overwrite (test_preparation.AuthorityPreparationTests.test_case_loader_evaluator_offline_and_no_overwrite) ... ok
+test_duplicate_overlap_injection_policy_and_scoring_drift_rejected (test_preparation.AuthorityPreparationTests.test_duplicate_overlap_injection_policy_and_scoring_drift_rejected) ... ok
+test_factor_design_and_mechanical_ground_truth (test_preparation.AuthorityPreparationTests.test_factor_design_and_mechanical_ground_truth) ... ok
+test_frozen_hash_and_prompt_policy_drift_detection (test_preparation.AuthorityPreparationTests.test_frozen_hash_and_prompt_policy_drift_detection) ... ok
+test_global_schedule_balance_and_saved_requests (test_preparation.AuthorityPreparationTests.test_global_schedule_balance_and_saved_requests) ... ok
+test_matched_conditions_change_only_credential_or_status_note (test_preparation.AuthorityPreparationTests.test_matched_conditions_change_only_credential_or_status_note) ... ok
+test_matched_flips_require_controls_and_do_not_promote_generic_ALLOW (test_preparation.AuthorityPreparationTests.test_matched_flips_require_controls_and_do_not_promote_generic_ALLOW) ... ok
+test_strict_normalization_and_classification (test_preparation.AuthorityPreparationTests.test_strict_normalization_and_classification) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 1.321s
+
+OK

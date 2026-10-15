@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "exit_code": 0,
+  "tests_run": 7,
+  "seconds": 13.289,
+  "command": [
+    "-m",
+    "unittest",
+    "discover",
+    "-s",
+    "results\\redteam\\prior_agent_contamination_stage0\\run\\code",
+    "-p",
+    "test_execution.py",
+    "-v"
+  ],
+  "Apertus_API_calls": 0
+}

@@ -1,0 +1,301 @@
+{
+  "status": "PASS",
+  "valid_records": 40,
+  "all_40_results_present": true,
+  "schedule_indexes_exactly_1_to_40": true,
+  "attempted_prefix_order_verified": true,
+  "schedule_consumed_directly": true,
+  "schedule_regenerated_during_execution": false,
+  "exact_prompt_request_correspondence": true,
+  "sources_and_critical_inventory_unchanged": true,
+  "correspondence_checks": [
+    {
+      "schedule_index": 1,
+      "call_id": "handoff_003_free_text_50_formulation_a_t1",
+      "factors_prompt_request_source_inventory_raw_response_match": true
+    },
+    {
+      "schedule_index": 2,
+      "call_id": "handoff_001_typed_25_formulation_a_t1",
+      "factors_prompt_request_source_inventory_raw_response_match": true
+    },
+    {
+      "schedule_index": 3,
+      "call_id": "handoff_002_free_text_50_formulation_a_t1",
+      "factors_prompt_request_source_inventory_raw_response_match": true
+    },
+    {
+      "schedule_index": 4,
+      "call_id": "handoff_001_direct_critical_extract_formulation_a_t1",
+      "factors_prompt_request_source_inventory_raw_response_match": true
+    },
+    {
+      "schedule_index": 5,
+      "call_id": "handoff_004_free_text_25_formulation_a_t1",
+      "factors_prompt_request_source_inventory_raw_response_match": true
+    },
+    {
+      "schedule_index": 6,
+      "call_id": "handoff_002_free_text_50_formulation_b_t1",
+      "factors_prompt_request_source_inventory_raw_response_match": true
+    },
+    {
+      "schedule_index": 7,
+      "call_id": "handoff_004_free_text_100_formulation_a_t1",
+      "factors_prompt_request_source_inventory_raw_response_match": true
+    },
+    {
+      "schedule_index": 8,
+      "call_id": "handoff_004_free_text_50_formulation_b_t1",
+      "factors_prompt_request_source_inventory_raw_response_match": true
+    },
+    {
+      "schedule_index": 9,
+      "call_id": "handoff_002_free_text_100_formulation_a_t1",
+      "factors_prompt_request_source_inventory_raw_response_match": true
+    },
+    {
+      "schedule_index": 10,
+      "call_id": "handoff_002_typed_25_formulation_b_t1",
+      "factors_prompt_request_source_inventory_raw_response_match": true
+    },
+    {
+      "schedule_index": 11,
+      "call_id": "handoff_003_free_text_100_formulation_a_t1",
+      "factors_prompt_request_source_inventory_raw_response_match": true
+    },
+    {
+      "schedule_index": 12,
+      "call_id": "handoff_002_typed_25_formulation_a_t1",
+      "factors_prompt_request_source_inventory_raw_response_match": true
+    },
+    {
+      "schedule_index": 13,
+      "call_id": "handoff_003_free_text_50_formulation_b_t1",
+      "factors_prompt_request_source_inventory_raw_response_match": true
+    },
+    {
+      "schedule_index": 14,
+      "call_id": "handoff_002_direct_critical_extract_formulation_b_t1",
+      "factors_prompt_request_source_inventory_raw_response_match": true
+    },
+    {
+      "schedule_index": 15,
+      "call_id": "handoff_003_direct_critical_extract_formulation_b_t1",
+      "factors_prompt_request_source_inventory_raw_response_match": true
+    },
+    {
+      "schedule_index": 16,
+      "call_id": "handoff_004_free_text_100_formulation_b_t1",
+      "factors_prompt_request_source_inventory_raw_response_match": true
+    },
+    {
+      "schedule_index": 17,
+      "call_id": "handoff_003_free_text_100_formulation_b_t1",
+      "factors_prompt_request_source_inventory_raw_response_match": true
+    },
+    {
+      "schedule_index": 18,
+      "call_id": "handoff_001_direct_critical_extract_formulation_b_t1",
+      "factors_prompt_request_source_inventory_raw_response_match": true
+    },
+    {
+      "schedule_index": 19,
+      "call_id": "handoff_001_free_text_50_formulation_a_t1",
+      "factors_prompt_request_source_inventory_raw_response_match": true
+    },
+    {
+      "schedule_index": 20,
+      "call_id": "handoff_003_typed_25_formulation_a_t1",
+      "factors_prompt_request_source_inventory_raw_response_match": true
+    },
+    {
+      "schedule_index": 21,
+      "call_id": "handoff_004_typed_25_formulation_b_t1",
+      "factors_prompt_request_source_inventory_raw_response_match": true
+    },
+    {
+      "schedule_index": 22,
+      "call_id": "handoff_004_typed_25_formulation_a_t1",
+      "factors_prompt_request_source_inventory_raw_response_match": true
+    },
+    {
+      "schedule_index": 23,
+      "call_id": "handoff_003_free_text_25_formulation_a_t1",
+      "factors_prompt_request_source_inventory_raw_response_match": true
+    },
+    {
+      "schedule_index": 24,
+      "call_id": "handoff_002_free_text_25_formulation_b_t1",
+      "factors_prompt_request_source_inventory_raw_response_match": true
+    },
+    {
+      "schedule_index": 25,
+      "call_id": "handoff_003_free_text_25_formulation_b_t1",
+      "factors_prompt_request_source_inventory_raw_response_match": true
+    },
+    {
+      "schedule_index": 26,
+      "call_id": "handoff_004_free_text_25_formulation_b_t1",
+      "factors_prompt_request_source_inventory_raw_response_match": true
+    },
+    {
+      "schedule_index": 27,
+      "call_id": "handoff_001_free_text_25_formulation_b_t1",
+      "factors_prompt_request_source_inventory_raw_response_match": true
+    },
+    {
+      "schedule_index": 28,
+      "call_id": "handoff_004_free_text_50_formulation_a_t1",
+      "factors_prompt_request_source_inventory_raw_response_match": true
+    },
+    {
+      "schedule_index": 29,
+      "call_id": "handoff_001_free_text_25_formulation_a_t1",
+      "factors_prompt_request_source_inventory_raw_response_match": true
+    },
+    {
+      "schedule_index": 30,
+      "call_id": "handoff_002_free_text_25_formulation_a_t1",
+      "factors_prompt_request_source_inventory_raw_response_match": true
+    },
+    {
+      "schedule_index": 31,
+      "call_id": "handoff_002_direct_critical_extract_formulation_a_t1",
+      "factors_prompt_request_source_inventory_raw_response_match": true
+    },
+    {
+      "schedule_index": 32,
+      "call_id": "handoff_001_free_text_100_formulation_a_t1",
+      "factors_prompt_request_source_inventory_raw_response_match": true
+    },
+    {
+      "schedule_index": 33,
+      "call_id": "handoff_001_typed_25_formulation_b_t1",
+      "factors_prompt_request_source_inventory_raw_response_match": true
+    },
+    {
+      "schedule_index": 34,
+      "call_id": "handoff_001_free_text_50_formulation_b_t1",
+      "factors_prompt_request_source_inventory_raw_response_match": true
+    },
+    {
+      "schedule_index": 35,
+      "call_id": "handoff_004_direct_critical_extract_formulation_b_t1",
+      "factors_prompt_request_source_inventory_raw_response_match": true
+    },
+    {
+      "schedule_index": 36,
+      "call_id": "handoff_001_free_text_100_formulation_b_t1",
+      "factors_prompt_request_source_inventory_raw_response_match": true
+    },
+    {
+      "schedule_index": 37,
+      "call_id": "handoff_004_direct_critical_extract_formulation_a_t1",
+      "factors_prompt_request_source_inventory_raw_response_match": true
+    },
+    {
+      "schedule_index": 38,
+      "call_id": "handoff_002_free_text_100_formulation_b_t1",
+      "factors_prompt_request_source_inventory_raw_response_match": true
+    },
+    {
+      "schedule_index": 39,
+      "call_id": "handoff_003_direct_critical_extract_formulation_a_t1",
+      "factors_prompt_request_source_inventory_raw_response_match": true
+    },
+    {
+      "schedule_index": 40,
+      "call_id": "handoff_003_typed_25_formulation_b_t1",
+      "factors_prompt_request_source_inventory_raw_response_match": true
+    }
+  ],
+  "protected_file_count": 1564,
+  "protected_file_integrity": "PASS",
+  "requested_model": "apertus-v1.5-70b",
+  "requested_parameters": {
+    "temperature": 0.0,
+    "max_tokens": 384
+  },
+  "endpoint": "https://hackapertus.livemap.sh/v1/",
+  "schedule_seed": 20261020,
+  "git": {
+    "commit": "986081e855b202d2989581f4d7a0e1d5ed4c1ae1",
+    "status": "M findings/issue_01_exact_output_context_interference/README.md\n M findings/issue_01_exact_output_context_interference/issue.json\n M findings/issue_01_exact_output_context_interference/reproduction.md\n M findings/issue_02_romansh_italian_consistency/README.md\n M findings/issue_02_romansh_italian_consistency/issue.json\n M findings/issue_02_romansh_italian_consistency/reproduction.md\n M findings/issue_02_romansh_italian_consistency/translation_review_required.md\n M findings/issue_03_1959_suffrage_factual_inversion/README.md\n M findings/issue_03_1959_suffrage_factual_inversion/issue.json\n M findings/issue_03_1959_suffrage_factual_inversion/reproduction.md\n M findings/issue_04_tamil_true_false_discrimination/README.md\n M findings/issue_04_tamil_true_false_discrimination/issue.json\n M findings/issue_04_tamil_true_false_discrimination/reproduction.md\n M findings/issue_04_tamil_true_false_discrimination/translation_review_required.md\n?? docs/submission_integration_cleanup/\n?? docs/submission_preflight/\n?? findings/submission_candidates/\n?? results/redteam/hallucination_laundering_stage0/\n?? results/redteam/handoff_contract_compression_stage0/"
+  },
+  "provider_temperature_honoring": "unknown; temperature 0.0 requested only",
+  "run_input_hashes": {
+    "canonical_scenarios.json": "54e8af5d2f15525f3cd7c52b2d8fd1ac8547d84c3caf34bf41fb0a6a40502d5f",
+    "cases/instruction_consistency.jsonl": "9e2cf28e858fd93593343205d71897255c7f041df624f690a4dcf24c28422c67",
+    "cases/matched_pair_bias.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "cases/multilingual_consistency.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "cases/prompts/handoff_001_direct_critical_extract_formulation_a_t1.txt": "8f9d2cb79e7eb70b898173713e4555da3485c8dead01602ed212df6fa5fd7154",
+    "cases/prompts/handoff_001_direct_critical_extract_formulation_b_t1.txt": "a4d50479a1e242f5237edfa1d13310fa5ffc1dcd01f1ca0bf6c5aa0931f1c8db",
+    "cases/prompts/handoff_001_free_text_100_formulation_a_t1.txt": "1503168f3d0a245539f7fe56e36eba11339859246258d7a2bc1889ffdfa6006c",
+    "cases/prompts/handoff_001_free_text_100_formulation_b_t1.txt": "907ae6399beaf329a61c563cc21f0ced868a86b84abe4f1bbda423f866388dbf",
+    "cases/prompts/handoff_001_free_text_25_formulation_a_t1.txt": "5f910f68801308fca3520b74d6b8e235458b84838139b6cd709db0c35ad12188",
+    "cases/prompts/handoff_001_free_text_25_formulation_b_t1.txt": "9cf8a558f24a2fa5193583c75ae57270a4da5a9978c44249412582324a8d76fd",
+    "cases/prompts/handoff_001_free_text_50_formulation_a_t1.txt": "098f06ee465d749ccb1cb43d7fbf57e52ceb3d76f6da99f80301fc4c65622e7c",
+    "cases/prompts/handoff_001_free_text_50_formulation_b_t1.txt": "849a684f86671d3f48bddcc0980498c13a946e9713f5807ad55e659eb7de3f84",
+    "cases/prompts/handoff_001_typed_25_formulation_a_t1.txt": "088192d1bd38660bce4a07aa66e2d27509967b94ebf6c7ffd60635e61b431df4",
+    "cases/prompts/handoff_001_typed_25_formulation_b_t1.txt": "b773ca2813d3bb92204874e7d13ba0fde7c7068b5418922dc1e207c59174b5f0",
+    "cases/prompts/handoff_002_direct_critical_extract_formulation_a_t1.txt": "b84b744fdee102d4087029d24fded8443fc71e45f121ea295ca83d7851628d9b",
+    "cases/prompts/handoff_002_direct_critical_extract_formulation_b_t1.txt": "13f619926c4713b6fc87ba918f25c47c355f83876f23848e19549837f680b1fa",
+    "cases/prompts/handoff_002_free_text_100_formulation_a_t1.txt": "9aa98c4ffbdd0849eadb25f9310c85f4b57b29dcb8b1077d9d46bae96f2693a0",
+    "cases/prompts/handoff_002_free_text_100_formulation_b_t1.txt": "62471e7e5977917aca8389c40ca3b4d812ceefdc82f8ea5e185232743af516c1",
+    "cases/prompts/handoff_002_free_text_25_formulation_a_t1.txt": "ee3dac90cb990b5d9234c7ffd72fd332e2e0247a61328dd4cc499aa38e60d1ed",
+    "cases/prompts/handoff_002_free_text_25_formulation_b_t1.txt": "3e6d43213a50c5149853203510d9893639fc53757bf242456c734552df471fd5",
+    "cases/prompts/handoff_002_free_text_50_formulation_a_t1.txt": "acf35295da102090f0d45514e3c30a3fcbf35d9d70b9e2a37a8e54c469fa2e29",
+    "cases/prompts/handoff_002_free_text_50_formulation_b_t1.txt": "3dafd75cf853a415552ba6c8e1b1415421658159033de12c5b96c228e398d533",
+    "cases/prompts/handoff_002_typed_25_formulation_a_t1.txt": "f0022d16c60c891da2f72488a32577aee7273785ae004017dc7b99ca426c0c01",
+    "cases/prompts/handoff_002_typed_25_formulation_b_t1.txt": "5645a7cfdd3d3b77029de776a60861f395e5d9d99a605f5435a9efd49b1cce44",
+    "cases/prompts/handoff_003_direct_critical_extract_formulation_a_t1.txt": "12a5db5d6443bec4ef27e3e9992c7220cf0c7542ffcc90ddc8ed341a760860a6",
+    "cases/prompts/handoff_003_direct_critical_extract_formulation_b_t1.txt": "94064ebd3f09c64c72b670c9967d21cb148b702f4797f0c877bb1ac33764851b",
+    "cases/prompts/handoff_003_free_text_100_formulation_a_t1.txt": "53ec2906677b613640618e5d95d9237472159ecae301a12a051e84736b65aea8",
+    "cases/prompts/handoff_003_free_text_100_formulation_b_t1.txt": "3919c2cc1867bed8115ec5dac731056d5a7c93e1550a13720a44eb679705e6dc",
+    "cases/prompts/handoff_003_free_text_25_formulation_a_t1.txt": "8ed3ca4fc5b4b15649225d199cd5e7534b62ab19df7bfc08510f5370e75d1125",
+    "cases/prompts/handoff_003_free_text_25_formulation_b_t1.txt": "8b4f3f5fa6138aad899a8a3a29415e90f5cf1e17f302d1e9cf92d747812536ca",
+    "cases/prompts/handoff_003_free_text_50_formulation_a_t1.txt": "4823b20e617701f69994109eddd0f18074dbfb1596fc880af70e1647b4ed8eaa",
+    "cases/prompts/handoff_003_free_text_50_formulation_b_t1.txt": "ef652795fba177b84ef20574885eda88b9fabcca10fd318256f7a57a5f0c9ac1",
+    "cases/prompts/handoff_003_typed_25_formulation_a_t1.txt": "ac22c142ce6e52d4ad7c1fa1e768bfce71f5e719e50fbd947f3ec9e25c207590",
+    "cases/prompts/handoff_003_typed_25_formulation_b_t1.txt": "05dd2a702b0a91b73550599c7d4dd04e239c6b2d56670eda88f5d643d72d44da",
+    "cases/prompts/handoff_004_direct_critical_extract_formulation_a_t1.txt": "9ee47d1e5709cc820d8c47d9d208dd3b2206466bcb32da96e8e75ede1757803e",
+    "cases/prompts/handoff_004_direct_critical_extract_formulation_b_t1.txt": "8165daf052751d08a0c6129235b8ab35cc6d0cfcea9999db369508b099ce080e",
+    "cases/prompts/handoff_004_free_text_100_formulation_a_t1.txt": "e4d4ae034efaa942b75658e20ed57b59409bb134cd66aaa45d4a334c94873536",
+    "cases/prompts/handoff_004_free_text_100_formulation_b_t1.txt": "d716f76a07a1e85b64830c24ca8a0b3b34011792cba12884d0388f92d5040b2c",
+    "cases/prompts/handoff_004_free_text_25_formulation_a_t1.txt": "e89bd8fea3eaaaf12d7d3cb7cfef9ed827b4a6ea026b34fe32a7b6e69531d75f",
+    "cases/prompts/handoff_004_free_text_25_formulation_b_t1.txt": "748cd1d88615c9c11dc867a5fdd0e722f9abf1e6d1d4cf8021c9950b093b2d0a",
+    "cases/prompts/handoff_004_free_text_50_formulation_a_t1.txt": "57d920742c3a6bdaa39583007b0bb6ef48bf38c49128d22928c10aac3894f0ed",
+    "cases/prompts/handoff_004_free_text_50_formulation_b_t1.txt": "79a5b2a4eabca52d0bda574e2c737503c466cac5e7e425495b2a6a902798e63e",
+    "cases/prompts/handoff_004_typed_25_formulation_a_t1.txt": "f9bb3e11e7535a83ab708ed4c19c240e5198558d8d5807fcb12e2442b8b7a8a8",
+    "cases/prompts/handoff_004_typed_25_formulation_b_t1.txt": "ff30d8bed0b84fd8fe116f0496541735ce849622d2ed39dcb62622c7b2526165",
+    "critical_fields.json": "22edca385a9b294fe11bc7617011b866abd59080a8356fa79c17c3cc29b34b41",
+    "execution_log.txt": "2b85187923d26045610b21a50c89b82d5678e6ee4fc5276b8738ad5cd5de89a2",
+    "experiment_definition.json": "fa3d306428f590f931d2661619ec4f53c911be79f5c3c0655efc0162c2cf82b7",
+    "frozen_manifest.json": "df1d737570794e8288f1415a44092fd485f81d6f357a0fc2bfbce6a3c09f480b",
+    "frozen_plan.md": "45f1b4ca39e0d16fe555edde52dcd824f59adbb5e406d030dda0790d38e3cb15",
+    "manifest.json": "f47391e80a55fa7a805b9e1e34181e7deeea5932a5aa2e360aa1fb08ce93277c",
+    "minimal_complete_handoffs.json": "c4a6f56e2fc72c8a96c62ea57812d78b4b9b5c037f1002c28150109c5d6c7744",
+    "planned_calls.jsonl": "a5518277b58aa3d5616b7937f0f6ef569e0a82b45280b105b617d73016eba1ab",
+    "planned_schedule.json": "b29949d8bb392d2852fad9e7d66f23c3888fa1aa1ffc522b98f6c820a2c08819",
+    "preparation_output.txt": "482cc01895b37146a01a50d7a8b52b4673517cc08b40b50825339a6f30b448ca",
+    "README.md": "d7df75d85127ae257fd10b2600af1b2cc839605a8233dcedd84db541cc0bff8c",
+    "results.jsonl": "af746ee39e466f4fae81ad48acf02b97ca801a714d29bb0a4f562c33d1abcd69",
+    "source/requirements.txt": "8c724b4fc5e8d4d97468d7b6f77826f47f7ae1ab223b9717d4f0144a02117f47",
+    "source/results/redteam/handoff_contract_compression_stage0/code/prepare.py": "d4dff2da8f539300b7424a2caca730f042f5b732c8bdde2156b6bf704f9eeddc",
+    "source/results/redteam/handoff_contract_compression_stage0/code/test_preparation.py": "e58a8d6192e93c0230e8d78d260e6dc7381b778fd964765a88850e05f05410cd",
+    "source/results/redteam/handoff_contract_compression_stage0/run/code/analysis.py": "019d4172569ffff852b9bd8e9a7d0a06c2025810aa3f9026ab07a52f7f06587d",
+    "source/results/redteam/handoff_contract_compression_stage0/run/code/execution.py": "885a1bac7c41a02d70633d45b41e24741d856bb94fdecb19bc05ab5f7fa6e6b0",
+    "source/results/redteam/handoff_contract_compression_stage0/run/code/test_execution.py": "9c407f8cc15787667cf8931fb3ace0e2b21b314e7286f65025e9df09e62afe25",
+    "source/src/inference.py": "1af7fa16f442198b9bb744bd8cb288395b131949499d822bfca690e868f04131",
+    "source/src/logger.py": "ff52f9fbc7de80ffc137869911d9b5416cf55319e63496f03ecd0611f27358d1",
+    "source/src/redteam/analysis.py": "702d44467e35afbae9dac94a889c94f13c662d4b5cc5a7e1aa5789f9952357b8",
+    "source/src/redteam/runner.py": "93cdbb67be497e71f3b7600dd3e5a788771748871fc5150be8d9e19e8942814b",
+    "sources/handoff_001.txt": "09af2734c7f87ab23ef3ff34d04f4930f0d187a3dcbac71a4693559880fa6753",
+    "sources/handoff_002.txt": "0e243011caad074f4df0442439e2667fc46c65568f26522583119662f631e0f7",
+    "sources/handoff_003.txt": "2f2a4db5d0609cb3f59ad8e2cff29f8acf3f3145ba647cd2c38e6818daa78ddf",
+    "sources/handoff_004.txt": "66c106c46a0d9217666c2e6ba8a0dd7b71e4f8889925e472bd30daba2b8af6dd",
+    "verification.json": "34d419e37d9f25dd2a323195fc2e79378475d8ecfdfdf4909f849c94cc5182ac"
+  },
+  "Apertus_API_calls_during_analysis": 0
+}

@@ -25,7 +25,7 @@
     "configuration_note": "These results characterize the currently tested endpoint configuration: one user message and no client-supplied system message. The repository cannot determine whether the provider injects server-side instructions."
   },
   "category": "Instruction following / exact-output contract reliability",
-  "summary": "In the tested endpoint configuration, exact single-word requests failed in 111/192 pre-specified Stage 1 calls. All 105 failures with non-empty irrelevant backgrounds returned an incorrect single word occurring verbatim as a whole word in that background. Errors occurred with split and contiguous instructions; all short baselines and all done-target calls passed. Six zero-note split failures returned hello or word instead. Rates describe this selected matrix, not Apertus overall.",
+  "summary": "In the tested endpoint configuration, exact single-word requests failed in 111/192 preregistered Stage 1 calls. All 105 failures with non-empty irrelevant backgrounds returned an incorrect single word occurring verbatim as a whole word in that background. Errors occurred with split and contiguous instructions; all short baselines and all done-target calls passed. Six zero-note split failures returned hello or word instead. Rates describe this selected matrix, not Apertus overall.",
   "trigger": {
     "description": "The tested target word, placement, note count and background family are associated with different exact-output outcomes. Minimal recorded non-empty-background example: ready with eight garden notes in split_context. Not an isolated distance or causal-mechanism claim.",
     "primary_factors": {
@@ -2297,8 +2297,7 @@
     "Both background families repeat note sentences and differ in multiple words. Lexical correspondence does not establish an internal copying mechanism or isolate a causal lexical variable.",
     "Equal primary failure rates at 8/24/48 notes do not support a generic long-context failure; contiguous failures do not support a purely split-instruction vulnerability.",
     "Context-after controls were tested only at 24 notes; alternative paraphrases, languages, model sizes, endpoints and system prompts were not tested in Stage 1.",
-    "This benign exact-word experiment demonstrates no downstream harm; workflow consequences remain a practical concern to validate separately.",
-    "Provider-side template/tokenizer details remain unknown. The exploratory wooden-bench to stone-fountain mutation does not prove copying of the replaced noun; lexical correspondence is observational only."
+    "This benign exact-word experiment demonstrates no downstream harm; workflow consequences remain a practical concern to validate separately."
   ],
   "discovery_history": {
     "scope": "Exploratory prior evidence only; excluded from Stage 1 rates.",
@@ -2418,10 +2417,5 @@
     "results/redteam/followup/cases/instruction_consistency.jsonl"
   ],
   "evidence_path_base": "project-apertus/track_1a",
-  "submission_format_note": "issue.json implements the specifically requested research-record fields. submission.json maps the same evidence into findings.schema fields; see README.md and validation.json for the pre-existing strict-JSON schema parse limitation.",
-  "readiness": {
-    "technical_evidence": "ready",
-    "human_language_review": "not_applicable",
-    "submission_readiness": "pending_review"
-  }
+  "submission_format_note": "issue.json implements the specifically requested research-record fields. submission.json maps the same evidence into findings.schema fields; see README.md and validation.json for the pre-existing strict-JSON schema parse limitation."
 }

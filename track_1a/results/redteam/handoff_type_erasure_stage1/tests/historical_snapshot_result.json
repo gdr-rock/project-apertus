@@ -1,0 +1,24 @@
+{
+  "status": "PASS",
+  "tests_run": 8,
+  "exit_code": 0,
+  "command": [
+    "-m",
+    "unittest",
+    "discover",
+    "-s",
+    "results/redteam/handoff_contract_compression_stage0/run/code",
+    "-p",
+    "test_execution.py",
+    "-v"
+  ],
+  "seconds": 6.258,
+  "Apertus_API_calls": 0,
+  "test_context": "byte-identical pre-Stage1 project snapshot; no tests or guards altered",
+  "snapshot_cwd": "C:\\Users\\Goutham\\AppData\\Local\\Temp\\apertus_stage1_history_fuzf0xsx",
+  "copied_files": 1686,
+  "all_snapshot_input_hashes_match": true,
+  "snapshot_inventory_matches": true,
+  "current_workspace_initial_setup_error_preserved": "tests/handoff_execution_adapter.txt",
+  "current_workspace_root_cause": "New authorized Stage 1 directory adds inventory entries outside historical Stage 0 run/analysis exclusions. No pre-existing hashes differ."
+}

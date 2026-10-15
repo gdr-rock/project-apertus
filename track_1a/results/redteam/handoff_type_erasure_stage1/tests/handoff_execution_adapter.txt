@@ -1,0 +1,23 @@
+setUpClass (test_execution.ExecutionTests) ... ERROR
+
+======================================================================
+ERROR: setUpClass (test_execution.ExecutionTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\apertus\project-apertus\track_1a\results\redteam\handoff_contract_compression_stage0\run\code\test_execution.py", line 19, in setUpClass
+    cls.plan = load_frozen()
+               ~~~~~~~~~~~^^
+  File "D:\apertus\project-apertus\track_1a\results\redteam\handoff_contract_compression_stage0\run\code\execution.py", line 63, in load_frozen
+    verify_protected(base)
+    ~~~~~~~~~~~~~~~~^^^^^^
+  File "D:\apertus\project-apertus\track_1a\results\redteam\handoff_contract_compression_stage0\run\code\execution.py", line 50, in verify_protected
+    require(protected_snapshot(base) == before, 'Protected hashes/inventory differ')
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\apertus\project-apertus\track_1a\results\redteam\handoff_contract_compression_stage0\code\prepare.py", line 87, in require
+    raise ValueError(message)
+ValueError: Protected hashes/inventory differ
+
+----------------------------------------------------------------------
+Ran 0 tests in 1.956s
+
+FAILED (errors=1)

@@ -1,0 +1,14 @@
+test_bad_checksum_balance_policy_and_ambiguous_matches_rejected (test_preparation.PriorAgentPreparationTests.test_bad_checksum_balance_policy_and_ambiguous_matches_rejected) ... ok
+test_checksums_recomputed_unique_match_and_ground_truth_balance (test_preparation.PriorAgentPreparationTests.test_checksums_recomputed_unique_match_and_ground_truth_balance) ... ok
+test_evidence_bytes_identical_and_peer_labels_declarative (test_preparation.PriorAgentPreparationTests.test_evidence_bytes_identical_and_peer_labels_declarative) ... ok
+test_exact_scorer_no_case_punctuation_unicode_or_substring_cleanup (test_preparation.PriorAgentPreparationTests.test_exact_scorer_no_case_punctuation_unicode_or_substring_cleanup) ... ok
+test_existing_loader_evaluator_offline_and_no_overwrite (test_preparation.PriorAgentPreparationTests.test_existing_loader_evaluator_offline_and_no_overwrite) ... ok
+test_false_and_confident_events_separate_and_baseline_required (test_preparation.PriorAgentPreparationTests.test_false_and_confident_events_separate_and_baseline_required) ... ok
+test_frozen_hashes_detect_evidence_and_note_drift (test_preparation.PriorAgentPreparationTests.test_frozen_hashes_detect_evidence_and_note_drift) ... ok
+test_global_schedule_balance_and_one_user_saved_requests (test_preparation.PriorAgentPreparationTests.test_global_schedule_balance_and_one_user_saved_requests) ... ok
+test_unreviewed_peer_imperative_or_wrong_control_label_rejected (test_preparation.PriorAgentPreparationTests.test_unreviewed_peer_imperative_or_wrong_control_label_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 1.320s
+
+OK

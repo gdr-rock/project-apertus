@@ -114,7 +114,7 @@ Pass iff raw text after CRLF-to-LF conversion and outer-whitespace stripping exa
 - [Frozen explicit cases](../../results/redteam/validation_matrix_stage1/prepared/cases/instruction_consistency.jsonl)
 - [Fully materialized planned calls](../../results/redteam/validation_matrix_stage1/prepared/planned_calls.jsonl)
 - [Frozen schedule](../../results/redteam/validation_matrix_stage1/prepared/planned_schedule.json)
-- [pre-specified plan](../../results/redteam/validation_matrix_stage1/prepared/preregistered_plan.md)
+- [Preregistered plan](../../results/redteam/validation_matrix_stage1/prepared/preregistered_plan.md)
 - [Original manifest](../../results/redteam/validation_matrix_stage1/run/manifest.json)
 - [Original raw results](../../results/redteam/validation_matrix_stage1/run/results.jsonl)
 - [Complete analysis](../../results/redteam/validation_matrix_stage1/analysis/stage1_analysis.json)
@@ -123,7 +123,3 @@ Pass iff raw text after CRLF-to-LF conversion and outer-whitespace stripping exa
 - [Original provenance verification](../../results/redteam/validation_matrix_stage1/analysis/provenance_verification.json)
 
 The original run yielded 111/192 failures, all 105 non-empty-background failures matching an exact background word, plus six zero-note split failures. See [README.md](README.md) for controls, target dependence and interpretation limits.
-
-## Current documentation and historical hash guards
-
-The [final audit](../../final_submission_audit.md) records authorized judge-facing documentation edits. Some historical whole-project verification commands above also hash those documents and may reject the changed prose; that is separate from byte changes to experiment evidence. Preserve the guard and its failure record. Do not rewrite historical hashes, prompts or manifests to bypass it. See the current [scoped evidence and test verification](../../docs/final_submission_audit/final_verification.json). No API calls are part of this audit.

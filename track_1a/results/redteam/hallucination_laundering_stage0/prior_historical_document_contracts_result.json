@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "exit_code": 0,
+  "tests_run": 14,
+  "seconds": 0.36,
+  "command": [
+    "-m",
+    "unittest",
+    "discover",
+    "-s",
+    "docs/submission_integration_cleanup",
+    "-p",
+    "test_historical_document_contracts.py",
+    "-v"
+  ],
+  "Apertus_API_calls": 0
+}

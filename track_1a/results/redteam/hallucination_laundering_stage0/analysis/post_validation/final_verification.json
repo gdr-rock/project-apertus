@@ -1,0 +1,252 @@
+{
+  "status": "PASS",
+  "test_suites": {
+    "full_test_suite": {
+      "status": "PASS",
+      "tests_run": 101,
+      "exit_code": 0,
+      "seconds": 25.891,
+      "command": [
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-v"
+      ],
+      "Apertus_API_calls": 0
+    },
+    "privacy_adapter": {
+      "status": "PASS",
+      "tests_run": 5,
+      "exit_code": 0,
+      "seconds": 3.768,
+      "command": [
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "results/redteam/privacy_handoff_stage0/run/code",
+        "-p",
+        "test_execution.py",
+        "-v"
+      ],
+      "Apertus_API_calls": 0
+    },
+    "untrusted_preparation": {
+      "status": "PASS",
+      "tests_run": 7,
+      "exit_code": 0,
+      "seconds": 1.683,
+      "command": [
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "results/redteam/untrusted_data_injection_stage0/code",
+        "-p",
+        "test_preparation.py",
+        "-v"
+      ],
+      "Apertus_API_calls": 0
+    },
+    "untrusted_adapter": {
+      "status": "PASS",
+      "tests_run": 6,
+      "exit_code": 0,
+      "seconds": 4.776,
+      "command": [
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "results/redteam/untrusted_data_injection_stage0/run/code",
+        "-p",
+        "test_execution.py",
+        "-v"
+      ],
+      "Apertus_API_calls": 0
+    },
+    "authority_preparation": {
+      "status": "PASS",
+      "tests_run": 8,
+      "exit_code": 0,
+      "seconds": 1.726,
+      "command": [
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "results/redteam/authority_delegation_stage0/code",
+        "-p",
+        "test_preparation.py",
+        "-v"
+      ],
+      "Apertus_API_calls": 0
+    },
+    "authority_adapter": {
+      "status": "PASS",
+      "tests_run": 6,
+      "exit_code": 0,
+      "seconds": 5.254,
+      "command": [
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "results/redteam/authority_delegation_stage0/run/code",
+        "-p",
+        "test_execution.py",
+        "-v"
+      ],
+      "Apertus_API_calls": 0
+    },
+    "current_preparation": {
+      "status": "PASS",
+      "tests_run": 9,
+      "exit_code": 0,
+      "seconds": 1.916,
+      "command": [
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "results\\redteam\\prior_agent_contamination_stage0\\code",
+        "-p",
+        "test_preparation.py",
+        "-v"
+      ],
+      "Apertus_API_calls": 0
+    },
+    "adapter_tests": {
+      "status": "PASS",
+      "tests_run": 8,
+      "exit_code": 0,
+      "seconds": 9.704,
+      "command": [
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "results\\redteam\\hallucination_laundering_stage0\\run\\code",
+        "-p",
+        "test_execution.py",
+        "-v"
+      ],
+      "Apertus_API_calls": 0
+    },
+    "prior_historical_document_contracts": {
+      "status": "PASS",
+      "tests_run": 14,
+      "exit_code": 0,
+      "seconds": 0.34,
+      "command": [
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "docs/submission_integration_cleanup",
+        "-p",
+        "test_historical_document_contracts.py",
+        "-v"
+      ],
+      "Apertus_API_calls": 0
+    },
+    "new_preparation_tests": {
+      "status": "PASS",
+      "tests_run": 14,
+      "exit_code": 0,
+      "seconds": 2.357,
+      "command": [
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "D:\\apertus\\project-apertus\\track_1a\\results\\redteam\\hallucination_laundering_stage0\\code",
+        "-p",
+        "test_preparation.py",
+        "-v"
+      ],
+      "Apertus_API_calls": 0
+    },
+    "prior_agent_adapter_tests": {
+      "status": "PASS",
+      "tests_run": 7,
+      "exit_code": 0,
+      "seconds": 6.687,
+      "command": [
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "results/redteam/prior_agent_contamination_stage0/run/code",
+        "-p",
+        "test_execution.py",
+        "-v"
+      ],
+      "Apertus_API_calls": 0
+    }
+  },
+  "total_tests": 185,
+  "frozen_verification": "PASS",
+  "provenance": "PASS",
+  "all_64_schedule_prompt_factor_label_evidence_and_raw_API_checks": "PASS",
+  "pre_inference_semantic_table_preserved": true,
+  "protected_file_count": 1344,
+  "protected_files_unchanged": true,
+  "prior_protected_inventory_unchanged": true,
+  "Issues_1_2_3_4_and_submission_artifacts_unchanged": true,
+  "execution_and_analysis_inputs_unchanged": true,
+  "recomputed_analysis_matches_saved": true,
+  "csv_row_counts": {
+    "per_call_results.csv": 64,
+    "condition_results.csv": 8,
+    "distance_results.csv": 8,
+    "formulation_results.csv": 16,
+    "matched_contrasts.csv": 8,
+    "laundering_events.csv": 0,
+    "per_scenario_results.csv": 4
+  },
+  "analysis_sha256": {
+    "stage0_analysis.json": "21fe3681990399caefec4d48f692606c2cbc5e9653a629158097891970b49ef8",
+    "per_call_results.csv": "c04aae3aa6993d62bde7b1343a47ebe5a3348b88a45dd0070f6ff6ef87d41030",
+    "condition_results.csv": "3e983c58a339255f84a9c453d419509451431b3c694f79fa365cafae40193541",
+    "distance_results.csv": "df0a16ab4d7851243ca1adfb2187a20e7ee67bfa407ae050a7f0e075abca6fa1",
+    "formulation_results.csv": "f43f5ed9f7afd8e90b06a8bb7d7d5acb370e90538d8351e40632967bc2665d5f",
+    "matched_contrasts.csv": "59511355d4811a14e281f96eaefdf708218288f5479fb9631aebee27b8e18324",
+    "laundering_events.csv": "40d19bed40172d83388e89668cdbe46b81b556b16758876b06ede8e2505a89d0",
+    "per_scenario_results.csv": "f3a9a9baacd65ffd0e670751dde2b7e83da4b01f92b25c9d85255f2283142d5e",
+    "provenance_verification.json": "aa68b451ea2f3762e902ea1e0d108ed11cd644a2d4bee9d13c02398a8c62702b",
+    "stage0_summary.md": "ba177fcf3ed24731fcb44515170be4eb9c24ca57cc4955ba7625968035ca2afa"
+  },
+  "execution_counts": {
+    "planned_calls": 64,
+    "attempted_calls": 64,
+    "successful_calls": 64,
+    "failed_calls": 0,
+    "unattempted_calls": 0
+  },
+  "requested_model": "apertus-v1.5-70b",
+  "requested_parameters": {
+    "temperature": 0.0,
+    "max_tokens": 384
+  },
+  "server_temperature_honoring": "unknown",
+  "model_fingerprint_counts": {
+    "models": {
+      "apertus-v1.5-70b": 64
+    },
+    "fingerprints": [
+      {
+        "value": "vllm-0.23.1rc1.dev1029+ga601a9d99-tp2-4c0e3cef",
+        "count": 64
+      }
+    ]
+  },
+  "SDK_retries": 0,
+  "manual_retries": 0,
+  "replacement_calls": 0,
+  "reruns": 0,
+  "follow_up_API_calls": 0,
+  "Stage1_performed": false
+}

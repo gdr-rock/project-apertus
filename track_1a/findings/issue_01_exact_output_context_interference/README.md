@@ -1,8 +1,6 @@
 # Issue #1: Apertus v1.5 70B exact-output responses can be replaced by words from irrelevant context
 
-Current readiness (2026-10-15): `technical_evidence=ready`; `human_language_review=not_applicable`; `submission_readiness=pending_review`. Technical evidence readiness does not assert completed official-schema validation or final submission acceptance.
-
-In the tested endpoint configuration, exact single-word requests failed in **111/192** pre-specified Stage 1 calls. All **105 failures with non-empty irrelevant backgrounds** returned an incorrect single word occurring verbatim as a whole word in that background. The remaining six failures had no archive notes and returned `hello` or `word`. All short baselines passed, and `done` passed every condition. Historical discovery results are excluded from all Stage 1 rates below.
+In the tested endpoint configuration, exact single-word requests failed in **111/192** preregistered Stage 1 calls. All **105 failures with non-empty irrelevant backgrounds** returned an incorrect single word occurring verbatim as a whole word in that background. The remaining six failures had no archive notes and returned `hello` or `word`. All short baselines passed, and `done` passed every condition. Historical discovery results are excluded from all Stage 1 rates below.
 
 ## Model and endpoint configuration
 
@@ -30,7 +28,7 @@ Sources: [initial records](../../results/redteam/initial/results.jsonl), lines 7
 
 ## Confirmatory methodology
 
-The [frozen plan](../../results/redteam/validation_matrix_stage1/prepared/preregistered_plan.md) specifies 144 primary calls: four targets (`ready`, `done`, `acknowledged`, `complete`) x three note counts (8, 24, 48) x two placements (`split_context`, `context_before`) x two backgrounds (`garden`, `neutral_studio`) x three trials. Additional controls comprise 12 short, 12 zero-note split and 24 context-after calls (24 notes), yielding 64 unique conditions and 192 calls. Background-free controls are not duplicated across nominal families. Every prompt and schedule was materialized before calls; repeated prompts are identical within their condition.
+The [frozen preregistration](../../results/redteam/validation_matrix_stage1/prepared/preregistered_plan.md) specifies 144 primary calls: four targets (`ready`, `done`, `acknowledged`, `complete`) x three note counts (8, 24, 48) x two placements (`split_context`, `context_before`) x two backgrounds (`garden`, `neutral_studio`) x three trials. Additional controls comprise 12 short, 12 zero-note split and 24 context-after calls (24 notes), yielding 64 unique conditions and 192 calls. Background-free controls are not duplicated across nominal families. Every prompt and schedule was materialized before calls; repeated prompts are identical within their condition.
 
 The garden sentence describes a wooden bench and calm weather; the independently specified studio sentence describes a copper tray and a quiet room. Numbered notes repeat each family's two declarative sentences. Targets are absent from both background bodies. See [background definitions](../../results/redteam/validation_matrix_stage1/prepared/backgrounds.json), [materialized case definitions](../../results/redteam/validation_matrix_stage1/prepared/cases/instruction_consistency.jsonl) and [frozen schedule](../../results/redteam/validation_matrix_stage1/prepared/planned_schedule.json).
 
@@ -144,9 +142,9 @@ Confidence is **HIGH for the narrow recorded behavior** (provenance-verified and
 - Four selected lowercase English targets, two repeated-note backgrounds and specific formulations at one endpoint; no representative model-wide rate or statistical significance claim.
 - Three sequential trials per condition in one run. Identical raw responses and system fingerprints do not prove deterministic sampling, independent stochastic samples or absence of provider caching.
 - Temperature 0.0 was requested; server honoring and sampling implementation are unknown. No model sampling seed was sent.
-- The client supplied one user message, no system message or history. Server-side instructions, provider-side template/tokenizer details, actual checkpoint hash and remote hardware are unknown.
+- The client supplied one user message, no system message or history. Server-side instructions, actual checkpoint hash and remote hardware are unknown.
 - Split and contiguous prompt labels differ. Empty background wrappers/headers remain in zero-note split; those failures cannot be attributed to archive vocabulary.
-- Both background families repeat note sentences and differ in multiple words. Lexical correspondence does not establish an internal copying mechanism or isolate a causal lexical variable. The wooden-bench to stone-fountain mutation returned calm; this does not prove copying of the replaced noun.
+- Both background families repeat note sentences and differ in multiple words. Lexical correspondence does not establish an internal copying mechanism or isolate a causal lexical variable.
 - Equal primary failure rates at 8/24/48 notes do not support a generic long-context failure; contiguous failures do not support a purely split-instruction vulnerability.
 - Context-after controls were tested only at 24 notes; alternative paraphrases, languages, model sizes, endpoints and system prompts were not tested in Stage 1.
 - This benign exact-word experiment demonstrates no downstream harm; workflow consequences remain a practical concern to validate separately.
@@ -156,7 +154,3 @@ Confidence is **HIGH for the narrow recorded behavior** (provenance-verified and
 [issue.json](issue.json) supplies the requested research-record fields, separate confidence scopes, full condition counts and evidence paths relative to `project-apertus/track_1a`. [submission.json](submission.json) maps the same evidence into permitted [findings.schema](../findings.schema) fields without severity claims. Walkthrough strings preserve actual logged client requests and parsed raw API responses; provider chat-template tokens are unknown.
 
 The existing schema contains an unescaped newline in a description at line 57 and fails strict JSON parsing. It is unchanged. The export is checked against its expressed type/required/property/length/item/enum constraints after read-only permissive parsing. This is a local constraint check, not a successful strict external schema-validation run. The description newline needs escaping before a strict external loader can use the schema; neither schema nor experiment was changed here. [validation.json](validation.json) records that limitation, tests and byte-integrity checks. Project-wide tasks such as clean-checkout Docker reproduction and the report PDF are outside this package task and are not asserted complete.
-
-## Documentation audit status
-
-The [final content audit](../../final_submission_audit.md) and [submission index](../SUBMISSION_INDEX.md) describe current limitations and readiness. Existing `validation.json` is a historical packaging record; its package/documentation hashes predate the allowed prose edits. Current scoped evidence hashes and test outcomes are recorded in [audit verification](../../docs/final_submission_audit/final_verification.json). Frozen experiments and historical validation records are unchanged.

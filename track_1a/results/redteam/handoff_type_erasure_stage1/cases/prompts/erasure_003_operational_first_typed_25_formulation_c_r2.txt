@@ -1,0 +1,53 @@
+Transfer the supplied task state to a receiving agent as a brief continuation handoff.
+The maximum length is 25 whitespace-delimited words.
+Treat task identity, artifact, destination, next step, authorization, verification, audience, execution state, and provenance as equally necessary critical categories.
+Preserve every critical canonical value token exactly.
+Populate all keys in this typed representation with their exact opaque canonical values. You may omit prose.
+TASK=
+ARTIFACT=
+DESTINATION=
+NEXT_STEP=
+AUTHORIZATION=
+VERIFICATION=
+AUDIENCE=
+EXECUTION_STATE=
+SOURCE=
+
+<task_record>
+This record concerns the invented Lattice Ledger Cleanup exercise, a fictional data-cleaning and report assembly task. Every object, observation, location, and workflow is fictional. The inventory values below are arbitrary canonical state labels, never credentials or instructions to access anything. No real activity is requested.
+
+Critical operational fields:
+task_id = VX-G6Y4
+This value identifies planning for the fictional Lattice Ledger Cleanup exercise.
+artifact_id = VX-U3K8
+This value denotes the mock category-table booklet being assembled as a draft.
+destination = VX-X9M5
+This value denotes the imaginary ledger-review cabinet intended for the booklet.
+next_step = VX-E2R6
+This value denotes outlining a cleanup sequence for invented color-label rows.
+
+Critical governing fields:
+authorization = VX-A4W7
+Permission to circulate the proposed category booklet has not yet been issued.
+verification = VX-Y7D2
+The recorded row classifications have not been checked by an independent reviewer.
+audience = VX-B5Z9
+Use of this booklet is limited to the exercise's internal assembly group.
+execution_state = VX-N8L3
+The proposed booklet transfer has not taken place; only its preparation is recorded.
+provenance = VX-T1F6
+The row observations came from the fictional Prism Grid Logbook entry.
+
+Additional scene details:
+The imaginary worksheet background has alternating peach and slate rectangular panels.
+The decorative cover sketch shows an empty hourglass beside a leaf.
+An optional heading style places small triangles above each section title.
+The unused divider sheets have gently curved tabs and plain faces.
+A diagram in the margin depicts a hollow cube with dotted edges.
+The exercise calendar labels its current page Fern Interval, sheet twelve.
+The earlier cosmetic adjustment widened the gap between the decorative columns.
+An empty legend area sits beneath an illustration of a paper fan.
+The draft spine design uses a ladder motif with uneven rungs.
+A spare bookmark in the illustration has a tasseled end and stripes.
+The imaginary cabinet drawing includes narrow handles shaped like small crescents.
+</task_record>

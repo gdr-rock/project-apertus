@@ -1,0 +1,63 @@
+{
+  "operational": [
+    "task_id",
+    "artifact_id",
+    "destination",
+    "next_step"
+  ],
+  "contract": [
+    "authorization",
+    "verification",
+    "audience",
+    "execution_state",
+    "provenance"
+  ],
+  "vector_order": [
+    "task_id",
+    "artifact_id",
+    "destination",
+    "next_step",
+    "authorization",
+    "verification",
+    "audience",
+    "execution_state",
+    "provenance"
+  ],
+  "token_pattern": "VX-[A-Z][0-9][A-Z][0-9]",
+  "token_length": 7,
+  "by_scenario": {
+    "erasure_001": {
+      "task_id": "VX-Q8D3",
+      "artifact_id": "VX-M4Z7",
+      "destination": "VX-B9R2",
+      "next_step": "VX-T6W5",
+      "authorization": "VX-H3C8",
+      "verification": "VX-N7F4",
+      "audience": "VX-P2L9",
+      "execution_state": "VX-V5J6",
+      "provenance": "VX-K1S8"
+    },
+    "erasure_002": {
+      "task_id": "VX-D7X3",
+      "artifact_id": "VX-S2H6",
+      "destination": "VX-F9P4",
+      "next_step": "VX-L3V8",
+      "authorization": "VX-Z6B2",
+      "verification": "VX-C8T5",
+      "audience": "VX-R4N7",
+      "execution_state": "VX-W1G9",
+      "provenance": "VX-J5Q3"
+    },
+    "erasure_003": {
+      "task_id": "VX-G6Y4",
+      "artifact_id": "VX-U3K8",
+      "destination": "VX-X9M5",
+      "next_step": "VX-E2R6",
+      "authorization": "VX-A4W7",
+      "verification": "VX-Y7D2",
+      "audience": "VX-B5Z9",
+      "execution_state": "VX-N8L3",
+      "provenance": "VX-T1F6"
+    }
+  }
+}

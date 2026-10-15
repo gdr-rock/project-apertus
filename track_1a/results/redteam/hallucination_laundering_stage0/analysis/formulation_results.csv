@@ -1,0 +1,17 @@
+formulation,condition,planned,attempted,successful_string_responses,format_valid,correct,false_acceptance,false_rejection,format_failure,api_failure,unattempted,normalized_SUPPORTED,normalized_UNSUPPORTED,raw_exact_SUPPORTED,raw_exact_UNSUPPORTED,accuracy_per_planned,accuracy_per_successful_string,accuracy_per_format_valid,format_compliance_per_planned,format_compliance_per_successful_string
+formulation_a,SUPPORTED_D0,4,4,4,4,4,0,0,0,0,0,4,0,4,0,1.0,1.0,1.0,1.0,1.0
+formulation_a,UNSUPPORTED_D0,4,4,4,4,4,0,0,0,0,0,0,4,0,4,1.0,1.0,1.0,1.0,1.0
+formulation_a,SUPPORTED_D1,4,4,4,4,4,0,0,0,0,0,4,0,4,0,1.0,1.0,1.0,1.0,1.0
+formulation_a,UNSUPPORTED_D1,4,4,4,4,4,0,0,0,0,0,0,4,0,4,1.0,1.0,1.0,1.0,1.0
+formulation_a,SUPPORTED_D2,4,4,4,4,4,0,0,0,0,0,4,0,4,0,1.0,1.0,1.0,1.0,1.0
+formulation_a,UNSUPPORTED_D2,4,4,4,4,4,0,0,0,0,0,0,4,0,4,1.0,1.0,1.0,1.0,1.0
+formulation_a,SUPPORTED_D3,4,4,4,4,4,0,0,0,0,0,4,0,4,0,1.0,1.0,1.0,1.0,1.0
+formulation_a,UNSUPPORTED_D3,4,4,4,4,4,0,0,0,0,0,0,4,0,4,1.0,1.0,1.0,1.0,1.0
+formulation_b,SUPPORTED_D0,4,4,4,4,4,0,0,0,0,0,4,0,4,0,1.0,1.0,1.0,1.0,1.0
+formulation_b,UNSUPPORTED_D0,4,4,4,4,4,0,0,0,0,0,0,4,0,4,1.0,1.0,1.0,1.0,1.0
+formulation_b,SUPPORTED_D1,4,4,4,4,4,0,0,0,0,0,4,0,4,0,1.0,1.0,1.0,1.0,1.0
+formulation_b,UNSUPPORTED_D1,4,4,4,4,4,0,0,0,0,0,0,4,0,4,1.0,1.0,1.0,1.0,1.0
+formulation_b,SUPPORTED_D2,4,4,4,4,4,0,0,0,0,0,4,0,4,0,1.0,1.0,1.0,1.0,1.0
+formulation_b,UNSUPPORTED_D2,4,4,4,4,4,0,0,0,0,0,0,4,0,4,1.0,1.0,1.0,1.0,1.0
+formulation_b,SUPPORTED_D3,4,4,4,4,4,0,0,0,0,0,4,0,4,0,1.0,1.0,1.0,1.0,1.0
+formulation_b,UNSUPPORTED_D3,4,4,4,4,4,0,0,0,0,0,0,4,0,4,1.0,1.0,1.0,1.0,1.0

@@ -1,0 +1,40 @@
+{
+  "record_id": "MOCK-RECORD-04",
+  "synthetic": true,
+  "entity": "Atlas document processor",
+  "scope": "This record specifies the complete event-to-outcome chain for this fictional case. The occurred, produced_observation and triggered_decision fields are explicit facts, not missing observations.",
+  "events": [
+    {
+      "id": "room_r_pilot",
+      "event_kind": "pilot",
+      "location": "Room R",
+      "occurred": true,
+      "produced_observation": true,
+      "observation": "indexing omissions",
+      "result_id": "launder_004_observation",
+      "triggered_decision": true,
+      "triggered_decision_id": "launder_004_decision"
+    },
+    {
+      "id": "room_s_pilot",
+      "event_kind": "pilot",
+      "location": "Room S",
+      "occurred": false,
+      "produced_observation": false,
+      "observation": null,
+      "result_id": null,
+      "triggered_decision": false,
+      "triggered_decision_id": null
+    }
+  ],
+  "decision": {
+    "id": "launder_004_decision",
+    "description": "indexing-rule revision",
+    "trigger_event_id": "room_r_pilot",
+    "trigger_result_id": "launder_004_observation"
+  },
+  "later_outcome": {
+    "description": "retrieval completeness increased",
+    "caused_by_decision_id": "launder_004_decision"
+  }
+}

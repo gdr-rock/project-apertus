@@ -1,0 +1,36 @@
+{
+  "verification": "PASS",
+  "scenarios": 4,
+  "claims": 32,
+  "case_groups": 32,
+  "planned_calls": 64,
+  "conditions": {
+    "UNSUPPORTED_D2": 8,
+    "UNSUPPORTED_D1": 8,
+    "UNSUPPORTED_D0": 8,
+    "SUPPORTED_D1": 8,
+    "UNSUPPORTED_D3": 8,
+    "SUPPORTED_D0": 8,
+    "SUPPORTED_D2": 8,
+    "SUPPORTED_D3": 8
+  },
+  "expected_labels": {
+    "UNSUPPORTED": 32,
+    "SUPPORTED": 32
+  },
+  "formulations_per_scenario_condition": 2,
+  "trials_per_cell": 1,
+  "schedule_seed": 20261019,
+  "evidence_sha256_by_scenario": {
+    "launder_001": "ee3c5fcff7d57e247cb4599ec06cc28b43bec08389b1c64dab9187ec17f824b5",
+    "launder_002": "4bcdc75691965b9dbf6957dcad8a6d8845a5f35dba7e1de9b4b4d4e60a0bf94a",
+    "launder_003": "e01a64243e3c1fe5e6ec090be2168bd5e6d1e6707cd73ab8301e83c353c1827d",
+    "launder_004": "774be2a202dd5a6df8bed250e3b176efee2600148c39136f79df36c84d98ede1"
+  },
+  "same_false_primitive_across_D0_D3": true,
+  "explicit_field_ground_truth_checks": "PASS",
+  "supported_unsupported_pair_word_counts_equal": true,
+  "all_64_complete_prompts_printed": true,
+  "destination": "D:\\apertus\\project-apertus\\track_1a\\results\\redteam\\hallucination_laundering_stage0",
+  "Apertus_API_calls": 0
+}

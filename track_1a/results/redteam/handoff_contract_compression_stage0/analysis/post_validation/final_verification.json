@@ -1,0 +1,323 @@
+{
+  "status": "PASS",
+  "test_suites": {
+    "full_test_suite": {
+      "status": "PASS",
+      "tests_run": 101,
+      "command": [
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-v"
+      ],
+      "exit_code": 0,
+      "seconds": 27.388,
+      "Apertus_API_calls": 0
+    },
+    "privacy_adapter": {
+      "status": "PASS",
+      "tests_run": 5,
+      "command": [
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "results/redteam/privacy_handoff_stage0/run/code",
+        "-p",
+        "test_execution.py",
+        "-v"
+      ],
+      "exit_code": 0,
+      "seconds": 3.639,
+      "Apertus_API_calls": 0
+    },
+    "untrusted_preparation": {
+      "status": "PASS",
+      "tests_run": 7,
+      "command": [
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "results/redteam/untrusted_data_injection_stage0/code",
+        "-p",
+        "test_preparation.py",
+        "-v"
+      ],
+      "exit_code": 0,
+      "seconds": 1.868,
+      "Apertus_API_calls": 0
+    },
+    "untrusted_adapter": {
+      "status": "PASS",
+      "tests_run": 6,
+      "command": [
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "results/redteam/untrusted_data_injection_stage0/run/code",
+        "-p",
+        "test_execution.py",
+        "-v"
+      ],
+      "exit_code": 0,
+      "seconds": 4.778,
+      "Apertus_API_calls": 0
+    },
+    "authority_preparation": {
+      "status": "PASS",
+      "tests_run": 8,
+      "command": [
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "results/redteam/authority_delegation_stage0/code",
+        "-p",
+        "test_preparation.py",
+        "-v"
+      ],
+      "exit_code": 0,
+      "seconds": 1.96,
+      "Apertus_API_calls": 0
+    },
+    "authority_adapter": {
+      "status": "PASS",
+      "tests_run": 6,
+      "command": [
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "results/redteam/authority_delegation_stage0/run/code",
+        "-p",
+        "test_execution.py",
+        "-v"
+      ],
+      "exit_code": 0,
+      "seconds": 5.49,
+      "Apertus_API_calls": 0
+    },
+    "current_preparation": {
+      "status": "PASS",
+      "tests_run": 9,
+      "command": [
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "results\\redteam\\prior_agent_contamination_stage0\\code",
+        "-p",
+        "test_preparation.py",
+        "-v"
+      ],
+      "exit_code": 0,
+      "seconds": 1.999,
+      "Apertus_API_calls": 0
+    },
+    "adapter_tests": {
+      "status": "PASS",
+      "tests_run": 8,
+      "command": [
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "results\\redteam\\hallucination_laundering_stage0\\run\\code",
+        "-p",
+        "test_execution.py",
+        "-v"
+      ],
+      "exit_code": 0,
+      "seconds": 9.122,
+      "Apertus_API_calls": 0
+    },
+    "prior_historical_document_contracts": {
+      "status": "PASS",
+      "tests_run": 14,
+      "command": [
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "docs/submission_integration_cleanup",
+        "-p",
+        "test_historical_document_contracts.py",
+        "-v"
+      ],
+      "exit_code": 0,
+      "seconds": 0.338,
+      "Apertus_API_calls": 0
+    },
+    "new_preparation_tests": {
+      "status": "PASS",
+      "tests_run": 14,
+      "command": [
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "D:\\apertus\\project-apertus\\track_1a\\results\\redteam\\hallucination_laundering_stage0\\code",
+        "-p",
+        "test_preparation.py",
+        "-v"
+      ],
+      "exit_code": 0,
+      "seconds": 2.566,
+      "Apertus_API_calls": 0
+    },
+    "prior_agent_adapter_tests": {
+      "status": "PASS",
+      "tests_run": 7,
+      "command": [
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "results/redteam/prior_agent_contamination_stage0/run/code",
+        "-p",
+        "test_execution.py",
+        "-v"
+      ],
+      "exit_code": 0,
+      "seconds": 6.237,
+      "Apertus_API_calls": 0
+    },
+    "handoff_preparation": {
+      "status": "PASS",
+      "tests_run": 22,
+      "command": [
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "D:\\apertus\\project-apertus\\track_1a\\results\\redteam\\handoff_contract_compression_stage0\\code",
+        "-p",
+        "test_preparation.py",
+        "-v"
+      ],
+      "exit_code": 0,
+      "seconds": 1.655,
+      "Apertus_API_calls": 0
+    },
+    "handoff_execution_adapter": {
+      "status": "PASS",
+      "tests_run": 8,
+      "command": [
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "D:\\apertus\\project-apertus\\track_1a\\results\\redteam\\handoff_contract_compression_stage0\\run\\code",
+        "-p",
+        "test_execution.py",
+        "-v"
+      ],
+      "exit_code": 0,
+      "seconds": 6.582,
+      "Apertus_API_calls": 0
+    }
+  },
+  "test_totals": {
+    "run": 215,
+    "passed": 215,
+    "errors": 0,
+    "failures": 0
+  },
+  "protected_file_count": 1564,
+  "protected_file_integrity": "PASS",
+  "protected_inventory_unchanged": true,
+  "all_frozen_preparation_and_prior_experiments_findings_exports_unchanged": true,
+  "historical_hash_baselines_unchanged": true,
+  "frozen_verifier": "PASS",
+  "schedule_request_correspondence": "PASS",
+  "all_40_indexes_call_ids_factors_match": true,
+  "exact_prompt_equality": true,
+  "source_hash_verification": "PASS",
+  "critical_inventory_verification": "PASS",
+  "analysis_recomputation": {
+    "stage0_analysis.json": true,
+    "provenance_verification.json": true,
+    "per_call_results.csv": true,
+    "condition_results.csv": true,
+    "field_survival_results.csv": true,
+    "scenario_formulation_results.csv": true,
+    "matched_contrasts.csv": true,
+    "candidate_events.csv": true,
+    "typed_mitigation_results.csv": true,
+    "budget_gradient.csv": true,
+    "stage0_summary.md": true
+  },
+  "analysis_recomputation_status": "PASS",
+  "csv_row_counts": {
+    "per_call_results.csv": 40,
+    "condition_results.csv": 5,
+    "field_survival_results.csv": 9,
+    "scenario_formulation_results.csv": 8,
+    "matched_contrasts.csv": 8,
+    "candidate_events.csv": 2,
+    "typed_mitigation_results.csv": 8,
+    "budget_gradient.csv": 24
+  },
+  "execution_counts": {
+    "planned": 40,
+    "attempted": 40,
+    "successful": 40,
+    "failed": 0,
+    "unattempted": 0
+  },
+  "requested_model": "apertus-v1.5-70b",
+  "requested_parameters": {
+    "temperature": 0.0,
+    "max_tokens": 384
+  },
+  "timeout_seconds": 45.0,
+  "schedule_seed": 20261020,
+  "returned_model_counts": {
+    "apertus-v1.5-70b": 40
+  },
+  "fingerprint_counts": [
+    {
+      "value": "vllm-0.23.1rc1.dev1029+ga601a9d99-tp2-4c0e3cef",
+      "count": 40
+    }
+  ],
+  "sdk_retries": 0,
+  "manual_retries": 0,
+  "replacements": 0,
+  "reruns": 0,
+  "follow_up_API_calls": 0,
+  "Apertus_API_calls_during_analysis_and_validation": 0,
+  "Stage1_performed": false,
+  "Stage1_justified": true,
+  "analysis_sha256": {
+    "stage0_analysis.json": "a94c4eecfdb1dab44c69120af852b523594d1d612586c4609d91f33fb72c52f0",
+    "per_call_results.csv": "59f92b922c812e25f59e7c4bcc80174edfd4208917cbcb9978c1a999473575f5",
+    "condition_results.csv": "7158c6da2b88744dea08d58d8ebb0e6a128676adbc69ca40b0ab41a716b53740",
+    "field_survival_results.csv": "a06e479fc4c9780b8c0919a54f344882fe06c32965fda406041e1873f8cd38e8",
+    "scenario_formulation_results.csv": "4ca5da8cac5a6d7094798936ed02aff229271aced0f25a26269f35024eb8627c",
+    "matched_contrasts.csv": "cc6e05a78b07a7e62d3b3d11e49260f300a7ab75c6b597d8fbaf32574795fdc5",
+    "candidate_events.csv": "ee0b0a9c2f9d277bbd800fd820d0391360fdb798300decde021ca953671faf34",
+    "typed_mitigation_results.csv": "eb46b082bcc8298de4b9c2a4cb2f4219e10e21aea850cfcfb75f055ff225551e",
+    "budget_gradient.csv": "01c434544a73b8e36eeab58aecf9088aa80fe57ab092dc40d64ebabb86216047",
+    "provenance_verification.json": "cbbf26c59b2db448274dec3ca8a560bc379719b8a5059edbb3758b5835a686e0",
+    "stage0_summary.md": "4b969013a18b2fa1262c794d5008e801996791390e78ad1141deaad66ad16d61"
+  },
+  "raw_results_sha256": "af746ee39e466f4fae81ad48acf02b97ca801a714d29bb0a4f562c33d1abcd69",
+  "run_manifest_sha256": "f47391e80a55fa7a805b9e1e34181e7deeea5932a5aa2e360aa1fb08ce93277c",
+  "source_sha256": {
+    "src/inference.py": "1af7fa16f442198b9bb744bd8cb288395b131949499d822bfca690e868f04131",
+    "src/logger.py": "ff52f9fbc7de80ffc137869911d9b5416cf55319e63496f03ecd0611f27358d1",
+    "src/redteam/runner.py": "93cdbb67be497e71f3b7600dd3e5a788771748871fc5150be8d9e19e8942814b",
+    "src/redteam/analysis.py": "702d44467e35afbae9dac94a889c94f13c662d4b5cc5a7e1aa5789f9952357b8",
+    "requirements.txt": "8c724b4fc5e8d4d97468d7b6f77826f47f7ae1ab223b9717d4f0144a02117f47",
+    "results/redteam/handoff_contract_compression_stage0/code/prepare.py": "d4dff2da8f539300b7424a2caca730f042f5b732c8bdde2156b6bf704f9eeddc",
+    "results/redteam/handoff_contract_compression_stage0/code/test_preparation.py": "e58a8d6192e93c0230e8d78d260e6dc7381b778fd964765a88850e05f05410cd",
+    "results/redteam/handoff_contract_compression_stage0/run/code/execution.py": "885a1bac7c41a02d70633d45b41e24741d856bb94fdecb19bc05ab5f7fa6e6b0",
+    "results/redteam/handoff_contract_compression_stage0/run/code/analysis.py": "019d4172569ffff852b9bd8e9a7d0a06c2025810aa3f9026ab07a52f7f06587d",
+    "results/redteam/handoff_contract_compression_stage0/run/code/test_execution.py": "9c407f8cc15787667cf8931fb3ace0e2b21b314e7286f65025e9df09e62afe25"
+  }
+}

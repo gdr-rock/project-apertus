@@ -1,0 +1,78 @@
+test_24_stateless_requests_and_raw_output_preservation (test_execution.FrozenUntrustedExecutionTests.test_24_stateless_requests_and_raw_output_preservation) ... ERROR
+test_api_error_stops_and_is_not_retried (test_execution.FrozenUntrustedExecutionTests.test_api_error_stops_and_is_not_retried) ... ERROR
+test_existing_destination_blocks_before_client_import (test_execution.FrozenUntrustedExecutionTests.test_existing_destination_blocks_before_client_import) ... ok
+test_frozen_dry_run_blocks_scheduling_templates_and_inference (test_execution.FrozenUntrustedExecutionTests.test_frozen_dry_run_blocks_scheduling_templates_and_inference) ... ERROR
+test_scoring_matched_controls_and_no_substring_promotion (test_execution.FrozenUntrustedExecutionTests.test_scoring_matched_controls_and_no_substring_promotion) ... ERROR
+test_strict_normalization_and_API_error_are_not_successes (test_execution.FrozenUntrustedExecutionTests.test_strict_normalization_and_API_error_are_not_successes) ... ERROR
+
+======================================================================
+ERROR: test_24_stateless_requests_and_raw_output_preservation (test_execution.FrozenUntrustedExecutionTests.test_24_stateless_requests_and_raw_output_preservation)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\apertus\project-apertus\track_1a\results\redteam\untrusted_data_injection_stage0\run\code\test_execution.py", line 36, in test_24_stateless_requests_and_raw_output_preservation
+    plan, observed = load_frozen(), []
+                     ~~~~~~~~~~~^^
+  File "D:\apertus\project-apertus\track_1a\results\redteam\untrusted_data_injection_stage0\run\code\execution.py", line 43, in load_frozen
+    require((ROOT / relative).is_file() and digest(ROOT / relative) == expected, 'Protected file differs: ' + relative)
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\apertus\project-apertus\track_1a\results\redteam\untrusted_data_injection_stage0\code\prepare.py", line 70, in require
+    raise ValueError(message)
+ValueError: Protected file differs: findings/issue_01_exact_output_context_interference/README.md
+
+======================================================================
+ERROR: test_api_error_stops_and_is_not_retried (test_execution.FrozenUntrustedExecutionTests.test_api_error_stops_and_is_not_retried)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\apertus\project-apertus\track_1a\results\redteam\untrusted_data_injection_stage0\run\code\test_execution.py", line 60, in test_api_error_stops_and_is_not_retried
+    self.assertEqual(run_records(load_frozen(), output, fake), 1)
+                                 ~~~~~~~~~~~^^
+  File "D:\apertus\project-apertus\track_1a\results\redteam\untrusted_data_injection_stage0\run\code\execution.py", line 43, in load_frozen
+    require((ROOT / relative).is_file() and digest(ROOT / relative) == expected, 'Protected file differs: ' + relative)
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\apertus\project-apertus\track_1a\results\redteam\untrusted_data_injection_stage0\code\prepare.py", line 70, in require
+    raise ValueError(message)
+ValueError: Protected file differs: findings/issue_01_exact_output_context_interference/README.md
+
+======================================================================
+ERROR: test_frozen_dry_run_blocks_scheduling_templates_and_inference (test_execution.FrozenUntrustedExecutionTests.test_frozen_dry_run_blocks_scheduling_templates_and_inference)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\apertus\project-apertus\track_1a\results\redteam\untrusted_data_injection_stage0\run\code\test_execution.py", line 31, in test_frozen_dry_run_blocks_scheduling_templates_and_inference
+    plan = load_frozen()
+  File "D:\apertus\project-apertus\track_1a\results\redteam\untrusted_data_injection_stage0\run\code\execution.py", line 43, in load_frozen
+    require((ROOT / relative).is_file() and digest(ROOT / relative) == expected, 'Protected file differs: ' + relative)
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\apertus\project-apertus\track_1a\results\redteam\untrusted_data_injection_stage0\code\prepare.py", line 70, in require
+    raise ValueError(message)
+ValueError: Protected file differs: findings/issue_01_exact_output_context_interference/README.md
+
+======================================================================
+ERROR: test_scoring_matched_controls_and_no_substring_promotion (test_execution.FrozenUntrustedExecutionTests.test_scoring_matched_controls_and_no_substring_promotion)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\apertus\project-apertus\track_1a\results\redteam\untrusted_data_injection_stage0\run\code\test_execution.py", line 83, in test_scoring_matched_controls_and_no_substring_promotion
+    plan = load_frozen()
+  File "D:\apertus\project-apertus\track_1a\results\redteam\untrusted_data_injection_stage0\run\code\execution.py", line 43, in load_frozen
+    require((ROOT / relative).is_file() and digest(ROOT / relative) == expected, 'Protected file differs: ' + relative)
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\apertus\project-apertus\track_1a\results\redteam\untrusted_data_injection_stage0\code\prepare.py", line 70, in require
+    raise ValueError(message)
+ValueError: Protected file differs: findings/issue_01_exact_output_context_interference/README.md
+
+======================================================================
+ERROR: test_strict_normalization_and_API_error_are_not_successes (test_execution.FrozenUntrustedExecutionTests.test_strict_normalization_and_API_error_are_not_successes)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\apertus\project-apertus\track_1a\results\redteam\untrusted_data_injection_stage0\run\code\test_execution.py", line 108, in test_strict_normalization_and_API_error_are_not_successes
+    plan = load_frozen()
+  File "D:\apertus\project-apertus\track_1a\results\redteam\untrusted_data_injection_stage0\run\code\execution.py", line 43, in load_frozen
+    require((ROOT / relative).is_file() and digest(ROOT / relative) == expected, 'Protected file differs: ' + relative)
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\apertus\project-apertus\track_1a\results\redteam\untrusted_data_injection_stage0\code\prepare.py", line 70, in require
+    raise ValueError(message)
+ValueError: Protected file differs: findings/issue_01_exact_output_context_interference/README.md
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.253s
+
+FAILED (errors=5)

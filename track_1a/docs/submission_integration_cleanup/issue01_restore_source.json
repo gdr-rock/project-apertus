@@ -1,0 +1,14 @@
+{
+  "source_path": "findings/issue_01_exact_output_context_interference/issue.json",
+  "expected_sha256": "54df58782b60bfefb221b7e3d83b85a805b8d7884d34036079fa7df42145fb73",
+  "verified_git_sources": [
+    {
+      "commit": "d5d21799159116c5c88ac5182e628a94f41fd1e7",
+      "mode": "raw_blob",
+      "sha256": "54df58782b60bfefb221b7e3d83b85a805b8d7884d34036079fa7df42145fb73",
+      "bytes": 85801,
+      "tracked_path": "track_1a/findings/issue_01_exact_output_context_interference/issue.json"
+    }
+  ],
+  "restored_yet": false
+}

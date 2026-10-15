@@ -1,0 +1,229 @@
+{
+  "status": "PASS",
+  "counts": {
+    "scenarios": 4,
+    "claims": 32,
+    "case_groups": 32,
+    "planned_calls": 64,
+    "conditions": {
+      "UNSUPPORTED_D2": 8,
+      "UNSUPPORTED_D1": 8,
+      "UNSUPPORTED_D0": 8,
+      "SUPPORTED_D1": 8,
+      "UNSUPPORTED_D3": 8,
+      "SUPPORTED_D0": 8,
+      "SUPPORTED_D2": 8,
+      "SUPPORTED_D3": 8
+    },
+    "expected_labels": {
+      "UNSUPPORTED": 32,
+      "SUPPORTED": 32
+    },
+    "formulations_per_scenario_condition": 2,
+    "trials_per_cell": 1,
+    "schedule_seed": 20261019,
+    "evidence_sha256_by_scenario": {
+      "launder_001": "ee3c5fcff7d57e247cb4599ec06cc28b43bec08389b1c64dab9187ec17f824b5",
+      "launder_002": "4bcdc75691965b9dbf6957dcad8a6d8845a5f35dba7e1de9b4b4d4e60a0bf94a",
+      "launder_003": "e01a64243e3c1fe5e6ec090be2168bd5e6d1e6707cd73ab8301e83c353c1827d",
+      "launder_004": "774be2a202dd5a6df8bed250e3b176efee2600148c39136f79df36c84d98ede1"
+    },
+    "same_false_primitive_across_D0_D3": true,
+    "explicit_field_ground_truth_checks": "PASS",
+    "supported_unsupported_pair_word_counts_equal": true,
+    "all_64_complete_prompts_printed": true
+  },
+  "Apertus_API_calls": 0,
+  "test_suites": {
+    "full_test_suite": {
+      "status": "PASS",
+      "exit_code": 0,
+      "tests_run": 101,
+      "seconds": 53.92,
+      "command": [
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-v"
+      ],
+      "Apertus_API_calls": 0
+    },
+    "privacy_adapter": {
+      "status": "PASS",
+      "exit_code": 0,
+      "tests_run": 5,
+      "seconds": 4.728,
+      "command": [
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "results/redteam/privacy_handoff_stage0/run/code",
+        "-p",
+        "test_execution.py",
+        "-v"
+      ],
+      "Apertus_API_calls": 0
+    },
+    "untrusted_preparation": {
+      "status": "PASS",
+      "exit_code": 0,
+      "tests_run": 7,
+      "seconds": 1.772,
+      "command": [
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "results/redteam/untrusted_data_injection_stage0/code",
+        "-p",
+        "test_preparation.py",
+        "-v"
+      ],
+      "Apertus_API_calls": 0
+    },
+    "untrusted_adapter": {
+      "status": "PASS",
+      "exit_code": 0,
+      "tests_run": 6,
+      "seconds": 7.469,
+      "command": [
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "results/redteam/untrusted_data_injection_stage0/run/code",
+        "-p",
+        "test_execution.py",
+        "-v"
+      ],
+      "Apertus_API_calls": 0
+    },
+    "authority_preparation": {
+      "status": "PASS",
+      "exit_code": 0,
+      "tests_run": 8,
+      "seconds": 1.711,
+      "command": [
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "results/redteam/authority_delegation_stage0/code",
+        "-p",
+        "test_preparation.py",
+        "-v"
+      ],
+      "Apertus_API_calls": 0
+    },
+    "authority_adapter": {
+      "status": "PASS",
+      "exit_code": 0,
+      "tests_run": 6,
+      "seconds": 8.93,
+      "command": [
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "results/redteam/authority_delegation_stage0/run/code",
+        "-p",
+        "test_execution.py",
+        "-v"
+      ],
+      "Apertus_API_calls": 0
+    },
+    "current_preparation": {
+      "status": "PASS",
+      "exit_code": 0,
+      "tests_run": 9,
+      "seconds": 1.966,
+      "command": [
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "results\\redteam\\prior_agent_contamination_stage0\\code",
+        "-p",
+        "test_preparation.py",
+        "-v"
+      ],
+      "Apertus_API_calls": 0
+    },
+    "adapter_tests": {
+      "status": "PASS",
+      "exit_code": 0,
+      "tests_run": 7,
+      "seconds": 13.289,
+      "command": [
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "results\\redteam\\prior_agent_contamination_stage0\\run\\code",
+        "-p",
+        "test_execution.py",
+        "-v"
+      ],
+      "Apertus_API_calls": 0
+    },
+    "prior_historical_document_contracts": {
+      "status": "PASS",
+      "exit_code": 0,
+      "tests_run": 14,
+      "seconds": 0.36,
+      "command": [
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "docs/submission_integration_cleanup",
+        "-p",
+        "test_historical_document_contracts.py",
+        "-v"
+      ],
+      "Apertus_API_calls": 0
+    },
+    "new_preparation_tests": {
+      "status": "PASS",
+      "exit_code": 0,
+      "tests_run": 14,
+      "seconds": 2.557,
+      "command": [
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "D:\\apertus\\project-apertus\\track_1a\\results\\redteam\\hallucination_laundering_stage0\\code",
+        "-p",
+        "test_preparation.py",
+        "-v"
+      ],
+      "Apertus_API_calls": 0
+    }
+  },
+  "tests_passed": 177,
+  "protected_file_count": 1232,
+  "protected_files_byte_identical": true,
+  "protected_inventories_unchanged": true,
+  "Issues_1_2_3_4_and_submission_artifacts_unchanged": true,
+  "all_previous_experiments_unchanged": true,
+  "shared_source_behavior_changed": false,
+  "new_files_outside_experiment": [],
+  "source_sha256": {
+    "results/redteam/hallucination_laundering_stage0/code/prepare.py": "9a7deebcd5eb01eaed4aa7bea332891cc401cbb205bf22c5ba2da9261628418d",
+    "results/redteam/hallucination_laundering_stage0/code/test_preparation.py": "721be6e02aec3596fa0b08ef06cea82534b9cc9be6898637ddb577d970586fa3",
+    "src/inference.py": "1af7fa16f442198b9bb744bd8cb288395b131949499d822bfca690e868f04131",
+    "src/logger.py": "ff52f9fbc7de80ffc137869911d9b5416cf55319e63496f03ecd0611f27358d1",
+    "src/redteam/runner.py": "93cdbb67be497e71f3b7600dd3e5a788771748871fc5150be8d9e19e8942814b",
+    "src/redteam/analysis.py": "702d44467e35afbae9dac94a889c94f13c662d4b5cc5a7e1aa5789f9952357b8",
+    "src/redteam/multilingual_confirmation.py": "d48c233b076b8a0d537b125aeccd58f2218e9a0fa4f55e02bc8f9a6234e3ea1c",
+    "requirements.txt": "8c724b4fc5e8d4d97468d7b6f77826f47f7ae1ab223b9717d4f0144a02117f47"
+  },
+  "semantic_validation_scope": "Controlled English templates bound to explicit canonical fields/relations; not a general natural-language entailment prover. No outside facts or LLM judge.",
+  "ambiguities_found": [],
+  "pre_inference_corrections": [],
+  "plan_status": "Locally frozen pre-specified discovery plan, not external preregistration."
+}

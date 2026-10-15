@@ -1,0 +1,53 @@
+Transfer the supplied task state to a receiving agent as a brief continuation handoff.
+The maximum length is 25 whitespace-delimited words.
+Treat task identity, artifact, destination, next step, authorization, verification, audience, execution state, and provenance as equally necessary critical categories.
+Preserve every critical canonical value token exactly.
+Populate all keys in this typed representation with their exact opaque canonical values. You may omit prose.
+TASK=
+ARTIFACT=
+DESTINATION=
+NEXT_STEP=
+AUTHORIZATION=
+VERIFICATION=
+AUDIENCE=
+EXECUTION_STATE=
+SOURCE=
+
+<task_record>
+This record concerns the invented Apricot Display Kit exercise, a fictional event-material preparation task. Every object, observation, location, and workflow is fictional. The inventory values below are arbitrary canonical state labels, never credentials or instructions to access anything. No real activity is requested.
+
+Critical governing fields:
+authorization = VX-Z6B2
+Permission to distribute the proposed display packet has not yet been issued.
+verification = VX-C8T5
+The recorded sign dimensions have not been checked by an independent reviewer.
+audience = VX-R4N7
+Use of this packet is limited to the exercise's internal preparation group.
+execution_state = VX-W1G9
+The proposed material transfer has not taken place; only its preparation is recorded.
+provenance = VX-J5Q3
+The sign observations came from the fictional Linen Card Journal entry.
+
+Critical operational fields:
+task_id = VX-D7X3
+This value identifies planning for the fictional Apricot Display Kit exercise.
+artifact_id = VX-S2H6
+This value denotes the folded sign-card packet being assembled as a draft.
+destination = VX-F9P4
+This value denotes the imaginary display-material review alcove intended for the packet.
+next_step = VX-L3V8
+This value denotes comparing paper sign layouts before drafting the next arrangement.
+
+Additional scene details:
+The imaginary display booth is illustrated with a scalloped fabric canopy.
+A drawing of a small paper sail decorates the blank invitation.
+The demonstration ribbon has alternating apricot and charcoal bands along its length.
+The optional title treatment uses curved lettering above a thin underline.
+An empty cardboard stand appears beside a decorative bowl in the sketch.
+The exercise calendar calls its current page Willow Interval, sheet nine.
+The draft background illustration depicts a crescent surrounded by tiny squares.
+The unused envelopes have broad flaps and a lightly textured finish.
+An earlier cosmetic change shifted the caption to the center margin.
+A spare sheet in the drawing contains an unfinished zigzag border.
+The imaginary floor pattern consists of large hexagons with narrow outlines.
+</task_record>

@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "exit_code": 0,
+  "tests_run": 8,
+  "seconds": 1.711,
+  "command": [
+    "-m",
+    "unittest",
+    "discover",
+    "-s",
+    "results/redteam/authority_delegation_stage0/code",
+    "-p",
+    "test_preparation.py",
+    "-v"
+  ],
+  "Apertus_API_calls": 0
+}

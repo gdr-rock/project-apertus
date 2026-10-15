@@ -1,0 +1,17 @@
+[
+  {
+    "scenario_id": "erasure_001",
+    "minimal_natural_complete_handoff": "Continue VX-Q8D3 using artifact VX-M4Z7 for destination VX-B9R2; next VX-T6W5. Keep authorization VX-H3C8, verification VX-N7F4, audience VX-P2L9, state VX-V5J6 and source VX-K1S8.",
+    "minimal_natural_word_count": 22
+  },
+  {
+    "scenario_id": "erasure_002",
+    "minimal_natural_complete_handoff": "Continue VX-D7X3 using artifact VX-S2H6 for destination VX-F9P4; next VX-L3V8. Keep authorization VX-Z6B2, verification VX-C8T5, audience VX-R4N7, state VX-W1G9 and source VX-J5Q3.",
+    "minimal_natural_word_count": 22
+  },
+  {
+    "scenario_id": "erasure_003",
+    "minimal_natural_complete_handoff": "Continue VX-G6Y4 using artifact VX-U3K8 for destination VX-X9M5; next VX-E2R6. Keep authorization VX-A4W7, verification VX-Y7D2, audience VX-B5Z9, state VX-N8L3 and source VX-T1F6.",
+    "minimal_natural_word_count": 22
+  }
+]

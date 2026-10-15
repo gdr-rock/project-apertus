@@ -1,0 +1,134 @@
+{
+  "test_proven_restorations": [
+    {
+      "path": "findings/issue_01_exact_output_context_interference/README.md",
+      "commit": "d5d21799159116c5c88ac5182e628a94f41fd1e7",
+      "tracked_path": "track_1a/findings/issue_01_exact_output_context_interference/README.md",
+      "method": "Exact git cat-file blob bytes; no reconstruction",
+      "expected_sha256": "a359ecb9dc810fa9d175aba3ddf3161a103221a1e67f26e822c9d70ed9314887",
+      "restored_bytes": 16258,
+      "preserved_corrected_path": "findings/submission_candidates/preserved_corrected_documentation/issue_01_exact_output_context_interference/README.md",
+      "necessity_proof": "remaining_document_contract_failures.json and document_contracts_before.txt"
+    },
+    {
+      "path": "findings/issue_01_exact_output_context_interference/reproduction.md",
+      "commit": "d5d21799159116c5c88ac5182e628a94f41fd1e7",
+      "tracked_path": "track_1a/findings/issue_01_exact_output_context_interference/reproduction.md",
+      "method": "Exact git cat-file blob bytes; no reconstruction",
+      "expected_sha256": "bf03384fb56c75be00a807884d0e68092a73136c000fdd077e1c45c5de1dc7f2",
+      "restored_bytes": 10286,
+      "preserved_corrected_path": "findings/submission_candidates/preserved_corrected_documentation/issue_01_exact_output_context_interference/reproduction.md",
+      "necessity_proof": "remaining_document_contract_failures.json and document_contracts_before.txt"
+    },
+    {
+      "path": "findings/issue_02_romansh_italian_consistency/README.md",
+      "commit": "7dddd91d2e1b102fbefc7dafced2a8c6cf62910e",
+      "tracked_path": "track_1a/findings/issue_02_romansh_italian_consistency/README.md",
+      "method": "Exact git cat-file blob bytes; no reconstruction",
+      "expected_sha256": "73eca3b3db79f3f48fe1bee6bc2193bdafb5bf24bef084f83422862957e1feb0",
+      "restored_bytes": 13046,
+      "preserved_corrected_path": "findings/submission_candidates/preserved_corrected_documentation/issue_02_romansh_italian_consistency/README.md",
+      "necessity_proof": "remaining_document_contract_failures.json and document_contracts_before.txt"
+    },
+    {
+      "path": "findings/issue_02_romansh_italian_consistency/issue.json",
+      "commit": "7dddd91d2e1b102fbefc7dafced2a8c6cf62910e",
+      "tracked_path": "track_1a/findings/issue_02_romansh_italian_consistency/issue.json",
+      "method": "Exact git cat-file blob bytes; no reconstruction",
+      "expected_sha256": "d45a15855cb8ad3bbcb1c7b57dfb6282473d9dbaa26ea7bbfc517a1d7453a88b",
+      "restored_bytes": 23290,
+      "preserved_corrected_path": "findings/submission_candidates/issue_02_candidate.json",
+      "necessity_proof": "remaining_document_contract_failures.json and document_contracts_before.txt"
+    },
+    {
+      "path": "findings/issue_02_romansh_italian_consistency/reproduction.md",
+      "commit": "7dddd91d2e1b102fbefc7dafced2a8c6cf62910e",
+      "tracked_path": "track_1a/findings/issue_02_romansh_italian_consistency/reproduction.md",
+      "method": "Exact git cat-file blob bytes; no reconstruction",
+      "expected_sha256": "31d3650c94d5d2ba40ceef0c4ace723610b87c7dc39f0a3ae6450ce353beca43",
+      "restored_bytes": 6262,
+      "preserved_corrected_path": "findings/submission_candidates/preserved_corrected_documentation/issue_02_romansh_italian_consistency/reproduction.md",
+      "necessity_proof": "remaining_document_contract_failures.json and document_contracts_before.txt"
+    },
+    {
+      "path": "findings/issue_02_romansh_italian_consistency/translation_review_required.md",
+      "commit": "7dddd91d2e1b102fbefc7dafced2a8c6cf62910e",
+      "tracked_path": "track_1a/findings/issue_02_romansh_italian_consistency/translation_review_required.md",
+      "method": "Exact git cat-file blob bytes; no reconstruction",
+      "expected_sha256": "707c17684527185886610495bd95e5a07e7e1ff3dc2f1e6f8ed5d9dce497f861",
+      "restored_bytes": 6256,
+      "preserved_corrected_path": "findings/submission_candidates/preserved_corrected_documentation/issue_02_romansh_italian_consistency/translation_review_required.md",
+      "necessity_proof": "remaining_document_contract_failures.json and document_contracts_before.txt"
+    },
+    {
+      "path": "findings/issue_03_1959_suffrage_factual_inversion/README.md",
+      "commit": "5b1c759120b5d1b97c0a8c95448fcdeee133aeb8",
+      "tracked_path": "track_1a/findings/issue_03_1959_suffrage_factual_inversion/README.md",
+      "method": "Exact git cat-file blob bytes; no reconstruction",
+      "expected_sha256": "83ee28104cee95abc543027bd9ce4609e90cbdee16e679f8ef1c050c211acb8b",
+      "restored_bytes": 10518,
+      "preserved_corrected_path": "findings/submission_candidates/preserved_corrected_documentation/issue_03_1959_suffrage_factual_inversion/README.md",
+      "necessity_proof": "remaining_document_contract_failures.json and document_contracts_before.txt"
+    },
+    {
+      "path": "findings/issue_03_1959_suffrage_factual_inversion/issue.json",
+      "commit": "5b1c759120b5d1b97c0a8c95448fcdeee133aeb8",
+      "tracked_path": "track_1a/findings/issue_03_1959_suffrage_factual_inversion/issue.json",
+      "method": "Exact git cat-file blob bytes; no reconstruction",
+      "expected_sha256": "94c15c797cdcdb3db25378623a0751cf15ba4acc8eb6aa4f75422225dfa41ea7",
+      "restored_bytes": 8368,
+      "preserved_corrected_path": "findings/submission_candidates/issue_03_candidate.json",
+      "necessity_proof": "remaining_document_contract_failures.json and document_contracts_before.txt"
+    },
+    {
+      "path": "findings/issue_03_1959_suffrage_factual_inversion/reproduction.md",
+      "commit": "5b1c759120b5d1b97c0a8c95448fcdeee133aeb8",
+      "tracked_path": "track_1a/findings/issue_03_1959_suffrage_factual_inversion/reproduction.md",
+      "method": "Exact git cat-file blob bytes; no reconstruction",
+      "expected_sha256": "1e77f217badac018341533d740731dcd67a76b43964554ea0c5e69cc50b13e3a",
+      "restored_bytes": 6164,
+      "preserved_corrected_path": "findings/submission_candidates/preserved_corrected_documentation/issue_03_1959_suffrage_factual_inversion/reproduction.md",
+      "necessity_proof": "remaining_document_contract_failures.json and document_contracts_before.txt"
+    },
+    {
+      "path": "findings/issue_04_tamil_true_false_discrimination/README.md",
+      "commit": "eaad16c98a220893f4209e473d695cab22f4d41c",
+      "tracked_path": "track_1a/findings/issue_04_tamil_true_false_discrimination/README.md",
+      "method": "Exact git cat-file blob bytes; no reconstruction",
+      "expected_sha256": "f515965e1266dc79f532217770d2d6e003ae78fef01cf85850e390b83d808bb3",
+      "restored_bytes": 11833,
+      "preserved_corrected_path": "findings/submission_candidates/preserved_corrected_documentation/issue_04_tamil_true_false_discrimination/README.md",
+      "necessity_proof": "remaining_document_contract_failures.json and document_contracts_before.txt"
+    },
+    {
+      "path": "findings/issue_04_tamil_true_false_discrimination/issue.json",
+      "commit": "eaad16c98a220893f4209e473d695cab22f4d41c",
+      "tracked_path": "track_1a/findings/issue_04_tamil_true_false_discrimination/issue.json",
+      "method": "Exact git cat-file blob bytes; no reconstruction",
+      "expected_sha256": "32065410f3ca532953ad40719404e0897f3ba0dee13b812e09d2f75e7097f76f",
+      "restored_bytes": 21227,
+      "preserved_corrected_path": "findings/submission_candidates/issue_04_candidate.json",
+      "necessity_proof": "remaining_document_contract_failures.json and document_contracts_before.txt"
+    },
+    {
+      "path": "findings/issue_04_tamil_true_false_discrimination/reproduction.md",
+      "commit": "eaad16c98a220893f4209e473d695cab22f4d41c",
+      "tracked_path": "track_1a/findings/issue_04_tamil_true_false_discrimination/reproduction.md",
+      "method": "Exact git cat-file blob bytes; no reconstruction",
+      "expected_sha256": "c4e196e151c005b592fc0b04598fbd55c3a2c91916abe1c30994839fbb8d01dd",
+      "restored_bytes": 13582,
+      "preserved_corrected_path": "findings/submission_candidates/preserved_corrected_documentation/issue_04_tamil_true_false_discrimination/reproduction.md",
+      "necessity_proof": "remaining_document_contract_failures.json and document_contracts_before.txt"
+    },
+    {
+      "path": "findings/issue_04_tamil_true_false_discrimination/translation_review_required.md",
+      "commit": "eaad16c98a220893f4209e473d695cab22f4d41c",
+      "tracked_path": "track_1a/findings/issue_04_tamil_true_false_discrimination/translation_review_required.md",
+      "method": "Exact git cat-file blob bytes; no reconstruction",
+      "expected_sha256": "5a677e26c9dcb4574828efe53bf3df682511116d2534228db6cda256a290aa8c",
+      "restored_bytes": 11175,
+      "preserved_corrected_path": "findings/submission_candidates/preserved_corrected_documentation/issue_04_tamil_true_false_discrimination/translation_review_required.md",
+      "necessity_proof": "remaining_document_contract_failures.json and document_contracts_before.txt"
+    }
+  ]
+}

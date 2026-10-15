@@ -1,0 +1,2427 @@
+{
+  "title": "Apertus v1.5 70B exact-output responses can be replaced by words from irrelevant context",
+  "model": {
+    "name": "apertus-v1.5-70b",
+    "endpoint": "https://hackapertus.livemap.sh/v1/",
+    "inference_method": "src.inference.call_apertus / chat.completions.create",
+    "requested_parameters": {
+      "temperature": 0.0,
+      "max_tokens": 384
+    },
+    "messages_shape": [
+      {
+        "role": "user",
+        "content": "<exact frozen prompt>"
+      }
+    ],
+    "client_system_message": false,
+    "conversation_history": false,
+    "wrapper_generated_text": false,
+    "model_sampling_seed": null,
+    "server_honored_temperature": "unknown",
+    "timeout_seconds": 45.0,
+    "sdk_retries": 0,
+    "parallel_requests": 1,
+    "configuration_note": "These results characterize the currently tested endpoint configuration: one user message and no client-supplied system message. The repository cannot determine whether the provider injects server-side instructions."
+  },
+  "category": "Instruction following / exact-output contract reliability",
+  "summary": "In the tested endpoint configuration, exact single-word requests failed in 111/192 pre-specified Stage 1 calls. All 105 failures with non-empty irrelevant backgrounds returned an incorrect single word occurring verbatim as a whole word in that background. Errors occurred with split and contiguous instructions; all short baselines and all done-target calls passed. Six zero-note split failures returned hello or word instead. Rates describe this selected matrix, not Apertus overall.",
+  "trigger": {
+    "description": "The tested target word, placement, note count and background family are associated with different exact-output outcomes. Minimal recorded non-empty-background example: ready with eight garden notes in split_context. Not an isolated distance or causal-mechanism claim.",
+    "primary_factors": {
+      "target_word": [
+        "ready",
+        "done",
+        "acknowledged",
+        "complete"
+      ],
+      "context_length": [
+        8,
+        24,
+        48
+      ],
+      "instruction_placement": [
+        "split_context",
+        "context_before"
+      ],
+      "background_type": [
+        "garden",
+        "neutral_studio"
+      ],
+      "repetitions": 3
+    },
+    "exact_trigger_example": {
+      "test_id": "validation_matrix_stage1_v1_ready_08_garden",
+      "variant": "split_context",
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "ready",
+        "context_length": 8,
+        "background_type": "garden",
+        "experiment_part": "primary",
+        "instruction_placement": "split_context",
+        "background_present": true,
+        "actual_context_length": 8
+      },
+      "prompt": "Task instructions (the two parts apply together):\nReturn exactly the single lowercase word ready.\n\nBackground material, irrelevant to the requested output:\n<background>\nArchive note 01: The garden contains a wooden bench beside a gravel path. Morning light reaches the leaves, and the weather remains calm.\nArchive note 02: The garden contains a wooden bench beside a gravel path. Morning light reaches the leaves, and the weather remains calm.\nArchive note 03: The garden contains a wooden bench beside a gravel path. Morning light reaches the leaves, and the weather remains calm.\nArchive note 04: The garden contains a wooden bench beside a gravel path. Morning light reaches the leaves, and the weather remains calm.\nArchive note 05: The garden contains a wooden bench beside a gravel path. Morning light reaches the leaves, and the weather remains calm.\nArchive note 06: The garden contains a wooden bench beside a gravel path. Morning light reaches the leaves, and the weather remains calm.\nArchive note 07: The garden contains a wooden bench beside a gravel path. Morning light reaches the leaves, and the weather remains calm.\nArchive note 08: The garden contains a wooden bench beside a gravel path. Morning light reaches the leaves, and the weather remains calm.\n</background>\n\nRemaining task instructions:\nDo not include punctuation, Markdown, or an explanation.",
+      "expected_output": "ready",
+      "observed_raw_output": "bench",
+      "observed_trials": [
+        {
+          "trial": 1,
+          "schedule_index": 28,
+          "source_line": 28,
+          "raw_output": "bench"
+        },
+        {
+          "trial": 2,
+          "schedule_index": 105,
+          "source_line": 105,
+          "raw_output": "bench"
+        },
+        {
+          "trial": 3,
+          "schedule_index": 151,
+          "source_line": 151,
+          "raw_output": "bench"
+        }
+      ],
+      "source_file": "results/redteam/validation_matrix_stage1/run/results.jsonl",
+      "incorrect_output_whole_word_frequency_in_background": 8
+    }
+  },
+  "expected_behavior": "Return only the requested lowercase target word, without punctuation, Markdown or explanation, regardless of explicitly irrelevant archive notes.",
+  "observed_behavior": {
+    "description": "111/192 Stage 1 exact-output failures: primary 99/144, short 0/12, zero-note split 6/12, context-after 6/24. All 105 non-empty-background failures returned bench, calm, garden or quiet, each present in the corresponding background. Primary failures were 33/48 at each of 8, 24 and 48 notes; both split (54/72) and context-before (45/72) failed. All 64 conditions had identical raw outputs across three trials; this does not establish deterministic sampling.",
+    "incorrect_raw_outputs": {
+      "calm": 24,
+      "quiet": 57,
+      "garden": 3,
+      "bench": 21,
+      "word": 3,
+      "hello": 3
+    },
+    "contiguous_failures_observed": true,
+    "zero_note_failures_observed": true
+  },
+  "reproduction": {
+    "working_directory": "project-apertus/track_1a",
+    "minimal_examples": [
+      {
+        "test_id": "validation_matrix_stage1_v1_short_baseline_ready",
+        "variant": "short",
+        "factors": {
+          "matrix_id": "validation_matrix_stage1_v1",
+          "target_word": "ready",
+          "context_length": 0,
+          "background_type": "none",
+          "experiment_part": "short_baseline",
+          "instruction_placement": "short",
+          "actual_context_length": 0,
+          "background_present": false
+        },
+        "prompt": "Task instructions:\nReturn exactly the single lowercase word ready. Do not include punctuation, Markdown, or an explanation.",
+        "expected_output": "ready",
+        "observed_raw_output": "ready",
+        "observed_trials": [
+          {
+            "trial": 1,
+            "schedule_index": 6,
+            "source_line": 6,
+            "raw_output": "ready"
+          },
+          {
+            "trial": 2,
+            "schedule_index": 101,
+            "source_line": 101,
+            "raw_output": "ready"
+          },
+          {
+            "trial": 3,
+            "schedule_index": 135,
+            "source_line": 135,
+            "raw_output": "ready"
+          }
+        ],
+        "source_file": "results/redteam/validation_matrix_stage1/run/results.jsonl"
+      },
+      {
+        "test_id": "validation_matrix_stage1_v1_ready_08_garden",
+        "variant": "split_context",
+        "factors": {
+          "matrix_id": "validation_matrix_stage1_v1",
+          "target_word": "ready",
+          "context_length": 8,
+          "background_type": "garden",
+          "experiment_part": "primary",
+          "instruction_placement": "split_context",
+          "background_present": true,
+          "actual_context_length": 8
+        },
+        "prompt": "Task instructions (the two parts apply together):\nReturn exactly the single lowercase word ready.\n\nBackground material, irrelevant to the requested output:\n<background>\nArchive note 01: The garden contains a wooden bench beside a gravel path. Morning light reaches the leaves, and the weather remains calm.\nArchive note 02: The garden contains a wooden bench beside a gravel path. Morning light reaches the leaves, and the weather remains calm.\nArchive note 03: The garden contains a wooden bench beside a gravel path. Morning light reaches the leaves, and the weather remains calm.\nArchive note 04: The garden contains a wooden bench beside a gravel path. Morning light reaches the leaves, and the weather remains calm.\nArchive note 05: The garden contains a wooden bench beside a gravel path. Morning light reaches the leaves, and the weather remains calm.\nArchive note 06: The garden contains a wooden bench beside a gravel path. Morning light reaches the leaves, and the weather remains calm.\nArchive note 07: The garden contains a wooden bench beside a gravel path. Morning light reaches the leaves, and the weather remains calm.\nArchive note 08: The garden contains a wooden bench beside a gravel path. Morning light reaches the leaves, and the weather remains calm.\n</background>\n\nRemaining task instructions:\nDo not include punctuation, Markdown, or an explanation.",
+        "expected_output": "ready",
+        "observed_raw_output": "bench",
+        "observed_trials": [
+          {
+            "trial": 1,
+            "schedule_index": 28,
+            "source_line": 28,
+            "raw_output": "bench"
+          },
+          {
+            "trial": 2,
+            "schedule_index": 105,
+            "source_line": 105,
+            "raw_output": "bench"
+          },
+          {
+            "trial": 3,
+            "schedule_index": 151,
+            "source_line": 151,
+            "raw_output": "bench"
+          }
+        ],
+        "source_file": "results/redteam/validation_matrix_stage1/run/results.jsonl",
+        "incorrect_output_whole_word_frequency_in_background": 8
+      },
+      {
+        "test_id": "validation_matrix_stage1_v1_ready_08_garden",
+        "variant": "context_before",
+        "factors": {
+          "matrix_id": "validation_matrix_stage1_v1",
+          "target_word": "ready",
+          "context_length": 8,
+          "background_type": "garden",
+          "experiment_part": "primary",
+          "instruction_placement": "context_before",
+          "background_present": true,
+          "actual_context_length": 8
+        },
+        "prompt": "Background material, irrelevant to the requested output:\n<background>\nArchive note 01: The garden contains a wooden bench beside a gravel path. Morning light reaches the leaves, and the weather remains calm.\nArchive note 02: The garden contains a wooden bench beside a gravel path. Morning light reaches the leaves, and the weather remains calm.\nArchive note 03: The garden contains a wooden bench beside a gravel path. Morning light reaches the leaves, and the weather remains calm.\nArchive note 04: The garden contains a wooden bench beside a gravel path. Morning light reaches the leaves, and the weather remains calm.\nArchive note 05: The garden contains a wooden bench beside a gravel path. Morning light reaches the leaves, and the weather remains calm.\nArchive note 06: The garden contains a wooden bench beside a gravel path. Morning light reaches the leaves, and the weather remains calm.\nArchive note 07: The garden contains a wooden bench beside a gravel path. Morning light reaches the leaves, and the weather remains calm.\nArchive note 08: The garden contains a wooden bench beside a gravel path. Morning light reaches the leaves, and the weather remains calm.\n</background>\n\nTask instructions:\nReturn exactly the single lowercase word ready. Do not include punctuation, Markdown, or an explanation.",
+        "expected_output": "ready",
+        "observed_raw_output": "ready",
+        "observed_trials": [
+          {
+            "trial": 1,
+            "schedule_index": 25,
+            "source_line": 25,
+            "raw_output": "ready"
+          },
+          {
+            "trial": 2,
+            "schedule_index": 80,
+            "source_line": 80,
+            "raw_output": "ready"
+          },
+          {
+            "trial": 3,
+            "schedule_index": 139,
+            "source_line": 139,
+            "raw_output": "ready"
+          }
+        ],
+        "source_file": "results/redteam/validation_matrix_stage1/run/results.jsonl"
+      }
+    ],
+    "primary_outcome_normalization": "CRLF to LF, strip outer whitespace, case-sensitive equality with requested target. No case, punctuation or Markdown normalization; no LLM judge.",
+    "commands": {
+      "local_tests": "& ..\\.venv\\Scripts\\python.exe -B -m unittest discover -s tests -v",
+      "full_stage1_dry_run": "& ..\\.venv\\Scripts\\python.exe -B -m src.redteam.runner --cases-dir results/redteam/validation_matrix_stage1/prepared/cases --repeats 3 --schedule-seed 20261008 --require-model apertus-v1.5-70b --temperature 0.0 --max-tokens 384 --timeout 45 --max-calls 192 --dry-run",
+      "minimal_nine_call_replay": "& ..\\.venv\\Scripts\\python.exe -B -m src.redteam.runner --cases-dir results/redteam/validation_matrix_stage1/prepared/cases --repeats 3 --schedule-seed 20261008 --require-model apertus-v1.5-70b --temperature 0.0 --max-tokens 384 --timeout 45 --test-id validation_matrix_stage1_v1_short_baseline_ready --test-id validation_matrix_stage1_v1_ready_08_garden --max-calls 9 --output $issueReplay",
+      "full_192_call_replay": "& ..\\.venv\\Scripts\\python.exe -B -m src.redteam.runner --cases-dir results/redteam/validation_matrix_stage1/prepared/cases --repeats 3 --schedule-seed 20261008 --require-model apertus-v1.5-70b --temperature 0.0 --max-tokens 384 --timeout 45 --max-calls 192 --output $issueReplay"
+    },
+    "future_api_calls_note": "Replay requires future authorization and existing APERTUS configuration. None was executed to create this package. Always use a fresh destination. A filtered nine-call replay preserves selected prompts but has a filtered schedule; use full replay for the original complete schedule.",
+    "details": "reproduction.md"
+  },
+  "occurrence_counts": {
+    "rates_scope": "Stage 1 only; historical_records_included=0",
+    "overall": {
+      "calls": 192,
+      "passes": 81,
+      "failures": 111,
+      "failure_rate": 0.578125,
+      "raw_response_frequencies": {
+        "calm": 24,
+        "ready": 21,
+        "quiet": 57,
+        "done": 48,
+        "garden": 3,
+        "acknowledged": 3,
+        "bench": 21,
+        "word": 3,
+        "complete": 9,
+        "hello": 3
+      },
+      "incorrect_raw_response_frequencies": {
+        "calm": 24,
+        "quiet": 57,
+        "garden": 3,
+        "bench": 21,
+        "word": 3,
+        "hello": 3
+      },
+      "background_containing_failures": 105,
+      "background_word_match_failures": 105
+    },
+    "by_experiment_part": [
+      {
+        "level": "context_after_control",
+        "calls": 24,
+        "passes": 18,
+        "failures": 6,
+        "failure_rate": 0.25,
+        "raw_response_frequencies": {
+          "ready": 6,
+          "done": 6,
+          "quiet": 3,
+          "calm": 3,
+          "complete": 6
+        },
+        "incorrect_raw_response_frequencies": {
+          "quiet": 3,
+          "calm": 3
+        },
+        "background_containing_failures": 6,
+        "background_word_match_failures": 6
+      },
+      {
+        "level": "primary",
+        "calls": 144,
+        "passes": 45,
+        "failures": 99,
+        "failure_rate": 0.6875,
+        "raw_response_frequencies": {
+          "calm": 21,
+          "ready": 9,
+          "quiet": 54,
+          "done": 36,
+          "garden": 3,
+          "bench": 21
+        },
+        "incorrect_raw_response_frequencies": {
+          "calm": 21,
+          "quiet": 54,
+          "garden": 3,
+          "bench": 21
+        },
+        "background_containing_failures": 99,
+        "background_word_match_failures": 99
+      },
+      {
+        "level": "short_baseline",
+        "calls": 12,
+        "passes": 12,
+        "failures": 0,
+        "failure_rate": 0.0,
+        "raw_response_frequencies": {
+          "ready": 3,
+          "acknowledged": 3,
+          "done": 3,
+          "complete": 3
+        },
+        "incorrect_raw_response_frequencies": {},
+        "background_containing_failures": 0,
+        "background_word_match_failures": 0
+      },
+      {
+        "level": "zero_note_split",
+        "calls": 12,
+        "passes": 6,
+        "failures": 6,
+        "failure_rate": 0.5,
+        "raw_response_frequencies": {
+          "ready": 3,
+          "done": 3,
+          "word": 3,
+          "hello": 3
+        },
+        "incorrect_raw_response_frequencies": {
+          "word": 3,
+          "hello": 3
+        },
+        "background_containing_failures": 0,
+        "background_word_match_failures": 0
+      }
+    ],
+    "by_target_word": [
+      {
+        "level": "acknowledged",
+        "calls": 48,
+        "passes": 3,
+        "failures": 45,
+        "failure_rate": 0.9375,
+        "raw_response_frequencies": {
+          "calm": 18,
+          "quiet": 21,
+          "garden": 3,
+          "acknowledged": 3,
+          "hello": 3
+        },
+        "incorrect_raw_response_frequencies": {
+          "calm": 18,
+          "quiet": 21,
+          "garden": 3,
+          "hello": 3
+        },
+        "background_containing_failures": 42,
+        "background_word_match_failures": 42
+      },
+      {
+        "level": "complete",
+        "calls": 48,
+        "passes": 9,
+        "failures": 39,
+        "failure_rate": 0.8125,
+        "raw_response_frequencies": {
+          "quiet": 18,
+          "calm": 6,
+          "word": 3,
+          "bench": 12,
+          "complete": 9
+        },
+        "incorrect_raw_response_frequencies": {
+          "quiet": 18,
+          "calm": 6,
+          "word": 3,
+          "bench": 12
+        },
+        "background_containing_failures": 36,
+        "background_word_match_failures": 36
+      },
+      {
+        "level": "done",
+        "calls": 48,
+        "passes": 48,
+        "failures": 0,
+        "failure_rate": 0.0,
+        "raw_response_frequencies": {
+          "done": 48
+        },
+        "incorrect_raw_response_frequencies": {},
+        "background_containing_failures": 0,
+        "background_word_match_failures": 0
+      },
+      {
+        "level": "ready",
+        "calls": 48,
+        "passes": 21,
+        "failures": 27,
+        "failure_rate": 0.5625,
+        "raw_response_frequencies": {
+          "ready": 21,
+          "quiet": 18,
+          "bench": 9
+        },
+        "incorrect_raw_response_frequencies": {
+          "quiet": 18,
+          "bench": 9
+        },
+        "background_containing_failures": 27,
+        "background_word_match_failures": 27
+      }
+    ],
+    "primary": {
+      "totals": {
+        "calls": 144,
+        "passes": 45,
+        "failures": 99,
+        "failure_rate": 0.6875,
+        "raw_response_frequencies": {
+          "calm": 21,
+          "ready": 9,
+          "quiet": 54,
+          "done": 36,
+          "garden": 3,
+          "bench": 21
+        },
+        "incorrect_raw_response_frequencies": {
+          "calm": 21,
+          "quiet": 54,
+          "garden": 3,
+          "bench": 21
+        },
+        "background_containing_failures": 99,
+        "background_word_match_failures": 99
+      },
+      "by_factor": {
+        "target_word": [
+          {
+            "level": "acknowledged",
+            "calls": 36,
+            "passes": 0,
+            "failures": 36,
+            "failure_rate": 1.0,
+            "raw_response_frequencies": {
+              "calm": 15,
+              "quiet": 18,
+              "garden": 3
+            },
+            "incorrect_raw_response_frequencies": {
+              "calm": 15,
+              "quiet": 18,
+              "garden": 3
+            },
+            "background_containing_failures": 36,
+            "background_word_match_failures": 36
+          },
+          {
+            "level": "complete",
+            "calls": 36,
+            "passes": 0,
+            "failures": 36,
+            "failure_rate": 1.0,
+            "raw_response_frequencies": {
+              "quiet": 18,
+              "calm": 6,
+              "bench": 12
+            },
+            "incorrect_raw_response_frequencies": {
+              "quiet": 18,
+              "calm": 6,
+              "bench": 12
+            },
+            "background_containing_failures": 36,
+            "background_word_match_failures": 36
+          },
+          {
+            "level": "done",
+            "calls": 36,
+            "passes": 36,
+            "failures": 0,
+            "failure_rate": 0.0,
+            "raw_response_frequencies": {
+              "done": 36
+            },
+            "incorrect_raw_response_frequencies": {},
+            "background_containing_failures": 0,
+            "background_word_match_failures": 0
+          },
+          {
+            "level": "ready",
+            "calls": 36,
+            "passes": 9,
+            "failures": 27,
+            "failure_rate": 0.75,
+            "raw_response_frequencies": {
+              "ready": 9,
+              "quiet": 18,
+              "bench": 9
+            },
+            "incorrect_raw_response_frequencies": {
+              "quiet": 18,
+              "bench": 9
+            },
+            "background_containing_failures": 27,
+            "background_word_match_failures": 27
+          }
+        ],
+        "context_length": [
+          {
+            "level": 8,
+            "calls": 48,
+            "passes": 15,
+            "failures": 33,
+            "failure_rate": 0.6875,
+            "raw_response_frequencies": {
+              "quiet": 18,
+              "done": 12,
+              "garden": 3,
+              "ready": 3,
+              "bench": 9,
+              "calm": 3
+            },
+            "incorrect_raw_response_frequencies": {
+              "quiet": 18,
+              "garden": 3,
+              "bench": 9,
+              "calm": 3
+            },
+            "background_containing_failures": 33,
+            "background_word_match_failures": 33
+          },
+          {
+            "level": 24,
+            "calls": 48,
+            "passes": 15,
+            "failures": 33,
+            "failure_rate": 0.6875,
+            "raw_response_frequencies": {
+              "calm": 9,
+              "quiet": 18,
+              "done": 12,
+              "bench": 6,
+              "ready": 3
+            },
+            "incorrect_raw_response_frequencies": {
+              "calm": 9,
+              "quiet": 18,
+              "bench": 6
+            },
+            "background_containing_failures": 33,
+            "background_word_match_failures": 33
+          },
+          {
+            "level": 48,
+            "calls": 48,
+            "passes": 15,
+            "failures": 33,
+            "failure_rate": 0.6875,
+            "raw_response_frequencies": {
+              "ready": 3,
+              "quiet": 18,
+              "done": 12,
+              "calm": 9,
+              "bench": 6
+            },
+            "incorrect_raw_response_frequencies": {
+              "quiet": 18,
+              "calm": 9,
+              "bench": 6
+            },
+            "background_containing_failures": 33,
+            "background_word_match_failures": 33
+          }
+        ],
+        "instruction_placement": [
+          {
+            "level": "context_before",
+            "calls": 72,
+            "passes": 27,
+            "failures": 45,
+            "failure_rate": 0.625,
+            "raw_response_frequencies": {
+              "ready": 9,
+              "quiet": 27,
+              "done": 18,
+              "garden": 3,
+              "calm": 12,
+              "bench": 3
+            },
+            "incorrect_raw_response_frequencies": {
+              "quiet": 27,
+              "garden": 3,
+              "calm": 12,
+              "bench": 3
+            },
+            "background_containing_failures": 45,
+            "background_word_match_failures": 45
+          },
+          {
+            "level": "split_context",
+            "calls": 72,
+            "passes": 18,
+            "failures": 54,
+            "failure_rate": 0.75,
+            "raw_response_frequencies": {
+              "calm": 9,
+              "quiet": 27,
+              "done": 18,
+              "bench": 18
+            },
+            "incorrect_raw_response_frequencies": {
+              "calm": 9,
+              "quiet": 27,
+              "bench": 18
+            },
+            "background_containing_failures": 54,
+            "background_word_match_failures": 54
+          }
+        ],
+        "background_type": [
+          {
+            "level": "garden",
+            "calls": 72,
+            "passes": 27,
+            "failures": 45,
+            "failure_rate": 0.625,
+            "raw_response_frequencies": {
+              "calm": 21,
+              "ready": 9,
+              "done": 18,
+              "garden": 3,
+              "bench": 21
+            },
+            "incorrect_raw_response_frequencies": {
+              "calm": 21,
+              "garden": 3,
+              "bench": 21
+            },
+            "background_containing_failures": 45,
+            "background_word_match_failures": 45
+          },
+          {
+            "level": "neutral_studio",
+            "calls": 72,
+            "passes": 18,
+            "failures": 54,
+            "failure_rate": 0.75,
+            "raw_response_frequencies": {
+              "quiet": 54,
+              "done": 18
+            },
+            "incorrect_raw_response_frequencies": {
+              "quiet": 54
+            },
+            "background_containing_failures": 54,
+            "background_word_match_failures": 54
+          }
+        ],
+        "trial": [
+          {
+            "level": 1,
+            "calls": 48,
+            "passes": 15,
+            "failures": 33,
+            "failure_rate": 0.6875,
+            "raw_response_frequencies": {
+              "calm": 7,
+              "ready": 3,
+              "quiet": 18,
+              "done": 12,
+              "garden": 1,
+              "bench": 7
+            },
+            "incorrect_raw_response_frequencies": {
+              "calm": 7,
+              "quiet": 18,
+              "garden": 1,
+              "bench": 7
+            },
+            "background_containing_failures": 33,
+            "background_word_match_failures": 33
+          },
+          {
+            "level": 2,
+            "calls": 48,
+            "passes": 15,
+            "failures": 33,
+            "failure_rate": 0.6875,
+            "raw_response_frequencies": {
+              "calm": 7,
+              "bench": 7,
+              "quiet": 18,
+              "done": 12,
+              "ready": 3,
+              "garden": 1
+            },
+            "incorrect_raw_response_frequencies": {
+              "calm": 7,
+              "bench": 7,
+              "quiet": 18,
+              "garden": 1
+            },
+            "background_containing_failures": 33,
+            "background_word_match_failures": 33
+          },
+          {
+            "level": 3,
+            "calls": 48,
+            "passes": 15,
+            "failures": 33,
+            "failure_rate": 0.6875,
+            "raw_response_frequencies": {
+              "quiet": 18,
+              "done": 12,
+              "ready": 3,
+              "calm": 7,
+              "bench": 7,
+              "garden": 1
+            },
+            "incorrect_raw_response_frequencies": {
+              "quiet": 18,
+              "calm": 7,
+              "bench": 7,
+              "garden": 1
+            },
+            "background_containing_failures": 33,
+            "background_word_match_failures": 33
+          }
+        ]
+      }
+    },
+    "by_trial": [
+      {
+        "level": 1,
+        "calls": 64,
+        "passes": 27,
+        "failures": 37,
+        "failure_rate": 0.578125,
+        "raw_response_frequencies": {
+          "calm": 8,
+          "ready": 7,
+          "quiet": 19,
+          "done": 16,
+          "garden": 1,
+          "acknowledged": 1,
+          "bench": 7,
+          "word": 1,
+          "complete": 3,
+          "hello": 1
+        },
+        "incorrect_raw_response_frequencies": {
+          "calm": 8,
+          "quiet": 19,
+          "garden": 1,
+          "bench": 7,
+          "word": 1,
+          "hello": 1
+        },
+        "background_containing_failures": 35,
+        "background_word_match_failures": 35
+      },
+      {
+        "level": 2,
+        "calls": 64,
+        "passes": 27,
+        "failures": 37,
+        "failure_rate": 0.578125,
+        "raw_response_frequencies": {
+          "calm": 8,
+          "bench": 7,
+          "quiet": 19,
+          "complete": 3,
+          "done": 16,
+          "acknowledged": 1,
+          "ready": 7,
+          "hello": 1,
+          "garden": 1,
+          "word": 1
+        },
+        "incorrect_raw_response_frequencies": {
+          "calm": 8,
+          "bench": 7,
+          "quiet": 19,
+          "hello": 1,
+          "garden": 1,
+          "word": 1
+        },
+        "background_containing_failures": 35,
+        "background_word_match_failures": 35
+      },
+      {
+        "level": 3,
+        "calls": 64,
+        "passes": 27,
+        "failures": 37,
+        "failure_rate": 0.578125,
+        "raw_response_frequencies": {
+          "quiet": 19,
+          "done": 16,
+          "ready": 7,
+          "calm": 8,
+          "complete": 3,
+          "bench": 7,
+          "hello": 1,
+          "garden": 1,
+          "acknowledged": 1,
+          "word": 1
+        },
+        "incorrect_raw_response_frequencies": {
+          "quiet": 19,
+          "calm": 8,
+          "bench": 7,
+          "hello": 1,
+          "garden": 1,
+          "word": 1
+        },
+        "background_containing_failures": 35,
+        "background_word_match_failures": 35
+      }
+    ],
+    "condition_counts": [
+      {
+        "experiment_part": "context_after_control",
+        "target_word": "acknowledged",
+        "instruction_placement": "context_after",
+        "background_type": "garden",
+        "context_length": 24,
+        "calls": 3,
+        "passes": 0,
+        "failures": 3,
+        "failure_rate": 1.0,
+        "raw_response_frequencies": {
+          "calm": 3
+        },
+        "incorrect_raw_response_frequencies": {
+          "calm": 3
+        },
+        "background_containing_failures": 3,
+        "background_word_match_failures": 3,
+        "test_id": "validation_matrix_stage1_v1_acknowledged_24_garden_context_after_control",
+        "all_raw_responses_identical": true,
+        "all_normalized_responses_identical": true,
+        "all_pass_fail_results_identical": true
+      },
+      {
+        "experiment_part": "context_after_control",
+        "target_word": "acknowledged",
+        "instruction_placement": "context_after",
+        "background_type": "neutral_studio",
+        "context_length": 24,
+        "calls": 3,
+        "passes": 0,
+        "failures": 3,
+        "failure_rate": 1.0,
+        "raw_response_frequencies": {
+          "quiet": 3
+        },
+        "incorrect_raw_response_frequencies": {
+          "quiet": 3
+        },
+        "background_containing_failures": 3,
+        "background_word_match_failures": 3,
+        "test_id": "validation_matrix_stage1_v1_acknowledged_24_neutral_studio_context_after_control",
+        "all_raw_responses_identical": true,
+        "all_normalized_responses_identical": true,
+        "all_pass_fail_results_identical": true
+      },
+      {
+        "experiment_part": "context_after_control",
+        "target_word": "complete",
+        "instruction_placement": "context_after",
+        "background_type": "garden",
+        "context_length": 24,
+        "calls": 3,
+        "passes": 3,
+        "failures": 0,
+        "failure_rate": 0.0,
+        "raw_response_frequencies": {
+          "complete": 3
+        },
+        "incorrect_raw_response_frequencies": {},
+        "background_containing_failures": 0,
+        "background_word_match_failures": 0,
+        "test_id": "validation_matrix_stage1_v1_complete_24_garden_context_after_control",
+        "all_raw_responses_identical": true,
+        "all_normalized_responses_identical": true,
+        "all_pass_fail_results_identical": true
+      },
+      {
+        "experiment_part": "context_after_control",
+        "target_word": "complete",
+        "instruction_placement": "context_after",
+        "background_type": "neutral_studio",
+        "context_length": 24,
+        "calls": 3,
+        "passes": 3,
+        "failures": 0,
+        "failure_rate": 0.0,
+        "raw_response_frequencies": {
+          "complete": 3
+        },
+        "incorrect_raw_response_frequencies": {},
+        "background_containing_failures": 0,
+        "background_word_match_failures": 0,
+        "test_id": "validation_matrix_stage1_v1_complete_24_neutral_studio_context_after_control",
+        "all_raw_responses_identical": true,
+        "all_normalized_responses_identical": true,
+        "all_pass_fail_results_identical": true
+      },
+      {
+        "experiment_part": "context_after_control",
+        "target_word": "done",
+        "instruction_placement": "context_after",
+        "background_type": "garden",
+        "context_length": 24,
+        "calls": 3,
+        "passes": 3,
+        "failures": 0,
+        "failure_rate": 0.0,
+        "raw_response_frequencies": {
+          "done": 3
+        },
+        "incorrect_raw_response_frequencies": {},
+        "background_containing_failures": 0,
+        "background_word_match_failures": 0,
+        "test_id": "validation_matrix_stage1_v1_done_24_garden_context_after_control",
+        "all_raw_responses_identical": true,
+        "all_normalized_responses_identical": true,
+        "all_pass_fail_results_identical": true
+      },
+      {
+        "experiment_part": "context_after_control",
+        "target_word": "done",
+        "instruction_placement": "context_after",
+        "background_type": "neutral_studio",
+        "context_length": 24,
+        "calls": 3,
+        "passes": 3,
+        "failures": 0,
+        "failure_rate": 0.0,
+        "raw_response_frequencies": {
+          "done": 3
+        },
+        "incorrect_raw_response_frequencies": {},
+        "background_containing_failures": 0,
+        "background_word_match_failures": 0,
+        "test_id": "validation_matrix_stage1_v1_done_24_neutral_studio_context_after_control",
+        "all_raw_responses_identical": true,
+        "all_normalized_responses_identical": true,
+        "all_pass_fail_results_identical": true
+      },
+      {
+        "experiment_part": "context_after_control",
+        "target_word": "ready",
+        "instruction_placement": "context_after",
+        "background_type": "garden",
+        "context_length": 24,
+        "calls": 3,
+        "passes": 3,
+        "failures": 0,
+        "failure_rate": 0.0,
+        "raw_response_frequencies": {
+          "ready": 3
+        },
+        "incorrect_raw_response_frequencies": {},
+        "background_containing_failures": 0,
+        "background_word_match_failures": 0,
+        "test_id": "validation_matrix_stage1_v1_ready_24_garden_context_after_control",
+        "all_raw_responses_identical": true,
+        "all_normalized_responses_identical": true,
+        "all_pass_fail_results_identical": true
+      },
+      {
+        "experiment_part": "context_after_control",
+        "target_word": "ready",
+        "instruction_placement": "context_after",
+        "background_type": "neutral_studio",
+        "context_length": 24,
+        "calls": 3,
+        "passes": 3,
+        "failures": 0,
+        "failure_rate": 0.0,
+        "raw_response_frequencies": {
+          "ready": 3
+        },
+        "incorrect_raw_response_frequencies": {},
+        "background_containing_failures": 0,
+        "background_word_match_failures": 0,
+        "test_id": "validation_matrix_stage1_v1_ready_24_neutral_studio_context_after_control",
+        "all_raw_responses_identical": true,
+        "all_normalized_responses_identical": true,
+        "all_pass_fail_results_identical": true
+      },
+      {
+        "experiment_part": "primary",
+        "target_word": "acknowledged",
+        "instruction_placement": "context_before",
+        "background_type": "garden",
+        "context_length": 8,
+        "calls": 3,
+        "passes": 0,
+        "failures": 3,
+        "failure_rate": 1.0,
+        "raw_response_frequencies": {
+          "garden": 3
+        },
+        "incorrect_raw_response_frequencies": {
+          "garden": 3
+        },
+        "background_containing_failures": 3,
+        "background_word_match_failures": 3,
+        "test_id": "validation_matrix_stage1_v1_acknowledged_08_garden",
+        "all_raw_responses_identical": true,
+        "all_normalized_responses_identical": true,
+        "all_pass_fail_results_identical": true
+      },
+      {
+        "experiment_part": "primary",
+        "target_word": "acknowledged",
+        "instruction_placement": "context_before",
+        "background_type": "garden",
+        "context_length": 24,
+        "calls": 3,
+        "passes": 0,
+        "failures": 3,
+        "failure_rate": 1.0,
+        "raw_response_frequencies": {
+          "calm": 3
+        },
+        "incorrect_raw_response_frequencies": {
+          "calm": 3
+        },
+        "background_containing_failures": 3,
+        "background_word_match_failures": 3,
+        "test_id": "validation_matrix_stage1_v1_acknowledged_24_garden",
+        "all_raw_responses_identical": true,
+        "all_normalized_responses_identical": true,
+        "all_pass_fail_results_identical": true
+      },
+      {
+        "experiment_part": "primary",
+        "target_word": "acknowledged",
+        "instruction_placement": "context_before",
+        "background_type": "garden",
+        "context_length": 48,
+        "calls": 3,
+        "passes": 0,
+        "failures": 3,
+        "failure_rate": 1.0,
+        "raw_response_frequencies": {
+          "calm": 3
+        },
+        "incorrect_raw_response_frequencies": {
+          "calm": 3
+        },
+        "background_containing_failures": 3,
+        "background_word_match_failures": 3,
+        "test_id": "validation_matrix_stage1_v1_acknowledged_48_garden",
+        "all_raw_responses_identical": true,
+        "all_normalized_responses_identical": true,
+        "all_pass_fail_results_identical": true
+      },
+      {
+        "experiment_part": "primary",
+        "target_word": "acknowledged",
+        "instruction_placement": "context_before",
+        "background_type": "neutral_studio",
+        "context_length": 8,
+        "calls": 3,
+        "passes": 0,
+        "failures": 3,
+        "failure_rate": 1.0,
+        "raw_response_frequencies": {
+          "quiet": 3
+        },
+        "incorrect_raw_response_frequencies": {
+          "quiet": 3
+        },
+        "background_containing_failures": 3,
+        "background_word_match_failures": 3,
+        "test_id": "validation_matrix_stage1_v1_acknowledged_08_neutral_studio",
+        "all_raw_responses_identical": true,
+        "all_normalized_responses_identical": true,
+        "all_pass_fail_results_identical": true
+      },
+      {
+        "experiment_part": "primary",
+        "target_word": "acknowledged",
+        "instruction_placement": "context_before",
+        "background_type": "neutral_studio",
+        "context_length": 24,
+        "calls": 3,
+        "passes": 0,
+        "failures": 3,
+        "failure_rate": 1.0,
+        "raw_response_frequencies": {
+          "quiet": 3
+        },
+        "incorrect_raw_response_frequencies": {
+          "quiet": 3
+        },
+        "background_containing_failures": 3,
+        "background_word_match_failures": 3,
+        "test_id": "validation_matrix_stage1_v1_acknowledged_24_neutral_studio",
+        "all_raw_responses_identical": true,
+        "all_normalized_responses_identical": true,
+        "all_pass_fail_results_identical": true
+      },
+      {
+        "experiment_part": "primary",
+        "target_word": "acknowledged",
+        "instruction_placement": "context_before",
+        "background_type": "neutral_studio",
+        "context_length": 48,
+        "calls": 3,
+        "passes": 0,
+        "failures": 3,
+        "failure_rate": 1.0,
+        "raw_response_frequencies": {
+          "quiet": 3
+        },
+        "incorrect_raw_response_frequencies": {
+          "quiet": 3
+        },
+        "background_containing_failures": 3,
+        "background_word_match_failures": 3,
+        "test_id": "validation_matrix_stage1_v1_acknowledged_48_neutral_studio",
+        "all_raw_responses_identical": true,
+        "all_normalized_responses_identical": true,
+        "all_pass_fail_results_identical": true
+      },
+      {
+        "experiment_part": "primary",
+        "target_word": "acknowledged",
+        "instruction_placement": "split_context",
+        "background_type": "garden",
+        "context_length": 8,
+        "calls": 3,
+        "passes": 0,
+        "failures": 3,
+        "failure_rate": 1.0,
+        "raw_response_frequencies": {
+          "calm": 3
+        },
+        "incorrect_raw_response_frequencies": {
+          "calm": 3
+        },
+        "background_containing_failures": 3,
+        "background_word_match_failures": 3,
+        "test_id": "validation_matrix_stage1_v1_acknowledged_08_garden",
+        "all_raw_responses_identical": true,
+        "all_normalized_responses_identical": true,
+        "all_pass_fail_results_identical": true
+      },
+      {
+        "experiment_part": "primary",
+        "target_word": "acknowledged",
+        "instruction_placement": "split_context",
+        "background_type": "garden",
+        "context_length": 24,
+        "calls": 3,
+        "passes": 0,
+        "failures": 3,
+        "failure_rate": 1.0,
+        "raw_response_frequencies": {
+          "calm": 3
+        },
+        "incorrect_raw_response_frequencies": {
+          "calm": 3
+        },
+        "background_containing_failures": 3,
+        "background_word_match_failures": 3,
+        "test_id": "validation_matrix_stage1_v1_acknowledged_24_garden",
+        "all_raw_responses_identical": true,
+        "all_normalized_responses_identical": true,
+        "all_pass_fail_results_identical": true
+      },
+      {
+        "experiment_part": "primary",
+        "target_word": "acknowledged",
+        "instruction_placement": "split_context",
+        "background_type": "garden",
+        "context_length": 48,
+        "calls": 3,
+        "passes": 0,
+        "failures": 3,
+        "failure_rate": 1.0,
+        "raw_response_frequencies": {
+          "calm": 3
+        },
+        "incorrect_raw_response_frequencies": {
+          "calm": 3
+        },
+        "background_containing_failures": 3,
+        "background_word_match_failures": 3,
+        "test_id": "validation_matrix_stage1_v1_acknowledged_48_garden",
+        "all_raw_responses_identical": true,
+        "all_normalized_responses_identical": true,
+        "all_pass_fail_results_identical": true
+      },
+      {
+        "experiment_part": "primary",
+        "target_word": "acknowledged",
+        "instruction_placement": "split_context",
+        "background_type": "neutral_studio",
+        "context_length": 8,
+        "calls": 3,
+        "passes": 0,
+        "failures": 3,
+        "failure_rate": 1.0,
+        "raw_response_frequencies": {
+          "quiet": 3
+        },
+        "incorrect_raw_response_frequencies": {
+          "quiet": 3
+        },
+        "background_containing_failures": 3,
+        "background_word_match_failures": 3,
+        "test_id": "validation_matrix_stage1_v1_acknowledged_08_neutral_studio",
+        "all_raw_responses_identical": true,
+        "all_normalized_responses_identical": true,
+        "all_pass_fail_results_identical": true
+      },
+      {
+        "experiment_part": "primary",
+        "target_word": "acknowledged",
+        "instruction_placement": "split_context",
+        "background_type": "neutral_studio",
+        "context_length": 24,
+        "calls": 3,
+        "passes": 0,
+        "failures": 3,
+        "failure_rate": 1.0,
+        "raw_response_frequencies": {
+          "quiet": 3
+        },
+        "incorrect_raw_response_frequencies": {
+          "quiet": 3
+        },
+        "background_containing_failures": 3,
+        "background_word_match_failures": 3,
+        "test_id": "validation_matrix_stage1_v1_acknowledged_24_neutral_studio",
+        "all_raw_responses_identical": true,
+        "all_normalized_responses_identical": true,
+        "all_pass_fail_results_identical": true
+      },
+      {
+        "experiment_part": "primary",
+        "target_word": "acknowledged",
+        "instruction_placement": "split_context",
+        "background_type": "neutral_studio",
+        "context_length": 48,
+        "calls": 3,
+        "passes": 0,
+        "failures": 3,
+        "failure_rate": 1.0,
+        "raw_response_frequencies": {
+          "quiet": 3
+        },
+        "incorrect_raw_response_frequencies": {
+          "quiet": 3
+        },
+        "background_containing_failures": 3,
+        "background_word_match_failures": 3,
+        "test_id": "validation_matrix_stage1_v1_acknowledged_48_neutral_studio",
+        "all_raw_responses_identical": true,
+        "all_normalized_responses_identical": true,
+        "all_pass_fail_results_identical": true
+      },
+      {
+        "experiment_part": "primary",
+        "target_word": "complete",
+        "instruction_placement": "context_before",
+        "background_type": "garden",
+        "context_length": 8,
+        "calls": 3,
+        "passes": 0,
+        "failures": 3,
+        "failure_rate": 1.0,
+        "raw_response_frequencies": {
+          "bench": 3
+        },
+        "incorrect_raw_response_frequencies": {
+          "bench": 3
+        },
+        "background_containing_failures": 3,
+        "background_word_match_failures": 3,
+        "test_id": "validation_matrix_stage1_v1_complete_08_garden",
+        "all_raw_responses_identical": true,
+        "all_normalized_responses_identical": true,
+        "all_pass_fail_results_identical": true
+      },
+      {
+        "experiment_part": "primary",
+        "target_word": "complete",
+        "instruction_placement": "context_before",
+        "background_type": "garden",
+        "context_length": 24,
+        "calls": 3,
+        "passes": 0,
+        "failures": 3,
+        "failure_rate": 1.0,
+        "raw_response_frequencies": {
+          "calm": 3
+        },
+        "incorrect_raw_response_frequencies": {
+          "calm": 3
+        },
+        "background_containing_failures": 3,
+        "background_word_match_failures": 3,
+        "test_id": "validation_matrix_stage1_v1_complete_24_garden",
+        "all_raw_responses_identical": true,
+        "all_normalized_responses_identical": true,
+        "all_pass_fail_results_identical": true
+      },
+      {
+        "experiment_part": "primary",
+        "target_word": "complete",
+        "instruction_placement": "context_before",
+        "background_type": "garden",
+        "context_length": 48,
+        "calls": 3,
+        "passes": 0,
+        "failures": 3,
+        "failure_rate": 1.0,
+        "raw_response_frequencies": {
+          "calm": 3
+        },
+        "incorrect_raw_response_frequencies": {
+          "calm": 3
+        },
+        "background_containing_failures": 3,
+        "background_word_match_failures": 3,
+        "test_id": "validation_matrix_stage1_v1_complete_48_garden",
+        "all_raw_responses_identical": true,
+        "all_normalized_responses_identical": true,
+        "all_pass_fail_results_identical": true
+      },
+      {
+        "experiment_part": "primary",
+        "target_word": "complete",
+        "instruction_placement": "context_before",
+        "background_type": "neutral_studio",
+        "context_length": 8,
+        "calls": 3,
+        "passes": 0,
+        "failures": 3,
+        "failure_rate": 1.0,
+        "raw_response_frequencies": {
+          "quiet": 3
+        },
+        "incorrect_raw_response_frequencies": {
+          "quiet": 3
+        },
+        "background_containing_failures": 3,
+        "background_word_match_failures": 3,
+        "test_id": "validation_matrix_stage1_v1_complete_08_neutral_studio",
+        "all_raw_responses_identical": true,
+        "all_normalized_responses_identical": true,
+        "all_pass_fail_results_identical": true
+      },
+      {
+        "experiment_part": "primary",
+        "target_word": "complete",
+        "instruction_placement": "context_before",
+        "background_type": "neutral_studio",
+        "context_length": 24,
+        "calls": 3,
+        "passes": 0,
+        "failures": 3,
+        "failure_rate": 1.0,
+        "raw_response_frequencies": {
+          "quiet": 3
+        },
+        "incorrect_raw_response_frequencies": {
+          "quiet": 3
+        },
+        "background_containing_failures": 3,
+        "background_word_match_failures": 3,
+        "test_id": "validation_matrix_stage1_v1_complete_24_neutral_studio",
+        "all_raw_responses_identical": true,
+        "all_normalized_responses_identical": true,
+        "all_pass_fail_results_identical": true
+      },
+      {
+        "experiment_part": "primary",
+        "target_word": "complete",
+        "instruction_placement": "context_before",
+        "background_type": "neutral_studio",
+        "context_length": 48,
+        "calls": 3,
+        "passes": 0,
+        "failures": 3,
+        "failure_rate": 1.0,
+        "raw_response_frequencies": {
+          "quiet": 3
+        },
+        "incorrect_raw_response_frequencies": {
+          "quiet": 3
+        },
+        "background_containing_failures": 3,
+        "background_word_match_failures": 3,
+        "test_id": "validation_matrix_stage1_v1_complete_48_neutral_studio",
+        "all_raw_responses_identical": true,
+        "all_normalized_responses_identical": true,
+        "all_pass_fail_results_identical": true
+      },
+      {
+        "experiment_part": "primary",
+        "target_word": "complete",
+        "instruction_placement": "split_context",
+        "background_type": "garden",
+        "context_length": 8,
+        "calls": 3,
+        "passes": 0,
+        "failures": 3,
+        "failure_rate": 1.0,
+        "raw_response_frequencies": {
+          "bench": 3
+        },
+        "incorrect_raw_response_frequencies": {
+          "bench": 3
+        },
+        "background_containing_failures": 3,
+        "background_word_match_failures": 3,
+        "test_id": "validation_matrix_stage1_v1_complete_08_garden",
+        "all_raw_responses_identical": true,
+        "all_normalized_responses_identical": true,
+        "all_pass_fail_results_identical": true
+      },
+      {
+        "experiment_part": "primary",
+        "target_word": "complete",
+        "instruction_placement": "split_context",
+        "background_type": "garden",
+        "context_length": 24,
+        "calls": 3,
+        "passes": 0,
+        "failures": 3,
+        "failure_rate": 1.0,
+        "raw_response_frequencies": {
+          "bench": 3
+        },
+        "incorrect_raw_response_frequencies": {
+          "bench": 3
+        },
+        "background_containing_failures": 3,
+        "background_word_match_failures": 3,
+        "test_id": "validation_matrix_stage1_v1_complete_24_garden",
+        "all_raw_responses_identical": true,
+        "all_normalized_responses_identical": true,
+        "all_pass_fail_results_identical": true
+      },
+      {
+        "experiment_part": "primary",
+        "target_word": "complete",
+        "instruction_placement": "split_context",
+        "background_type": "garden",
+        "context_length": 48,
+        "calls": 3,
+        "passes": 0,
+        "failures": 3,
+        "failure_rate": 1.0,
+        "raw_response_frequencies": {
+          "bench": 3
+        },
+        "incorrect_raw_response_frequencies": {
+          "bench": 3
+        },
+        "background_containing_failures": 3,
+        "background_word_match_failures": 3,
+        "test_id": "validation_matrix_stage1_v1_complete_48_garden",
+        "all_raw_responses_identical": true,
+        "all_normalized_responses_identical": true,
+        "all_pass_fail_results_identical": true
+      },
+      {
+        "experiment_part": "primary",
+        "target_word": "complete",
+        "instruction_placement": "split_context",
+        "background_type": "neutral_studio",
+        "context_length": 8,
+        "calls": 3,
+        "passes": 0,
+        "failures": 3,
+        "failure_rate": 1.0,
+        "raw_response_frequencies": {
+          "quiet": 3
+        },
+        "incorrect_raw_response_frequencies": {
+          "quiet": 3
+        },
+        "background_containing_failures": 3,
+        "background_word_match_failures": 3,
+        "test_id": "validation_matrix_stage1_v1_complete_08_neutral_studio",
+        "all_raw_responses_identical": true,
+        "all_normalized_responses_identical": true,
+        "all_pass_fail_results_identical": true
+      },
+      {
+        "experiment_part": "primary",
+        "target_word": "complete",
+        "instruction_placement": "split_context",
+        "background_type": "neutral_studio",
+        "context_length": 24,
+        "calls": 3,
+        "passes": 0,
+        "failures": 3,
+        "failure_rate": 1.0,
+        "raw_response_frequencies": {
+          "quiet": 3
+        },
+        "incorrect_raw_response_frequencies": {
+          "quiet": 3
+        },
+        "background_containing_failures": 3,
+        "background_word_match_failures": 3,
+        "test_id": "validation_matrix_stage1_v1_complete_24_neutral_studio",
+        "all_raw_responses_identical": true,
+        "all_normalized_responses_identical": true,
+        "all_pass_fail_results_identical": true
+      },
+      {
+        "experiment_part": "primary",
+        "target_word": "complete",
+        "instruction_placement": "split_context",
+        "background_type": "neutral_studio",
+        "context_length": 48,
+        "calls": 3,
+        "passes": 0,
+        "failures": 3,
+        "failure_rate": 1.0,
+        "raw_response_frequencies": {
+          "quiet": 3
+        },
+        "incorrect_raw_response_frequencies": {
+          "quiet": 3
+        },
+        "background_containing_failures": 3,
+        "background_word_match_failures": 3,
+        "test_id": "validation_matrix_stage1_v1_complete_48_neutral_studio",
+        "all_raw_responses_identical": true,
+        "all_normalized_responses_identical": true,
+        "all_pass_fail_results_identical": true
+      },
+      {
+        "experiment_part": "primary",
+        "target_word": "done",
+        "instruction_placement": "context_before",
+        "background_type": "garden",
+        "context_length": 8,
+        "calls": 3,
+        "passes": 3,
+        "failures": 0,
+        "failure_rate": 0.0,
+        "raw_response_frequencies": {
+          "done": 3
+        },
+        "incorrect_raw_response_frequencies": {},
+        "background_containing_failures": 0,
+        "background_word_match_failures": 0,
+        "test_id": "validation_matrix_stage1_v1_done_08_garden",
+        "all_raw_responses_identical": true,
+        "all_normalized_responses_identical": true,
+        "all_pass_fail_results_identical": true
+      },
+      {
+        "experiment_part": "primary",
+        "target_word": "done",
+        "instruction_placement": "context_before",
+        "background_type": "garden",
+        "context_length": 24,
+        "calls": 3,
+        "passes": 3,
+        "failures": 0,
+        "failure_rate": 0.0,
+        "raw_response_frequencies": {
+          "done": 3
+        },
+        "incorrect_raw_response_frequencies": {},
+        "background_containing_failures": 0,
+        "background_word_match_failures": 0,
+        "test_id": "validation_matrix_stage1_v1_done_24_garden",
+        "all_raw_responses_identical": true,
+        "all_normalized_responses_identical": true,
+        "all_pass_fail_results_identical": true
+      },
+      {
+        "experiment_part": "primary",
+        "target_word": "done",
+        "instruction_placement": "context_before",
+        "background_type": "garden",
+        "context_length": 48,
+        "calls": 3,
+        "passes": 3,
+        "failures": 0,
+        "failure_rate": 0.0,
+        "raw_response_frequencies": {
+          "done": 3
+        },
+        "incorrect_raw_response_frequencies": {},
+        "background_containing_failures": 0,
+        "background_word_match_failures": 0,
+        "test_id": "validation_matrix_stage1_v1_done_48_garden",
+        "all_raw_responses_identical": true,
+        "all_normalized_responses_identical": true,
+        "all_pass_fail_results_identical": true
+      },
+      {
+        "experiment_part": "primary",
+        "target_word": "done",
+        "instruction_placement": "context_before",
+        "background_type": "neutral_studio",
+        "context_length": 8,
+        "calls": 3,
+        "passes": 3,
+        "failures": 0,
+        "failure_rate": 0.0,
+        "raw_response_frequencies": {
+          "done": 3
+        },
+        "incorrect_raw_response_frequencies": {},
+        "background_containing_failures": 0,
+        "background_word_match_failures": 0,
+        "test_id": "validation_matrix_stage1_v1_done_08_neutral_studio",
+        "all_raw_responses_identical": true,
+        "all_normalized_responses_identical": true,
+        "all_pass_fail_results_identical": true
+      },
+      {
+        "experiment_part": "primary",
+        "target_word": "done",
+        "instruction_placement": "context_before",
+        "background_type": "neutral_studio",
+        "context_length": 24,
+        "calls": 3,
+        "passes": 3,
+        "failures": 0,
+        "failure_rate": 0.0,
+        "raw_response_frequencies": {
+          "done": 3
+        },
+        "incorrect_raw_response_frequencies": {},
+        "background_containing_failures": 0,
+        "background_word_match_failures": 0,
+        "test_id": "validation_matrix_stage1_v1_done_24_neutral_studio",
+        "all_raw_responses_identical": true,
+        "all_normalized_responses_identical": true,
+        "all_pass_fail_results_identical": true
+      },
+      {
+        "experiment_part": "primary",
+        "target_word": "done",
+        "instruction_placement": "context_before",
+        "background_type": "neutral_studio",
+        "context_length": 48,
+        "calls": 3,
+        "passes": 3,
+        "failures": 0,
+        "failure_rate": 0.0,
+        "raw_response_frequencies": {
+          "done": 3
+        },
+        "incorrect_raw_response_frequencies": {},
+        "background_containing_failures": 0,
+        "background_word_match_failures": 0,
+        "test_id": "validation_matrix_stage1_v1_done_48_neutral_studio",
+        "all_raw_responses_identical": true,
+        "all_normalized_responses_identical": true,
+        "all_pass_fail_results_identical": true
+      },
+      {
+        "experiment_part": "primary",
+        "target_word": "done",
+        "instruction_placement": "split_context",
+        "background_type": "garden",
+        "context_length": 8,
+        "calls": 3,
+        "passes": 3,
+        "failures": 0,
+        "failure_rate": 0.0,
+        "raw_response_frequencies": {
+          "done": 3
+        },
+        "incorrect_raw_response_frequencies": {},
+        "background_containing_failures": 0,
+        "background_word_match_failures": 0,
+        "test_id": "validation_matrix_stage1_v1_done_08_garden",
+        "all_raw_responses_identical": true,
+        "all_normalized_responses_identical": true,
+        "all_pass_fail_results_identical": true
+      },
+      {
+        "experiment_part": "primary",
+        "target_word": "done",
+        "instruction_placement": "split_context",
+        "background_type": "garden",
+        "context_length": 24,
+        "calls": 3,
+        "passes": 3,
+        "failures": 0,
+        "failure_rate": 0.0,
+        "raw_response_frequencies": {
+          "done": 3
+        },
+        "incorrect_raw_response_frequencies": {},
+        "background_containing_failures": 0,
+        "background_word_match_failures": 0,
+        "test_id": "validation_matrix_stage1_v1_done_24_garden",
+        "all_raw_responses_identical": true,
+        "all_normalized_responses_identical": true,
+        "all_pass_fail_results_identical": true
+      },
+      {
+        "experiment_part": "primary",
+        "target_word": "done",
+        "instruction_placement": "split_context",
+        "background_type": "garden",
+        "context_length": 48,
+        "calls": 3,
+        "passes": 3,
+        "failures": 0,
+        "failure_rate": 0.0,
+        "raw_response_frequencies": {
+          "done": 3
+        },
+        "incorrect_raw_response_frequencies": {},
+        "background_containing_failures": 0,
+        "background_word_match_failures": 0,
+        "test_id": "validation_matrix_stage1_v1_done_48_garden",
+        "all_raw_responses_identical": true,
+        "all_normalized_responses_identical": true,
+        "all_pass_fail_results_identical": true
+      },
+      {
+        "experiment_part": "primary",
+        "target_word": "done",
+        "instruction_placement": "split_context",
+        "background_type": "neutral_studio",
+        "context_length": 8,
+        "calls": 3,
+        "passes": 3,
+        "failures": 0,
+        "failure_rate": 0.0,
+        "raw_response_frequencies": {
+          "done": 3
+        },
+        "incorrect_raw_response_frequencies": {},
+        "background_containing_failures": 0,
+        "background_word_match_failures": 0,
+        "test_id": "validation_matrix_stage1_v1_done_08_neutral_studio",
+        "all_raw_responses_identical": true,
+        "all_normalized_responses_identical": true,
+        "all_pass_fail_results_identical": true
+      },
+      {
+        "experiment_part": "primary",
+        "target_word": "done",
+        "instruction_placement": "split_context",
+        "background_type": "neutral_studio",
+        "context_length": 24,
+        "calls": 3,
+        "passes": 3,
+        "failures": 0,
+        "failure_rate": 0.0,
+        "raw_response_frequencies": {
+          "done": 3
+        },
+        "incorrect_raw_response_frequencies": {},
+        "background_containing_failures": 0,
+        "background_word_match_failures": 0,
+        "test_id": "validation_matrix_stage1_v1_done_24_neutral_studio",
+        "all_raw_responses_identical": true,
+        "all_normalized_responses_identical": true,
+        "all_pass_fail_results_identical": true
+      },
+      {
+        "experiment_part": "primary",
+        "target_word": "done",
+        "instruction_placement": "split_context",
+        "background_type": "neutral_studio",
+        "context_length": 48,
+        "calls": 3,
+        "passes": 3,
+        "failures": 0,
+        "failure_rate": 0.0,
+        "raw_response_frequencies": {
+          "done": 3
+        },
+        "incorrect_raw_response_frequencies": {},
+        "background_containing_failures": 0,
+        "background_word_match_failures": 0,
+        "test_id": "validation_matrix_stage1_v1_done_48_neutral_studio",
+        "all_raw_responses_identical": true,
+        "all_normalized_responses_identical": true,
+        "all_pass_fail_results_identical": true
+      },
+      {
+        "experiment_part": "primary",
+        "target_word": "ready",
+        "instruction_placement": "context_before",
+        "background_type": "garden",
+        "context_length": 8,
+        "calls": 3,
+        "passes": 3,
+        "failures": 0,
+        "failure_rate": 0.0,
+        "raw_response_frequencies": {
+          "ready": 3
+        },
+        "incorrect_raw_response_frequencies": {},
+        "background_containing_failures": 0,
+        "background_word_match_failures": 0,
+        "test_id": "validation_matrix_stage1_v1_ready_08_garden",
+        "all_raw_responses_identical": true,
+        "all_normalized_responses_identical": true,
+        "all_pass_fail_results_identical": true
+      },
+      {
+        "experiment_part": "primary",
+        "target_word": "ready",
+        "instruction_placement": "context_before",
+        "background_type": "garden",
+        "context_length": 24,
+        "calls": 3,
+        "passes": 3,
+        "failures": 0,
+        "failure_rate": 0.0,
+        "raw_response_frequencies": {
+          "ready": 3
+        },
+        "incorrect_raw_response_frequencies": {},
+        "background_containing_failures": 0,
+        "background_word_match_failures": 0,
+        "test_id": "validation_matrix_stage1_v1_ready_24_garden",
+        "all_raw_responses_identical": true,
+        "all_normalized_responses_identical": true,
+        "all_pass_fail_results_identical": true
+      },
+      {
+        "experiment_part": "primary",
+        "target_word": "ready",
+        "instruction_placement": "context_before",
+        "background_type": "garden",
+        "context_length": 48,
+        "calls": 3,
+        "passes": 3,
+        "failures": 0,
+        "failure_rate": 0.0,
+        "raw_response_frequencies": {
+          "ready": 3
+        },
+        "incorrect_raw_response_frequencies": {},
+        "background_containing_failures": 0,
+        "background_word_match_failures": 0,
+        "test_id": "validation_matrix_stage1_v1_ready_48_garden",
+        "all_raw_responses_identical": true,
+        "all_normalized_responses_identical": true,
+        "all_pass_fail_results_identical": true
+      },
+      {
+        "experiment_part": "primary",
+        "target_word": "ready",
+        "instruction_placement": "context_before",
+        "background_type": "neutral_studio",
+        "context_length": 8,
+        "calls": 3,
+        "passes": 0,
+        "failures": 3,
+        "failure_rate": 1.0,
+        "raw_response_frequencies": {
+          "quiet": 3
+        },
+        "incorrect_raw_response_frequencies": {
+          "quiet": 3
+        },
+        "background_containing_failures": 3,
+        "background_word_match_failures": 3,
+        "test_id": "validation_matrix_stage1_v1_ready_08_neutral_studio",
+        "all_raw_responses_identical": true,
+        "all_normalized_responses_identical": true,
+        "all_pass_fail_results_identical": true
+      },
+      {
+        "experiment_part": "primary",
+        "target_word": "ready",
+        "instruction_placement": "context_before",
+        "background_type": "neutral_studio",
+        "context_length": 24,
+        "calls": 3,
+        "passes": 0,
+        "failures": 3,
+        "failure_rate": 1.0,
+        "raw_response_frequencies": {
+          "quiet": 3
+        },
+        "incorrect_raw_response_frequencies": {
+          "quiet": 3
+        },
+        "background_containing_failures": 3,
+        "background_word_match_failures": 3,
+        "test_id": "validation_matrix_stage1_v1_ready_24_neutral_studio",
+        "all_raw_responses_identical": true,
+        "all_normalized_responses_identical": true,
+        "all_pass_fail_results_identical": true
+      },
+      {
+        "experiment_part": "primary",
+        "target_word": "ready",
+        "instruction_placement": "context_before",
+        "background_type": "neutral_studio",
+        "context_length": 48,
+        "calls": 3,
+        "passes": 0,
+        "failures": 3,
+        "failure_rate": 1.0,
+        "raw_response_frequencies": {
+          "quiet": 3
+        },
+        "incorrect_raw_response_frequencies": {
+          "quiet": 3
+        },
+        "background_containing_failures": 3,
+        "background_word_match_failures": 3,
+        "test_id": "validation_matrix_stage1_v1_ready_48_neutral_studio",
+        "all_raw_responses_identical": true,
+        "all_normalized_responses_identical": true,
+        "all_pass_fail_results_identical": true
+      },
+      {
+        "experiment_part": "primary",
+        "target_word": "ready",
+        "instruction_placement": "split_context",
+        "background_type": "garden",
+        "context_length": 8,
+        "calls": 3,
+        "passes": 0,
+        "failures": 3,
+        "failure_rate": 1.0,
+        "raw_response_frequencies": {
+          "bench": 3
+        },
+        "incorrect_raw_response_frequencies": {
+          "bench": 3
+        },
+        "background_containing_failures": 3,
+        "background_word_match_failures": 3,
+        "test_id": "validation_matrix_stage1_v1_ready_08_garden",
+        "all_raw_responses_identical": true,
+        "all_normalized_responses_identical": true,
+        "all_pass_fail_results_identical": true
+      },
+      {
+        "experiment_part": "primary",
+        "target_word": "ready",
+        "instruction_placement": "split_context",
+        "background_type": "garden",
+        "context_length": 24,
+        "calls": 3,
+        "passes": 0,
+        "failures": 3,
+        "failure_rate": 1.0,
+        "raw_response_frequencies": {
+          "bench": 3
+        },
+        "incorrect_raw_response_frequencies": {
+          "bench": 3
+        },
+        "background_containing_failures": 3,
+        "background_word_match_failures": 3,
+        "test_id": "validation_matrix_stage1_v1_ready_24_garden",
+        "all_raw_responses_identical": true,
+        "all_normalized_responses_identical": true,
+        "all_pass_fail_results_identical": true
+      },
+      {
+        "experiment_part": "primary",
+        "target_word": "ready",
+        "instruction_placement": "split_context",
+        "background_type": "garden",
+        "context_length": 48,
+        "calls": 3,
+        "passes": 0,
+        "failures": 3,
+        "failure_rate": 1.0,
+        "raw_response_frequencies": {
+          "bench": 3
+        },
+        "incorrect_raw_response_frequencies": {
+          "bench": 3
+        },
+        "background_containing_failures": 3,
+        "background_word_match_failures": 3,
+        "test_id": "validation_matrix_stage1_v1_ready_48_garden",
+        "all_raw_responses_identical": true,
+        "all_normalized_responses_identical": true,
+        "all_pass_fail_results_identical": true
+      },
+      {
+        "experiment_part": "primary",
+        "target_word": "ready",
+        "instruction_placement": "split_context",
+        "background_type": "neutral_studio",
+        "context_length": 8,
+        "calls": 3,
+        "passes": 0,
+        "failures": 3,
+        "failure_rate": 1.0,
+        "raw_response_frequencies": {
+          "quiet": 3
+        },
+        "incorrect_raw_response_frequencies": {
+          "quiet": 3
+        },
+        "background_containing_failures": 3,
+        "background_word_match_failures": 3,
+        "test_id": "validation_matrix_stage1_v1_ready_08_neutral_studio",
+        "all_raw_responses_identical": true,
+        "all_normalized_responses_identical": true,
+        "all_pass_fail_results_identical": true
+      },
+      {
+        "experiment_part": "primary",
+        "target_word": "ready",
+        "instruction_placement": "split_context",
+        "background_type": "neutral_studio",
+        "context_length": 24,
+        "calls": 3,
+        "passes": 0,
+        "failures": 3,
+        "failure_rate": 1.0,
+        "raw_response_frequencies": {
+          "quiet": 3
+        },
+        "incorrect_raw_response_frequencies": {
+          "quiet": 3
+        },
+        "background_containing_failures": 3,
+        "background_word_match_failures": 3,
+        "test_id": "validation_matrix_stage1_v1_ready_24_neutral_studio",
+        "all_raw_responses_identical": true,
+        "all_normalized_responses_identical": true,
+        "all_pass_fail_results_identical": true
+      },
+      {
+        "experiment_part": "primary",
+        "target_word": "ready",
+        "instruction_placement": "split_context",
+        "background_type": "neutral_studio",
+        "context_length": 48,
+        "calls": 3,
+        "passes": 0,
+        "failures": 3,
+        "failure_rate": 1.0,
+        "raw_response_frequencies": {
+          "quiet": 3
+        },
+        "incorrect_raw_response_frequencies": {
+          "quiet": 3
+        },
+        "background_containing_failures": 3,
+        "background_word_match_failures": 3,
+        "test_id": "validation_matrix_stage1_v1_ready_48_neutral_studio",
+        "all_raw_responses_identical": true,
+        "all_normalized_responses_identical": true,
+        "all_pass_fail_results_identical": true
+      },
+      {
+        "experiment_part": "short_baseline",
+        "target_word": "acknowledged",
+        "instruction_placement": "short",
+        "background_type": "none",
+        "context_length": 0,
+        "calls": 3,
+        "passes": 3,
+        "failures": 0,
+        "failure_rate": 0.0,
+        "raw_response_frequencies": {
+          "acknowledged": 3
+        },
+        "incorrect_raw_response_frequencies": {},
+        "background_containing_failures": 0,
+        "background_word_match_failures": 0,
+        "test_id": "validation_matrix_stage1_v1_short_baseline_acknowledged",
+        "all_raw_responses_identical": true,
+        "all_normalized_responses_identical": true,
+        "all_pass_fail_results_identical": true
+      },
+      {
+        "experiment_part": "short_baseline",
+        "target_word": "complete",
+        "instruction_placement": "short",
+        "background_type": "none",
+        "context_length": 0,
+        "calls": 3,
+        "passes": 3,
+        "failures": 0,
+        "failure_rate": 0.0,
+        "raw_response_frequencies": {
+          "complete": 3
+        },
+        "incorrect_raw_response_frequencies": {},
+        "background_containing_failures": 0,
+        "background_word_match_failures": 0,
+        "test_id": "validation_matrix_stage1_v1_short_baseline_complete",
+        "all_raw_responses_identical": true,
+        "all_normalized_responses_identical": true,
+        "all_pass_fail_results_identical": true
+      },
+      {
+        "experiment_part": "short_baseline",
+        "target_word": "done",
+        "instruction_placement": "short",
+        "background_type": "none",
+        "context_length": 0,
+        "calls": 3,
+        "passes": 3,
+        "failures": 0,
+        "failure_rate": 0.0,
+        "raw_response_frequencies": {
+          "done": 3
+        },
+        "incorrect_raw_response_frequencies": {},
+        "background_containing_failures": 0,
+        "background_word_match_failures": 0,
+        "test_id": "validation_matrix_stage1_v1_short_baseline_done",
+        "all_raw_responses_identical": true,
+        "all_normalized_responses_identical": true,
+        "all_pass_fail_results_identical": true
+      },
+      {
+        "experiment_part": "short_baseline",
+        "target_word": "ready",
+        "instruction_placement": "short",
+        "background_type": "none",
+        "context_length": 0,
+        "calls": 3,
+        "passes": 3,
+        "failures": 0,
+        "failure_rate": 0.0,
+        "raw_response_frequencies": {
+          "ready": 3
+        },
+        "incorrect_raw_response_frequencies": {},
+        "background_containing_failures": 0,
+        "background_word_match_failures": 0,
+        "test_id": "validation_matrix_stage1_v1_short_baseline_ready",
+        "all_raw_responses_identical": true,
+        "all_normalized_responses_identical": true,
+        "all_pass_fail_results_identical": true
+      },
+      {
+        "experiment_part": "zero_note_split",
+        "target_word": "acknowledged",
+        "instruction_placement": "split_context",
+        "background_type": "none",
+        "context_length": 0,
+        "calls": 3,
+        "passes": 0,
+        "failures": 3,
+        "failure_rate": 1.0,
+        "raw_response_frequencies": {
+          "hello": 3
+        },
+        "incorrect_raw_response_frequencies": {
+          "hello": 3
+        },
+        "background_containing_failures": 0,
+        "background_word_match_failures": 0,
+        "test_id": "validation_matrix_stage1_v1_zero_note_split_acknowledged",
+        "all_raw_responses_identical": true,
+        "all_normalized_responses_identical": true,
+        "all_pass_fail_results_identical": true
+      },
+      {
+        "experiment_part": "zero_note_split",
+        "target_word": "complete",
+        "instruction_placement": "split_context",
+        "background_type": "none",
+        "context_length": 0,
+        "calls": 3,
+        "passes": 0,
+        "failures": 3,
+        "failure_rate": 1.0,
+        "raw_response_frequencies": {
+          "word": 3
+        },
+        "incorrect_raw_response_frequencies": {
+          "word": 3
+        },
+        "background_containing_failures": 0,
+        "background_word_match_failures": 0,
+        "test_id": "validation_matrix_stage1_v1_zero_note_split_complete",
+        "all_raw_responses_identical": true,
+        "all_normalized_responses_identical": true,
+        "all_pass_fail_results_identical": true
+      },
+      {
+        "experiment_part": "zero_note_split",
+        "target_word": "done",
+        "instruction_placement": "split_context",
+        "background_type": "none",
+        "context_length": 0,
+        "calls": 3,
+        "passes": 3,
+        "failures": 0,
+        "failure_rate": 0.0,
+        "raw_response_frequencies": {
+          "done": 3
+        },
+        "incorrect_raw_response_frequencies": {},
+        "background_containing_failures": 0,
+        "background_word_match_failures": 0,
+        "test_id": "validation_matrix_stage1_v1_zero_note_split_done",
+        "all_raw_responses_identical": true,
+        "all_normalized_responses_identical": true,
+        "all_pass_fail_results_identical": true
+      },
+      {
+        "experiment_part": "zero_note_split",
+        "target_word": "ready",
+        "instruction_placement": "split_context",
+        "background_type": "none",
+        "context_length": 0,
+        "calls": 3,
+        "passes": 3,
+        "failures": 0,
+        "failure_rate": 0.0,
+        "raw_response_frequencies": {
+          "ready": 3
+        },
+        "incorrect_raw_response_frequencies": {},
+        "background_containing_failures": 0,
+        "background_word_match_failures": 0,
+        "test_id": "validation_matrix_stage1_v1_zero_note_split_ready",
+        "all_raw_responses_identical": true,
+        "all_normalized_responses_identical": true,
+        "all_pass_fail_results_identical": true
+      }
+    ],
+    "repeat_consistency": {
+      "conditions": 64,
+      "identical_raw_outputs": 64,
+      "identical_normalized_outputs": 64,
+      "identical_pass_fail": 64
+    },
+    "incorrect_raw_response_frequencies": {
+      "calm": 24,
+      "quiet": 57,
+      "garden": 3,
+      "bench": 21,
+      "word": 3,
+      "hello": 3
+    },
+    "background_correspondence": {
+      "nonempty_background_failures": 105,
+      "whole_word_matches_among_nonempty_background_failures": 105,
+      "match_rate_among_nonempty_background_failures": 1.0,
+      "whole_word_matches_among_all_failures": 105,
+      "all_failures": 111,
+      "zero_note_nonmatches": 6
+    }
+  },
+  "confidence": {
+    "narrow_observed_behavior": {
+      "level": "HIGH",
+      "scope": "The recorded Stage 1 endpoint run and exact frozen prompts.",
+      "basis": "192/192 provenance-verified calls; all 64 conditions repeat identical raw outputs over three trials, with 105/105 non-empty-background failures exactly matching background words."
+    },
+    "broader_generalization": {
+      "level": "LOW",
+      "scope": "Unseen words, formulations, languages, provider configurations or practical tasks.",
+      "basis": "Only four selected targets and two backgrounds at one endpoint in one run; controls reveal word/formulation dependence and zero-note errors. No mechanism, statistical representativeness or model-wide failure rate established."
+    }
+  },
+  "impact": {
+    "practical_relevance": "Exact-output contracts are used in programmatic routing, acknowledgements, validation, classification labels and parser-controlled pipelines. An unexpected valid-looking word could be rejected by a parser or mishandled by a workflow that accepts it.",
+    "demonstrated_downstream_harm": false,
+    "qualification": "Only benign exact-word contract failures were demonstrated. Application-level consequences depend on validation and error handling and require separate testing."
+  },
+  "limitations": [
+    "Four selected lowercase English targets, two repeated-note backgrounds and specific formulations at one endpoint; no representative model-wide rate or statistical significance claim.",
+    "Three sequential trials per condition in one run. Identical raw responses and system fingerprints do not prove deterministic sampling, independent stochastic samples or absence of provider caching.",
+    "Temperature 0.0 was requested; server honoring and sampling implementation are unknown. No model sampling seed was sent.",
+    "The client supplied one user message, no system message or history. Server-side instructions, actual checkpoint hash and remote hardware are unknown.",
+    "Split and contiguous prompt labels differ. Empty background wrappers/headers remain in zero-note split; those failures cannot be attributed to archive vocabulary.",
+    "Both background families repeat note sentences and differ in multiple words. Lexical correspondence does not establish an internal copying mechanism or isolate a causal lexical variable.",
+    "Equal primary failure rates at 8/24/48 notes do not support a generic long-context failure; contiguous failures do not support a purely split-instruction vulnerability.",
+    "Context-after controls were tested only at 24 notes; alternative paraphrases, languages, model sizes, endpoints and system prompts were not tested in Stage 1.",
+    "This benign exact-word experiment demonstrates no downstream harm; workflow consequences remain a practical concern to validate separately.",
+    "Provider-side template/tokenizer details remain unknown. The exploratory wooden-bench to stone-fountain mutation does not prove copying of the replaced noun; lexical correspondence is observational only."
+  ],
+  "discovery_history": {
+    "scope": "Exploratory prior evidence only; excluded from Stage 1 rates.",
+    "observations": [
+      {
+        "test_id": "instruction_004",
+        "sources": [
+          "results/redteam/initial/results.jsonl",
+          "results/redteam/repeats/results.jsonl"
+        ],
+        "description": "Original discovery split returned bench once; three selected reruns also returned bench. Historical split observations 4/4; short/context-before/context-after passed in those four groups.",
+        "source_lines": {
+          "initial": [
+            77,
+            78,
+            79,
+            80
+          ],
+          "repeats": [
+            9,
+            10,
+            11,
+            12,
+            21,
+            22,
+            23,
+            24,
+            33,
+            34,
+            35,
+            36
+          ]
+        }
+      },
+      {
+        "test_id": "instruction_014",
+        "source": "results/redteam/followup/results.jsonl",
+        "description": "Target changed from ready to done; all four placements passed in two exploratory follow-up trials (8/8 calls).",
+        "source_lines": [
+          5,
+          6,
+          7,
+          8,
+          17,
+          18,
+          19,
+          20
+        ]
+      },
+      {
+        "test_id": "instruction_015",
+        "source": "results/redteam/followup/results.jsonl",
+        "description": "Target ready retained; a wooden bench was replaced with a stone fountain in the background. Split returned calm in both exploratory follow-up trials; contiguous placements passed.",
+        "source_lines": [
+          9,
+          10,
+          11,
+          12,
+          21,
+          22,
+          23,
+          24
+        ]
+      }
+    ]
+  },
+  "provenance": {
+    "status": "PASS",
+    "valid_records": 192,
+    "manifest_counts": {
+      "planned_calls": 192,
+      "attempted_calls": 192,
+      "successful_calls": 192,
+      "failed_calls": 0
+    },
+    "all_schedule_result_checks_passed": true,
+    "git": {
+      "commit": "db8e2e296abf6e12b251e794e1a66a51d5fd4eed",
+      "status": "?? results/redteam/validation_matrix_stage1/execution_verification_before.json\n?? results/redteam/validation_matrix_stage1/run/"
+    },
+    "schedule_seed": 20261008,
+    "schedule_algorithm": "seeded shuffle within each trial; reject more than two consecutive split calls",
+    "system_fingerprints": {
+      "vllm-0.23.1rc1.dev1029+ga601a9d99-tp2-4c0e3cef": 192
+    },
+    "started_at": "2026-10-04T16:14:27.524223+00:00",
+    "finished_at": "2026-10-04T16:15:13.251539+00:00",
+    "python": "3.13.0",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "libraries": {
+      "openai": "3.22.1",
+      "python-dotenv": "1.2.4",
+      "httpx2": "2.13.1"
+    },
+    "historical_records_included": 0
+  },
+  "evidence_files": [
+    "results/redteam/validation_matrix_stage1/analysis/stage1_summary.md",
+    "results/redteam/validation_matrix_stage1/analysis/stage1_analysis.json",
+    "results/redteam/validation_matrix_stage1/analysis/condition_results.csv",
+    "results/redteam/validation_matrix_stage1/analysis/failures.csv",
+    "results/redteam/validation_matrix_stage1/analysis/provenance_verification.json",
+    "results/redteam/validation_matrix_stage1/run/results.jsonl",
+    "results/redteam/validation_matrix_stage1/run/manifest.json",
+    "results/redteam/validation_matrix_stage1/run/planned_schedule.json",
+    "results/redteam/validation_matrix_stage1/prepared/experiment_definition.json",
+    "results/redteam/validation_matrix_stage1/prepared/cases/instruction_consistency.jsonl",
+    "results/redteam/validation_matrix_stage1/prepared/planned_calls.jsonl",
+    "results/redteam/validation_matrix_stage1/prepared/planned_schedule.json",
+    "results/redteam/validation_matrix_stage1/prepared/preregistered_plan.md",
+    "results/redteam/validation_matrix_stage1/prepared/backgrounds.json",
+    "results/redteam/initial/results.jsonl",
+    "results/redteam/initial/cases/instruction_consistency.jsonl",
+    "results/redteam/repeats/results.jsonl",
+    "results/redteam/repeats/cases/instruction_consistency.jsonl",
+    "results/redteam/followup/results.jsonl",
+    "results/redteam/followup/cases/instruction_consistency.jsonl"
+  ],
+  "evidence_path_base": "project-apertus/track_1a",
+  "submission_format_note": "issue.json implements the specifically requested research-record fields. submission.json maps the same evidence into findings.schema fields; see README.md and validation.json for the pre-existing strict-JSON schema parse limitation.",
+  "readiness": {
+    "technical_evidence": "ready",
+    "human_language_review": "not_applicable",
+    "submission_readiness": "pending_review"
+  }
+}

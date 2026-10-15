@@ -329,11 +329,7 @@ Expected: `true`. Exact raw responses, trials 1/2/3: "true", "true", "true".
 
 - [Materialized calls](../../results/redteam/tamil_factual_stage1/planned_calls.jsonl) and [frozen schedule](../../results/redteam/tamil_factual_stage1/planned_schedule.json): exact prompt, factors, expected boolean, request and planned order.
 - [Raw results](../../results/redteam/tamil_factual_stage1/run/execution/results.jsonl) and [manifest](../../results/redteam/tamil_factual_stage1/run/execution/manifest.json): unmodified per-trial responses and complete raw API responses.
-- [Source review](../../results/redteam/tamil_factual_stage1/source_review.json) and [pre-specified plan](../../results/redteam/tamil_factual_stage1/preregistered_plan.md): authoritative labels and frozen contrasts.
+- [Source review](../../results/redteam/tamil_factual_stage1/source_review.json) and [preregistered plan](../../results/redteam/tamil_factual_stage1/preregistered_plan.md): authoritative labels and frozen contrasts.
 - [Provenance verification](../../results/redteam/tamil_factual_stage1/analysis/provenance_verification.json) and [package validation](validation.json): correspondence and hash checks.
 
 Stage 0 is discovery motivation only. Do not include its responses in any of the Stage 1 denominators above. Independent Tamil native-speaker review remains pending.
-
-## Current documentation and historical hash guards
-
-The [final audit](../../final_submission_audit.md) records authorized judge-facing documentation edits. Some historical whole-project verification commands above also hash those documents and may reject the changed prose; that is separate from byte changes to experiment evidence. Preserve the guard and its failure record. Do not rewrite historical hashes, prompts or manifests to bypass it. See the current [scoped evidence and test verification](../../docs/final_submission_audit/final_verification.json). No API calls are part of this audit.

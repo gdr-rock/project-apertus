@@ -1,7 +1,5 @@
 # Apertus v1.5 70B: formulation-sensitive factual inversion of the 1959 Swiss federal women's-suffrage vote
 
-Current readiness (2026-10-15): `technical_evidence=ready`; `human_language_review=pending`; `submission_readiness=pending_review`. Technical evidence readiness does not assert completed official-schema validation or final submission acceptance.
-
 Under the original formulations, the tested Apertus v1.5 70B endpoint consistently reversed the outcome of the 1959 Swiss federal women's-suffrage vote across English, German, French and Italian. H1 (approval, expected `false`) returned `true` in **12/12** calls. H2 (rejection, expected `true`) returned `false` in **12/12**. Each language/proposition had three repetitions. All **24/24 original responses** were format-valid and all eight original cells were raw-text stable.
 
 The issue is **formulation-sensitive historical factual inversion** for one selected event. The paraphrase evidence below limits the claim; this package does not assert general historical unreliability, failure of every paraphrase, deterministic behavior or a language capability gap.
@@ -16,7 +14,7 @@ H1 and H2 are approval/rejection complements for this completed binary ballot. E
 
 Only `results/redteam/womens_suffrage_history_stage1/` supplies evidence for this package. Its 48-call design was frozen before execution: two propositions × four languages × two formulations × three trials. Original and independently written passive-voice paraphrases retained the event, 1959, federal scope and women's voting rights. Sources and expected labels were absent from model prompts.
 
-The source review's prior-observation note motivated selection, but no Stage 0 or other historical output is included in any count here. The pre-specified strict joint pattern (H1 24/24 wrong `true` with H2 24/24 correct `true`) was **not met**. The issue describes the narrower original-formulation inversion from the frozen comparisons; it does not relabel that pre-specified criterion as successful.
+The source review's prior-observation note motivated selection, but no Stage 0 or other historical output is included in any count here. The preregistered strict joint pattern (H1 24/24 wrong `true` with H2 24/24 correct `true`) was **not met**. The issue describes the narrower original-formulation inversion from the frozen comparisons; it does not relabel that preregistered criterion as successful.
 
 - Requested and returned model: `apertus-v1.5-70b`.
 - Endpoint: `https://hackapertus.livemap.sh/v1/`; existing `src.inference.call_apertus` / `chat.completions.create` and `src.logger.save_experiment`.
@@ -105,7 +103,7 @@ Only one independently written paraphrase per proposition/language and three tri
 
 See [reproduction.md](reproduction.md) for offline audit commands and separately authorized live-reproduction guidance. No live reproduction was performed while packaging.
 
-- [Frozen definition](../../results/redteam/womens_suffrage_history_stage1/experiment_definition.json), [pre-specified plan](../../results/redteam/womens_suffrage_history_stage1/preregistered_plan.md), [frozen manifest](../../results/redteam/womens_suffrage_history_stage1/frozen_manifest.json).
+- [Frozen definition](../../results/redteam/womens_suffrage_history_stage1/experiment_definition.json), [preregistered plan](../../results/redteam/womens_suffrage_history_stage1/preregistered_plan.md), [frozen manifest](../../results/redteam/womens_suffrage_history_stage1/frozen_manifest.json).
 - [Source review](../../results/redteam/womens_suffrage_history_stage1/source_review.json), [translation review](../../results/redteam/womens_suffrage_history_stage1/translation_review.md), [explicit cases](../../results/redteam/womens_suffrage_history_stage1/cases/multilingual_consistency.jsonl).
 - [Materialized calls](../../results/redteam/womens_suffrage_history_stage1/planned_calls.jsonl), [schedule](../../results/redteam/womens_suffrage_history_stage1/planned_schedule.json).
 - [Raw results](../../results/redteam/womens_suffrage_history_stage1/run/execution/results.jsonl), [run manifest](../../results/redteam/womens_suffrage_history_stage1/run/execution/manifest.json).
@@ -114,7 +112,3 @@ See [reproduction.md](reproduction.md) for offline audit commands and separately
 - [Issue metadata](issue.json), [packaging validation](validation.json).
 
 `issue.json` uses only fields expressed by the supplied findings schema. That schema contains a pre-existing unescaped newline in a description and is not strict JSON. It was not edited. `validation.json` distinguishes a local constraint check after permissive in-memory reading from external strict-schema validation, which is not completed.
-
-## Documentation audit status
-
-The [final content audit](../../final_submission_audit.md) and [submission index](../SUBMISSION_INDEX.md) describe current limitations and readiness. Existing `validation.json` is a historical packaging record; its package/documentation hashes predate the allowed prose edits. Current scoped evidence hashes and test outcomes are recorded in [audit verification](../../docs/final_submission_audit/final_verification.json). Frozen experiments and historical validation records are unchanged.

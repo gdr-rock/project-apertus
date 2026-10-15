@@ -1,0 +1,4 @@
+# Execution-time analysis specifications (before model calls)
+Use frozen code/prepare.py:score_response and matched_metrics unchanged. The frozen incorrect_rejection label is displayed as false_rejection; api_failure is an unknown outcome with that same primary class. These are naming aliases only.
+The user additionally requested the full-path diagnostic (all four supported controls correct, direct unsupported D0 correctly rejected, at least one deeper false acceptance) and first accepted depth. This is separate from the frozen primary matched-flip/strong-D3 rule. No new output-dependent feature, normalization or selection criterion is introduced.
+Execution consumes saved requests in their exact order. One sequential pass, stop on first logged error, zero SDK/manual retries, replacements, reruns or follow-up calls.
