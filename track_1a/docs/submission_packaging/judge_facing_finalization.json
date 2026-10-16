@@ -1,0 +1,59 @@
+{
+  "status": "SUBMISSION_PACKAGE_COMPLETE",
+  "judge_facing_language_check": "PASS",
+  "judge_facing_files_reviewed": [
+    "README.md",
+    "track_1a/README.md",
+    "track_1a/technical_report.md",
+    "track_1a/docs/final_submission_audit.md",
+    "track_1a/docs/submission_manifest.md",
+    "track_1a/docs/report_source_inventory.md",
+    "track_1a/docs/submission_issue_selection.md",
+    "track_1a/docs/LICENSES.md",
+    "track_1a/findings/README.md",
+    "track_1a/results/redteam/README.md"
+  ],
+  "pdf_pages": 5,
+  "pdf_body_pages": 4,
+  "protected_submission_evidence_files_unchanged": 1990,
+  "changed_files_during_cleanup": [
+    "README.md",
+    "track_1a/Lets Find Out_Report.pdf",
+    "track_1a/README.md",
+    "track_1a/docs/final_submission_audit.md",
+    "track_1a/docs/report_source_inventory.md",
+    "track_1a/docs/submission_manifest.md",
+    "track_1a/docs/submission_packaging/clean_snapshot_results.json",
+    "track_1a/docs/submission_packaging/final_artifact_checks.json",
+    "track_1a/docs/submission_packaging/pdf_validation.json",
+    "track_1a/docs/submission_packaging/project_metadata.json",
+    "track_1a/docs/submission_packaging/secret_scan.json",
+    "track_1a/technical_report.md",
+    "track_1a/tools/assemble_submission.py",
+    "track_1a/tools/check_clean_snapshot.py",
+    "track_1a/tools/write_submission_audit.py"
+  ],
+  "missing_artifacts": [],
+  "dockerfile_present": true,
+  "makefile_implemented": true,
+  "local_docker_runtime_execution": "NOT PERFORMED",
+  "Apertus_API_calls": 0,
+  "historical_review_occurrences_preserved": [
+    {
+      "path": "track_1a/final_submission_audit.md",
+      "classification": "Dated historical review; unchanged provenance, superseded by docs/final_submission_audit.md"
+    },
+    {
+      "path": "track_1a/docs/final_submission_audit/final_verification.json",
+      "classification": "Protected historical verification artifact; unchanged"
+    }
+  ],
+  "git_status_summary": {
+    "tracked_modified": 6,
+    "untracked": 22,
+    "staged": 0
+  },
+  "created_files_during_cleanup": [
+    "track_1a/docs/submission_packaging/judge_facing_finalization.json"
+  ]
+}

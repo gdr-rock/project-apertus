@@ -1,0 +1,4 @@
+# Optional PDF build/inspection; never needed by make run.
+reportlab==5.0.1
+pypdf==6.20.1
+pypdfium2==5.14.0

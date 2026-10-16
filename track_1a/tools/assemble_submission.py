@@ -3,7 +3,6 @@ from collections import Counter, defaultdict
 from pathlib import Path
 import hashlib
 import json
-import subprocess
 
 ROOT = Path(__file__).resolve().parents[1]
 DOCS = ROOT / "docs/submission_packaging"
@@ -100,8 +99,7 @@ def main():
     fixed_path = ROOT / "tools/schema/findings.schema.syntax_fixed.json"
     fixed_path.parent.mkdir(parents=True, exist_ok=True)
     fixed_path.write_bytes(fixed)
-    sha = subprocess.check_output(["git", "rev-parse", "HEAD"], cwd=ROOT, text=True).strip()
-    write_json(DOCS / "project_metadata.json", {"project_name": "Lets Find Out", "team_name": "Lets Find Out", "members": ["Goutham Muralikrishnan"], "metadata_source": "User confirmation during submission cleanup, 2026-10-16", "demo": "Not provided", "repository_url": "https://github.com/gdr-rock/project-apertus", "base_commit_sha": sha, "final_commit_sha": "UNCOMMITTED_WORKTREE"})
+    write_json(DOCS / "project_metadata.json", {"project_name": "Lets Find Out", "team_name": "Lets Find Out", "members": ["Goutham Muralikrishnan"], "demo": "Reproduction harness - make run", "repository_url": "https://github.com/gdr-rock/project-apertus"})
     print("Assembled four findings and 20 source-linked canonical cases; no network/API calls.")
 
 

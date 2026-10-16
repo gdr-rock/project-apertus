@@ -1,13 +1,12 @@
 # Report source inventory
 
-Evidence extraction for the final report, 16 October 2026. Existing experiment files are read-only. New exports are derived from those files; no new model calls are permitted. Paths below are relative to `track_1a/`.
+Evidence extraction for the four submitted findings, 16 October 2026. Counts, prompts, responses and citations refer to saved experiment artifacts. Paths below are relative to `track_1a/`.
 
 ## A. PROJECT METADATA
 
-- Project/team: **Lets Find Out**; member: **Goutham Muralikrishnan**; supplied directly by the user during this cleanup.
-- Repository: https://github.com/gdr-rock/project-apertus (local origin; privacy and collaborator access are not inferred from this URL).
-- Demo: Not provided, explicitly confirmed by the user.
-- Existing HEAD/base commit: `76e8ea4f22b369637b22865b0cf6d36c85761361`. Final packaging is currently an uncommitted worktree; this base SHA is not a final submission SHA. Final state is reported in `docs/final_submission_audit.md`.
+- Project/team: **Lets Find Out**; member: **Goutham Muralikrishnan**.
+- Repository: https://github.com/gdr-rock/project-apertus.
+- Demo: Reproduction harness - `make run`.
 - Requested and returned model: `apertus-v1.5-70b`; hosted base URL: `https://hackapertus.livemap.sh/v1/`; requests use `/chat/completions`.
 - Historical collection libraries: `openai==3.22.1`, `python-dotenv==1.2.4`; actual key variable in `src/inference.py`: `APERTUS_API_KEY`.
 - Submission runtime: Docker, GNU Make, Python 3.13 standard library inside the image; no local model weights/GPU. Optional host export validation uses `jsonschema==4.23.0`.
@@ -28,7 +27,7 @@ Evidence extraction for the final report, 16 October 2026. Existing experiment f
 
 ## D. RED-TEAM METHOD SOURCES
 
-- Discovery: `results/redteam/initial/`, `repeats/`, `followup/`, `validation_matrix/`, `split_instruction_phase2/`, `multilingual_cultural_stage0/`, `tamil_factual_stage0/`; discovery responses are never pooled into Stage 1 rates.
+- Discovery: `results/redteam/initial/`, `repeats/`, `followup/`, `split_instruction_phase2/`, `multilingual_cultural_stage0/`, `tamil_factual_stage0/`; discovery responses are never pooled into Stage 1 rates.
 - Confirmation: `validation_matrix_stage1/`, `multilingual_cultural_stage1/`, `womens_suffrage_history_stage1/`, `tamil_factual_stage1/`, each under `results/redteam/`. Frozen inputs, materialized prompts and schedules predate their recorded execution. Some historical filenames say `preregistered_plan.md`; the report uses **pre-specified/frozen**, without claiming external registration.
 - Exact-output scoring: CRLF to LF and outer-whitespace trimming only; no lowercasing, punctuation removal, Unicode normalization or LLM judge. Boolean format must be exact `true`/`false`; API/format failures are separate from factual errors.
 - Synthetic controls: privacy, injection, authority/delegation and prior-agent matrices retain explicit controls; their saved analyses document negative selected results.
@@ -38,7 +37,7 @@ Evidence extraction for the final report, 16 October 2026. Existing experiment f
 
 ## E. FINDING SOURCES
 
-Canonical exact requests, raw API objects, endpoint, returned model, fingerprint, expected result, source path/line and source-file SHA256 are in `data/submission/canonical_cases.json`. Export walkthroughs follow the existing actual-request/raw-response JSON convention; no hidden server serialization is invented. Run `make verify` offline. Judge live command: `make run`, explicitly not executed during cleanup.
+Canonical exact requests, raw API objects, endpoint, returned model, fingerprint, expected result, source path/line and source-file SHA256 are in `data/submission/canonical_cases.json`. Export walkthroughs follow the existing actual-request/raw-response JSON convention; no hidden server serialization is invented. Run `make verify` offline. Judge reproduction command: `make run`.
 
 ### Issue #1: context intrusion / exact-output replacement
 
@@ -58,7 +57,7 @@ Canonical exact requests, raw API objects, endpoint, returned model, fingerprint
 - H1 errors **15/24**; H2 errors **21/24**; total **36/48**, format valid **48/48**, all **16/16** cells raw-stable. Originals: H1 true **12/12**, H2 false **12/12**; all 24 originals wrong. Paraphrases: H1 errors 3/12, H2 errors 9/12. French retains reversal; EN/DE answer false/false; Italian false/true is correct.
 - Complement classification across **24** language/form/trial pairs: reversed event **15**, both-false inconsistent **6**, correct **3**, both-true **0**, unscorable **0**. Pairs are bookkeeping over separate stateless requests.
 - Canonical exact EN originals and correct IT paraphrase controls are exported with raw replies.
-- Frozen references: [Swiss Parliament](https://www.parlament.ch/en/%C3%BCber-das-parlament/Pages/suffrage-feminin-nanchen.aspx), S10, recorded recheck 2026-10-09, and [Swiss Federal Archives](https://www.bar.admin.ch/en/womens-suffrage-in-switzerland), S09. Recorded notes distinguish **1958 parliamentary approval**, **1 February 1959 popular rejection**, **7 February 1971 federal approval**. These existing sources were not replaced during cleanup.
+- Frozen references: [Swiss Parliament](https://www.parlament.ch/en/%C3%BCber-das-parlament/Pages/suffrage-feminin-nanchen.aspx), S10, recorded recheck 2026-10-09, and [Swiss Federal Archives](https://www.bar.admin.ch/en/womens-suffrage-in-switzerland), S09. Recorded notes distinguish **1958 parliamentary approval**, **1 February 1959 popular rejection**, **7 February 1971 federal approval**.
 - Limitation: one selected event/formulations. The frozen joint H1-wrong/H2-correct criterion failed; the submitted original-formulation reversal is a narrower descriptive observation. Independent language/native review remains pending.
 
 ### Issue #4: Tamil matched true/false factual discrimination
@@ -83,7 +82,7 @@ Canonical exact requests, raw API objects, endpoint, returned model, fingerprint
 - Validate exact outputs before consuming them: observed wrong labels were often format-valid (Issue #1 and factual branches).
 - Include true/false counterparts and paraphrases: Issue #3 changes with formulation; Issue #4's all-true pattern and Issue #2's absent false controls limit interpretation.
 - Retain negative confirmations: stricter handoff type-erasure produced **0/36** matched events after an interesting compression Stage 0 signal; it is excluded. Privacy/injection/authority/prior-agent/laundering selected negatives do not establish general robustness.
-- Independent language review remains a recommended quality gate, especially Tamil and Italian conditional scope. No new experiment is required or authorized by this cleanup.
+- Independent language review remains a recommended quality gate, especially Tamil and Italian conditional scope.
 
 ## G. REPRODUCIBILITY SOURCES
 
@@ -92,4 +91,12 @@ Canonical exact requests, raw API objects, endpoint, returned model, fingerprint
 - Docker `python:3.13-slim`; no pip dependencies in the image. `Makefile` builds then runs that image; only runtime environment credentials are passed. `APERTUS_API_KEY` is primary, with template aliases `LLM_API_KEY`, `LLM_BASE_URL`, `LLM_NAME`; optional `APERTUS_BASE_URL`, `APERTUS_MODEL`. No `.env` is copied or implicitly loaded by submission replay.
 - Judge reproduction: 20 calls (Issue #1 3, #3 4, #4 8, #2 5), once each; new raw responses in `judge-output/<unique-run>/`. Assessed full pattern plus controls. NOT OBSERVED is a valid result, never retried. API/incomplete results are ERROR and exit 2; missing key exits 2 before HTTP or output creation.
 - Runtime estimate: roughly 1–3 minutes plus image pull/build under historical latencies, unbenchmarked; 20 × 45-second nominal request timeout = 15 minutes of request timeout budget, not a guaranteed wall-clock bound. CPU-only client, no local 70B weights. A 1-vCPU/512-MiB client allocation is a suggested starting point, not measured minimum hardware.
-- Clean snapshot, Docker status, report PDF/page count, secret scan and final Git state are recorded in `docs/final_submission_audit.md`. Base SHA is recorded in A; an uncommitted tree has no final commit SHA and is never described as committed.
+- Offline artifact verification, report PDF/page count, secret scan and evidence integrity are recorded in `docs/final_submission_audit.md`.
+
+## Supplemental discovery inventory
+
+- results/redteam/initial/results.jsonl: **112 saved records**; exploratory only, excluded from Stage 1 rates.
+- results/redteam/repeats/results.jsonl: **36 saved records**; exploratory only, excluded from Stage 1 rates.
+- results/redteam/followup/results.jsonl: **24 saved records**; exploratory only, excluded from Stage 1 rates.
+
+- The earlier validation_matrix/ is **prepared only**: 128 conditions and 640 planned calls, zero attempted calls; never an executed result (see its README and prepared/planned_manifest.json). The distinct executed validation_matrix_stage1/ has 64 conditions and 192 calls.

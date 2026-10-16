@@ -1,0 +1,14 @@
+{
+  "path": "Lets Find Out_Report.pdf",
+  "pages": 5,
+  "body_pages": 4,
+  "reference_pages": 1,
+  "body_font_pt": 10.5,
+  "table_font_pt": 9,
+  "readable_with_pypdf": true,
+  "markdown_sha256": "e774cfdac444a71d20e4a9c667646ab75fa9b328c88674beea4f32a8fb4798ac",
+  "pdf_sha256": "29f9eb328d9a4560b9fac1f4ac8fbda376499c678a58ebbeeae5b26de52631cf",
+  "visual_review": "PASS: all five final pages rendered and inspected; readable text, complete table/references, no clipping or missing figures",
+  "judge_facing_language_check": "PASS",
+  "scientific_limitations_retained": "PASS"
+}

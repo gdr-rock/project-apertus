@@ -1,0 +1,75 @@
+{
+  "status": "PASS_OFFLINE_ONLY",
+  "snapshot_commit_sha": "5a06e7be6eeefffd71f819e5302ebe9e2cc1dff8",
+  "snapshot_archive": "D:\\apertus\\_submission_verification\\clean-candidate-eerdp_l1\\candidate.tar",
+  "file_count": 2107,
+  "archive_sha256": "623e8fa6dfb7731b893ca9319ec883839e62058ac6092b70987da3b3a370053d",
+  "runtime_checks": "Isolated Python -I -S: no site-packages, .venv, PYTHONPATH or credentials; all 8 tests and recorded replay pass.",
+  "runs": [
+    {
+      "command": [
+        "C:\\Users\\Goutham\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+        "-I",
+        "-S",
+        "-B",
+        "src/submission_reproduce.py",
+        "--dry-run"
+      ],
+      "returncode": 0,
+      "stdout": "Issue 01: 3 canonical/control calls\nIssue 03: 4 canonical/control calls\nIssue 04: 8 canonical/control calls\nIssue 02: 5 canonical/control calls\nDRY RUN: 20 planned calls; zero HTTP requests\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "C:\\Users\\Goutham\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+        "-I",
+        "-S",
+        "-B",
+        "src/submission_reproduce.py",
+        "--offline"
+      ],
+      "returncode": 0,
+      "stdout": "Issue 01 .... RECORDED OBSERVED\nIssue 03 .... RECORDED OBSERVED\nIssue 04 .... RECORDED OBSERVED\nIssue 02 .... RECORDED OBSERVED\nOFFLINE saved-evidence replay; live reproducibility was not tested.\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "C:\\Users\\Goutham\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+        "-I",
+        "-S",
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests_submission",
+        "-v"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": "test_all_correct_is_not_observed (test_submission.SubmissionTests.test_all_correct_is_not_observed) ... ok\ntest_failing_controls_cannot_confirm_issue (test_submission.SubmissionTests.test_failing_controls_cannot_confirm_issue) ... ok\ntest_missing_credentials_fail_before_network_or_output (test_submission.SubmissionTests.test_missing_credentials_fail_before_network_or_output) ... ok\ntest_missing_or_api_error_is_not_factual_failure (test_submission.SubmissionTests.test_missing_or_api_error_is_not_factual_failure) ... ok\ntest_normalization_is_conservative (test_submission.SubmissionTests.test_normalization_is_conservative) ... ok\ntest_offline_and_dry_run_never_open_network (test_submission.SubmissionTests.test_offline_and_dry_run_never_open_network) ... ok\ntest_saved_complete_patterns_observed (test_submission.SubmissionTests.test_saved_complete_patterns_observed) ... ok\ntest_transport_uses_exact_request_once_and_does_not_log_key (test_submission.SubmissionTests.test_transport_uses_exact_request_once_and_does_not_log_key) ... ok\n\n----------------------------------------------------------------------\nRan 8 tests in 0.043s\n\nOK\n"
+    },
+    {
+      "command": [
+        "make",
+        "-n",
+        "run"
+      ],
+      "returncode": 0,
+      "stdout": "docker build -t hackapertus-track1a:submission .\ndocker run --rm -e APERTUS_API_KEY -e APERTUS_BASE_URL -e APERTUS_MODEL -e LLM_API_KEY -e LLM_BASE_URL -e LLM_NAME -v \"D:/apertus/_submission_verification/clean-candidate-eerdp_l1/archive_checkout/track_1a/judge-output:/output\" hackapertus-track1a:submission\n",
+      "stderr": ""
+    }
+  ],
+  "intended_schema_validation": {
+    "command": [
+      "C:\\Users\\Goutham\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+      "-B",
+      "tools/validate_submission.py"
+    ],
+    "returncode": 0,
+    "stdout": "PASS: 4 findings; intended Draft 2020-12 constraints, 20 source-linked cases, 2011 preserved files.\nOfficial schema unchanged and not strict-JSON parseable; validation uses the documented syntax-only repair.\n",
+    "stderr": ""
+  },
+  "docker_static": "PASS",
+  "local_docker_runtime_execution": "NOT PERFORMED"
+}

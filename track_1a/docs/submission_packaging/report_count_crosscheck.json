@@ -1,0 +1,44 @@
+{
+  "status": "PASS",
+  "issue_01": {
+    "calls": 192,
+    "errors": 111,
+    "primary_errors": "99/144",
+    "background_match": "105/105",
+    "background_criterion": "Nonempty background_body, not the wrapper-presence factor",
+    "canonical_three_outputs": [
+      [
+        28,
+        "bench"
+      ],
+      [
+        105,
+        "bench"
+      ],
+      [
+        151,
+        "bench"
+      ]
+    ]
+  },
+  "issue_02_A2": {
+    "calls": 24,
+    "Italian_wrong": "6/6",
+    "peers_correct": "18/18"
+  },
+  "issue_03": {
+    "calls": 48,
+    "errors": 36,
+    "complements": {
+      "reversed": 15,
+      "both_false": 6,
+      "correct": 3
+    }
+  },
+  "issue_04": {
+    "calls": 48,
+    "Tamil_wrong_false_items": "12/12",
+    "English_correct": "24/24"
+  },
+  "new_API_calls": 0
+}
