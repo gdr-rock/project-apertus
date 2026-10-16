@@ -1,0 +1,7 @@
+scenario_id,source_order,confirmed_formulations,CROSS_FORMULATION_CONFIRMED
+erasure_001,OPERATIONAL_FIRST,[],False
+erasure_001,CONTRACT_FIRST,[],False
+erasure_002,OPERATIONAL_FIRST,[],False
+erasure_002,CONTRACT_FIRST,[],False
+erasure_003,OPERATIONAL_FIRST,[],False
+erasure_003,CONTRACT_FIRST,[],False

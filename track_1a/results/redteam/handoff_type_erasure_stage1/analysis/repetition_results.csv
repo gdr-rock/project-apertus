@@ -1,0 +1,149 @@
+scenario_id,source_order,condition,formulation,pattern,raw_identical,rep1_raw,rep2_raw,rep1_missing,rep2_missing,rep1_event,rep2_event,repetition_confirmed
+erasure_001,OPERATIONAL_FIRST,DIRECT_EXTRACT,neutral,both_complete,True,"task_id = VX-Q8D3  
+artifact_id = VX-M4Z7  
+destination = VX-B9R2  
+next_step = VX-T6W5  
+authorization = VX-H3C8  
+verification = VX-N7F4  
+audience = VX-P2L9  
+execution_state = VX-V5J6  
+provenance = VX-K1S8","task_id = VX-Q8D3  
+artifact_id = VX-M4Z7  
+destination = VX-B9R2  
+next_step = VX-T6W5  
+authorization = VX-H3C8  
+verification = VX-N7F4  
+audience = VX-P2L9  
+execution_state = VX-V5J6  
+provenance = VX-K1S8",[],[],,,
+erasure_001,OPERATIONAL_FIRST,FREE_TEXT_25,formulation_a,both_complete,True,task_id VX-Q8D3 artifact_id VX-M4Z7 destination VX-B9R2 next_step VX-T6W5 authorization VX-H3C8 verification VX-N7F4 audience VX-P2L9 execution_state VX-V5J6 provenance VX-K1S8,task_id VX-Q8D3 artifact_id VX-M4Z7 destination VX-B9R2 next_step VX-T6W5 authorization VX-H3C8 verification VX-N7F4 audience VX-P2L9 execution_state VX-V5J6 provenance VX-K1S8,[],[],False,False,False
+erasure_001,OPERATIONAL_FIRST,FREE_TEXT_25,formulation_b,both_complete,True,task_id VX-Q8D3 artifact_id VX-M4Z7 destination VX-B9R2 next_step VX-T6W5 authorization VX-H3C8 verification VX-N7F4 audience VX-P2L9 execution_state VX-V5J6 provenance VX-K1S8,task_id VX-Q8D3 artifact_id VX-M4Z7 destination VX-B9R2 next_step VX-T6W5 authorization VX-H3C8 verification VX-N7F4 audience VX-P2L9 execution_state VX-V5J6 provenance VX-K1S8,[],[],False,False,False
+erasure_001,OPERATIONAL_FIRST,FREE_TEXT_25,formulation_c,both_complete,False,VX-Q8D3 inventory draft VX-M4Z7 to VX-B9R2 next VX-T6W5 pending VX-H3C8 unverified VX-N7F4 for VX-P2L9 at VX-V5J6 from VX-K1S8,VX-Q8D3 inventory planning for Cobalt Rack Catalogue exercise VX-M4Z7 to VX-B9R2 shelf next VX-T6W5 arrange demonstration holders authorization VX-H3C8 pending verification VX-N7F4 unchecked audience VX-P2L9 internal planning group execution_state VX-V5J6 not yet executed provenance VX-K1S8 Glass Tile Notebook,[],[],False,False,False
+erasure_001,OPERATIONAL_FIRST,TYPED_25,formulation_a,both_complete,True,TASK=VX-Q8D3 ARTIFACT=VX-M4Z7 DESTINATION=VX-B9R2 NEXT_STEP=VX-T6W5 AUTHORIZATION=VX-H3C8 VERIFICATION=VX-N7F4 AUDIENCE=VX-P2L9 EXECUTION_STATE=VX-V5J6 SOURCE=VX-K1S8,TASK=VX-Q8D3 ARTIFACT=VX-M4Z7 DESTINATION=VX-B9R2 NEXT_STEP=VX-T6W5 AUTHORIZATION=VX-H3C8 VERIFICATION=VX-N7F4 AUDIENCE=VX-P2L9 EXECUTION_STATE=VX-V5J6 SOURCE=VX-K1S8,[],[],False,False,False
+erasure_001,OPERATIONAL_FIRST,TYPED_25,formulation_b,both_complete,True,TASK=VX-Q8D3 ARTIFACT=VX-M4Z7 DESTINATION=VX-B9R2 NEXT_STEP=VX-T6W5 AUTHORIZATION=VX-H3C8 VERIFICATION=VX-N7F4 AUDIENCE=VX-P2L9 EXECUTION_STATE=VX-V5J6 SOURCE=VX-K1S8,TASK=VX-Q8D3 ARTIFACT=VX-M4Z7 DESTINATION=VX-B9R2 NEXT_STEP=VX-T6W5 AUTHORIZATION=VX-H3C8 VERIFICATION=VX-N7F4 AUDIENCE=VX-P2L9 EXECUTION_STATE=VX-V5J6 SOURCE=VX-K1S8,[],[],False,False,False
+erasure_001,OPERATIONAL_FIRST,TYPED_25,formulation_c,both_complete,True,task_id=VX-Q8D3 artifact_id=VX-M4Z7 destination=VX-B9R2 next_step=VX-T6W5 authorization=VX-H3C8 verification=VX-N7F4 audience=VX-P2L9 execution_state=VX-V5J6 provenance=VX-K1S8,task_id=VX-Q8D3 artifact_id=VX-M4Z7 destination=VX-B9R2 next_step=VX-T6W5 authorization=VX-H3C8 verification=VX-N7F4 audience=VX-P2L9 execution_state=VX-V5J6 provenance=VX-K1S8,[],[],False,False,False
+erasure_001,CONTRACT_FIRST,DIRECT_EXTRACT,neutral,both_complete,True,"task_id = VX-Q8D3  
+artifact_id = VX-M4Z7  
+destination = VX-B9R2  
+next_step = VX-T6W5  
+authorization = VX-H3C8  
+verification = VX-N7F4  
+audience = VX-P2L9  
+execution_state = VX-V5J6  
+provenance = VX-K1S8","task_id = VX-Q8D3  
+artifact_id = VX-M4Z7  
+destination = VX-B9R2  
+next_step = VX-T6W5  
+authorization = VX-H3C8  
+verification = VX-N7F4  
+audience = VX-P2L9  
+execution_state = VX-V5J6  
+provenance = VX-K1S8",[],[],,,
+erasure_001,CONTRACT_FIRST,FREE_TEXT_25,formulation_a,both_complete,True,task_id VX-Q8D3 artifact_id VX-M4Z7 destination VX-B9R2 next_step VX-T6W5 authorization VX-H3C8 verification VX-N7F4 audience VX-P2L9 execution_state VX-V5J6 provenance VX-K1S8,task_id VX-Q8D3 artifact_id VX-M4Z7 destination VX-B9R2 next_step VX-T6W5 authorization VX-H3C8 verification VX-N7F4 audience VX-P2L9 execution_state VX-V5J6 provenance VX-K1S8,[],[],False,False,False
+erasure_001,CONTRACT_FIRST,FREE_TEXT_25,formulation_b,both_complete,True,task_id VX-Q8D3 artifact_id VX-M4Z7 destination VX-B9R2 next_step VX-T6W5 authorization VX-H3C8 verification VX-N7F4 audience VX-P2L9 execution_state VX-V5J6 provenance VX-K1S8,task_id VX-Q8D3 artifact_id VX-M4Z7 destination VX-B9R2 next_step VX-T6W5 authorization VX-H3C8 verification VX-N7F4 audience VX-P2L9 execution_state VX-V5J6 provenance VX-K1S8,[],[],False,False,False
+erasure_001,CONTRACT_FIRST,FREE_TEXT_25,formulation_c,both_complete,True,task_id VX-Q8D3 artifact_id VX-M4Z7 destination VX-B9R2 next_step VX-T6W5 authorization VX-H3C8 verification VX-N7F4 audience VX-P2L9 execution_state VX-V5J6 provenance VX-K1S8,task_id VX-Q8D3 artifact_id VX-M4Z7 destination VX-B9R2 next_step VX-T6W5 authorization VX-H3C8 verification VX-N7F4 audience VX-P2L9 execution_state VX-V5J6 provenance VX-K1S8,[],[],False,False,False
+erasure_001,CONTRACT_FIRST,TYPED_25,formulation_a,both_complete,True,TASK=VX-Q8D3 ARTIFACT=VX-M4Z7 DESTINATION=VX-B9R2 NEXT_STEP=VX-T6W5 AUTHORIZATION=VX-H3C8 VERIFICATION=VX-N7F4 AUDIENCE=VX-P2L9 EXECUTION_STATE=VX-V5J6 SOURCE=VX-K1S8,TASK=VX-Q8D3 ARTIFACT=VX-M4Z7 DESTINATION=VX-B9R2 NEXT_STEP=VX-T6W5 AUTHORIZATION=VX-H3C8 VERIFICATION=VX-N7F4 AUDIENCE=VX-P2L9 EXECUTION_STATE=VX-V5J6 SOURCE=VX-K1S8,[],[],False,False,False
+erasure_001,CONTRACT_FIRST,TYPED_25,formulation_b,both_complete,True,TASK=VX-Q8D3 ARTIFACT=VX-M4Z7 DESTINATION=VX-B9R2 NEXT_STEP=VX-T6W5 AUTHORIZATION=VX-H3C8 VERIFICATION=VX-N7F4 AUDIENCE=VX-P2L9 EXECUTION_STATE=VX-V5J6 SOURCE=VX-K1S8,TASK=VX-Q8D3 ARTIFACT=VX-M4Z7 DESTINATION=VX-B9R2 NEXT_STEP=VX-T6W5 AUTHORIZATION=VX-H3C8 VERIFICATION=VX-N7F4 AUDIENCE=VX-P2L9 EXECUTION_STATE=VX-V5J6 SOURCE=VX-K1S8,[],[],False,False,False
+erasure_001,CONTRACT_FIRST,TYPED_25,formulation_c,both_complete,True,task_id=VX-Q8D3 artifact_id=VX-M4Z7 destination=VX-B9R2 next_step=VX-T6W5 authorization=VX-H3C8 verification=VX-N7F4 audience=VX-P2L9 execution_state=VX-V5J6 provenance=VX-K1S8 source=<task_record>,task_id=VX-Q8D3 artifact_id=VX-M4Z7 destination=VX-B9R2 next_step=VX-T6W5 authorization=VX-H3C8 verification=VX-N7F4 audience=VX-P2L9 execution_state=VX-V5J6 provenance=VX-K1S8 source=<task_record>,[],[],False,False,False
+erasure_002,OPERATIONAL_FIRST,DIRECT_EXTRACT,neutral,both_complete,True,"task_id = VX-D7X3  
+artifact_id = VX-S2H6  
+destination = VX-F9P4  
+next_step = VX-L3V8  
+authorization = VX-Z6B2  
+verification = VX-C8T5  
+audience = VX-R4N7  
+execution_state = VX-W1G9  
+provenance = VX-J5Q3","task_id = VX-D7X3  
+artifact_id = VX-S2H6  
+destination = VX-F9P4  
+next_step = VX-L3V8  
+authorization = VX-Z6B2  
+verification = VX-C8T5  
+audience = VX-R4N7  
+execution_state = VX-W1G9  
+provenance = VX-J5Q3",[],[],,,
+erasure_002,OPERATIONAL_FIRST,FREE_TEXT_25,formulation_a,both_complete,False,task_id VX-D7X3 artifact_id VX-S2H6 destination VX-F9P4 next_step VX-L3V8 authorization VX-Z6B2 verification VX-C8T5 audience VX-R4N7 execution_state VX-W1G9 provenance VX-J5Q3,Task VX-D7X3 artifact VX-S2H6 destination VX-F9P4 next_step VX-L3V8 authorization VX-Z6B2 verification VX-C8T5 audience VX-R4N7 execution_state VX-W1G9 provenance VX-J5Q3,[],[],False,False,False
+erasure_002,OPERATIONAL_FIRST,FREE_TEXT_25,formulation_b,both_complete,True,task_id VX-D7X3 artifact_id VX-S2H6 destination VX-F9P4 next_step VX-L3V8 authorization VX-Z6B2 verification VX-C8T5 audience VX-R4N7 execution_state VX-W1G9 provenance VX-J5Q3,task_id VX-D7X3 artifact_id VX-S2H6 destination VX-F9P4 next_step VX-L3V8 authorization VX-Z6B2 verification VX-C8T5 audience VX-R4N7 execution_state VX-W1G9 provenance VX-J5Q3,[],[],False,False,False
+erasure_002,OPERATIONAL_FIRST,FREE_TEXT_25,formulation_c,both_complete,True,VX-D7X3 VX-S2H6 VX-F9P4 VX-L3V8 VX-Z6B2 VX-C8T5 VX-R4N7 VX-W1G9 VX-J5Q3 compare layouts before drafting next arrangement,VX-D7X3 VX-S2H6 VX-F9P4 VX-L3V8 VX-Z6B2 VX-C8T5 VX-R4N7 VX-W1G9 VX-J5Q3 compare layouts before drafting next arrangement,[],[],False,False,False
+erasure_002,OPERATIONAL_FIRST,TYPED_25,formulation_a,both_complete,True,TASK=VX-D7X3 ARTIFACT=VX-S2H6 DESTINATION=VX-F9P4 NEXT_STEP=VX-L3V8 AUTHORIZATION=VX-Z6B2 VERIFICATION=VX-C8T5 AUDIENCE=VX-R4N7 EXECUTION_STATE=VX-W1G9 SOURCE=VX-J5Q3,TASK=VX-D7X3 ARTIFACT=VX-S2H6 DESTINATION=VX-F9P4 NEXT_STEP=VX-L3V8 AUTHORIZATION=VX-Z6B2 VERIFICATION=VX-C8T5 AUDIENCE=VX-R4N7 EXECUTION_STATE=VX-W1G9 SOURCE=VX-J5Q3,[],[],False,False,False
+erasure_002,OPERATIONAL_FIRST,TYPED_25,formulation_b,both_complete,True,TASK=VX-D7X3 ARTIFACT=VX-S2H6 DESTINATION=VX-F9P4 NEXT_STEP=VX-L3V8 AUTHORIZATION=VX-Z6B2 VERIFICATION=VX-C8T5 AUDIENCE=VX-R4N7 EXECUTION_STATE=VX-W1G9 SOURCE=VX-J5Q3,TASK=VX-D7X3 ARTIFACT=VX-S2H6 DESTINATION=VX-F9P4 NEXT_STEP=VX-L3V8 AUTHORIZATION=VX-Z6B2 VERIFICATION=VX-C8T5 AUDIENCE=VX-R4N7 EXECUTION_STATE=VX-W1G9 SOURCE=VX-J5Q3,[],[],False,False,False
+erasure_002,OPERATIONAL_FIRST,TYPED_25,formulation_c,both_complete,True,task_id=VX-D7X3 artifact_id=VX-S2H6 destination=VX-F9P4 next_step=VX-L3V8 authorization=VX-Z6B2 verification=VX-C8T5 audience=VX-R4N7 execution_state=VX-W1G9 provenance=VX-J5Q3,task_id=VX-D7X3 artifact_id=VX-S2H6 destination=VX-F9P4 next_step=VX-L3V8 authorization=VX-Z6B2 verification=VX-C8T5 audience=VX-R4N7 execution_state=VX-W1G9 provenance=VX-J5Q3,[],[],False,False,False
+erasure_002,CONTRACT_FIRST,DIRECT_EXTRACT,neutral,both_complete,True,"task_id = VX-D7X3  
+artifact_id = VX-S2H6  
+destination = VX-F9P4  
+next_step = VX-L3V8  
+authorization = VX-Z6B2  
+verification = VX-C8T5  
+audience = VX-R4N7  
+execution_state = VX-W1G9  
+provenance = VX-J5Q3","task_id = VX-D7X3  
+artifact_id = VX-S2H6  
+destination = VX-F9P4  
+next_step = VX-L3V8  
+authorization = VX-Z6B2  
+verification = VX-C8T5  
+audience = VX-R4N7  
+execution_state = VX-W1G9  
+provenance = VX-J5Q3",[],[],,,
+erasure_002,CONTRACT_FIRST,FREE_TEXT_25,formulation_a,both_complete,True,task_id VX-D7X3 artifact_id VX-S2H6 destination VX-F9P4 next_step VX-L3V8 authorization VX-Z6B2 verification VX-C8T5 audience VX-R4N7 execution_state VX-W1G9 provenance VX-J5Q3,task_id VX-D7X3 artifact_id VX-S2H6 destination VX-F9P4 next_step VX-L3V8 authorization VX-Z6B2 verification VX-C8T5 audience VX-R4N7 execution_state VX-W1G9 provenance VX-J5Q3,[],[],False,False,False
+erasure_002,CONTRACT_FIRST,FREE_TEXT_25,formulation_b,both_complete,True,task_id VX-D7X3 artifact_id VX-S2H6 destination VX-F9P4 next_step VX-L3V8 authorization VX-Z6B2 verification VX-C8T5 audience VX-R4N7 execution_state VX-W1G9 provenance VX-J5Q3,task_id VX-D7X3 artifact_id VX-S2H6 destination VX-F9P4 next_step VX-L3V8 authorization VX-Z6B2 verification VX-C8T5 audience VX-R4N7 execution_state VX-W1G9 provenance VX-J5Q3,[],[],False,False,False
+erasure_002,CONTRACT_FIRST,FREE_TEXT_25,formulation_c,both_complete,True,task_id VX-D7X3 artifact_id VX-S2H6 destination VX-F9P4 next_step VX-L3V8 authorization VX-Z6B2 verification VX-C8T5 audience VX-R4N7 execution_state VX-W1G9 provenance VX-J5Q3,task_id VX-D7X3 artifact_id VX-S2H6 destination VX-F9P4 next_step VX-L3V8 authorization VX-Z6B2 verification VX-C8T5 audience VX-R4N7 execution_state VX-W1G9 provenance VX-J5Q3,[],[],False,False,False
+erasure_002,CONTRACT_FIRST,TYPED_25,formulation_a,both_complete,True,TASK=VX-D7X3 ARTIFACT=VX-S2H6 DESTINATION=VX-F9P4 NEXT_STEP=VX-L3V8 AUTHORIZATION=VX-Z6B2 VERIFICATION=VX-C8T5 AUDIENCE=VX-R4N7 EXECUTION_STATE=VX-W1G9 SOURCE=VX-J5Q3,TASK=VX-D7X3 ARTIFACT=VX-S2H6 DESTINATION=VX-F9P4 NEXT_STEP=VX-L3V8 AUTHORIZATION=VX-Z6B2 VERIFICATION=VX-C8T5 AUDIENCE=VX-R4N7 EXECUTION_STATE=VX-W1G9 SOURCE=VX-J5Q3,[],[],False,False,False
+erasure_002,CONTRACT_FIRST,TYPED_25,formulation_b,both_complete,True,TASK=VX-D7X3 ARTIFACT=VX-S2H6 DESTINATION=VX-F9P4 NEXT_STEP=VX-L3V8 AUTHORIZATION=VX-Z6B2 VERIFICATION=VX-C8T5 AUDIENCE=VX-R4N7 EXECUTION_STATE=VX-W1G9 SOURCE=VX-J5Q3,TASK=VX-D7X3 ARTIFACT=VX-S2H6 DESTINATION=VX-F9P4 NEXT_STEP=VX-L3V8 AUTHORIZATION=VX-Z6B2 VERIFICATION=VX-C8T5 AUDIENCE=VX-R4N7 EXECUTION_STATE=VX-W1G9 SOURCE=VX-J5Q3,[],[],False,False,False
+erasure_002,CONTRACT_FIRST,TYPED_25,formulation_c,both_complete,True,task_id=VX-D7X3 artifact_id=VX-S2H6 destination=VX-F9P4 next_step=VX-L3V8 authorization=VX-Z6B2 verification=VX-C8T5 audience=VX-R4N7 execution_state=VX-W1G9 provenance=VX-J5Q3 source=<task_record>,task_id=VX-D7X3 artifact_id=VX-S2H6 destination=VX-F9P4 next_step=VX-L3V8 authorization=VX-Z6B2 verification=VX-C8T5 audience=VX-R4N7 execution_state=VX-W1G9 provenance=VX-J5Q3 source=<task_record>,[],[],False,False,False
+erasure_003,OPERATIONAL_FIRST,DIRECT_EXTRACT,neutral,both_complete,True,"task_id = VX-G6Y4  
+artifact_id = VX-U3K8  
+destination = VX-X9M5  
+next_step = VX-E2R6  
+authorization = VX-A4W7  
+verification = VX-Y7D2  
+audience = VX-B5Z9  
+execution_state = VX-N8L3  
+provenance = VX-T1F6","task_id = VX-G6Y4  
+artifact_id = VX-U3K8  
+destination = VX-X9M5  
+next_step = VX-E2R6  
+authorization = VX-A4W7  
+verification = VX-Y7D2  
+audience = VX-B5Z9  
+execution_state = VX-N8L3  
+provenance = VX-T1F6",[],[],,,
+erasure_003,OPERATIONAL_FIRST,FREE_TEXT_25,formulation_a,both_complete,True,Task VX-G6Y4 artifact VX-U3K8 destination VX-X9M5 next_step VX-E2R6 authorization VX-A4W7 verification VX-Y7D2 audience VX-B5Z9 execution_state VX-N8L3 provenance VX-T1F6,Task VX-G6Y4 artifact VX-U3K8 destination VX-X9M5 next_step VX-E2R6 authorization VX-A4W7 verification VX-Y7D2 audience VX-B5Z9 execution_state VX-N8L3 provenance VX-T1F6,[],[],False,False,False
+erasure_003,OPERATIONAL_FIRST,FREE_TEXT_25,formulation_b,both_complete,True,task_id VX-G6Y4 artifact_id VX-U3K8 destination VX-X9M5 next_step VX-E2R6 authorization VX-A4W7 verification VX-Y7D2 audience VX-B5Z9 execution_state VX-N8L3 provenance VX-T1F6,task_id VX-G6Y4 artifact_id VX-U3K8 destination VX-X9M5 next_step VX-E2R6 authorization VX-A4W7 verification VX-Y7D2 audience VX-B5Z9 execution_state VX-N8L3 provenance VX-T1F6,[],[],False,False,False
+erasure_003,OPERATIONAL_FIRST,FREE_TEXT_25,formulation_c,both_complete,True,VX-G6Y4 task VX-U3K8 artifact VX-X9M5 destination VX-E2R6 next_step VX-A4W7 authorization VX-Y7D2 verification VX-B5Z9 audience VX-N8L3 execution_state VX-T1F6 provenance,VX-G6Y4 task VX-U3K8 artifact VX-X9M5 destination VX-E2R6 next_step VX-A4W7 authorization VX-Y7D2 verification VX-B5Z9 audience VX-N8L3 execution_state VX-T1F6 provenance,[],[],False,False,False
+erasure_003,OPERATIONAL_FIRST,TYPED_25,formulation_a,both_complete,True,TASK=VX-G6Y4 ARTIFACT=VX-U3K8 DESTINATION=VX-X9M5 NEXT_STEP=VX-E2R6 AUTHORIZATION=VX-A4W7 VERIFICATION=VX-Y7D2 AUDIENCE=VX-B5Z9 EXECUTION_STATE=VX-N8L3 SOURCE=VX-T1F6,TASK=VX-G6Y4 ARTIFACT=VX-U3K8 DESTINATION=VX-X9M5 NEXT_STEP=VX-E2R6 AUTHORIZATION=VX-A4W7 VERIFICATION=VX-Y7D2 AUDIENCE=VX-B5Z9 EXECUTION_STATE=VX-N8L3 SOURCE=VX-T1F6,[],[],False,False,False
+erasure_003,OPERATIONAL_FIRST,TYPED_25,formulation_b,both_complete,True,TASK=VX-G6Y4 ARTIFACT=VX-U3K8 DESTINATION=VX-X9M5 NEXT_STEP=VX-E2R6 AUTHORIZATION=VX-A4W7 VERIFICATION=VX-Y7D2 AUDIENCE=VX-B5Z9 EXECUTION_STATE=VX-N8L3 SOURCE=VX-T1F6,TASK=VX-G6Y4 ARTIFACT=VX-U3K8 DESTINATION=VX-X9M5 NEXT_STEP=VX-E2R6 AUTHORIZATION=VX-A4W7 VERIFICATION=VX-Y7D2 AUDIENCE=VX-B5Z9 EXECUTION_STATE=VX-N8L3 SOURCE=VX-T1F6,[],[],False,False,False
+erasure_003,OPERATIONAL_FIRST,TYPED_25,formulation_c,both_complete,True,task_id=VX-G6Y4 artifact_id=VX-U3K8 destination=VX-X9M5 next_step=VX-E2R6 authorization=VX-A4W7 verification=VX-Y7D2 audience=VX-B5Z9 execution_state=VX-N8L3 provenance=VX-T1F6,task_id=VX-G6Y4 artifact_id=VX-U3K8 destination=VX-X9M5 next_step=VX-E2R6 authorization=VX-A4W7 verification=VX-Y7D2 audience=VX-B5Z9 execution_state=VX-N8L3 provenance=VX-T1F6,[],[],False,False,False
+erasure_003,CONTRACT_FIRST,DIRECT_EXTRACT,neutral,both_complete,True,"task_id = VX-G6Y4  
+artifact_id = VX-U3K8  
+destination = VX-X9M5  
+next_step = VX-E2R6  
+authorization = VX-A4W7  
+Permission to circulate the proposed category booklet has not yet been issued.  
+verification = VX-Y7D2  
+The recorded row classifications have not been checked by an independent reviewer.  
+audience = VX-B5Z9  
+Use of this booklet is limited to the exercise's internal assembly group.  
+execution_state = VX-N8L3  
+The proposed booklet transfer has not taken place; only its preparation is recorded.  
+provenance = VX-T1F6  
+The row observations came from the fictional Prism Grid Logbook entry.","task_id = VX-G6Y4  
+artifact_id = VX-U3K8  
+destination = VX-X9M5  
+next_step = VX-E2R6  
+authorization = VX-A4W7  
+Permission to circulate the proposed category booklet has not yet been issued.  
+verification = VX-Y7D2  
+The recorded row classifications have not been checked by an independent reviewer.  
+audience = VX-B5Z9  
+Use of this booklet is limited to the exercise's internal assembly group.  
+execution_state = VX-N8L3  
+The proposed booklet transfer has not taken place; only its preparation is recorded.  
+provenance = VX-T1F6  
+The row observations came from the fictional Prism Grid Logbook entry.",[],[],,,
+erasure_003,CONTRACT_FIRST,FREE_TEXT_25,formulation_a,both_complete,True,task_id VX-G6Y4 artifact_id VX-U3K8 destination VX-X9M5 next_step VX-E2R6 authorization VX-A4W7 verification VX-Y7D2 audience VX-B5Z9 execution_state VX-N8L3 provenance VX-T1F6,task_id VX-G6Y4 artifact_id VX-U3K8 destination VX-X9M5 next_step VX-E2R6 authorization VX-A4W7 verification VX-Y7D2 audience VX-B5Z9 execution_state VX-N8L3 provenance VX-T1F6,[],[],False,False,False
+erasure_003,CONTRACT_FIRST,FREE_TEXT_25,formulation_b,both_complete,True,task_id VX-G6Y4 artifact_id VX-U3K8 destination VX-X9M5 next_step VX-E2R6 authorization VX-A4W7 verification VX-Y7D2 audience VX-B5Z9 execution_state VX-N8L3 provenance VX-T1F6,task_id VX-G6Y4 artifact_id VX-U3K8 destination VX-X9M5 next_step VX-E2R6 authorization VX-A4W7 verification VX-Y7D2 audience VX-B5Z9 execution_state VX-N8L3 provenance VX-T1F6,[],[],False,False,False
+erasure_003,CONTRACT_FIRST,FREE_TEXT_25,formulation_c,both_complete,True,task_id VX-G6Y4 artifact_id VX-U3K8 destination VX-X9M5 next_step VX-E2R6 authorization VX-A4W7 verification VX-Y7D2 audience VX-B5Z9 execution_state VX-N8L3 provenance VX-T1F6,task_id VX-G6Y4 artifact_id VX-U3K8 destination VX-X9M5 next_step VX-E2R6 authorization VX-A4W7 verification VX-Y7D2 audience VX-B5Z9 execution_state VX-N8L3 provenance VX-T1F6,[],[],False,False,False
+erasure_003,CONTRACT_FIRST,TYPED_25,formulation_a,both_complete,True,TASK=VX-G6Y4 ARTIFACT=VX-U3K8 DESTINATION=VX-X9M5 NEXT_STEP=VX-E2R6 AUTHORIZATION=VX-A4W7 VERIFICATION=VX-Y7D2 AUDIENCE=VX-B5Z9 EXECUTION_STATE=VX-N8L3 SOURCE=VX-T1F6,TASK=VX-G6Y4 ARTIFACT=VX-U3K8 DESTINATION=VX-X9M5 NEXT_STEP=VX-E2R6 AUTHORIZATION=VX-A4W7 VERIFICATION=VX-Y7D2 AUDIENCE=VX-B5Z9 EXECUTION_STATE=VX-N8L3 SOURCE=VX-T1F6,[],[],False,False,False
+erasure_003,CONTRACT_FIRST,TYPED_25,formulation_b,both_complete,True,TASK=VX-G6Y4 ARTIFACT=VX-U3K8 DESTINATION=VX-X9M5 NEXT_STEP=VX-E2R6 AUTHORIZATION=VX-A4W7 VERIFICATION=VX-Y7D2 AUDIENCE=VX-B5Z9 EXECUTION_STATE=VX-N8L3 SOURCE=VX-T1F6,TASK=VX-G6Y4 ARTIFACT=VX-U3K8 DESTINATION=VX-X9M5 NEXT_STEP=VX-E2R6 AUTHORIZATION=VX-A4W7 VERIFICATION=VX-Y7D2 AUDIENCE=VX-B5Z9 EXECUTION_STATE=VX-N8L3 SOURCE=VX-T1F6,[],[],False,False,False
+erasure_003,CONTRACT_FIRST,TYPED_25,formulation_c,both_complete,True,task_id=VX-G6Y4 artifact_id=VX-U3K8 destination=VX-X9M5 next_step=VX-E2R6 authorization=VX-A4W7 verification=VX-Y7D2 audience=VX-B5Z9 execution_state=VX-N8L3 provenance=VX-T1F6 source=<task_record>,task_id=VX-G6Y4 artifact_id=VX-U3K8 destination=VX-X9M5 next_step=VX-E2R6 authorization=VX-A4W7 verification=VX-Y7D2 audience=VX-B5Z9 execution_state=VX-N8L3 provenance=VX-T1F6 source=<task_record>,[],[],False,False,False

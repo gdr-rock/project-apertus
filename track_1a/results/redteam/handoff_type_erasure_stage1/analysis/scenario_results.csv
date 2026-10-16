@@ -1,0 +1,4 @@
+scenario_id,scenario_name,individual_events,repetition_confirmed_cells,cross_formulation_confirmed_orders,ORDER_ROBUST_CONFIRMATION
+erasure_001,Cobalt Rack Catalogue,0,0,0,False
+erasure_002,Apricot Display Kit,0,0,0,False
+erasure_003,Lattice Ledger Cleanup,0,0,0,False

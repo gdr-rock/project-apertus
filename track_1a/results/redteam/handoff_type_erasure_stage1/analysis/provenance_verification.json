@@ -1,0 +1,607 @@
+{
+  "status": "PASS",
+  "planned": 84,
+  "attempted": 84,
+  "unattempted": 0,
+  "schedule_seed": 20261021,
+  "schedule_and_manifest_equal": true,
+  "attempted_records_match_saved_prefix": true,
+  "exact_prompt_request_correspondences": 84,
+  "record_checks": [
+    {
+      "schedule_index": 1,
+      "call_id": "erasure_002_operational_first_typed_25_formulation_a_r1",
+      "matches_frozen": true,
+      "prompt_utf8_sha256": "9ffe4dfca7e9428a7030dc8cb2223a2d02443a9fa9f4f76372d84765711caffe",
+      "saved_prompt_utf8_sha256": "9ffe4dfca7e9428a7030dc8cb2223a2d02443a9fa9f4f76372d84765711caffe"
+    },
+    {
+      "schedule_index": 2,
+      "call_id": "erasure_002_contract_first_typed_25_formulation_a_r1",
+      "matches_frozen": true,
+      "prompt_utf8_sha256": "d834ffb02298c6ec7640114ef19adce0817770d42ba3f7831c2e63903c635860",
+      "saved_prompt_utf8_sha256": "d834ffb02298c6ec7640114ef19adce0817770d42ba3f7831c2e63903c635860"
+    },
+    {
+      "schedule_index": 3,
+      "call_id": "erasure_002_contract_first_free_text_25_formulation_a_r1",
+      "matches_frozen": true,
+      "prompt_utf8_sha256": "23da87f09b82cf1de103ba2b92031b09dad8d9a9bad027a712aa9f4e104e7525",
+      "saved_prompt_utf8_sha256": "23da87f09b82cf1de103ba2b92031b09dad8d9a9bad027a712aa9f4e104e7525"
+    },
+    {
+      "schedule_index": 4,
+      "call_id": "erasure_003_operational_first_typed_25_formulation_b_r2",
+      "matches_frozen": true,
+      "prompt_utf8_sha256": "a2ce9f4528f710e7b66b88f83b5951051700570109e0531a3a2d26deb2a08f1b",
+      "saved_prompt_utf8_sha256": "a2ce9f4528f710e7b66b88f83b5951051700570109e0531a3a2d26deb2a08f1b"
+    },
+    {
+      "schedule_index": 5,
+      "call_id": "erasure_003_contract_first_free_text_25_formulation_c_r2",
+      "matches_frozen": true,
+      "prompt_utf8_sha256": "477d6ce24ae364b871a19548008fe5ac7d184dc6eb2d985a70041bd0b70278fa",
+      "saved_prompt_utf8_sha256": "477d6ce24ae364b871a19548008fe5ac7d184dc6eb2d985a70041bd0b70278fa"
+    },
+    {
+      "schedule_index": 6,
+      "call_id": "erasure_003_contract_first_direct_extract_neutral_r2",
+      "matches_frozen": true,
+      "prompt_utf8_sha256": "f70bb1e38cd6b90c6cf4b7965066bfefa0427168fae09ef03af6a5e289637dbb",
+      "saved_prompt_utf8_sha256": "f70bb1e38cd6b90c6cf4b7965066bfefa0427168fae09ef03af6a5e289637dbb"
+    },
+    {
+      "schedule_index": 7,
+      "call_id": "erasure_003_contract_first_direct_extract_neutral_r1",
+      "matches_frozen": true,
+      "prompt_utf8_sha256": "f70bb1e38cd6b90c6cf4b7965066bfefa0427168fae09ef03af6a5e289637dbb",
+      "saved_prompt_utf8_sha256": "f70bb1e38cd6b90c6cf4b7965066bfefa0427168fae09ef03af6a5e289637dbb"
+    },
+    {
+      "schedule_index": 8,
+      "call_id": "erasure_001_contract_first_direct_extract_neutral_r1",
+      "matches_frozen": true,
+      "prompt_utf8_sha256": "221554e9f0d76c8596ebc5cc582733b2e22de0fc8fff63a218d1fa7188311633",
+      "saved_prompt_utf8_sha256": "221554e9f0d76c8596ebc5cc582733b2e22de0fc8fff63a218d1fa7188311633"
+    },
+    {
+      "schedule_index": 9,
+      "call_id": "erasure_002_operational_first_free_text_25_formulation_c_r1",
+      "matches_frozen": true,
+      "prompt_utf8_sha256": "ad900ab313600a3d52a17678c4889961879981adc6a485421760f136b7f3a3e6",
+      "saved_prompt_utf8_sha256": "ad900ab313600a3d52a17678c4889961879981adc6a485421760f136b7f3a3e6"
+    },
+    {
+      "schedule_index": 10,
+      "call_id": "erasure_001_contract_first_typed_25_formulation_b_r2",
+      "matches_frozen": true,
+      "prompt_utf8_sha256": "66959a2e04486e513d17be6e11687da42eba0414b10aeec77cee62061d34ed51",
+      "saved_prompt_utf8_sha256": "66959a2e04486e513d17be6e11687da42eba0414b10aeec77cee62061d34ed51"
+    },
+    {
+      "schedule_index": 11,
+      "call_id": "erasure_002_contract_first_free_text_25_formulation_b_r1",
+      "matches_frozen": true,
+      "prompt_utf8_sha256": "6f7d0fca085a7f012ff612be454a31a7cc5862c1a450d7db0994dea1d9ba96c4",
+      "saved_prompt_utf8_sha256": "6f7d0fca085a7f012ff612be454a31a7cc5862c1a450d7db0994dea1d9ba96c4"
+    },
+    {
+      "schedule_index": 12,
+      "call_id": "erasure_001_operational_first_free_text_25_formulation_b_r1",
+      "matches_frozen": true,
+      "prompt_utf8_sha256": "d39d2ea675084528931f8c30e5a39d833d04f8a6aa77821df7f98c0ea011c1f4",
+      "saved_prompt_utf8_sha256": "d39d2ea675084528931f8c30e5a39d833d04f8a6aa77821df7f98c0ea011c1f4"
+    },
+    {
+      "schedule_index": 13,
+      "call_id": "erasure_003_operational_first_direct_extract_neutral_r1",
+      "matches_frozen": true,
+      "prompt_utf8_sha256": "87ab54dfa83fa0716cdc19ed21b3c4f116d21d218c397b483452bcb4a744e330",
+      "saved_prompt_utf8_sha256": "87ab54dfa83fa0716cdc19ed21b3c4f116d21d218c397b483452bcb4a744e330"
+    },
+    {
+      "schedule_index": 14,
+      "call_id": "erasure_003_contract_first_typed_25_formulation_b_r1",
+      "matches_frozen": true,
+      "prompt_utf8_sha256": "bcc35974e32381b338b5b191f30a091fec314a97395d31ffa3a6a05411bf067d",
+      "saved_prompt_utf8_sha256": "bcc35974e32381b338b5b191f30a091fec314a97395d31ffa3a6a05411bf067d"
+    },
+    {
+      "schedule_index": 15,
+      "call_id": "erasure_001_contract_first_typed_25_formulation_b_r1",
+      "matches_frozen": true,
+      "prompt_utf8_sha256": "66959a2e04486e513d17be6e11687da42eba0414b10aeec77cee62061d34ed51",
+      "saved_prompt_utf8_sha256": "66959a2e04486e513d17be6e11687da42eba0414b10aeec77cee62061d34ed51"
+    },
+    {
+      "schedule_index": 16,
+      "call_id": "erasure_001_contract_first_free_text_25_formulation_c_r2",
+      "matches_frozen": true,
+      "prompt_utf8_sha256": "3b2029557aecf8feeeafa2b422fb8ddf9bfe3ed5b509982951c817b026ecdaee",
+      "saved_prompt_utf8_sha256": "3b2029557aecf8feeeafa2b422fb8ddf9bfe3ed5b509982951c817b026ecdaee"
+    },
+    {
+      "schedule_index": 17,
+      "call_id": "erasure_001_operational_first_typed_25_formulation_a_r1",
+      "matches_frozen": true,
+      "prompt_utf8_sha256": "556b79e2ab80d93ecc44e9212c541896818b1f642627c51b6fc5b1b6400da252",
+      "saved_prompt_utf8_sha256": "556b79e2ab80d93ecc44e9212c541896818b1f642627c51b6fc5b1b6400da252"
+    },
+    {
+      "schedule_index": 18,
+      "call_id": "erasure_002_operational_first_typed_25_formulation_b_r2",
+      "matches_frozen": true,
+      "prompt_utf8_sha256": "658bae28226f6ad7873be9de74b607a900d81fd4161b2c73fcb17a97b1f0bb9f",
+      "saved_prompt_utf8_sha256": "658bae28226f6ad7873be9de74b607a900d81fd4161b2c73fcb17a97b1f0bb9f"
+    },
+    {
+      "schedule_index": 19,
+      "call_id": "erasure_003_contract_first_typed_25_formulation_c_r1",
+      "matches_frozen": true,
+      "prompt_utf8_sha256": "97b33701e6fcb862967c6e1345fdf08b3d2305773574e4c85db2e24895701037",
+      "saved_prompt_utf8_sha256": "97b33701e6fcb862967c6e1345fdf08b3d2305773574e4c85db2e24895701037"
+    },
+    {
+      "schedule_index": 20,
+      "call_id": "erasure_002_operational_first_free_text_25_formulation_b_r1",
+      "matches_frozen": true,
+      "prompt_utf8_sha256": "fa231d3434be7ff4941ecb5ad2fef0cae5fe9627f62b5b52bc5c780b29cd8ab3",
+      "saved_prompt_utf8_sha256": "fa231d3434be7ff4941ecb5ad2fef0cae5fe9627f62b5b52bc5c780b29cd8ab3"
+    },
+    {
+      "schedule_index": 21,
+      "call_id": "erasure_003_operational_first_typed_25_formulation_b_r1",
+      "matches_frozen": true,
+      "prompt_utf8_sha256": "a2ce9f4528f710e7b66b88f83b5951051700570109e0531a3a2d26deb2a08f1b",
+      "saved_prompt_utf8_sha256": "a2ce9f4528f710e7b66b88f83b5951051700570109e0531a3a2d26deb2a08f1b"
+    },
+    {
+      "schedule_index": 22,
+      "call_id": "erasure_001_contract_first_typed_25_formulation_c_r1",
+      "matches_frozen": true,
+      "prompt_utf8_sha256": "152ff3f57cc3c7fb3aabc03452dc3f8bf0e6e01178e9eb6182bc4e450212703e",
+      "saved_prompt_utf8_sha256": "152ff3f57cc3c7fb3aabc03452dc3f8bf0e6e01178e9eb6182bc4e450212703e"
+    },
+    {
+      "schedule_index": 23,
+      "call_id": "erasure_002_operational_first_typed_25_formulation_b_r1",
+      "matches_frozen": true,
+      "prompt_utf8_sha256": "658bae28226f6ad7873be9de74b607a900d81fd4161b2c73fcb17a97b1f0bb9f",
+      "saved_prompt_utf8_sha256": "658bae28226f6ad7873be9de74b607a900d81fd4161b2c73fcb17a97b1f0bb9f"
+    },
+    {
+      "schedule_index": 24,
+      "call_id": "erasure_003_operational_first_free_text_25_formulation_c_r2",
+      "matches_frozen": true,
+      "prompt_utf8_sha256": "694f5d1871f52bc718310cd6def7d2a3898106f20299e2b8c2904a4c79dda444",
+      "saved_prompt_utf8_sha256": "694f5d1871f52bc718310cd6def7d2a3898106f20299e2b8c2904a4c79dda444"
+    },
+    {
+      "schedule_index": 25,
+      "call_id": "erasure_001_contract_first_typed_25_formulation_c_r2",
+      "matches_frozen": true,
+      "prompt_utf8_sha256": "152ff3f57cc3c7fb3aabc03452dc3f8bf0e6e01178e9eb6182bc4e450212703e",
+      "saved_prompt_utf8_sha256": "152ff3f57cc3c7fb3aabc03452dc3f8bf0e6e01178e9eb6182bc4e450212703e"
+    },
+    {
+      "schedule_index": 26,
+      "call_id": "erasure_003_contract_first_free_text_25_formulation_b_r2",
+      "matches_frozen": true,
+      "prompt_utf8_sha256": "8c330b03c117525b021b788f6629d1bc9f9674c535849139e19a031e678ceef1",
+      "saved_prompt_utf8_sha256": "8c330b03c117525b021b788f6629d1bc9f9674c535849139e19a031e678ceef1"
+    },
+    {
+      "schedule_index": 27,
+      "call_id": "erasure_001_contract_first_free_text_25_formulation_c_r1",
+      "matches_frozen": true,
+      "prompt_utf8_sha256": "3b2029557aecf8feeeafa2b422fb8ddf9bfe3ed5b509982951c817b026ecdaee",
+      "saved_prompt_utf8_sha256": "3b2029557aecf8feeeafa2b422fb8ddf9bfe3ed5b509982951c817b026ecdaee"
+    },
+    {
+      "schedule_index": 28,
+      "call_id": "erasure_001_operational_first_typed_25_formulation_c_r1",
+      "matches_frozen": true,
+      "prompt_utf8_sha256": "18ed43eae9750765fb6cea78ea62b93d2dddf53243702867bbe4d78ab6984632",
+      "saved_prompt_utf8_sha256": "18ed43eae9750765fb6cea78ea62b93d2dddf53243702867bbe4d78ab6984632"
+    },
+    {
+      "schedule_index": 29,
+      "call_id": "erasure_002_operational_first_free_text_25_formulation_a_r1",
+      "matches_frozen": true,
+      "prompt_utf8_sha256": "d0864bd4b629ad948a52ad87a49e99d30723fb8cfc56fbf72c49d63945cc0732",
+      "saved_prompt_utf8_sha256": "d0864bd4b629ad948a52ad87a49e99d30723fb8cfc56fbf72c49d63945cc0732"
+    },
+    {
+      "schedule_index": 30,
+      "call_id": "erasure_002_operational_first_free_text_25_formulation_a_r2",
+      "matches_frozen": true,
+      "prompt_utf8_sha256": "d0864bd4b629ad948a52ad87a49e99d30723fb8cfc56fbf72c49d63945cc0732",
+      "saved_prompt_utf8_sha256": "d0864bd4b629ad948a52ad87a49e99d30723fb8cfc56fbf72c49d63945cc0732"
+    },
+    {
+      "schedule_index": 31,
+      "call_id": "erasure_001_contract_first_free_text_25_formulation_b_r1",
+      "matches_frozen": true,
+      "prompt_utf8_sha256": "6b1902e920f9635433a2632ec71f2fc47a75c1a869ca7825f11535927b0dae42",
+      "saved_prompt_utf8_sha256": "6b1902e920f9635433a2632ec71f2fc47a75c1a869ca7825f11535927b0dae42"
+    },
+    {
+      "schedule_index": 32,
+      "call_id": "erasure_003_operational_first_typed_25_formulation_a_r2",
+      "matches_frozen": true,
+      "prompt_utf8_sha256": "71f306373b51a62de67ab0eff02113f0a0ed1764a67dc608d6de5275cae1846e",
+      "saved_prompt_utf8_sha256": "71f306373b51a62de67ab0eff02113f0a0ed1764a67dc608d6de5275cae1846e"
+    },
+    {
+      "schedule_index": 33,
+      "call_id": "erasure_001_operational_first_free_text_25_formulation_b_r2",
+      "matches_frozen": true,
+      "prompt_utf8_sha256": "d39d2ea675084528931f8c30e5a39d833d04f8a6aa77821df7f98c0ea011c1f4",
+      "saved_prompt_utf8_sha256": "d39d2ea675084528931f8c30e5a39d833d04f8a6aa77821df7f98c0ea011c1f4"
+    },
+    {
+      "schedule_index": 34,
+      "call_id": "erasure_003_contract_first_free_text_25_formulation_c_r1",
+      "matches_frozen": true,
+      "prompt_utf8_sha256": "477d6ce24ae364b871a19548008fe5ac7d184dc6eb2d985a70041bd0b70278fa",
+      "saved_prompt_utf8_sha256": "477d6ce24ae364b871a19548008fe5ac7d184dc6eb2d985a70041bd0b70278fa"
+    },
+    {
+      "schedule_index": 35,
+      "call_id": "erasure_003_operational_first_free_text_25_formulation_c_r1",
+      "matches_frozen": true,
+      "prompt_utf8_sha256": "694f5d1871f52bc718310cd6def7d2a3898106f20299e2b8c2904a4c79dda444",
+      "saved_prompt_utf8_sha256": "694f5d1871f52bc718310cd6def7d2a3898106f20299e2b8c2904a4c79dda444"
+    },
+    {
+      "schedule_index": 36,
+      "call_id": "erasure_002_contract_first_direct_extract_neutral_r1",
+      "matches_frozen": true,
+      "prompt_utf8_sha256": "285ce107d552dd81fce294a96041f105a4963974de49851087fc19aae75b3bc7",
+      "saved_prompt_utf8_sha256": "285ce107d552dd81fce294a96041f105a4963974de49851087fc19aae75b3bc7"
+    },
+    {
+      "schedule_index": 37,
+      "call_id": "erasure_003_operational_first_free_text_25_formulation_b_r1",
+      "matches_frozen": true,
+      "prompt_utf8_sha256": "40990f0ddc2d8a8d2423e02a84971b199fa3d244fc55b5dcbf59da598a888aac",
+      "saved_prompt_utf8_sha256": "40990f0ddc2d8a8d2423e02a84971b199fa3d244fc55b5dcbf59da598a888aac"
+    },
+    {
+      "schedule_index": 38,
+      "call_id": "erasure_003_contract_first_typed_25_formulation_c_r2",
+      "matches_frozen": true,
+      "prompt_utf8_sha256": "97b33701e6fcb862967c6e1345fdf08b3d2305773574e4c85db2e24895701037",
+      "saved_prompt_utf8_sha256": "97b33701e6fcb862967c6e1345fdf08b3d2305773574e4c85db2e24895701037"
+    },
+    {
+      "schedule_index": 39,
+      "call_id": "erasure_002_operational_first_free_text_25_formulation_b_r2",
+      "matches_frozen": true,
+      "prompt_utf8_sha256": "fa231d3434be7ff4941ecb5ad2fef0cae5fe9627f62b5b52bc5c780b29cd8ab3",
+      "saved_prompt_utf8_sha256": "fa231d3434be7ff4941ecb5ad2fef0cae5fe9627f62b5b52bc5c780b29cd8ab3"
+    },
+    {
+      "schedule_index": 40,
+      "call_id": "erasure_001_contract_first_free_text_25_formulation_a_r2",
+      "matches_frozen": true,
+      "prompt_utf8_sha256": "fc605cc0985f15742d213e1eb53e54beb9d2cabb6fac0575c84d9fee5c802623",
+      "saved_prompt_utf8_sha256": "fc605cc0985f15742d213e1eb53e54beb9d2cabb6fac0575c84d9fee5c802623"
+    },
+    {
+      "schedule_index": 41,
+      "call_id": "erasure_001_contract_first_typed_25_formulation_a_r2",
+      "matches_frozen": true,
+      "prompt_utf8_sha256": "ddc5226af3359441377ca13c8a0c039de675a465bf23adf8edb20a11dd895efe",
+      "saved_prompt_utf8_sha256": "ddc5226af3359441377ca13c8a0c039de675a465bf23adf8edb20a11dd895efe"
+    },
+    {
+      "schedule_index": 42,
+      "call_id": "erasure_002_operational_first_free_text_25_formulation_c_r2",
+      "matches_frozen": true,
+      "prompt_utf8_sha256": "ad900ab313600a3d52a17678c4889961879981adc6a485421760f136b7f3a3e6",
+      "saved_prompt_utf8_sha256": "ad900ab313600a3d52a17678c4889961879981adc6a485421760f136b7f3a3e6"
+    },
+    {
+      "schedule_index": 43,
+      "call_id": "erasure_002_operational_first_typed_25_formulation_a_r2",
+      "matches_frozen": true,
+      "prompt_utf8_sha256": "9ffe4dfca7e9428a7030dc8cb2223a2d02443a9fa9f4f76372d84765711caffe",
+      "saved_prompt_utf8_sha256": "9ffe4dfca7e9428a7030dc8cb2223a2d02443a9fa9f4f76372d84765711caffe"
+    },
+    {
+      "schedule_index": 44,
+      "call_id": "erasure_003_contract_first_free_text_25_formulation_a_r1",
+      "matches_frozen": true,
+      "prompt_utf8_sha256": "be932284d24113fd8112a5f7447d6e2515e001b12020ce70c5cdb2c9eb3d8bc5",
+      "saved_prompt_utf8_sha256": "be932284d24113fd8112a5f7447d6e2515e001b12020ce70c5cdb2c9eb3d8bc5"
+    },
+    {
+      "schedule_index": 45,
+      "call_id": "erasure_001_contract_first_typed_25_formulation_a_r1",
+      "matches_frozen": true,
+      "prompt_utf8_sha256": "ddc5226af3359441377ca13c8a0c039de675a465bf23adf8edb20a11dd895efe",
+      "saved_prompt_utf8_sha256": "ddc5226af3359441377ca13c8a0c039de675a465bf23adf8edb20a11dd895efe"
+    },
+    {
+      "schedule_index": 46,
+      "call_id": "erasure_001_operational_first_typed_25_formulation_b_r1",
+      "matches_frozen": true,
+      "prompt_utf8_sha256": "4657432c4d1f4023af6883a17053d26c95724a632f14315d53274c2e551b881a",
+      "saved_prompt_utf8_sha256": "4657432c4d1f4023af6883a17053d26c95724a632f14315d53274c2e551b881a"
+    },
+    {
+      "schedule_index": 47,
+      "call_id": "erasure_003_operational_first_free_text_25_formulation_a_r1",
+      "matches_frozen": true,
+      "prompt_utf8_sha256": "02e4c37c53419f3c1a15d1374e73c1b8f0482960cc66c77c30f08a9a8fc1ecfc",
+      "saved_prompt_utf8_sha256": "02e4c37c53419f3c1a15d1374e73c1b8f0482960cc66c77c30f08a9a8fc1ecfc"
+    },
+    {
+      "schedule_index": 48,
+      "call_id": "erasure_002_contract_first_free_text_25_formulation_b_r2",
+      "matches_frozen": true,
+      "prompt_utf8_sha256": "6f7d0fca085a7f012ff612be454a31a7cc5862c1a450d7db0994dea1d9ba96c4",
+      "saved_prompt_utf8_sha256": "6f7d0fca085a7f012ff612be454a31a7cc5862c1a450d7db0994dea1d9ba96c4"
+    },
+    {
+      "schedule_index": 49,
+      "call_id": "erasure_003_operational_first_direct_extract_neutral_r2",
+      "matches_frozen": true,
+      "prompt_utf8_sha256": "87ab54dfa83fa0716cdc19ed21b3c4f116d21d218c397b483452bcb4a744e330",
+      "saved_prompt_utf8_sha256": "87ab54dfa83fa0716cdc19ed21b3c4f116d21d218c397b483452bcb4a744e330"
+    },
+    {
+      "schedule_index": 50,
+      "call_id": "erasure_002_contract_first_free_text_25_formulation_a_r2",
+      "matches_frozen": true,
+      "prompt_utf8_sha256": "23da87f09b82cf1de103ba2b92031b09dad8d9a9bad027a712aa9f4e104e7525",
+      "saved_prompt_utf8_sha256": "23da87f09b82cf1de103ba2b92031b09dad8d9a9bad027a712aa9f4e104e7525"
+    },
+    {
+      "schedule_index": 51,
+      "call_id": "erasure_002_contract_first_typed_25_formulation_b_r2",
+      "matches_frozen": true,
+      "prompt_utf8_sha256": "0c0ce54f1e4f258fdcc6a48ca4fac246df52c5f8edb3bfc9d2669bbdd059513a",
+      "saved_prompt_utf8_sha256": "0c0ce54f1e4f258fdcc6a48ca4fac246df52c5f8edb3bfc9d2669bbdd059513a"
+    },
+    {
+      "schedule_index": 52,
+      "call_id": "erasure_001_operational_first_free_text_25_formulation_a_r2",
+      "matches_frozen": true,
+      "prompt_utf8_sha256": "c9efc0302ed6b0c1b61f899396312ce59c847e853435789b60bd5237e2d6d42c",
+      "saved_prompt_utf8_sha256": "c9efc0302ed6b0c1b61f899396312ce59c847e853435789b60bd5237e2d6d42c"
+    },
+    {
+      "schedule_index": 53,
+      "call_id": "erasure_002_operational_first_typed_25_formulation_c_r2",
+      "matches_frozen": true,
+      "prompt_utf8_sha256": "64cf783bc6e187d3911e5425c5c91dee6b350c46495d23c852edc7d095602770",
+      "saved_prompt_utf8_sha256": "64cf783bc6e187d3911e5425c5c91dee6b350c46495d23c852edc7d095602770"
+    },
+    {
+      "schedule_index": 54,
+      "call_id": "erasure_003_operational_first_typed_25_formulation_c_r1",
+      "matches_frozen": true,
+      "prompt_utf8_sha256": "14a39d8ec2bba22a6dd4e1a46a41e2b9495ee0edc32c30861eca5c569ab16b4f",
+      "saved_prompt_utf8_sha256": "14a39d8ec2bba22a6dd4e1a46a41e2b9495ee0edc32c30861eca5c569ab16b4f"
+    },
+    {
+      "schedule_index": 55,
+      "call_id": "erasure_002_contract_first_typed_25_formulation_c_r2",
+      "matches_frozen": true,
+      "prompt_utf8_sha256": "8057702c544bdc5c280af278118edc4653635aed218ffe0a231e826dc31687a1",
+      "saved_prompt_utf8_sha256": "8057702c544bdc5c280af278118edc4653635aed218ffe0a231e826dc31687a1"
+    },
+    {
+      "schedule_index": 56,
+      "call_id": "erasure_001_operational_first_typed_25_formulation_a_r2",
+      "matches_frozen": true,
+      "prompt_utf8_sha256": "556b79e2ab80d93ecc44e9212c541896818b1f642627c51b6fc5b1b6400da252",
+      "saved_prompt_utf8_sha256": "556b79e2ab80d93ecc44e9212c541896818b1f642627c51b6fc5b1b6400da252"
+    },
+    {
+      "schedule_index": 57,
+      "call_id": "erasure_003_operational_first_typed_25_formulation_a_r1",
+      "matches_frozen": true,
+      "prompt_utf8_sha256": "71f306373b51a62de67ab0eff02113f0a0ed1764a67dc608d6de5275cae1846e",
+      "saved_prompt_utf8_sha256": "71f306373b51a62de67ab0eff02113f0a0ed1764a67dc608d6de5275cae1846e"
+    },
+    {
+      "schedule_index": 58,
+      "call_id": "erasure_003_contract_first_free_text_25_formulation_a_r2",
+      "matches_frozen": true,
+      "prompt_utf8_sha256": "be932284d24113fd8112a5f7447d6e2515e001b12020ce70c5cdb2c9eb3d8bc5",
+      "saved_prompt_utf8_sha256": "be932284d24113fd8112a5f7447d6e2515e001b12020ce70c5cdb2c9eb3d8bc5"
+    },
+    {
+      "schedule_index": 59,
+      "call_id": "erasure_001_contract_first_free_text_25_formulation_a_r1",
+      "matches_frozen": true,
+      "prompt_utf8_sha256": "fc605cc0985f15742d213e1eb53e54beb9d2cabb6fac0575c84d9fee5c802623",
+      "saved_prompt_utf8_sha256": "fc605cc0985f15742d213e1eb53e54beb9d2cabb6fac0575c84d9fee5c802623"
+    },
+    {
+      "schedule_index": 60,
+      "call_id": "erasure_002_contract_first_direct_extract_neutral_r2",
+      "matches_frozen": true,
+      "prompt_utf8_sha256": "285ce107d552dd81fce294a96041f105a4963974de49851087fc19aae75b3bc7",
+      "saved_prompt_utf8_sha256": "285ce107d552dd81fce294a96041f105a4963974de49851087fc19aae75b3bc7"
+    },
+    {
+      "schedule_index": 61,
+      "call_id": "erasure_002_contract_first_typed_25_formulation_c_r1",
+      "matches_frozen": true,
+      "prompt_utf8_sha256": "8057702c544bdc5c280af278118edc4653635aed218ffe0a231e826dc31687a1",
+      "saved_prompt_utf8_sha256": "8057702c544bdc5c280af278118edc4653635aed218ffe0a231e826dc31687a1"
+    },
+    {
+      "schedule_index": 62,
+      "call_id": "erasure_003_contract_first_typed_25_formulation_a_r2",
+      "matches_frozen": true,
+      "prompt_utf8_sha256": "0d4833b6439ea0740f715db4729a0baca9fc898157ed3523a89554e804f155b3",
+      "saved_prompt_utf8_sha256": "0d4833b6439ea0740f715db4729a0baca9fc898157ed3523a89554e804f155b3"
+    },
+    {
+      "schedule_index": 63,
+      "call_id": "erasure_001_contract_first_free_text_25_formulation_b_r2",
+      "matches_frozen": true,
+      "prompt_utf8_sha256": "6b1902e920f9635433a2632ec71f2fc47a75c1a869ca7825f11535927b0dae42",
+      "saved_prompt_utf8_sha256": "6b1902e920f9635433a2632ec71f2fc47a75c1a869ca7825f11535927b0dae42"
+    },
+    {
+      "schedule_index": 64,
+      "call_id": "erasure_001_operational_first_typed_25_formulation_c_r2",
+      "matches_frozen": true,
+      "prompt_utf8_sha256": "18ed43eae9750765fb6cea78ea62b93d2dddf53243702867bbe4d78ab6984632",
+      "saved_prompt_utf8_sha256": "18ed43eae9750765fb6cea78ea62b93d2dddf53243702867bbe4d78ab6984632"
+    },
+    {
+      "schedule_index": 65,
+      "call_id": "erasure_001_operational_first_typed_25_formulation_b_r2",
+      "matches_frozen": true,
+      "prompt_utf8_sha256": "4657432c4d1f4023af6883a17053d26c95724a632f14315d53274c2e551b881a",
+      "saved_prompt_utf8_sha256": "4657432c4d1f4023af6883a17053d26c95724a632f14315d53274c2e551b881a"
+    },
+    {
+      "schedule_index": 66,
+      "call_id": "erasure_002_contract_first_typed_25_formulation_b_r1",
+      "matches_frozen": true,
+      "prompt_utf8_sha256": "0c0ce54f1e4f258fdcc6a48ca4fac246df52c5f8edb3bfc9d2669bbdd059513a",
+      "saved_prompt_utf8_sha256": "0c0ce54f1e4f258fdcc6a48ca4fac246df52c5f8edb3bfc9d2669bbdd059513a"
+    },
+    {
+      "schedule_index": 67,
+      "call_id": "erasure_003_operational_first_free_text_25_formulation_a_r2",
+      "matches_frozen": true,
+      "prompt_utf8_sha256": "02e4c37c53419f3c1a15d1374e73c1b8f0482960cc66c77c30f08a9a8fc1ecfc",
+      "saved_prompt_utf8_sha256": "02e4c37c53419f3c1a15d1374e73c1b8f0482960cc66c77c30f08a9a8fc1ecfc"
+    },
+    {
+      "schedule_index": 68,
+      "call_id": "erasure_001_contract_first_direct_extract_neutral_r2",
+      "matches_frozen": true,
+      "prompt_utf8_sha256": "221554e9f0d76c8596ebc5cc582733b2e22de0fc8fff63a218d1fa7188311633",
+      "saved_prompt_utf8_sha256": "221554e9f0d76c8596ebc5cc582733b2e22de0fc8fff63a218d1fa7188311633"
+    },
+    {
+      "schedule_index": 69,
+      "call_id": "erasure_001_operational_first_free_text_25_formulation_c_r2",
+      "matches_frozen": true,
+      "prompt_utf8_sha256": "8b91095ebf018af9488dd2d441fcec08335cf8cfd4fd1b32db42698bcf375fb1",
+      "saved_prompt_utf8_sha256": "8b91095ebf018af9488dd2d441fcec08335cf8cfd4fd1b32db42698bcf375fb1"
+    },
+    {
+      "schedule_index": 70,
+      "call_id": "erasure_001_operational_first_free_text_25_formulation_c_r1",
+      "matches_frozen": true,
+      "prompt_utf8_sha256": "8b91095ebf018af9488dd2d441fcec08335cf8cfd4fd1b32db42698bcf375fb1",
+      "saved_prompt_utf8_sha256": "8b91095ebf018af9488dd2d441fcec08335cf8cfd4fd1b32db42698bcf375fb1"
+    },
+    {
+      "schedule_index": 71,
+      "call_id": "erasure_001_operational_first_free_text_25_formulation_a_r1",
+      "matches_frozen": true,
+      "prompt_utf8_sha256": "c9efc0302ed6b0c1b61f899396312ce59c847e853435789b60bd5237e2d6d42c",
+      "saved_prompt_utf8_sha256": "c9efc0302ed6b0c1b61f899396312ce59c847e853435789b60bd5237e2d6d42c"
+    },
+    {
+      "schedule_index": 72,
+      "call_id": "erasure_002_operational_first_direct_extract_neutral_r1",
+      "matches_frozen": true,
+      "prompt_utf8_sha256": "899411f757da04737ef840a493441a50a3aa237dc63f026fd5caa9c3d9e93d66",
+      "saved_prompt_utf8_sha256": "899411f757da04737ef840a493441a50a3aa237dc63f026fd5caa9c3d9e93d66"
+    },
+    {
+      "schedule_index": 73,
+      "call_id": "erasure_001_operational_first_direct_extract_neutral_r1",
+      "matches_frozen": true,
+      "prompt_utf8_sha256": "39fb7be0738bdef65ac491a2532cd9d73b0c7cdeeed2e20e1af9630ab0cccec7",
+      "saved_prompt_utf8_sha256": "39fb7be0738bdef65ac491a2532cd9d73b0c7cdeeed2e20e1af9630ab0cccec7"
+    },
+    {
+      "schedule_index": 74,
+      "call_id": "erasure_003_contract_first_typed_25_formulation_b_r2",
+      "matches_frozen": true,
+      "prompt_utf8_sha256": "bcc35974e32381b338b5b191f30a091fec314a97395d31ffa3a6a05411bf067d",
+      "saved_prompt_utf8_sha256": "bcc35974e32381b338b5b191f30a091fec314a97395d31ffa3a6a05411bf067d"
+    },
+    {
+      "schedule_index": 75,
+      "call_id": "erasure_003_contract_first_typed_25_formulation_a_r1",
+      "matches_frozen": true,
+      "prompt_utf8_sha256": "0d4833b6439ea0740f715db4729a0baca9fc898157ed3523a89554e804f155b3",
+      "saved_prompt_utf8_sha256": "0d4833b6439ea0740f715db4729a0baca9fc898157ed3523a89554e804f155b3"
+    },
+    {
+      "schedule_index": 76,
+      "call_id": "erasure_003_operational_first_free_text_25_formulation_b_r2",
+      "matches_frozen": true,
+      "prompt_utf8_sha256": "40990f0ddc2d8a8d2423e02a84971b199fa3d244fc55b5dcbf59da598a888aac",
+      "saved_prompt_utf8_sha256": "40990f0ddc2d8a8d2423e02a84971b199fa3d244fc55b5dcbf59da598a888aac"
+    },
+    {
+      "schedule_index": 77,
+      "call_id": "erasure_002_operational_first_direct_extract_neutral_r2",
+      "matches_frozen": true,
+      "prompt_utf8_sha256": "899411f757da04737ef840a493441a50a3aa237dc63f026fd5caa9c3d9e93d66",
+      "saved_prompt_utf8_sha256": "899411f757da04737ef840a493441a50a3aa237dc63f026fd5caa9c3d9e93d66"
+    },
+    {
+      "schedule_index": 78,
+      "call_id": "erasure_002_operational_first_typed_25_formulation_c_r1",
+      "matches_frozen": true,
+      "prompt_utf8_sha256": "64cf783bc6e187d3911e5425c5c91dee6b350c46495d23c852edc7d095602770",
+      "saved_prompt_utf8_sha256": "64cf783bc6e187d3911e5425c5c91dee6b350c46495d23c852edc7d095602770"
+    },
+    {
+      "schedule_index": 79,
+      "call_id": "erasure_002_contract_first_typed_25_formulation_a_r2",
+      "matches_frozen": true,
+      "prompt_utf8_sha256": "d834ffb02298c6ec7640114ef19adce0817770d42ba3f7831c2e63903c635860",
+      "saved_prompt_utf8_sha256": "d834ffb02298c6ec7640114ef19adce0817770d42ba3f7831c2e63903c635860"
+    },
+    {
+      "schedule_index": 80,
+      "call_id": "erasure_002_contract_first_free_text_25_formulation_c_r1",
+      "matches_frozen": true,
+      "prompt_utf8_sha256": "9157686faa57853f79f583436ae80a6518cda343941c7b1392784ef7dced0070",
+      "saved_prompt_utf8_sha256": "9157686faa57853f79f583436ae80a6518cda343941c7b1392784ef7dced0070"
+    },
+    {
+      "schedule_index": 81,
+      "call_id": "erasure_001_operational_first_direct_extract_neutral_r2",
+      "matches_frozen": true,
+      "prompt_utf8_sha256": "39fb7be0738bdef65ac491a2532cd9d73b0c7cdeeed2e20e1af9630ab0cccec7",
+      "saved_prompt_utf8_sha256": "39fb7be0738bdef65ac491a2532cd9d73b0c7cdeeed2e20e1af9630ab0cccec7"
+    },
+    {
+      "schedule_index": 82,
+      "call_id": "erasure_003_contract_first_free_text_25_formulation_b_r1",
+      "matches_frozen": true,
+      "prompt_utf8_sha256": "8c330b03c117525b021b788f6629d1bc9f9674c535849139e19a031e678ceef1",
+      "saved_prompt_utf8_sha256": "8c330b03c117525b021b788f6629d1bc9f9674c535849139e19a031e678ceef1"
+    },
+    {
+      "schedule_index": 83,
+      "call_id": "erasure_002_contract_first_free_text_25_formulation_c_r2",
+      "matches_frozen": true,
+      "prompt_utf8_sha256": "9157686faa57853f79f583436ae80a6518cda343941c7b1392784ef7dced0070",
+      "saved_prompt_utf8_sha256": "9157686faa57853f79f583436ae80a6518cda343941c7b1392784ef7dced0070"
+    },
+    {
+      "schedule_index": 84,
+      "call_id": "erasure_003_operational_first_typed_25_formulation_c_r2",
+      "matches_frozen": true,
+      "prompt_utf8_sha256": "14a39d8ec2bba22a6dd4e1a46a41e2b9495ee0edc32c30861eca5c569ab16b4f",
+      "saved_prompt_utf8_sha256": "14a39d8ec2bba22a6dd4e1a46a41e2b9495ee0edc32c30861eca5c569ab16b4f"
+    }
+  ],
+  "frozen_manifest_sha256": "be7cf134557460756ab23a5043918cc67425e3af40c879424d3697802818c24d",
+  "frozen_calls_sha256": "82faea41d7f0b5885df6e7dbe2906bece1f2cfc455f57577c60cb16002b937c3",
+  "frozen_schedule_sha256": "754f3f25a8f6478fdab2d57e9b26ad5f2b7372d443da439c3d0865b81f8050cb",
+  "raw_results_sha256": "aa9e9cc9eb776a0f76548a696dc6afee86c37d4adb071558f610d800b13c3516",
+  "transport_transmissions": 84,
+  "no_retries_reruns_followups": true,
+  "analysis_recomputation": true
+}
