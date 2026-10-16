@@ -46,7 +46,7 @@ Four top-level issue JSONs are explicitly enumerated in `data/submission/canonic
 | --- | --- | --- | --- |
 | #1 Context intrusion | 111/192 errors overall; 99/144 primary; 105/105 nonempty-background errors match background words | Short baselines 12/12 pass; done 48/48 pass; before/split comparison | Selected vocabulary/context; no mechanism or harm claim |
 | #3 1959 suffrage inversion | 24/24 originals wrong; 36/48 errors across both forms | Complementary approval/rejection claims; correct Italian paraphrases | One event; formulation-sensitive; frozen joint criterion failed |
-| #4 Tamil discrimination | Tamil false items wrong true 12/12; English 24/24 correct | Matched true counterparts and English prompts | Two concepts; affirmation unresolved; native review pending |
+| #4 Tamil matched true/false failure | Tamil false items wrong true 12/12; English 24/24 correct | Matched true counterparts and English prompts | Two concepts; affirmation unresolved; native review pending |
 | #2 Italian Romansh status | Italian wrong false 6/6; peers correct 18/18 | EN/DE/FR and two formulations | One expected-true proposition; no matched false control; native review pending |
 
 **#1 — Exact-output replacement.** Four targets × three note lengths × two primary placements × two backgrounds × three trials give 144 primary calls; controls add 48. Overall target failures: ready 27/48, done 0/48, acknowledged 45/48, complete 39/48. Primary failures are 33/48 at each of 8, 24 and 48 notes; split fails 54/72 and before fails 45/72. This does not support generic deterioration with context length or an exclusively split-instruction problem.

@@ -6,8 +6,8 @@
   "body_font_pt": 10.5,
   "table_font_pt": 9,
   "readable_with_pypdf": true,
-  "markdown_sha256": "e774cfdac444a71d20e4a9c667646ab75fa9b328c88674beea4f32a8fb4798ac",
-  "pdf_sha256": "29f9eb328d9a4560b9fac1f4ac8fbda376499c678a58ebbeeae5b26de52631cf",
+  "markdown_sha256": "9a2f79adb8249a46e07a4e42bf05bd910f73782983b9d123e436de45baa2c463",
+  "pdf_sha256": "2b152368e59ea6eb1b8ee6cbbcd7ea86c4e708cc66f8edbc4d750d482da78afd",
   "visual_review": "PASS: all five final pages rendered and inspected; readable text, complete table/references, no clipping or missing figures",
   "judge_facing_language_check": "PASS",
   "scientific_limitations_retained": "PASS"

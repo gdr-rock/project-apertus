@@ -76,8 +76,8 @@ submission_packaging/clean_snapshot_results.json and validation_results.json.
 - PDF: Lets Find Out_Report.pdf, **5 total pages: 4 body + 1 references**.
 - Body font 10.5 pt; table font 9 pt; no clipping or missing figures observed.
 - Independent native/language review limitations are retained.
-- Markdown SHA256: e774cfdac444a71d20e4a9c667646ab75fa9b328c88674beea4f32a8fb4798ac.
-- PDF SHA256: 29f9eb328d9a4560b9fac1f4ac8fbda376499c678a58ebbeeae5b26de52631cf.
+- Markdown SHA256: 9a2f79adb8249a46e07a4e42bf05bd910f73782983b9d123e436de45baa2c463.
+- PDF SHA256: 2b152368e59ea6eb1b8ee6cbbcd7ea86c4e708cc66f8edbc4d750d482da78afd.
 
 PDF parsing, rendering and visual checks are recorded in
 submission_packaging/pdf_validation.json. Evidence sources and frozen citations
