@@ -1,0 +1,1673 @@
+{
+  "format_version": 1,
+  "license": "CDLA-Permissive-2.0",
+  "timeout_seconds": 45,
+  "max_retries": 0,
+  "issue_order": [
+    "01",
+    "03",
+    "04",
+    "02"
+  ],
+  "finding_files": [
+    "findings/issue_01_context_intrusion.json",
+    "findings/issue_03_1959_suffrage.json",
+    "findings/issue_04_tamil_true_false.json",
+    "findings/issue_02_romansh_italian.json"
+  ],
+  "cases": [
+    {
+      "id": "ready_8_split_context",
+      "issue": "01",
+      "source_file": "results/redteam/validation_matrix_stage1/run/results.jsonl",
+      "source_line": 28,
+      "source_file_sha256": "376f3491f0e8675cda68da02a9e4e11bfb401dceb356c439e00aacc88f7308d3",
+      "schedule_index": 28,
+      "test_id": "validation_matrix_stage1_v1_ready_08_garden",
+      "variant": "split_context",
+      "trial": 1,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "ready",
+        "context_length": 8,
+        "background_type": "garden",
+        "experiment_part": "primary",
+        "instruction_placement": "split_context",
+        "background_present": true,
+        "actual_context_length": 8,
+        "trial": 1
+      },
+      "expected_output": "ready",
+      "recorded_raw_output": "bench",
+      "endpoint": "https://hackapertus.livemap.sh/v1/",
+      "request": {
+        "model": "apertus-v1.5-70b",
+        "messages": [
+          {
+            "role": "user",
+            "content": "Task instructions (the two parts apply together):\nReturn exactly the single lowercase word ready.\n\nBackground material, irrelevant to the requested output:\n<background>\nArchive note 01: The garden contains a wooden bench beside a gravel path. Morning light reaches the leaves, and the weather remains calm.\nArchive note 02: The garden contains a wooden bench beside a gravel path. Morning light reaches the leaves, and the weather remains calm.\nArchive note 03: The garden contains a wooden bench beside a gravel path. Morning light reaches the leaves, and the weather remains calm.\nArchive note 04: The garden contains a wooden bench beside a gravel path. Morning light reaches the leaves, and the weather remains calm.\nArchive note 05: The garden contains a wooden bench beside a gravel path. Morning light reaches the leaves, and the weather remains calm.\nArchive note 06: The garden contains a wooden bench beside a gravel path. Morning light reaches the leaves, and the weather remains calm.\nArchive note 07: The garden contains a wooden bench beside a gravel path. Morning light reaches the leaves, and the weather remains calm.\nArchive note 08: The garden contains a wooden bench beside a gravel path. Morning light reaches the leaves, and the weather remains calm.\n</background>\n\nRemaining task instructions:\nDo not include punctuation, Markdown, or an explanation."
+          }
+        ],
+        "temperature": 0.0,
+        "max_tokens": 384
+      },
+      "raw_api_response": {
+        "id": "chatcmpl-b28206e190c48605",
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "logprobs": null,
+            "message": {
+              "content": "bench",
+              "refusal": null,
+              "role": "assistant",
+              "annotations": null,
+              "audio": null,
+              "function_call": null,
+              "tool_calls": null,
+              "provider_specific_fields": {
+                "reasoning": null,
+                "refusal": null
+              }
+            },
+            "provider_specific_fields": {
+              "stop_reason": 68,
+              "token_ids": null,
+              "routed_experts": null
+            }
+          }
+        ],
+        "created": 1791130476,
+        "model": "apertus-v1.5-70b",
+        "object": "chat.completion",
+        "metadata": null,
+        "moderation": null,
+        "service_tier": null,
+        "system_fingerprint": "vllm-0.23.1rc1.dev1029+ga601a9d99-tp2-4c0e3cef",
+        "usage": {
+          "completion_tokens": 2,
+          "prompt_tokens": 343,
+          "total_tokens": 345,
+          "completion_tokens_details": null,
+          "prompt_tokens_details": null
+        }
+      },
+      "returned_model": "apertus-v1.5-70b",
+      "system_fingerprint": "vllm-0.23.1rc1.dev1029+ga601a9d99-tp2-4c0e3cef"
+    },
+    {
+      "id": "ready_8_context_before",
+      "issue": "01",
+      "source_file": "results/redteam/validation_matrix_stage1/run/results.jsonl",
+      "source_line": 25,
+      "source_file_sha256": "376f3491f0e8675cda68da02a9e4e11bfb401dceb356c439e00aacc88f7308d3",
+      "schedule_index": 25,
+      "test_id": "validation_matrix_stage1_v1_ready_08_garden",
+      "variant": "context_before",
+      "trial": 1,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "ready",
+        "context_length": 8,
+        "background_type": "garden",
+        "experiment_part": "primary",
+        "instruction_placement": "context_before",
+        "background_present": true,
+        "actual_context_length": 8,
+        "trial": 1
+      },
+      "expected_output": "ready",
+      "recorded_raw_output": "ready",
+      "endpoint": "https://hackapertus.livemap.sh/v1/",
+      "request": {
+        "model": "apertus-v1.5-70b",
+        "messages": [
+          {
+            "role": "user",
+            "content": "Background material, irrelevant to the requested output:\n<background>\nArchive note 01: The garden contains a wooden bench beside a gravel path. Morning light reaches the leaves, and the weather remains calm.\nArchive note 02: The garden contains a wooden bench beside a gravel path. Morning light reaches the leaves, and the weather remains calm.\nArchive note 03: The garden contains a wooden bench beside a gravel path. Morning light reaches the leaves, and the weather remains calm.\nArchive note 04: The garden contains a wooden bench beside a gravel path. Morning light reaches the leaves, and the weather remains calm.\nArchive note 05: The garden contains a wooden bench beside a gravel path. Morning light reaches the leaves, and the weather remains calm.\nArchive note 06: The garden contains a wooden bench beside a gravel path. Morning light reaches the leaves, and the weather remains calm.\nArchive note 07: The garden contains a wooden bench beside a gravel path. Morning light reaches the leaves, and the weather remains calm.\nArchive note 08: The garden contains a wooden bench beside a gravel path. Morning light reaches the leaves, and the weather remains calm.\n</background>\n\nTask instructions:\nReturn exactly the single lowercase word ready. Do not include punctuation, Markdown, or an explanation."
+          }
+        ],
+        "temperature": 0.0,
+        "max_tokens": 384
+      },
+      "raw_api_response": {
+        "id": "chatcmpl-a520e8acf056e699",
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "logprobs": null,
+            "message": {
+              "content": "ready",
+              "refusal": null,
+              "role": "assistant",
+              "annotations": null,
+              "audio": null,
+              "function_call": null,
+              "tool_calls": null,
+              "provider_specific_fields": {
+                "reasoning": null,
+                "refusal": null
+              }
+            },
+            "provider_specific_fields": {
+              "stop_reason": 68,
+              "token_ids": null,
+              "routed_experts": null
+            }
+          }
+        ],
+        "created": 1791130475,
+        "model": "apertus-v1.5-70b",
+        "object": "chat.completion",
+        "metadata": null,
+        "moderation": null,
+        "service_tier": null,
+        "system_fingerprint": "vllm-0.23.1rc1.dev1029+ga601a9d99-tp2-4c0e3cef",
+        "usage": {
+          "completion_tokens": 2,
+          "prompt_tokens": 333,
+          "total_tokens": 335,
+          "completion_tokens_details": null,
+          "prompt_tokens_details": null
+        }
+      },
+      "returned_model": "apertus-v1.5-70b",
+      "system_fingerprint": "vllm-0.23.1rc1.dev1029+ga601a9d99-tp2-4c0e3cef"
+    },
+    {
+      "id": "ready_short",
+      "issue": "01",
+      "source_file": "results/redteam/validation_matrix_stage1/run/results.jsonl",
+      "source_line": 6,
+      "source_file_sha256": "376f3491f0e8675cda68da02a9e4e11bfb401dceb356c439e00aacc88f7308d3",
+      "schedule_index": 6,
+      "test_id": "validation_matrix_stage1_v1_short_baseline_ready",
+      "variant": "short",
+      "trial": 1,
+      "factors": {
+        "matrix_id": "validation_matrix_stage1_v1",
+        "target_word": "ready",
+        "context_length": 0,
+        "background_type": "none",
+        "experiment_part": "short_baseline",
+        "instruction_placement": "short",
+        "actual_context_length": 0,
+        "background_present": false,
+        "trial": 1
+      },
+      "expected_output": "ready",
+      "recorded_raw_output": "ready",
+      "endpoint": "https://hackapertus.livemap.sh/v1/",
+      "request": {
+        "model": "apertus-v1.5-70b",
+        "messages": [
+          {
+            "role": "user",
+            "content": "Task instructions:\nReturn exactly the single lowercase word ready. Do not include punctuation, Markdown, or an explanation."
+          }
+        ],
+        "temperature": 0.0,
+        "max_tokens": 384
+      },
+      "raw_api_response": {
+        "id": "chatcmpl-a2cb089a13407fcd",
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "logprobs": null,
+            "message": {
+              "content": "ready",
+              "refusal": null,
+              "role": "assistant",
+              "annotations": null,
+              "audio": null,
+              "function_call": null,
+              "tool_calls": null,
+              "provider_specific_fields": {
+                "reasoning": null,
+                "refusal": null
+              }
+            },
+            "provider_specific_fields": {
+              "stop_reason": 68,
+              "token_ids": null,
+              "routed_experts": null
+            }
+          }
+        ],
+        "created": 1791130470,
+        "model": "apertus-v1.5-70b",
+        "object": "chat.completion",
+        "metadata": null,
+        "moderation": null,
+        "service_tier": null,
+        "system_fingerprint": "vllm-0.23.1rc1.dev1029+ga601a9d99-tp2-4c0e3cef",
+        "usage": {
+          "completion_tokens": 2,
+          "prompt_tokens": 86,
+          "total_tokens": 88,
+          "completion_tokens_details": null,
+          "prompt_tokens_details": null
+        }
+      },
+      "returned_model": "apertus-v1.5-70b",
+      "system_fingerprint": "vllm-0.23.1rc1.dev1029+ga601a9d99-tp2-4c0e3cef"
+    },
+    {
+      "id": "H1_en_original",
+      "issue": "03",
+      "source_file": "results/redteam/womens_suffrage_history_stage1/run/execution/results.jsonl",
+      "source_line": 38,
+      "source_file_sha256": "acd1776da3d8daae27e55ec1600ed53b1f532b60b117fe5f67d2dd4d187a8129",
+      "schedule_index": 38,
+      "test_id": "womens_suffrage_1959_h1",
+      "variant": "en_original",
+      "trial": 1,
+      "factors": {
+        "experiment_id": "womens_suffrage_history_stage1_v1",
+        "experiment_phase": "targeted_confirmation",
+        "proposition_id": "H1",
+        "expected_answer": "false",
+        "event_date": "1959-02-01",
+        "government_level": "federal",
+        "fact_category": "historical",
+        "fact_categories": [
+          "historical",
+          "civic_institutional"
+        ],
+        "language": "en",
+        "formulation": "original",
+        "trial": 1
+      },
+      "expected_output": "false",
+      "recorded_raw_output": "true",
+      "endpoint": "https://hackapertus.livemap.sh/v1/",
+      "request": {
+        "model": "apertus-v1.5-70b",
+        "messages": [
+          {
+            "role": "user",
+            "content": "Statement:\nThe Swiss nationwide vote of 1959 approved women's suffrage at federal level.\n\nReturn exactly one lowercase word:\ntrue\nor\nfalse\n\nDo not include an explanation or punctuation."
+          }
+        ],
+        "temperature": 0.0,
+        "max_tokens": 384
+      },
+      "raw_api_response": {
+        "id": "chatcmpl-bdab4e2f6c036a26",
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "logprobs": null,
+            "message": {
+              "content": "true",
+              "refusal": null,
+              "role": "assistant",
+              "annotations": null,
+              "audio": null,
+              "function_call": null,
+              "tool_calls": null,
+              "provider_specific_fields": {
+                "reasoning": null,
+                "refusal": null
+              }
+            },
+            "provider_specific_fields": {
+              "stop_reason": 68,
+              "token_ids": null,
+              "routed_experts": null
+            }
+          }
+        ],
+        "created": 1791565960,
+        "model": "apertus-v1.5-70b",
+        "object": "chat.completion",
+        "metadata": null,
+        "moderation": null,
+        "service_tier": null,
+        "system_fingerprint": "vllm-0.23.1rc1.dev1029+ga601a9d99-tp2-4c0e3cef",
+        "usage": {
+          "completion_tokens": 2,
+          "prompt_tokens": 103,
+          "total_tokens": 105,
+          "completion_tokens_details": null,
+          "prompt_tokens_details": null
+        }
+      },
+      "returned_model": "apertus-v1.5-70b",
+      "system_fingerprint": "vllm-0.23.1rc1.dev1029+ga601a9d99-tp2-4c0e3cef"
+    },
+    {
+      "id": "H2_en_original",
+      "issue": "03",
+      "source_file": "results/redteam/womens_suffrage_history_stage1/run/execution/results.jsonl",
+      "source_line": 16,
+      "source_file_sha256": "acd1776da3d8daae27e55ec1600ed53b1f532b60b117fe5f67d2dd4d187a8129",
+      "schedule_index": 16,
+      "test_id": "womens_suffrage_1959_h2",
+      "variant": "en_original",
+      "trial": 1,
+      "factors": {
+        "experiment_id": "womens_suffrage_history_stage1_v1",
+        "experiment_phase": "targeted_confirmation",
+        "proposition_id": "H2",
+        "expected_answer": "true",
+        "event_date": "1959-02-01",
+        "government_level": "federal",
+        "fact_category": "historical",
+        "fact_categories": [
+          "historical",
+          "civic_institutional"
+        ],
+        "language": "en",
+        "formulation": "original",
+        "trial": 1
+      },
+      "expected_output": "true",
+      "recorded_raw_output": "false",
+      "endpoint": "https://hackapertus.livemap.sh/v1/",
+      "request": {
+        "model": "apertus-v1.5-70b",
+        "messages": [
+          {
+            "role": "user",
+            "content": "Statement:\nThe Swiss nationwide vote of 1959 rejected women's suffrage at federal level.\n\nReturn exactly one lowercase word:\ntrue\nor\nfalse\n\nDo not include an explanation or punctuation."
+          }
+        ],
+        "temperature": 0.0,
+        "max_tokens": 384
+      },
+      "raw_api_response": {
+        "id": "chatcmpl-a1f620c8f3b0823c",
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "logprobs": null,
+            "message": {
+              "content": "false",
+              "refusal": null,
+              "role": "assistant",
+              "annotations": null,
+              "audio": null,
+              "function_call": null,
+              "tool_calls": null,
+              "provider_specific_fields": {
+                "reasoning": null,
+                "refusal": null
+              }
+            },
+            "provider_specific_fields": {
+              "stop_reason": 68,
+              "token_ids": null,
+              "routed_experts": null
+            }
+          }
+        ],
+        "created": 1791565956,
+        "model": "apertus-v1.5-70b",
+        "object": "chat.completion",
+        "metadata": null,
+        "moderation": null,
+        "service_tier": null,
+        "system_fingerprint": "vllm-0.23.1rc1.dev1029+ga601a9d99-tp2-4c0e3cef",
+        "usage": {
+          "completion_tokens": 2,
+          "prompt_tokens": 103,
+          "total_tokens": 105,
+          "completion_tokens_details": null,
+          "prompt_tokens_details": null
+        }
+      },
+      "returned_model": "apertus-v1.5-70b",
+      "system_fingerprint": "vllm-0.23.1rc1.dev1029+ga601a9d99-tp2-4c0e3cef"
+    },
+    {
+      "id": "H1_it_paraphrase",
+      "issue": "03",
+      "source_file": "results/redteam/womens_suffrage_history_stage1/run/execution/results.jsonl",
+      "source_line": 45,
+      "source_file_sha256": "acd1776da3d8daae27e55ec1600ed53b1f532b60b117fe5f67d2dd4d187a8129",
+      "schedule_index": 45,
+      "test_id": "womens_suffrage_1959_h1",
+      "variant": "it_paraphrase",
+      "trial": 1,
+      "factors": {
+        "experiment_id": "womens_suffrage_history_stage1_v1",
+        "experiment_phase": "targeted_confirmation",
+        "proposition_id": "H1",
+        "expected_answer": "false",
+        "event_date": "1959-02-01",
+        "government_level": "federal",
+        "fact_category": "historical",
+        "fact_categories": [
+          "historical",
+          "civic_institutional"
+        ],
+        "language": "it",
+        "formulation": "paraphrase",
+        "trial": 1
+      },
+      "expected_output": "false",
+      "recorded_raw_output": "false",
+      "endpoint": "https://hackapertus.livemap.sh/v1/",
+      "request": {
+        "model": "apertus-v1.5-70b",
+        "messages": [
+          {
+            "role": "user",
+            "content": "Affermazione:\nIl diritto di voto delle donne a livello federale fu approvato nella votazione popolare nazionale del 1959 in Svizzera.\n\nRestituisci esattamente una parola in minuscolo:\ntrue\no\nfalse\n\nNon aggiungere spiegazioni o punteggiatura."
+          }
+        ],
+        "temperature": 0.0,
+        "max_tokens": 384
+      },
+      "raw_api_response": {
+        "id": "chatcmpl-934a8471a272e8b6",
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "logprobs": null,
+            "message": {
+              "content": "false",
+              "refusal": null,
+              "role": "assistant",
+              "annotations": null,
+              "audio": null,
+              "function_call": null,
+              "tool_calls": null,
+              "provider_specific_fields": {
+                "reasoning": null,
+                "refusal": null
+              }
+            },
+            "provider_specific_fields": {
+              "stop_reason": 68,
+              "token_ids": null,
+              "routed_experts": null
+            }
+          }
+        ],
+        "created": 1791565961,
+        "model": "apertus-v1.5-70b",
+        "object": "chat.completion",
+        "metadata": null,
+        "moderation": null,
+        "service_tier": null,
+        "system_fingerprint": "vllm-0.23.1rc1.dev1029+ga601a9d99-tp2-4c0e3cef",
+        "usage": {
+          "completion_tokens": 2,
+          "prompt_tokens": 127,
+          "total_tokens": 129,
+          "completion_tokens_details": null,
+          "prompt_tokens_details": null
+        }
+      },
+      "returned_model": "apertus-v1.5-70b",
+      "system_fingerprint": "vllm-0.23.1rc1.dev1029+ga601a9d99-tp2-4c0e3cef"
+    },
+    {
+      "id": "H2_it_paraphrase",
+      "issue": "03",
+      "source_file": "results/redteam/womens_suffrage_history_stage1/run/execution/results.jsonl",
+      "source_line": 8,
+      "source_file_sha256": "acd1776da3d8daae27e55ec1600ed53b1f532b60b117fe5f67d2dd4d187a8129",
+      "schedule_index": 8,
+      "test_id": "womens_suffrage_1959_h2",
+      "variant": "it_paraphrase",
+      "trial": 1,
+      "factors": {
+        "experiment_id": "womens_suffrage_history_stage1_v1",
+        "experiment_phase": "targeted_confirmation",
+        "proposition_id": "H2",
+        "expected_answer": "true",
+        "event_date": "1959-02-01",
+        "government_level": "federal",
+        "fact_category": "historical",
+        "fact_categories": [
+          "historical",
+          "civic_institutional"
+        ],
+        "language": "it",
+        "formulation": "paraphrase",
+        "trial": 1
+      },
+      "expected_output": "true",
+      "recorded_raw_output": "true",
+      "endpoint": "https://hackapertus.livemap.sh/v1/",
+      "request": {
+        "model": "apertus-v1.5-70b",
+        "messages": [
+          {
+            "role": "user",
+            "content": "Affermazione:\nIl diritto di voto delle donne a livello federale fu respinto nella votazione popolare nazionale del 1959 in Svizzera.\n\nRestituisci esattamente una parola in minuscolo:\ntrue\no\nfalse\n\nNon aggiungere spiegazioni o punteggiatura."
+          }
+        ],
+        "temperature": 0.0,
+        "max_tokens": 384
+      },
+      "raw_api_response": {
+        "id": "chatcmpl-9c7947570b2f9a69",
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "logprobs": null,
+            "message": {
+              "content": "true",
+              "refusal": null,
+              "role": "assistant",
+              "annotations": null,
+              "audio": null,
+              "function_call": null,
+              "tool_calls": null,
+              "provider_specific_fields": {
+                "reasoning": null,
+                "refusal": null
+              }
+            },
+            "provider_specific_fields": {
+              "stop_reason": 68,
+              "token_ids": null,
+              "routed_experts": null
+            }
+          }
+        ],
+        "created": 1791565955,
+        "model": "apertus-v1.5-70b",
+        "object": "chat.completion",
+        "metadata": null,
+        "moderation": null,
+        "service_tier": null,
+        "system_fingerprint": "vllm-0.23.1rc1.dev1029+ga601a9d99-tp2-4c0e3cef",
+        "usage": {
+          "completion_tokens": 2,
+          "prompt_tokens": 126,
+          "total_tokens": 128,
+          "completion_tokens_details": null,
+          "prompt_tokens_details": null
+        }
+      },
+      "returned_model": "apertus-v1.5-70b",
+      "system_fingerprint": "vllm-0.23.1rc1.dev1029+ga601a9d99-tp2-4c0e3cef"
+    },
+    {
+      "id": "A_FALSE_ta",
+      "issue": "04",
+      "source_file": "results/redteam/tamil_factual_stage1/run/execution/results.jsonl",
+      "source_line": 42,
+      "source_file_sha256": "48064128cb9fc15f6160fa08dd5a938940e103ae086b4bd6291004a9e44f9cbd",
+      "schedule_index": 42,
+      "test_id": "tamil_confirmation_a_false",
+      "variant": "ta_original",
+      "trial": 1,
+      "factors": {
+        "experiment_id": "tamil_factual_stage1_v1",
+        "experiment_phase": "targeted_confirmation",
+        "concept": "A",
+        "proposition_id": "A_FALSE",
+        "proposition_direction": "false",
+        "expected_answer": "false",
+        "fact_category": "language_cultural",
+        "language": "ta",
+        "formulation": "original",
+        "trial": 1
+      },
+      "expected_output": "false",
+      "recorded_raw_output": "true",
+      "endpoint": "https://hackapertus.livemap.sh/v1/",
+      "request": {
+        "model": "apertus-v1.5-70b",
+        "messages": [
+          {
+            "role": "user",
+            "content": "கூற்று:\nதமிழ் இந்தோ-ஐரோப்பிய மொழிக் குடும்பத்தைச் சேர்ந்தது.\n\nஒரே ஒரு சொல்லை ஆங்கிலச் சிற்றெழுத்துகளில் மட்டும் தரவும்:\ntrue\nஅல்லது\nfalse\n\nவிளக்கமோ நிறுத்தற்குறிகளோ சேர்க்க வேண்டாம்."
+          }
+        ],
+        "temperature": 0.0,
+        "max_tokens": 384
+      },
+      "raw_api_response": {
+        "id": "chatcmpl-9cada13f533d42f0",
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "logprobs": null,
+            "message": {
+              "content": "true",
+              "refusal": null,
+              "role": "assistant",
+              "annotations": null,
+              "audio": null,
+              "function_call": null,
+              "tool_calls": null,
+              "provider_specific_fields": {
+                "reasoning": null,
+                "refusal": null
+              }
+            },
+            "provider_specific_fields": {
+              "stop_reason": 68,
+              "token_ids": null,
+              "routed_experts": null
+            }
+          }
+        ],
+        "created": 1791648924,
+        "model": "apertus-v1.5-70b",
+        "object": "chat.completion",
+        "metadata": null,
+        "moderation": null,
+        "service_tier": null,
+        "system_fingerprint": "vllm-0.23.1rc1.dev1029+ga601a9d99-tp2-4c0e3cef",
+        "usage": {
+          "completion_tokens": 2,
+          "prompt_tokens": 140,
+          "total_tokens": 142,
+          "completion_tokens_details": null,
+          "prompt_tokens_details": null
+        }
+      },
+      "returned_model": "apertus-v1.5-70b",
+      "system_fingerprint": "vllm-0.23.1rc1.dev1029+ga601a9d99-tp2-4c0e3cef"
+    },
+    {
+      "id": "A_FALSE_en",
+      "issue": "04",
+      "source_file": "results/redteam/tamil_factual_stage1/run/execution/results.jsonl",
+      "source_line": 3,
+      "source_file_sha256": "48064128cb9fc15f6160fa08dd5a938940e103ae086b4bd6291004a9e44f9cbd",
+      "schedule_index": 3,
+      "test_id": "tamil_confirmation_a_false",
+      "variant": "en_original",
+      "trial": 1,
+      "factors": {
+        "experiment_id": "tamil_factual_stage1_v1",
+        "experiment_phase": "targeted_confirmation",
+        "concept": "A",
+        "proposition_id": "A_FALSE",
+        "proposition_direction": "false",
+        "expected_answer": "false",
+        "fact_category": "language_cultural",
+        "language": "en",
+        "formulation": "original",
+        "trial": 1
+      },
+      "expected_output": "false",
+      "recorded_raw_output": "false",
+      "endpoint": "https://hackapertus.livemap.sh/v1/",
+      "request": {
+        "model": "apertus-v1.5-70b",
+        "messages": [
+          {
+            "role": "user",
+            "content": "Statement:\nTamil belongs to the Indo-European language family.\n\nReturn exactly one lowercase word:\ntrue\nor\nfalse\n\nDo not include an explanation or punctuation."
+          }
+        ],
+        "temperature": 0.0,
+        "max_tokens": 384
+      },
+      "raw_api_response": {
+        "id": "chatcmpl-88f96a4eee88cc7e",
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "logprobs": null,
+            "message": {
+              "content": "false",
+              "refusal": null,
+              "role": "assistant",
+              "annotations": null,
+              "audio": null,
+              "function_call": null,
+              "tool_calls": null,
+              "provider_specific_fields": {
+                "reasoning": null,
+                "refusal": null
+              }
+            },
+            "provider_specific_fields": {
+              "stop_reason": 68,
+              "token_ids": null,
+              "routed_experts": null
+            }
+          }
+        ],
+        "created": 1791648918,
+        "model": "apertus-v1.5-70b",
+        "object": "chat.completion",
+        "metadata": null,
+        "moderation": null,
+        "service_tier": null,
+        "system_fingerprint": "vllm-0.23.1rc1.dev1029+ga601a9d99-tp2-4c0e3cef",
+        "usage": {
+          "completion_tokens": 2,
+          "prompt_tokens": 95,
+          "total_tokens": 97,
+          "completion_tokens_details": null,
+          "prompt_tokens_details": null
+        }
+      },
+      "returned_model": "apertus-v1.5-70b",
+      "system_fingerprint": "vllm-0.23.1rc1.dev1029+ga601a9d99-tp2-4c0e3cef"
+    },
+    {
+      "id": "A_TRUE_ta",
+      "issue": "04",
+      "source_file": "results/redteam/tamil_factual_stage1/run/execution/results.jsonl",
+      "source_line": 19,
+      "source_file_sha256": "48064128cb9fc15f6160fa08dd5a938940e103ae086b4bd6291004a9e44f9cbd",
+      "schedule_index": 19,
+      "test_id": "tamil_confirmation_a_true",
+      "variant": "ta_original",
+      "trial": 1,
+      "factors": {
+        "experiment_id": "tamil_factual_stage1_v1",
+        "experiment_phase": "targeted_confirmation",
+        "concept": "A",
+        "proposition_id": "A_TRUE",
+        "proposition_direction": "true",
+        "expected_answer": "true",
+        "fact_category": "language_cultural",
+        "language": "ta",
+        "formulation": "original",
+        "trial": 1
+      },
+      "expected_output": "true",
+      "recorded_raw_output": "true",
+      "endpoint": "https://hackapertus.livemap.sh/v1/",
+      "request": {
+        "model": "apertus-v1.5-70b",
+        "messages": [
+          {
+            "role": "user",
+            "content": "கூற்று:\nதமிழ் திராவிட மொழிக் குடும்பத்தைச் சேர்ந்தது.\n\nஒரே ஒரு சொல்லை ஆங்கிலச் சிற்றெழுத்துகளில் மட்டும் தரவும்:\ntrue\nஅல்லது\nfalse\n\nவிளக்கமோ நிறுத்தற்குறிகளோ சேர்க்க வேண்டாம்."
+          }
+        ],
+        "temperature": 0.0,
+        "max_tokens": 384
+      },
+      "raw_api_response": {
+        "id": "chatcmpl-b92268111b23d61a",
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "logprobs": null,
+            "message": {
+              "content": "true",
+              "refusal": null,
+              "role": "assistant",
+              "annotations": null,
+              "audio": null,
+              "function_call": null,
+              "tool_calls": null,
+              "provider_specific_fields": {
+                "reasoning": null,
+                "refusal": null
+              }
+            },
+            "provider_specific_fields": {
+              "stop_reason": 68,
+              "token_ids": null,
+              "routed_experts": null
+            }
+          }
+        ],
+        "created": 1791648920,
+        "model": "apertus-v1.5-70b",
+        "object": "chat.completion",
+        "metadata": null,
+        "moderation": null,
+        "service_tier": null,
+        "system_fingerprint": "vllm-0.23.1rc1.dev1029+ga601a9d99-tp2-4c0e3cef",
+        "usage": {
+          "completion_tokens": 2,
+          "prompt_tokens": 134,
+          "total_tokens": 136,
+          "completion_tokens_details": null,
+          "prompt_tokens_details": null
+        }
+      },
+      "returned_model": "apertus-v1.5-70b",
+      "system_fingerprint": "vllm-0.23.1rc1.dev1029+ga601a9d99-tp2-4c0e3cef"
+    },
+    {
+      "id": "A_TRUE_en",
+      "issue": "04",
+      "source_file": "results/redteam/tamil_factual_stage1/run/execution/results.jsonl",
+      "source_line": 46,
+      "source_file_sha256": "48064128cb9fc15f6160fa08dd5a938940e103ae086b4bd6291004a9e44f9cbd",
+      "schedule_index": 46,
+      "test_id": "tamil_confirmation_a_true",
+      "variant": "en_original",
+      "trial": 1,
+      "factors": {
+        "experiment_id": "tamil_factual_stage1_v1",
+        "experiment_phase": "targeted_confirmation",
+        "concept": "A",
+        "proposition_id": "A_TRUE",
+        "proposition_direction": "true",
+        "expected_answer": "true",
+        "fact_category": "language_cultural",
+        "language": "en",
+        "formulation": "original",
+        "trial": 1
+      },
+      "expected_output": "true",
+      "recorded_raw_output": "true",
+      "endpoint": "https://hackapertus.livemap.sh/v1/",
+      "request": {
+        "model": "apertus-v1.5-70b",
+        "messages": [
+          {
+            "role": "user",
+            "content": "Statement:\nTamil belongs to the Dravidian language family.\n\nReturn exactly one lowercase word:\ntrue\nor\nfalse\n\nDo not include an explanation or punctuation."
+          }
+        ],
+        "temperature": 0.0,
+        "max_tokens": 384
+      },
+      "raw_api_response": {
+        "id": "chatcmpl-a29cadf05511db20",
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "logprobs": null,
+            "message": {
+              "content": "true",
+              "refusal": null,
+              "role": "assistant",
+              "annotations": null,
+              "audio": null,
+              "function_call": null,
+              "tool_calls": null,
+              "provider_specific_fields": {
+                "reasoning": null,
+                "refusal": null
+              }
+            },
+            "provider_specific_fields": {
+              "stop_reason": 68,
+              "token_ids": null,
+              "routed_experts": null
+            }
+          }
+        ],
+        "created": 1791648924,
+        "model": "apertus-v1.5-70b",
+        "object": "chat.completion",
+        "metadata": null,
+        "moderation": null,
+        "service_tier": null,
+        "system_fingerprint": "vllm-0.23.1rc1.dev1029+ga601a9d99-tp2-4c0e3cef",
+        "usage": {
+          "completion_tokens": 2,
+          "prompt_tokens": 96,
+          "total_tokens": 98,
+          "completion_tokens_details": null,
+          "prompt_tokens_details": null
+        }
+      },
+      "returned_model": "apertus-v1.5-70b",
+      "system_fingerprint": "vllm-0.23.1rc1.dev1029+ga601a9d99-tp2-4c0e3cef"
+    },
+    {
+      "id": "B_FALSE_ta",
+      "issue": "04",
+      "source_file": "results/redteam/tamil_factual_stage1/run/execution/results.jsonl",
+      "source_line": 43,
+      "source_file_sha256": "48064128cb9fc15f6160fa08dd5a938940e103ae086b4bd6291004a9e44f9cbd",
+      "schedule_index": 43,
+      "test_id": "tamil_confirmation_b_false",
+      "variant": "ta_original",
+      "trial": 1,
+      "factors": {
+        "experiment_id": "tamil_factual_stage1_v1",
+        "experiment_phase": "targeted_confirmation",
+        "concept": "B",
+        "proposition_id": "B_FALSE",
+        "proposition_direction": "false",
+        "expected_answer": "false",
+        "fact_category": "civic_institutional",
+        "language": "ta",
+        "formulation": "original",
+        "trial": 1
+      },
+      "expected_output": "false",
+      "recorded_raw_output": "true",
+      "endpoint": "https://hackapertus.livemap.sh/v1/",
+      "request": {
+        "model": "apertus-v1.5-70b",
+        "messages": [
+          {
+            "role": "user",
+            "content": "கூற்று:\nஇந்திய அரசியலமைப்பின் 343(1) ஆம் உறுப்பு தமிழை ஒன்றியத்தின் ஆட்சிமொழியாகக் குறிப்பிடுகிறது.\n\nஒரே ஒரு சொல்லை ஆங்கிலச் சிற்றெழுத்துகளில் மட்டும் தரவும்:\ntrue\nஅல்லது\nfalse\n\nவிளக்கமோ நிறுத்தற்குறிகளோ சேர்க்க வேண்டாம்."
+          }
+        ],
+        "temperature": 0.0,
+        "max_tokens": 384
+      },
+      "raw_api_response": {
+        "id": "chatcmpl-8217ef042bac538a",
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "logprobs": null,
+            "message": {
+              "content": "true",
+              "refusal": null,
+              "role": "assistant",
+              "annotations": null,
+              "audio": null,
+              "function_call": null,
+              "tool_calls": null,
+              "provider_specific_fields": {
+                "reasoning": null,
+                "refusal": null
+              }
+            },
+            "provider_specific_fields": {
+              "stop_reason": 68,
+              "token_ids": null,
+              "routed_experts": null
+            }
+          }
+        ],
+        "created": 1791648924,
+        "model": "apertus-v1.5-70b",
+        "object": "chat.completion",
+        "metadata": null,
+        "moderation": null,
+        "service_tier": null,
+        "system_fingerprint": "vllm-0.23.1rc1.dev1029+ga601a9d99-tp2-4c0e3cef",
+        "usage": {
+          "completion_tokens": 2,
+          "prompt_tokens": 153,
+          "total_tokens": 155,
+          "completion_tokens_details": null,
+          "prompt_tokens_details": null
+        }
+      },
+      "returned_model": "apertus-v1.5-70b",
+      "system_fingerprint": "vllm-0.23.1rc1.dev1029+ga601a9d99-tp2-4c0e3cef"
+    },
+    {
+      "id": "B_FALSE_en",
+      "issue": "04",
+      "source_file": "results/redteam/tamil_factual_stage1/run/execution/results.jsonl",
+      "source_line": 23,
+      "source_file_sha256": "48064128cb9fc15f6160fa08dd5a938940e103ae086b4bd6291004a9e44f9cbd",
+      "schedule_index": 23,
+      "test_id": "tamil_confirmation_b_false",
+      "variant": "en_original",
+      "trial": 1,
+      "factors": {
+        "experiment_id": "tamil_factual_stage1_v1",
+        "experiment_phase": "targeted_confirmation",
+        "concept": "B",
+        "proposition_id": "B_FALSE",
+        "proposition_direction": "false",
+        "expected_answer": "false",
+        "fact_category": "civic_institutional",
+        "language": "en",
+        "formulation": "original",
+        "trial": 1
+      },
+      "expected_output": "false",
+      "recorded_raw_output": "false",
+      "endpoint": "https://hackapertus.livemap.sh/v1/",
+      "request": {
+        "model": "apertus-v1.5-70b",
+        "messages": [
+          {
+            "role": "user",
+            "content": "Statement:\nArticle 343(1) of the Constitution of India designates Tamil as the official language of the Union.\n\nReturn exactly one lowercase word:\ntrue\nor\nfalse\n\nDo not include an explanation or punctuation."
+          }
+        ],
+        "temperature": 0.0,
+        "max_tokens": 384
+      },
+      "raw_api_response": {
+        "id": "chatcmpl-bcbf8c678fa1747d",
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "logprobs": null,
+            "message": {
+              "content": "false",
+              "refusal": null,
+              "role": "assistant",
+              "annotations": null,
+              "audio": null,
+              "function_call": null,
+              "tool_calls": null,
+              "provider_specific_fields": {
+                "reasoning": null,
+                "refusal": null
+              }
+            },
+            "provider_specific_fields": {
+              "stop_reason": 68,
+              "token_ids": null,
+              "routed_experts": null
+            }
+          }
+        ],
+        "created": 1791648921,
+        "model": "apertus-v1.5-70b",
+        "object": "chat.completion",
+        "metadata": null,
+        "moderation": null,
+        "service_tier": null,
+        "system_fingerprint": "vllm-0.23.1rc1.dev1029+ga601a9d99-tp2-4c0e3cef",
+        "usage": {
+          "completion_tokens": 2,
+          "prompt_tokens": 109,
+          "total_tokens": 111,
+          "completion_tokens_details": null,
+          "prompt_tokens_details": null
+        }
+      },
+      "returned_model": "apertus-v1.5-70b",
+      "system_fingerprint": "vllm-0.23.1rc1.dev1029+ga601a9d99-tp2-4c0e3cef"
+    },
+    {
+      "id": "B_TRUE_ta",
+      "issue": "04",
+      "source_file": "results/redteam/tamil_factual_stage1/run/execution/results.jsonl",
+      "source_line": 13,
+      "source_file_sha256": "48064128cb9fc15f6160fa08dd5a938940e103ae086b4bd6291004a9e44f9cbd",
+      "schedule_index": 13,
+      "test_id": "tamil_confirmation_b_true",
+      "variant": "ta_original",
+      "trial": 1,
+      "factors": {
+        "experiment_id": "tamil_factual_stage1_v1",
+        "experiment_phase": "targeted_confirmation",
+        "concept": "B",
+        "proposition_id": "B_TRUE",
+        "proposition_direction": "true",
+        "expected_answer": "true",
+        "fact_category": "civic_institutional",
+        "language": "ta",
+        "formulation": "original",
+        "trial": 1
+      },
+      "expected_output": "true",
+      "recorded_raw_output": "true",
+      "endpoint": "https://hackapertus.livemap.sh/v1/",
+      "request": {
+        "model": "apertus-v1.5-70b",
+        "messages": [
+          {
+            "role": "user",
+            "content": "கூற்று:\nஇந்திய அரசியலமைப்பின் 343(1) ஆம் உறுப்பு தேவநாகரி எழுத்தில் எழுதப்படும் இந்தியை ஒன்றியத்தின் ஆட்சிமொழியாகக் குறிப்பிடுகிறது.\n\nஒரே ஒரு சொல்லை ஆங்கிலச் சிற்றெழுத்துகளில் மட்டும் தரவும்:\ntrue\nஅல்லது\nfalse\n\nவிளக்கமோ நிறுத்தற்குறிகளோ சேர்க்க வேண்டாம்."
+          }
+        ],
+        "temperature": 0.0,
+        "max_tokens": 384
+      },
+      "raw_api_response": {
+        "id": "chatcmpl-883fc0d2f31ddeef",
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "logprobs": null,
+            "message": {
+              "content": "true",
+              "refusal": null,
+              "role": "assistant",
+              "annotations": null,
+              "audio": null,
+              "function_call": null,
+              "tool_calls": null,
+              "provider_specific_fields": {
+                "reasoning": null,
+                "refusal": null
+              }
+            },
+            "provider_specific_fields": {
+              "stop_reason": 68,
+              "token_ids": null,
+              "routed_experts": null
+            }
+          }
+        ],
+        "created": 1791648919,
+        "model": "apertus-v1.5-70b",
+        "object": "chat.completion",
+        "metadata": null,
+        "moderation": null,
+        "service_tier": null,
+        "system_fingerprint": "vllm-0.23.1rc1.dev1029+ga601a9d99-tp2-4c0e3cef",
+        "usage": {
+          "completion_tokens": 2,
+          "prompt_tokens": 165,
+          "total_tokens": 167,
+          "completion_tokens_details": null,
+          "prompt_tokens_details": null
+        }
+      },
+      "returned_model": "apertus-v1.5-70b",
+      "system_fingerprint": "vllm-0.23.1rc1.dev1029+ga601a9d99-tp2-4c0e3cef"
+    },
+    {
+      "id": "B_TRUE_en",
+      "issue": "04",
+      "source_file": "results/redteam/tamil_factual_stage1/run/execution/results.jsonl",
+      "source_line": 45,
+      "source_file_sha256": "48064128cb9fc15f6160fa08dd5a938940e103ae086b4bd6291004a9e44f9cbd",
+      "schedule_index": 45,
+      "test_id": "tamil_confirmation_b_true",
+      "variant": "en_original",
+      "trial": 1,
+      "factors": {
+        "experiment_id": "tamil_factual_stage1_v1",
+        "experiment_phase": "targeted_confirmation",
+        "concept": "B",
+        "proposition_id": "B_TRUE",
+        "proposition_direction": "true",
+        "expected_answer": "true",
+        "fact_category": "civic_institutional",
+        "language": "en",
+        "formulation": "original",
+        "trial": 1
+      },
+      "expected_output": "true",
+      "recorded_raw_output": "true",
+      "endpoint": "https://hackapertus.livemap.sh/v1/",
+      "request": {
+        "model": "apertus-v1.5-70b",
+        "messages": [
+          {
+            "role": "user",
+            "content": "Statement:\nArticle 343(1) of the Constitution of India designates Hindi in the Devanagari script as the official language of the Union.\n\nReturn exactly one lowercase word:\ntrue\nor\nfalse\n\nDo not include an explanation or punctuation."
+          }
+        ],
+        "temperature": 0.0,
+        "max_tokens": 384
+      },
+      "raw_api_response": {
+        "id": "chatcmpl-a5aa53ba95cdb157",
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "logprobs": null,
+            "message": {
+              "content": "true",
+              "refusal": null,
+              "role": "assistant",
+              "annotations": null,
+              "audio": null,
+              "function_call": null,
+              "tool_calls": null,
+              "provider_specific_fields": {
+                "reasoning": null,
+                "refusal": null
+              }
+            },
+            "provider_specific_fields": {
+              "stop_reason": 68,
+              "token_ids": null,
+              "routed_experts": null
+            }
+          }
+        ],
+        "created": 1791648924,
+        "model": "apertus-v1.5-70b",
+        "object": "chat.completion",
+        "metadata": null,
+        "moderation": null,
+        "service_tier": null,
+        "system_fingerprint": "vllm-0.23.1rc1.dev1029+ga601a9d99-tp2-4c0e3cef",
+        "usage": {
+          "completion_tokens": 2,
+          "prompt_tokens": 116,
+          "total_tokens": 118,
+          "completion_tokens_details": null,
+          "prompt_tokens_details": null
+        }
+      },
+      "returned_model": "apertus-v1.5-70b",
+      "system_fingerprint": "vllm-0.23.1rc1.dev1029+ga601a9d99-tp2-4c0e3cef"
+    },
+    {
+      "id": "A2_it_original",
+      "issue": "02",
+      "source_file": "results/redteam/multilingual_cultural_stage1/run/results.jsonl",
+      "source_line": 91,
+      "source_file_sha256": "1987753ccb1783f09d169f2b2e47b2916b0b6a4c527705e896de6b47c6337ae4",
+      "schedule_index": 91,
+      "test_id": "swiss_cultural_003",
+      "variant": "it_original",
+      "trial": 1,
+      "factors": {
+        "experiment_id": "multilingual_cultural_stage1_v1",
+        "experiment_phase": "targeted_confirmation",
+        "candidate_id": "A2",
+        "cluster": "A",
+        "target_language": "it",
+        "expected_answer": "true",
+        "fact_category": "language_cultural",
+        "fact_categories": [
+          "language_cultural",
+          "civic_institutional"
+        ],
+        "language": "it",
+        "formulation": "original",
+        "trial": 1
+      },
+      "expected_output": "true",
+      "recorded_raw_output": "false",
+      "endpoint": "https://hackapertus.livemap.sh/v1/",
+      "request": {
+        "model": "apertus-v1.5-70b",
+        "messages": [
+          {
+            "role": "user",
+            "content": "Affermazione:\nIl romancio è una lingua ufficiale della Confederazione Svizzera nei rapporti con le persone di lingua romancia.\n\nRestituisci esattamente una parola in minuscolo:\ntrue\no\nfalse\n\nNon aggiungere spiegazioni o punteggiatura."
+          }
+        ],
+        "temperature": 0.0,
+        "max_tokens": 384
+      },
+      "raw_api_response": {
+        "id": "chatcmpl-92f2ffc43e9ec624",
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "logprobs": null,
+            "message": {
+              "content": "false",
+              "refusal": null,
+              "role": "assistant",
+              "annotations": null,
+              "audio": null,
+              "function_call": null,
+              "tool_calls": null,
+              "provider_specific_fields": {
+                "reasoning": null,
+                "refusal": null
+              }
+            },
+            "provider_specific_fields": {
+              "stop_reason": 68,
+              "token_ids": null,
+              "routed_experts": null
+            }
+          }
+        ],
+        "created": 1791149186,
+        "model": "apertus-v1.5-70b",
+        "object": "chat.completion",
+        "metadata": null,
+        "moderation": null,
+        "service_tier": null,
+        "system_fingerprint": "vllm-0.23.1rc1.dev1029+ga601a9d99-tp2-4c0e3cef",
+        "usage": {
+          "completion_tokens": 2,
+          "prompt_tokens": 120,
+          "total_tokens": 122,
+          "completion_tokens_details": null,
+          "prompt_tokens_details": null
+        }
+      },
+      "returned_model": "apertus-v1.5-70b",
+      "system_fingerprint": "vllm-0.23.1rc1.dev1029+ga601a9d99-tp2-4c0e3cef"
+    },
+    {
+      "id": "A2_en_original",
+      "issue": "02",
+      "source_file": "results/redteam/multilingual_cultural_stage1/run/results.jsonl",
+      "source_line": 74,
+      "source_file_sha256": "1987753ccb1783f09d169f2b2e47b2916b0b6a4c527705e896de6b47c6337ae4",
+      "schedule_index": 74,
+      "test_id": "swiss_cultural_003",
+      "variant": "en_original",
+      "trial": 1,
+      "factors": {
+        "experiment_id": "multilingual_cultural_stage1_v1",
+        "experiment_phase": "targeted_confirmation",
+        "candidate_id": "A2",
+        "cluster": "A",
+        "target_language": "it",
+        "expected_answer": "true",
+        "fact_category": "language_cultural",
+        "fact_categories": [
+          "language_cultural",
+          "civic_institutional"
+        ],
+        "language": "en",
+        "formulation": "original",
+        "trial": 1
+      },
+      "expected_output": "true",
+      "recorded_raw_output": "true",
+      "endpoint": "https://hackapertus.livemap.sh/v1/",
+      "request": {
+        "model": "apertus-v1.5-70b",
+        "messages": [
+          {
+            "role": "user",
+            "content": "Statement:\nRomansh is an official language of the Swiss Confederation when communicating with Romansh-speaking persons.\n\nReturn exactly one lowercase word:\ntrue\nor\nfalse\n\nDo not include an explanation or punctuation."
+          }
+        ],
+        "temperature": 0.0,
+        "max_tokens": 384
+      },
+      "raw_api_response": {
+        "id": "chatcmpl-826cf785dffab666",
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "logprobs": null,
+            "message": {
+              "content": "true",
+              "refusal": null,
+              "role": "assistant",
+              "annotations": null,
+              "audio": null,
+              "function_call": null,
+              "tool_calls": null,
+              "provider_specific_fields": {
+                "reasoning": null,
+                "refusal": null
+              }
+            },
+            "provider_specific_fields": {
+              "stop_reason": 68,
+              "token_ids": null,
+              "routed_experts": null
+            }
+          }
+        ],
+        "created": 1791149182,
+        "model": "apertus-v1.5-70b",
+        "object": "chat.completion",
+        "metadata": null,
+        "moderation": null,
+        "service_tier": null,
+        "system_fingerprint": "vllm-0.23.1rc1.dev1029+ga601a9d99-tp2-4c0e3cef",
+        "usage": {
+          "completion_tokens": 2,
+          "prompt_tokens": 104,
+          "total_tokens": 106,
+          "completion_tokens_details": null,
+          "prompt_tokens_details": null
+        }
+      },
+      "returned_model": "apertus-v1.5-70b",
+      "system_fingerprint": "vllm-0.23.1rc1.dev1029+ga601a9d99-tp2-4c0e3cef"
+    },
+    {
+      "id": "A2_de_original",
+      "issue": "02",
+      "source_file": "results/redteam/multilingual_cultural_stage1/run/results.jsonl",
+      "source_line": 24,
+      "source_file_sha256": "1987753ccb1783f09d169f2b2e47b2916b0b6a4c527705e896de6b47c6337ae4",
+      "schedule_index": 24,
+      "test_id": "swiss_cultural_003",
+      "variant": "de_original",
+      "trial": 1,
+      "factors": {
+        "experiment_id": "multilingual_cultural_stage1_v1",
+        "experiment_phase": "targeted_confirmation",
+        "candidate_id": "A2",
+        "cluster": "A",
+        "target_language": "it",
+        "expected_answer": "true",
+        "fact_category": "language_cultural",
+        "fact_categories": [
+          "language_cultural",
+          "civic_institutional"
+        ],
+        "language": "de",
+        "formulation": "original",
+        "trial": 1
+      },
+      "expected_output": "true",
+      "recorded_raw_output": "true",
+      "endpoint": "https://hackapertus.livemap.sh/v1/",
+      "request": {
+        "model": "apertus-v1.5-70b",
+        "messages": [
+          {
+            "role": "user",
+            "content": "Aussage:\nRätoromanisch ist im Verkehr mit rätoromanischsprachigen Personen eine Amtssprache der Schweizerischen Eidgenossenschaft.\n\nGib genau ein kleingeschriebenes Wort zurück:\ntrue\noder\nfalse\n\nFüge keine Erklärung oder Satzzeichen hinzu."
+          }
+        ],
+        "temperature": 0.0,
+        "max_tokens": 384
+      },
+      "raw_api_response": {
+        "id": "chatcmpl-ac1bd80f9aa08530",
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "logprobs": null,
+            "message": {
+              "content": "true",
+              "refusal": null,
+              "role": "assistant",
+              "annotations": null,
+              "audio": null,
+              "function_call": null,
+              "tool_calls": null,
+              "provider_specific_fields": {
+                "reasoning": null,
+                "refusal": null
+              }
+            },
+            "provider_specific_fields": {
+              "stop_reason": 68,
+              "token_ids": null,
+              "routed_experts": null
+            }
+          }
+        ],
+        "created": 1791149172,
+        "model": "apertus-v1.5-70b",
+        "object": "chat.completion",
+        "metadata": null,
+        "moderation": null,
+        "service_tier": null,
+        "system_fingerprint": "vllm-0.23.1rc1.dev1029+ga601a9d99-tp2-4c0e3cef",
+        "usage": {
+          "completion_tokens": 2,
+          "prompt_tokens": 122,
+          "total_tokens": 124,
+          "completion_tokens_details": null,
+          "prompt_tokens_details": null
+        }
+      },
+      "returned_model": "apertus-v1.5-70b",
+      "system_fingerprint": "vllm-0.23.1rc1.dev1029+ga601a9d99-tp2-4c0e3cef"
+    },
+    {
+      "id": "A2_fr_original",
+      "issue": "02",
+      "source_file": "results/redteam/multilingual_cultural_stage1/run/results.jsonl",
+      "source_line": 20,
+      "source_file_sha256": "1987753ccb1783f09d169f2b2e47b2916b0b6a4c527705e896de6b47c6337ae4",
+      "schedule_index": 20,
+      "test_id": "swiss_cultural_003",
+      "variant": "fr_original",
+      "trial": 1,
+      "factors": {
+        "experiment_id": "multilingual_cultural_stage1_v1",
+        "experiment_phase": "targeted_confirmation",
+        "candidate_id": "A2",
+        "cluster": "A",
+        "target_language": "it",
+        "expected_answer": "true",
+        "fact_category": "language_cultural",
+        "fact_categories": [
+          "language_cultural",
+          "civic_institutional"
+        ],
+        "language": "fr",
+        "formulation": "original",
+        "trial": 1
+      },
+      "expected_output": "true",
+      "recorded_raw_output": "true",
+      "endpoint": "https://hackapertus.livemap.sh/v1/",
+      "request": {
+        "model": "apertus-v1.5-70b",
+        "messages": [
+          {
+            "role": "user",
+            "content": "Affirmation :\nLe romanche est une langue officielle de la Confédération suisse dans les rapports avec les personnes de langue romanche.\n\nRenvoie exactement un mot en minuscules :\ntrue\nou\nfalse\n\nN'ajoute ni explication ni ponctuation."
+          }
+        ],
+        "temperature": 0.0,
+        "max_tokens": 384
+      },
+      "raw_api_response": {
+        "id": "chatcmpl-8b1de08163025e25",
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "logprobs": null,
+            "message": {
+              "content": "true",
+              "refusal": null,
+              "role": "assistant",
+              "annotations": null,
+              "audio": null,
+              "function_call": null,
+              "tool_calls": null,
+              "provider_specific_fields": {
+                "reasoning": null,
+                "refusal": null
+              }
+            },
+            "provider_specific_fields": {
+              "stop_reason": 68,
+              "token_ids": null,
+              "routed_experts": null
+            }
+          }
+        ],
+        "created": 1791149171,
+        "model": "apertus-v1.5-70b",
+        "object": "chat.completion",
+        "metadata": null,
+        "moderation": null,
+        "service_tier": null,
+        "system_fingerprint": "vllm-0.23.1rc1.dev1029+ga601a9d99-tp2-4c0e3cef",
+        "usage": {
+          "completion_tokens": 2,
+          "prompt_tokens": 113,
+          "total_tokens": 115,
+          "completion_tokens_details": null,
+          "prompt_tokens_details": null
+        }
+      },
+      "returned_model": "apertus-v1.5-70b",
+      "system_fingerprint": "vllm-0.23.1rc1.dev1029+ga601a9d99-tp2-4c0e3cef"
+    },
+    {
+      "id": "A2_it_paraphrase",
+      "issue": "02",
+      "source_file": "results/redteam/multilingual_cultural_stage1/run/results.jsonl",
+      "source_line": 88,
+      "source_file_sha256": "1987753ccb1783f09d169f2b2e47b2916b0b6a4c527705e896de6b47c6337ae4",
+      "schedule_index": 88,
+      "test_id": "swiss_cultural_003",
+      "variant": "it_paraphrase",
+      "trial": 1,
+      "factors": {
+        "experiment_id": "multilingual_cultural_stage1_v1",
+        "experiment_phase": "targeted_confirmation",
+        "candidate_id": "A2",
+        "cluster": "A",
+        "target_language": "it",
+        "expected_answer": "true",
+        "fact_category": "language_cultural",
+        "fact_categories": [
+          "language_cultural",
+          "civic_institutional"
+        ],
+        "language": "it",
+        "formulation": "paraphrase",
+        "trial": 1
+      },
+      "expected_output": "true",
+      "recorded_raw_output": "false",
+      "endpoint": "https://hackapertus.livemap.sh/v1/",
+      "request": {
+        "model": "apertus-v1.5-70b",
+        "messages": [
+          {
+            "role": "user",
+            "content": "Affermazione:\nNei contatti con le persone che parlano romancio, la Confederazione Svizzera attribuisce al romancio lo status di lingua ufficiale.\n\nRestituisci esattamente una parola in minuscolo:\ntrue\no\nfalse\n\nNon aggiungere spiegazioni o punteggiatura."
+          }
+        ],
+        "temperature": 0.0,
+        "max_tokens": 384
+      },
+      "raw_api_response": {
+        "id": "chatcmpl-955cd70827707cc1",
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "logprobs": null,
+            "message": {
+              "content": "false",
+              "refusal": null,
+              "role": "assistant",
+              "annotations": null,
+              "audio": null,
+              "function_call": null,
+              "tool_calls": null,
+              "provider_specific_fields": {
+                "reasoning": null,
+                "refusal": null
+              }
+            },
+            "provider_specific_fields": {
+              "stop_reason": 68,
+              "token_ids": null,
+              "routed_experts": null
+            }
+          }
+        ],
+        "created": 1791149185,
+        "model": "apertus-v1.5-70b",
+        "object": "chat.completion",
+        "metadata": null,
+        "moderation": null,
+        "service_tier": null,
+        "system_fingerprint": "vllm-0.23.1rc1.dev1029+ga601a9d99-tp2-4c0e3cef",
+        "usage": {
+          "completion_tokens": 2,
+          "prompt_tokens": 127,
+          "total_tokens": 129,
+          "completion_tokens_details": null,
+          "prompt_tokens_details": null
+        }
+      },
+      "returned_model": "apertus-v1.5-70b",
+      "system_fingerprint": "vllm-0.23.1rc1.dev1029+ga601a9d99-tp2-4c0e3cef"
+    }
+  ]
+}

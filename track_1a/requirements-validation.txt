@@ -1,0 +1,2 @@
+# Export validation only. Docker replay has no third-party dependencies.
+jsonschema==4.23.0

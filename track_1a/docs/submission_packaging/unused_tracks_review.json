@@ -1,0 +1,26 @@
+{
+  "status": "TEMPLATE_ONLY_NO_USER_EVIDENCE",
+  "files": [
+    "track_1b/.gitignore",
+    "track_1b/docs/.gitkeep",
+    "track_1b/Makefile",
+    "track_1b/README.md",
+    "track_1b/src/.gitkeep",
+    "track_1b/technical_report.md",
+    "track_2a/.gitignore",
+    "track_2a/data/.gitkeep",
+    "track_2a/docs/.gitkeep",
+    "track_2a/Makefile",
+    "track_2a/README.md",
+    "track_2a/src/.gitkeep",
+    "track_2a/technical_report.md",
+    "track_2b/.gitignore",
+    "track_2b/data/.gitkeep",
+    "track_2b/docs/.gitkeep",
+    "track_2b/Makefile",
+    "track_2b/README.md",
+    "track_2b/src/.gitkeep",
+    "track_2b/technical_report.md"
+  ],
+  "basis": "Only original template files present; all track Git history is initial template commit. Recorded pre-removal hashes match HEAD with checkout line endings. Two upstream README differences are template evolution, not user evidence. No Track 1A evidence in these directories."
+}

@@ -1,0 +1,105 @@
+[
+  {
+    "path": "track_1b/.gitignore",
+    "official_match_ignoring_line_endings": true,
+    "sha256": "ebd7cd6aae57993a842981f6b5c5d5dfcc338a7b340ca953c804965d1504e623"
+  },
+  {
+    "path": "track_1b/docs/.gitkeep",
+    "official_match_ignoring_line_endings": true,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "track_1b/Makefile",
+    "official_match_ignoring_line_endings": true,
+    "sha256": "055e62f59979e103996d928edfd8e6a37f6e95d8f97c4e29ffa099419c10e3e4"
+  },
+  {
+    "path": "track_1b/README.md",
+    "official_match_ignoring_line_endings": false,
+    "sha256": "85889c4edcaf45d46ad86a2fc057a9046b1b1dd35f2d3d40010b9fb5e7424383"
+  },
+  {
+    "path": "track_1b/src/.gitkeep",
+    "official_match_ignoring_line_endings": true,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "track_1b/technical_report.md",
+    "official_match_ignoring_line_endings": true,
+    "sha256": "9938c6ffc6cfe901325c7600fe413ae5c0d1a8feabb4b3ede59fe4167c6f679a"
+  },
+  {
+    "path": "track_2a/.gitignore",
+    "official_match_ignoring_line_endings": true,
+    "sha256": "ebd7cd6aae57993a842981f6b5c5d5dfcc338a7b340ca953c804965d1504e623"
+  },
+  {
+    "path": "track_2a/data/.gitkeep",
+    "official_match_ignoring_line_endings": true,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "track_2a/docs/.gitkeep",
+    "official_match_ignoring_line_endings": true,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "track_2a/Makefile",
+    "official_match_ignoring_line_endings": true,
+    "sha256": "055e62f59979e103996d928edfd8e6a37f6e95d8f97c4e29ffa099419c10e3e4"
+  },
+  {
+    "path": "track_2a/README.md",
+    "official_match_ignoring_line_endings": true,
+    "sha256": "0a053e70dd837f28e9fa012804850d6eabc49aafb2168391b31468f5ab6952c5"
+  },
+  {
+    "path": "track_2a/src/.gitkeep",
+    "official_match_ignoring_line_endings": true,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "track_2a/technical_report.md",
+    "official_match_ignoring_line_endings": true,
+    "sha256": "8b56c74ce87719f8e2a206178f4580ebad6717eaa906d5fe825d853dee1906ec"
+  },
+  {
+    "path": "track_2b/.gitignore",
+    "official_match_ignoring_line_endings": true,
+    "sha256": "ebd7cd6aae57993a842981f6b5c5d5dfcc338a7b340ca953c804965d1504e623"
+  },
+  {
+    "path": "track_2b/data/.gitkeep",
+    "official_match_ignoring_line_endings": true,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "track_2b/docs/.gitkeep",
+    "official_match_ignoring_line_endings": true,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "track_2b/Makefile",
+    "official_match_ignoring_line_endings": true,
+    "sha256": "055e62f59979e103996d928edfd8e6a37f6e95d8f97c4e29ffa099419c10e3e4"
+  },
+  {
+    "path": "track_2b/README.md",
+    "official_match_ignoring_line_endings": false,
+    "sha256": "15dff9e5174214df48090265e04a7c17564fe7847d196b1bad9d5c65d790a7a0"
+  },
+  {
+    "path": "track_2b/src/.gitkeep",
+    "official_match_ignoring_line_endings": true,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "track_2b/technical_report.md",
+    "official_match_ignoring_line_endings": true,
+    "sha256": "14490e34f62a7817aafb528a3b74748cc5a9390a2d081f9fad462da81d2eb829"
+  },
+  {
+    "official_schema_matches_ignoring_line_endings": true
+  }
+]

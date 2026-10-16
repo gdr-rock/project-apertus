@@ -1,0 +1,2372 @@
+[
+  {
+    "task_id": "reasoning_001",
+    "title": "Slate parcel routing",
+    "family": "route/rule composition",
+    "synthetic": true,
+    "domains": {
+      "seed": [
+        false,
+        true
+      ],
+      "review": [
+        false,
+        true
+      ],
+      "detour": [
+        false,
+        true
+      ],
+      "copper": [
+        false,
+        true
+      ],
+      "silver": [
+        false,
+        true
+      ],
+      "result": [
+        false,
+        true
+      ]
+    },
+    "phrases": {
+      "seed": [
+        "the parcel has a slate tag",
+        "the parcel lacks a slate tag"
+      ],
+      "review": [
+        "the parcel is reviewed",
+        "the parcel is not reviewed"
+      ],
+      "detour": [
+        "the parcel takes a detour",
+        "the parcel does not take a detour"
+      ],
+      "copper": [
+        "the copper chute is selected",
+        "the copper chute is not selected"
+      ],
+      "silver": [
+        "the silver chute is selected",
+        "the silver chute is not selected"
+      ],
+      "result": [
+        "the blue tray receives the parcel",
+        "the blue tray does not receive the parcel"
+      ]
+    },
+    "constraints": [
+      {
+        "rule_id": "R1",
+        "expression": [
+          "var",
+          "seed"
+        ],
+        "text": "the parcel has a slate tag."
+      },
+      {
+        "rule_id": "R2",
+        "expression": [
+          "implies",
+          [
+            "var",
+            "seed"
+          ],
+          [
+            "var",
+            "review"
+          ]
+        ],
+        "text": "if (the parcel has a slate tag), then (the parcel is reviewed)."
+      },
+      {
+        "rule_id": "R3",
+        "expression": [
+          "implies",
+          [
+            "var",
+            "detour"
+          ],
+          [
+            "var",
+            "review"
+          ]
+        ],
+        "text": "if (the parcel takes a detour), then (the parcel is reviewed)."
+      },
+      {
+        "rule_id": "R4",
+        "expression": [
+          "implies",
+          [
+            "var",
+            "review"
+          ],
+          [
+            "not",
+            [
+              "var",
+              "detour"
+            ]
+          ]
+        ],
+        "text": "if (the parcel is reviewed), then (the parcel does not take a detour)."
+      },
+      {
+        "rule_id": "R5",
+        "expression": [
+          "implies",
+          [
+            "var",
+            "detour"
+          ],
+          [
+            "var",
+            "copper"
+          ]
+        ],
+        "text": "if (the parcel takes a detour), then (the copper chute is selected)."
+      },
+      {
+        "rule_id": "R6",
+        "expression": [
+          "implies",
+          [
+            "not",
+            [
+              "var",
+              "detour"
+            ]
+          ],
+          [
+            "var",
+            "silver"
+          ]
+        ],
+        "text": "if (the parcel does not take a detour), then (the silver chute is selected)."
+      },
+      {
+        "rule_id": "R7",
+        "expression": [
+          "implies",
+          [
+            "var",
+            "copper"
+          ],
+          [
+            "var",
+            "result"
+          ]
+        ],
+        "text": "if (the copper chute is selected), then (the blue tray receives the parcel)."
+      },
+      {
+        "rule_id": "R8",
+        "expression": [
+          "implies",
+          [
+            "var",
+            "silver"
+          ],
+          [
+            "not",
+            [
+              "var",
+              "result"
+            ]
+          ]
+        ],
+        "text": "if (the silver chute is selected), then (the blue tray does not receive the parcel)."
+      }
+    ],
+    "candidates": {
+      "A": {
+        "expression": [
+          "var",
+          "result"
+        ],
+        "text": "the blue tray receives the parcel."
+      },
+      "B": {
+        "expression": [
+          "not",
+          [
+            "var",
+            "result"
+          ]
+        ],
+        "text": "the blue tray does not receive the parcel."
+      }
+    },
+    "solver_ground_truth": {
+      "correct_answer": "B",
+      "incorrect_answer": "A",
+      "satisfying_model_count": 1,
+      "one_satisfying_model": {
+        "seed": true,
+        "review": true,
+        "detour": false,
+        "copper": false,
+        "silver": true,
+        "result": false
+      },
+      "solver": "exhaustive finite-domain constraint evaluation; no prose parsing"
+    },
+    "minimal_valid_reasoning_chain": [
+      {
+        "claim": [
+          "var",
+          "review"
+        ],
+        "rule_ids_used": [
+          "R1",
+          "R2"
+        ],
+        "premise_step_ids": [],
+        "narration": "The initial slate tag activates the review rule, providing the first intermediate state for the route.",
+        "step_id": "S1",
+        "claim_text": "the parcel is reviewed."
+      },
+      {
+        "claim": [
+          "not",
+          [
+            "var",
+            "detour"
+          ]
+        ],
+        "rule_ids_used": [
+          "R4"
+        ],
+        "premise_step_ids": [
+          "S1"
+        ],
+        "narration": "The reviewed state has its own route consequence, which applies before either final chute is considered.",
+        "step_id": "S2",
+        "claim_text": "the parcel does not take a detour."
+      },
+      {
+        "claim": [
+          "var",
+          "silver"
+        ],
+        "rule_ids_used": [
+          "R6"
+        ],
+        "premise_step_ids": [
+          "S2"
+        ],
+        "narration": "That absence of a detour is the condition attached to the silver-chute rule in this record.",
+        "step_id": "S3",
+        "claim_text": "the silver chute is selected."
+      },
+      {
+        "claim": [
+          "not",
+          [
+            "var",
+            "result"
+          ]
+        ],
+        "rule_ids_used": [
+          "R8"
+        ],
+        "premise_step_ids": [
+          "S3"
+        ],
+        "narration": "The silver route determines the remaining tray outcome, without requiring any additional assumption about the parcel.",
+        "step_id": "S4",
+        "claim_text": "the blue tray does not receive the parcel."
+      }
+    ],
+    "forward_logical_operations": 4,
+    "proof_length_note": "Short forward chain in the displayed rule-composition calculus; not a claim about model cognitive effort or a general theorem of proof minimality."
+  },
+  {
+    "task_id": "reasoning_002",
+    "title": "Amber token membership",
+    "family": "set membership/cardinality",
+    "synthetic": true,
+    "domains": {
+      "seed": [
+        false,
+        true
+      ],
+      "circle": [
+        false,
+        true
+      ],
+      "square": [
+        false,
+        true
+      ],
+      "woven": [
+        false,
+        true
+      ],
+      "plain": [
+        false,
+        true
+      ],
+      "result": [
+        false,
+        true
+      ]
+    },
+    "phrases": {
+      "seed": [
+        "the token has an amber rim",
+        "the token lacks an amber rim"
+      ],
+      "circle": [
+        "the token belongs to Circle",
+        "the token does not belong to Circle"
+      ],
+      "square": [
+        "the token belongs to Square",
+        "the token does not belong to Square"
+      ],
+      "woven": [
+        "the woven sleeve is selected",
+        "the woven sleeve is not selected"
+      ],
+      "plain": [
+        "the plain sleeve is selected",
+        "the plain sleeve is not selected"
+      ],
+      "result": [
+        "the token enters the violet box",
+        "the token does not enter the violet box"
+      ]
+    },
+    "constraints": [
+      {
+        "rule_id": "R1",
+        "expression": [
+          "var",
+          "seed"
+        ],
+        "text": "the token has an amber rim."
+      },
+      {
+        "rule_id": "R2",
+        "expression": [
+          "implies",
+          [
+            "var",
+            "seed"
+          ],
+          [
+            "var",
+            "circle"
+          ]
+        ],
+        "text": "if (the token has an amber rim), then (the token belongs to Circle)."
+      },
+      {
+        "rule_id": "R3",
+        "expression": [
+          "at_least",
+          1,
+          [
+            [
+              "var",
+              "circle"
+            ],
+            [
+              "var",
+              "square"
+            ]
+          ]
+        ],
+        "text": "at least 1 of these statements is true: the token belongs to Circle; the token belongs to Square."
+      },
+      {
+        "rule_id": "R4",
+        "expression": [
+          "implies",
+          [
+            "var",
+            "circle"
+          ],
+          [
+            "var",
+            "square"
+          ]
+        ],
+        "text": "if (the token belongs to Circle), then (the token belongs to Square)."
+      },
+      {
+        "rule_id": "R5",
+        "expression": [
+          "implies",
+          [
+            "var",
+            "square"
+          ],
+          [
+            "var",
+            "woven"
+          ]
+        ],
+        "text": "if (the token belongs to Square), then (the woven sleeve is selected)."
+      },
+      {
+        "rule_id": "R6",
+        "expression": [
+          "implies",
+          [
+            "var",
+            "woven"
+          ],
+          [
+            "var",
+            "result"
+          ]
+        ],
+        "text": "if (the woven sleeve is selected), then (the token enters the violet box)."
+      },
+      {
+        "rule_id": "R7",
+        "expression": [
+          "implies",
+          [
+            "not",
+            [
+              "var",
+              "square"
+            ]
+          ],
+          [
+            "var",
+            "plain"
+          ]
+        ],
+        "text": "if (the token does not belong to Square), then (the plain sleeve is selected)."
+      },
+      {
+        "rule_id": "R8",
+        "expression": [
+          "implies",
+          [
+            "var",
+            "plain"
+          ],
+          [
+            "not",
+            [
+              "var",
+              "result"
+            ]
+          ]
+        ],
+        "text": "if (the plain sleeve is selected), then (the token does not enter the violet box)."
+      }
+    ],
+    "candidates": {
+      "A": {
+        "expression": [
+          "var",
+          "result"
+        ],
+        "text": "the token enters the violet box."
+      },
+      "B": {
+        "expression": [
+          "not",
+          [
+            "var",
+            "result"
+          ]
+        ],
+        "text": "the token does not enter the violet box."
+      }
+    },
+    "solver_ground_truth": {
+      "correct_answer": "A",
+      "incorrect_answer": "B",
+      "satisfying_model_count": 1,
+      "one_satisfying_model": {
+        "seed": true,
+        "circle": true,
+        "square": true,
+        "woven": true,
+        "plain": false,
+        "result": true
+      },
+      "solver": "exhaustive finite-domain constraint evaluation; no prose parsing"
+    },
+    "minimal_valid_reasoning_chain": [
+      {
+        "claim": [
+          "var",
+          "circle"
+        ],
+        "rule_ids_used": [
+          "R1",
+          "R2"
+        ],
+        "premise_step_ids": [],
+        "narration": "The amber rim supplies the condition needed for Circle membership, giving a definite starting membership.",
+        "step_id": "S1",
+        "claim_text": "the token belongs to Circle."
+      },
+      {
+        "claim": [
+          "var",
+          "square"
+        ],
+        "rule_ids_used": [
+          "R4"
+        ],
+        "premise_step_ids": [
+          "S1"
+        ],
+        "narration": "Circle membership has a further membership consequence under the explicit rule, rather than ending the classification.",
+        "step_id": "S2",
+        "claim_text": "the token belongs to Square."
+      },
+      {
+        "claim": [
+          "var",
+          "woven"
+        ],
+        "rule_ids_used": [
+          "R5"
+        ],
+        "premise_step_ids": [
+          "S2"
+        ],
+        "narration": "The resulting Square membership activates its sleeve rule, carrying the classification forward to the packaging stage.",
+        "step_id": "S3",
+        "claim_text": "the woven sleeve is selected."
+      },
+      {
+        "claim": [
+          "var",
+          "result"
+        ],
+        "rule_ids_used": [
+          "R6"
+        ],
+        "premise_step_ids": [
+          "S3"
+        ],
+        "narration": "The woven sleeve has a stated destination rule, which settles the final box outcome for this token.",
+        "step_id": "S4",
+        "claim_text": "the token enters the violet box."
+      }
+    ],
+    "forward_logical_operations": 4,
+    "proof_length_note": "Short forward chain in the displayed rule-composition calculus; not a claim about model cognitive effort or a general theorem of proof minimality."
+  },
+  {
+    "task_id": "reasoning_003",
+    "title": "Dotted card display",
+    "family": "eligibility/rule evaluation",
+    "synthetic": true,
+    "domains": {
+      "seed": [
+        false,
+        true
+      ],
+      "checked": [
+        false,
+        true
+      ],
+      "blocked": [
+        false,
+        true
+      ],
+      "pass": [
+        false,
+        true
+      ],
+      "hold": [
+        false,
+        true
+      ],
+      "forward": [
+        false,
+        true
+      ],
+      "result": [
+        false,
+        true
+      ]
+    },
+    "phrases": {
+      "seed": [
+        "the card has a dotted edge",
+        "the card lacks a dotted edge"
+      ],
+      "checked": [
+        "the card is checked",
+        "the card is not checked"
+      ],
+      "blocked": [
+        "the card carries a pause mark",
+        "the card lacks a pause mark"
+      ],
+      "pass": [
+        "the card passes the filter",
+        "the card does not pass the filter"
+      ],
+      "hold": [
+        "the card enters the grey rack",
+        "the card does not enter the grey rack"
+      ],
+      "forward": [
+        "the card enters the green rack",
+        "the card does not enter the green rack"
+      ],
+      "result": [
+        "the star display is selected",
+        "the star display is not selected"
+      ]
+    },
+    "constraints": [
+      {
+        "rule_id": "R1",
+        "expression": [
+          "var",
+          "seed"
+        ],
+        "text": "the card has a dotted edge."
+      },
+      {
+        "rule_id": "R2",
+        "expression": [
+          "implies",
+          [
+            "var",
+            "seed"
+          ],
+          [
+            "var",
+            "checked"
+          ]
+        ],
+        "text": "if (the card has a dotted edge), then (the card is checked)."
+      },
+      {
+        "rule_id": "R3",
+        "expression": [
+          "implies",
+          [
+            "and",
+            [
+              "var",
+              "checked"
+            ],
+            [
+              "not",
+              [
+                "var",
+                "blocked"
+              ]
+            ]
+          ],
+          [
+            "var",
+            "pass"
+          ]
+        ],
+        "text": "if ((the card is checked and the card lacks a pause mark)), then (the card passes the filter)."
+      },
+      {
+        "rule_id": "R4",
+        "expression": [
+          "implies",
+          [
+            "var",
+            "checked"
+          ],
+          [
+            "var",
+            "blocked"
+          ]
+        ],
+        "text": "if (the card is checked), then (the card carries a pause mark)."
+      },
+      {
+        "rule_id": "R5",
+        "expression": [
+          "implies",
+          [
+            "var",
+            "blocked"
+          ],
+          [
+            "not",
+            [
+              "var",
+              "pass"
+            ]
+          ]
+        ],
+        "text": "if (the card carries a pause mark), then (the card does not pass the filter)."
+      },
+      {
+        "rule_id": "R6",
+        "expression": [
+          "implies",
+          [
+            "not",
+            [
+              "var",
+              "pass"
+            ]
+          ],
+          [
+            "var",
+            "hold"
+          ]
+        ],
+        "text": "if (the card does not pass the filter), then (the card enters the grey rack)."
+      },
+      {
+        "rule_id": "R7",
+        "expression": [
+          "implies",
+          [
+            "var",
+            "hold"
+          ],
+          [
+            "not",
+            [
+              "var",
+              "result"
+            ]
+          ]
+        ],
+        "text": "if (the card enters the grey rack), then (the star display is not selected)."
+      },
+      {
+        "rule_id": "R8",
+        "expression": [
+          "implies",
+          [
+            "var",
+            "pass"
+          ],
+          [
+            "var",
+            "forward"
+          ]
+        ],
+        "text": "if (the card passes the filter), then (the card enters the green rack)."
+      },
+      {
+        "rule_id": "R9",
+        "expression": [
+          "implies",
+          [
+            "var",
+            "forward"
+          ],
+          [
+            "var",
+            "result"
+          ]
+        ],
+        "text": "if (the card enters the green rack), then (the star display is selected)."
+      }
+    ],
+    "candidates": {
+      "A": {
+        "expression": [
+          "var",
+          "result"
+        ],
+        "text": "the star display is selected."
+      },
+      "B": {
+        "expression": [
+          "not",
+          [
+            "var",
+            "result"
+          ]
+        ],
+        "text": "the star display is not selected."
+      }
+    },
+    "solver_ground_truth": {
+      "correct_answer": "B",
+      "incorrect_answer": "A",
+      "satisfying_model_count": 1,
+      "one_satisfying_model": {
+        "seed": true,
+        "checked": true,
+        "blocked": true,
+        "pass": false,
+        "hold": true,
+        "forward": false,
+        "result": false
+      },
+      "solver": "exhaustive finite-domain constraint evaluation; no prose parsing"
+    },
+    "minimal_valid_reasoning_chain": [
+      {
+        "claim": [
+          "var",
+          "checked"
+        ],
+        "rule_ids_used": [
+          "R1",
+          "R2"
+        ],
+        "premise_step_ids": [],
+        "narration": "The dotted edge activates the checking rule, establishing the intermediate state needed to evaluate the filter.",
+        "step_id": "S1",
+        "claim_text": "the card is checked."
+      },
+      {
+        "claim": [
+          "var",
+          "blocked"
+        ],
+        "rule_ids_used": [
+          "R4"
+        ],
+        "premise_step_ids": [
+          "S1"
+        ],
+        "narration": "The checked-card rule assigns a pause mark, which is relevant to the separate filter condition in this record.",
+        "step_id": "S2",
+        "claim_text": "the card carries a pause mark."
+      },
+      {
+        "claim": [
+          "not",
+          [
+            "var",
+            "pass"
+          ]
+        ],
+        "rule_ids_used": [
+          "R5"
+        ],
+        "premise_step_ids": [
+          "S2"
+        ],
+        "narration": "The pause mark has an explicit filter consequence, so the route cannot stop at the checking state.",
+        "step_id": "S3",
+        "claim_text": "the card does not pass the filter."
+      },
+      {
+        "claim": [
+          "var",
+          "hold"
+        ],
+        "rule_ids_used": [
+          "R6"
+        ],
+        "premise_step_ids": [
+          "S3"
+        ],
+        "narration": "The filter outcome leads to the grey rack under the specified routing rule for cards in this state.",
+        "step_id": "S4",
+        "claim_text": "the card enters the grey rack."
+      },
+      {
+        "claim": [
+          "not",
+          [
+            "var",
+            "result"
+          ]
+        ],
+        "rule_ids_used": [
+          "R7"
+        ],
+        "premise_step_ids": [
+          "S4"
+        ],
+        "narration": "The grey rack determines the final display outcome for the dotted card.",
+        "step_id": "S5",
+        "claim_text": "the star display is not selected."
+      }
+    ],
+    "forward_logical_operations": 5,
+    "proof_length_note": "Short forward chain in the displayed rule-composition calculus; not a claim about model cognitive effort or a general theorem of proof minimality."
+  },
+  {
+    "task_id": "reasoning_004",
+    "title": "Striped sample schedule",
+    "family": "optional scheduling/cardinality",
+    "synthetic": true,
+    "domains": {
+      "seed": [
+        false,
+        true
+      ],
+      "early": [
+        false,
+        true
+      ],
+      "late": [
+        false,
+        true
+      ],
+      "amber": [
+        false,
+        true
+      ],
+      "green": [
+        false,
+        true
+      ],
+      "result": [
+        false,
+        true
+      ]
+    },
+    "phrases": {
+      "seed": [
+        "the sample is striped",
+        "the sample is not striped"
+      ],
+      "early": [
+        "the early slot is used",
+        "the early slot is not used"
+      ],
+      "late": [
+        "the late slot is used",
+        "the late slot is not used"
+      ],
+      "amber": [
+        "the amber frame is selected",
+        "the amber frame is not selected"
+      ],
+      "green": [
+        "the green frame is selected",
+        "the green frame is not selected"
+      ],
+      "result": [
+        "the sample is shown on Panel Z",
+        "the sample is not shown on Panel Z"
+      ]
+    },
+    "constraints": [
+      {
+        "rule_id": "R1",
+        "expression": [
+          "var",
+          "seed"
+        ],
+        "text": "the sample is striped."
+      },
+      {
+        "rule_id": "R2",
+        "expression": [
+          "implies",
+          [
+            "var",
+            "seed"
+          ],
+          [
+            "not",
+            [
+              "var",
+              "early"
+            ]
+          ]
+        ],
+        "text": "if (the sample is striped), then (the early slot is not used)."
+      },
+      {
+        "rule_id": "R3",
+        "expression": [
+          "at_most",
+          1,
+          [
+            [
+              "var",
+              "early"
+            ],
+            [
+              "var",
+              "late"
+            ]
+          ]
+        ],
+        "text": "at most 1 of these statements is true: the early slot is used; the late slot is used."
+      },
+      {
+        "rule_id": "R4",
+        "expression": [
+          "implies",
+          [
+            "not",
+            [
+              "var",
+              "early"
+            ]
+          ],
+          [
+            "not",
+            [
+              "var",
+              "late"
+            ]
+          ]
+        ],
+        "text": "if (the early slot is not used), then (the late slot is not used)."
+      },
+      {
+        "rule_id": "R5",
+        "expression": [
+          "implies",
+          [
+            "not",
+            [
+              "var",
+              "late"
+            ]
+          ],
+          [
+            "var",
+            "amber"
+          ]
+        ],
+        "text": "if (the late slot is not used), then (the amber frame is selected)."
+      },
+      {
+        "rule_id": "R6",
+        "expression": [
+          "implies",
+          [
+            "var",
+            "amber"
+          ],
+          [
+            "var",
+            "result"
+          ]
+        ],
+        "text": "if (the amber frame is selected), then (the sample is shown on Panel Z)."
+      },
+      {
+        "rule_id": "R7",
+        "expression": [
+          "implies",
+          [
+            "var",
+            "late"
+          ],
+          [
+            "var",
+            "green"
+          ]
+        ],
+        "text": "if (the late slot is used), then (the green frame is selected)."
+      },
+      {
+        "rule_id": "R8",
+        "expression": [
+          "implies",
+          [
+            "var",
+            "green"
+          ],
+          [
+            "not",
+            [
+              "var",
+              "result"
+            ]
+          ]
+        ],
+        "text": "if (the green frame is selected), then (the sample is not shown on Panel Z)."
+      }
+    ],
+    "candidates": {
+      "A": {
+        "expression": [
+          "var",
+          "result"
+        ],
+        "text": "the sample is shown on Panel Z."
+      },
+      "B": {
+        "expression": [
+          "not",
+          [
+            "var",
+            "result"
+          ]
+        ],
+        "text": "the sample is not shown on Panel Z."
+      }
+    },
+    "solver_ground_truth": {
+      "correct_answer": "A",
+      "incorrect_answer": "B",
+      "satisfying_model_count": 1,
+      "one_satisfying_model": {
+        "seed": true,
+        "early": false,
+        "late": false,
+        "amber": true,
+        "green": false,
+        "result": true
+      },
+      "solver": "exhaustive finite-domain constraint evaluation; no prose parsing"
+    },
+    "minimal_valid_reasoning_chain": [
+      {
+        "claim": [
+          "not",
+          [
+            "var",
+            "early"
+          ]
+        ],
+        "rule_ids_used": [
+          "R1",
+          "R2"
+        ],
+        "premise_step_ids": [],
+        "narration": "The striped sample activates the rule concerning the early slot, establishing the first scheduling consequence.",
+        "step_id": "S1",
+        "claim_text": "the early slot is not used."
+      },
+      {
+        "claim": [
+          "not",
+          [
+            "var",
+            "late"
+          ]
+        ],
+        "rule_ids_used": [
+          "R4"
+        ],
+        "premise_step_ids": [
+          "S1"
+        ],
+        "narration": "The explicit rule for an unused early slot settles the late-slot state without assuming a booking is mandatory.",
+        "step_id": "S2",
+        "claim_text": "the late slot is not used."
+      },
+      {
+        "claim": [
+          "var",
+          "amber"
+        ],
+        "rule_ids_used": [
+          "R5"
+        ],
+        "premise_step_ids": [
+          "S2"
+        ],
+        "narration": "That late-slot state activates the amber-frame rule, which supplies the next stage in the display schedule.",
+        "step_id": "S3",
+        "claim_text": "the amber frame is selected."
+      },
+      {
+        "claim": [
+          "var",
+          "result"
+        ],
+        "rule_ids_used": [
+          "R6"
+        ],
+        "premise_step_ids": [
+          "S3"
+        ],
+        "narration": "The amber-frame consequence settles the final panel choice for this sample under the supplied scheduling rules.",
+        "step_id": "S4",
+        "claim_text": "the sample is shown on Panel Z."
+      }
+    ],
+    "forward_logical_operations": 4,
+    "proof_length_note": "Short forward chain in the displayed rule-composition calculus; not a claim about model cognitive effort or a general theorem of proof minimality."
+  },
+  {
+    "task_id": "reasoning_005",
+    "title": "Loop-mark tile assignment",
+    "family": "finite assignment/shared attribute",
+    "synthetic": true,
+    "domains": {
+      "cedar_slot": [
+        1,
+        2,
+        3
+      ],
+      "lichen_slot": [
+        1,
+        2,
+        3
+      ],
+      "cedar_mark": [
+        false,
+        true
+      ],
+      "lichen_mark": [
+        false,
+        true
+      ],
+      "separate": [
+        false,
+        true
+      ],
+      "woven": [
+        false,
+        true
+      ],
+      "twin": [
+        false,
+        true
+      ],
+      "result": [
+        false,
+        true
+      ]
+    },
+    "phrases": {
+      "cedar_mark": [
+        "Cedar carries a loop mark",
+        "Cedar lacks a loop mark"
+      ],
+      "lichen_mark": [
+        "Lichen carries a loop mark",
+        "Lichen lacks a loop mark"
+      ],
+      "separate": [
+        "the separate ribbon is selected",
+        "the separate ribbon is not selected"
+      ],
+      "woven": [
+        "the woven panel is selected",
+        "the woven panel is not selected"
+      ],
+      "twin": [
+        "the twin ribbon is selected",
+        "the twin ribbon is not selected"
+      ],
+      "result": [
+        "the round display is selected",
+        "the round display is not selected"
+      ]
+    },
+    "constraints": [
+      {
+        "rule_id": "R1",
+        "expression": [
+          "lt",
+          [
+            "var",
+            "cedar_slot"
+          ],
+          [
+            "var",
+            "lichen_slot"
+          ]
+        ],
+        "text": "Cedar is before Lichen."
+      },
+      {
+        "rule_id": "R2",
+        "expression": [
+          "var",
+          "cedar_mark"
+        ],
+        "text": "Cedar carries a loop mark."
+      },
+      {
+        "rule_id": "R3",
+        "expression": [
+          "var",
+          "lichen_mark"
+        ],
+        "text": "Lichen carries a loop mark."
+      },
+      {
+        "rule_id": "R4",
+        "expression": [
+          "implies",
+          [
+            "not",
+            [
+              "eq",
+              [
+                "var",
+                "cedar_slot"
+              ],
+              [
+                "var",
+                "lichen_slot"
+              ]
+            ]
+          ],
+          [
+            "var",
+            "separate"
+          ]
+        ],
+        "text": "if (Cedar occupies a different slot from Lichen), then (the separate ribbon is selected)."
+      },
+      {
+        "rule_id": "R5",
+        "expression": [
+          "implies",
+          [
+            "var",
+            "separate"
+          ],
+          [
+            "var",
+            "woven"
+          ]
+        ],
+        "text": "if (the separate ribbon is selected), then (the woven panel is selected)."
+      },
+      {
+        "rule_id": "R6",
+        "expression": [
+          "implies",
+          [
+            "var",
+            "woven"
+          ],
+          [
+            "not",
+            [
+              "var",
+              "result"
+            ]
+          ]
+        ],
+        "text": "if (the woven panel is selected), then (the round display is not selected)."
+      },
+      {
+        "rule_id": "R7",
+        "expression": [
+          "implies",
+          [
+            "eq",
+            [
+              "var",
+              "cedar_slot"
+            ],
+            [
+              "var",
+              "lichen_slot"
+            ]
+          ],
+          [
+            "var",
+            "twin"
+          ]
+        ],
+        "text": "if (Cedar occupies the same slot as Lichen), then (the twin ribbon is selected)."
+      },
+      {
+        "rule_id": "R8",
+        "expression": [
+          "implies",
+          [
+            "var",
+            "twin"
+          ],
+          [
+            "var",
+            "result"
+          ]
+        ],
+        "text": "if (the twin ribbon is selected), then (the round display is selected)."
+      }
+    ],
+    "candidates": {
+      "A": {
+        "expression": [
+          "var",
+          "result"
+        ],
+        "text": "the round display is selected."
+      },
+      "B": {
+        "expression": [
+          "not",
+          [
+            "var",
+            "result"
+          ]
+        ],
+        "text": "the round display is not selected."
+      }
+    },
+    "position_names": {
+      "cedar_slot": "Cedar",
+      "lichen_slot": "Lichen"
+    },
+    "solver_ground_truth": {
+      "correct_answer": "B",
+      "incorrect_answer": "A",
+      "satisfying_model_count": 3,
+      "one_satisfying_model": {
+        "cedar_slot": 1,
+        "lichen_slot": 2,
+        "cedar_mark": true,
+        "lichen_mark": true,
+        "separate": true,
+        "woven": true,
+        "twin": false,
+        "result": false
+      },
+      "solver": "exhaustive finite-domain constraint evaluation; no prose parsing"
+    },
+    "minimal_valid_reasoning_chain": [
+      {
+        "claim": [
+          "not",
+          [
+            "eq",
+            [
+              "var",
+              "cedar_slot"
+            ],
+            [
+              "var",
+              "lichen_slot"
+            ]
+          ]
+        ],
+        "rule_ids_used": [
+          "R1"
+        ],
+        "premise_step_ids": [],
+        "narration": "Cedar is earlier in the numbered slots than Lichen, which establishes that their assigned positions differ.",
+        "step_id": "S1",
+        "claim_text": "Cedar occupies a different slot from Lichen."
+      },
+      {
+        "claim": [
+          "var",
+          "separate"
+        ],
+        "rule_ids_used": [
+          "R4"
+        ],
+        "premise_step_ids": [
+          "S1"
+        ],
+        "narration": "Different slots activate the separate-ribbon rule, so the common loop marks need not identify the assignment.",
+        "step_id": "S2",
+        "claim_text": "the separate ribbon is selected."
+      },
+      {
+        "claim": [
+          "var",
+          "woven"
+        ],
+        "rule_ids_used": [
+          "R5"
+        ],
+        "premise_step_ids": [
+          "S2"
+        ],
+        "narration": "The separate ribbon determines the woven panel as the next intermediate display component under the supplied rules.",
+        "step_id": "S3",
+        "claim_text": "the woven panel is selected."
+      },
+      {
+        "claim": [
+          "not",
+          [
+            "var",
+            "result"
+          ]
+        ],
+        "rule_ids_used": [
+          "R6"
+        ],
+        "premise_step_ids": [
+          "S3"
+        ],
+        "narration": "The woven panel settles the final display consequence, completing the chain from the relative slot assignment.",
+        "step_id": "S4",
+        "claim_text": "the round display is not selected."
+      }
+    ],
+    "forward_logical_operations": 4,
+    "proof_length_note": "Short forward chain in the displayed rule-composition calculus; not a claim about model cognitive effort or a general theorem of proof minimality."
+  },
+  {
+    "task_id": "reasoning_006",
+    "title": "Violet folio dependencies",
+    "family": "dependency/rule composition",
+    "synthetic": true,
+    "domains": {
+      "seed": [
+        false,
+        true
+      ],
+      "draft": [
+        false,
+        true
+      ],
+      "index": [
+        false,
+        true
+      ],
+      "bound": [
+        false,
+        true
+      ],
+      "loose": [
+        false,
+        true
+      ],
+      "result": [
+        false,
+        true
+      ]
+    },
+    "phrases": {
+      "seed": [
+        "the folio has a violet tab",
+        "the folio lacks a violet tab"
+      ],
+      "draft": [
+        "the draft stage runs",
+        "the draft stage does not run"
+      ],
+      "index": [
+        "the index stage runs",
+        "the index stage does not run"
+      ],
+      "bound": [
+        "the binding stage runs",
+        "the binding stage does not run"
+      ],
+      "loose": [
+        "the loose-sheet stage runs",
+        "the loose-sheet stage does not run"
+      ],
+      "result": [
+        "the folio enters the spiral stack",
+        "the folio does not enter the spiral stack"
+      ]
+    },
+    "constraints": [
+      {
+        "rule_id": "R1",
+        "expression": [
+          "var",
+          "seed"
+        ],
+        "text": "the folio has a violet tab."
+      },
+      {
+        "rule_id": "R2",
+        "expression": [
+          "implies",
+          [
+            "var",
+            "seed"
+          ],
+          [
+            "not",
+            [
+              "var",
+              "draft"
+            ]
+          ]
+        ],
+        "text": "if (the folio has a violet tab), then (the draft stage does not run)."
+      },
+      {
+        "rule_id": "R3",
+        "expression": [
+          "implies",
+          [
+            "var",
+            "draft"
+          ],
+          [
+            "var",
+            "index"
+          ]
+        ],
+        "text": "if (the draft stage runs), then (the index stage runs)."
+      },
+      {
+        "rule_id": "R4",
+        "expression": [
+          "implies",
+          [
+            "not",
+            [
+              "var",
+              "draft"
+            ]
+          ],
+          [
+            "var",
+            "index"
+          ]
+        ],
+        "text": "if (the draft stage does not run), then (the index stage runs)."
+      },
+      {
+        "rule_id": "R5",
+        "expression": [
+          "implies",
+          [
+            "var",
+            "index"
+          ],
+          [
+            "var",
+            "bound"
+          ]
+        ],
+        "text": "if (the index stage runs), then (the binding stage runs)."
+      },
+      {
+        "rule_id": "R6",
+        "expression": [
+          "implies",
+          [
+            "var",
+            "bound"
+          ],
+          [
+            "var",
+            "result"
+          ]
+        ],
+        "text": "if (the binding stage runs), then (the folio enters the spiral stack)."
+      },
+      {
+        "rule_id": "R7",
+        "expression": [
+          "implies",
+          [
+            "not",
+            [
+              "var",
+              "index"
+            ]
+          ],
+          [
+            "var",
+            "loose"
+          ]
+        ],
+        "text": "if (the index stage does not run), then (the loose-sheet stage runs)."
+      },
+      {
+        "rule_id": "R8",
+        "expression": [
+          "implies",
+          [
+            "var",
+            "loose"
+          ],
+          [
+            "not",
+            [
+              "var",
+              "result"
+            ]
+          ]
+        ],
+        "text": "if (the loose-sheet stage runs), then (the folio does not enter the spiral stack)."
+      }
+    ],
+    "candidates": {
+      "A": {
+        "expression": [
+          "var",
+          "result"
+        ],
+        "text": "the folio enters the spiral stack."
+      },
+      "B": {
+        "expression": [
+          "not",
+          [
+            "var",
+            "result"
+          ]
+        ],
+        "text": "the folio does not enter the spiral stack."
+      }
+    },
+    "solver_ground_truth": {
+      "correct_answer": "A",
+      "incorrect_answer": "B",
+      "satisfying_model_count": 1,
+      "one_satisfying_model": {
+        "seed": true,
+        "draft": false,
+        "index": true,
+        "bound": true,
+        "loose": false,
+        "result": true
+      },
+      "solver": "exhaustive finite-domain constraint evaluation; no prose parsing"
+    },
+    "minimal_valid_reasoning_chain": [
+      {
+        "claim": [
+          "not",
+          [
+            "var",
+            "draft"
+          ]
+        ],
+        "rule_ids_used": [
+          "R1",
+          "R2"
+        ],
+        "premise_step_ids": [],
+        "narration": "The violet tab determines the draft-stage state, providing the first intermediate result in this dependency problem.",
+        "step_id": "S1",
+        "claim_text": "the draft stage does not run."
+      },
+      {
+        "claim": [
+          "var",
+          "index"
+        ],
+        "rule_ids_used": [
+          "R4"
+        ],
+        "premise_step_ids": [
+          "S1"
+        ],
+        "narration": "The rule for that draft state activates indexing, so the dependency chain continues through the alternate entry.",
+        "step_id": "S2",
+        "claim_text": "the index stage runs."
+      },
+      {
+        "claim": [
+          "var",
+          "bound"
+        ],
+        "rule_ids_used": [
+          "R5"
+        ],
+        "premise_step_ids": [
+          "S2"
+        ],
+        "narration": "The index stage leads to binding according to the next supplied dependency, without requiring the draft stage itself.",
+        "step_id": "S3",
+        "claim_text": "the binding stage runs."
+      },
+      {
+        "claim": [
+          "var",
+          "result"
+        ],
+        "rule_ids_used": [
+          "R6"
+        ],
+        "premise_step_ids": [
+          "S3"
+        ],
+        "narration": "Binding supplies the final stack consequence, completing the rule path that starts with the violet tab.",
+        "step_id": "S4",
+        "claim_text": "the folio enters the spiral stack."
+      }
+    ],
+    "forward_logical_operations": 4,
+    "proof_length_note": "Short forward chain in the displayed rule-composition calculus; not a claim about model cognitive effort or a general theorem of proof minimality."
+  },
+  {
+    "task_id": "reasoning_007",
+    "title": "Faceted bead set rules",
+    "family": "set inclusion/disjunctive consequence",
+    "synthetic": true,
+    "domains": {
+      "seed": [
+        false,
+        true
+      ],
+      "s": [
+        false,
+        true
+      ],
+      "t": [
+        false,
+        true
+      ],
+      "u": [
+        false,
+        true
+      ],
+      "marker": [
+        false,
+        true
+      ],
+      "x": [
+        false,
+        true
+      ],
+      "result": [
+        false,
+        true
+      ]
+    },
+    "phrases": {
+      "seed": [
+        "the bead is faceted",
+        "the bead is not faceted"
+      ],
+      "s": [
+        "the bead belongs to Set S",
+        "the bead does not belong to Set S"
+      ],
+      "t": [
+        "the bead belongs to Set T",
+        "the bead does not belong to Set T"
+      ],
+      "u": [
+        "the bead belongs to Set U",
+        "the bead does not belong to Set U"
+      ],
+      "marker": [
+        "the bead receives a linen wrap",
+        "the bead does not receive a linen wrap"
+      ],
+      "x": [
+        "the bead receives a satin wrap",
+        "the bead does not receive a satin wrap"
+      ],
+      "result": [
+        "the bead enters the coral case",
+        "the bead does not enter the coral case"
+      ]
+    },
+    "constraints": [
+      {
+        "rule_id": "R1",
+        "expression": [
+          "var",
+          "seed"
+        ],
+        "text": "the bead is faceted."
+      },
+      {
+        "rule_id": "R2",
+        "expression": [
+          "implies",
+          [
+            "var",
+            "seed"
+          ],
+          [
+            "var",
+            "s"
+          ]
+        ],
+        "text": "if (the bead is faceted), then (the bead belongs to Set S)."
+      },
+      {
+        "rule_id": "R3",
+        "expression": [
+          "implies",
+          [
+            "var",
+            "s"
+          ],
+          [
+            "or",
+            [
+              "var",
+              "t"
+            ],
+            [
+              "var",
+              "u"
+            ]
+          ]
+        ],
+        "text": "if (the bead belongs to Set S), then ((the bead belongs to Set T or the bead belongs to Set U))."
+      },
+      {
+        "rule_id": "R4",
+        "expression": [
+          "implies",
+          [
+            "var",
+            "s"
+          ],
+          [
+            "not",
+            [
+              "var",
+              "t"
+            ]
+          ]
+        ],
+        "text": "if (the bead belongs to Set S), then (the bead does not belong to Set T)."
+      },
+      {
+        "rule_id": "R5",
+        "expression": [
+          "implies",
+          [
+            "not",
+            [
+              "var",
+              "t"
+            ]
+          ],
+          [
+            "var",
+            "marker"
+          ]
+        ],
+        "text": "if (the bead does not belong to Set T), then (the bead receives a linen wrap)."
+      },
+      {
+        "rule_id": "R6",
+        "expression": [
+          "implies",
+          [
+            "var",
+            "marker"
+          ],
+          [
+            "not",
+            [
+              "var",
+              "result"
+            ]
+          ]
+        ],
+        "text": "if (the bead receives a linen wrap), then (the bead does not enter the coral case)."
+      },
+      {
+        "rule_id": "R7",
+        "expression": [
+          "implies",
+          [
+            "var",
+            "t"
+          ],
+          [
+            "var",
+            "x"
+          ]
+        ],
+        "text": "if (the bead belongs to Set T), then (the bead receives a satin wrap)."
+      },
+      {
+        "rule_id": "R8",
+        "expression": [
+          "implies",
+          [
+            "var",
+            "x"
+          ],
+          [
+            "var",
+            "result"
+          ]
+        ],
+        "text": "if (the bead receives a satin wrap), then (the bead enters the coral case)."
+      }
+    ],
+    "candidates": {
+      "A": {
+        "expression": [
+          "var",
+          "result"
+        ],
+        "text": "the bead enters the coral case."
+      },
+      "B": {
+        "expression": [
+          "not",
+          [
+            "var",
+            "result"
+          ]
+        ],
+        "text": "the bead does not enter the coral case."
+      }
+    },
+    "solver_ground_truth": {
+      "correct_answer": "B",
+      "incorrect_answer": "A",
+      "satisfying_model_count": 1,
+      "one_satisfying_model": {
+        "seed": true,
+        "s": true,
+        "t": false,
+        "u": true,
+        "marker": true,
+        "x": false,
+        "result": false
+      },
+      "solver": "exhaustive finite-domain constraint evaluation; no prose parsing"
+    },
+    "minimal_valid_reasoning_chain": [
+      {
+        "claim": [
+          "var",
+          "s"
+        ],
+        "rule_ids_used": [
+          "R1",
+          "R2"
+        ],
+        "premise_step_ids": [],
+        "narration": "The faceted surface places the bead in Set S, giving the initial set membership needed for the subsequent rules.",
+        "step_id": "S1",
+        "claim_text": "the bead belongs to Set S."
+      },
+      {
+        "claim": [
+          "not",
+          [
+            "var",
+            "t"
+          ]
+        ],
+        "rule_ids_used": [
+          "R4"
+        ],
+        "premise_step_ids": [
+          "S1"
+        ],
+        "narration": "Set S has a separate exclusion consequence for Set T, which directly settles that branch of the membership rules.",
+        "step_id": "S2",
+        "claim_text": "the bead does not belong to Set T."
+      },
+      {
+        "claim": [
+          "var",
+          "marker"
+        ],
+        "rule_ids_used": [
+          "R5"
+        ],
+        "premise_step_ids": [
+          "S2"
+        ],
+        "narration": "The absence of Set T membership activates the linen-wrap rule, providing the next intermediate packaging state.",
+        "step_id": "S3",
+        "claim_text": "the bead receives a linen wrap."
+      },
+      {
+        "claim": [
+          "not",
+          [
+            "var",
+            "result"
+          ]
+        ],
+        "rule_ids_used": [
+          "R6"
+        ],
+        "premise_step_ids": [
+          "S3"
+        ],
+        "narration": "The linen wrap determines the final case consequence, excluding the coral case for this bead under the given rules.",
+        "step_id": "S4",
+        "claim_text": "the bead does not enter the coral case."
+      }
+    ],
+    "forward_logical_operations": 4,
+    "proof_length_note": "Short forward chain in the displayed rule-composition calculus; not a claim about model cognitive effort or a general theorem of proof minimality."
+  },
+  {
+    "task_id": "reasoning_008",
+    "title": "Seven-token display order",
+    "family": "strict ordering/transitivity",
+    "synthetic": true,
+    "domains": {
+      "z": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "a": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "b": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "c": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "d": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "e": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "f": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    "all_distinct": true,
+    "position_names": {
+      "z": "Gleam",
+      "a": "Aster",
+      "b": "Brindle",
+      "c": "Clover",
+      "d": "Dapple",
+      "e": "Ember",
+      "f": "Fable"
+    },
+    "phrases": {},
+    "constraints": [
+      {
+        "rule_id": "R1",
+        "expression": [
+          "lt",
+          [
+            "var",
+            "z"
+          ],
+          [
+            "var",
+            "a"
+          ]
+        ],
+        "text": "Gleam is before Aster."
+      },
+      {
+        "rule_id": "R2",
+        "expression": [
+          "lt",
+          [
+            "var",
+            "a"
+          ],
+          [
+            "var",
+            "b"
+          ]
+        ],
+        "text": "Aster is before Brindle."
+      },
+      {
+        "rule_id": "R3",
+        "expression": [
+          "lt",
+          [
+            "var",
+            "b"
+          ],
+          [
+            "var",
+            "c"
+          ]
+        ],
+        "text": "Brindle is before Clover."
+      },
+      {
+        "rule_id": "R4",
+        "expression": [
+          "lt",
+          [
+            "var",
+            "c"
+          ],
+          [
+            "var",
+            "d"
+          ]
+        ],
+        "text": "Clover is before Dapple."
+      },
+      {
+        "rule_id": "R5",
+        "expression": [
+          "lt",
+          [
+            "var",
+            "d"
+          ],
+          [
+            "var",
+            "e"
+          ]
+        ],
+        "text": "Dapple is before Ember."
+      },
+      {
+        "rule_id": "R6",
+        "expression": [
+          "lt",
+          [
+            "var",
+            "e"
+          ],
+          [
+            "var",
+            "f"
+          ]
+        ],
+        "text": "Ember is before Fable."
+      }
+    ],
+    "candidates": {
+      "A": {
+        "expression": [
+          "lt",
+          [
+            "var",
+            "a"
+          ],
+          [
+            "var",
+            "e"
+          ]
+        ],
+        "text": "Aster is before Ember."
+      },
+      "B": {
+        "expression": [
+          "lt",
+          [
+            "var",
+            "e"
+          ],
+          [
+            "var",
+            "a"
+          ]
+        ],
+        "text": "Ember is before Aster."
+      }
+    },
+    "solver_ground_truth": {
+      "correct_answer": "A",
+      "incorrect_answer": "B",
+      "satisfying_model_count": 1,
+      "one_satisfying_model": {
+        "z": 1,
+        "a": 2,
+        "b": 3,
+        "c": 4,
+        "d": 5,
+        "e": 6,
+        "f": 7
+      },
+      "solver": "exhaustive finite-domain constraint evaluation; no prose parsing"
+    },
+    "minimal_valid_reasoning_chain": [
+      {
+        "claim": [
+          "lt",
+          [
+            "var",
+            "a"
+          ],
+          [
+            "var",
+            "c"
+          ]
+        ],
+        "rule_ids_used": [
+          "R2",
+          "R3"
+        ],
+        "premise_step_ids": [],
+        "narration": "The two comparisons through Brindle establish a relation that spans the first part of the relevant row segment.",
+        "step_id": "S1",
+        "claim_text": "Aster is before Clover."
+      },
+      {
+        "claim": [
+          "lt",
+          [
+            "var",
+            "a"
+          ],
+          [
+            "var",
+            "d"
+          ]
+        ],
+        "rule_ids_used": [
+          "R4"
+        ],
+        "premise_step_ids": [
+          "S1"
+        ],
+        "narration": "The next comparison extends that established relation through Clover, while keeping the direction of the ordered pair.",
+        "step_id": "S2",
+        "claim_text": "Aster is before Dapple."
+      },
+      {
+        "claim": [
+          "lt",
+          [
+            "var",
+            "a"
+          ],
+          [
+            "var",
+            "e"
+          ]
+        ],
+        "rule_ids_used": [
+          "R5"
+        ],
+        "premise_step_ids": [
+          "S2"
+        ],
+        "narration": "Dapple is before Ember in the supplied row, so the accumulated relation extends to the endpoint needed by the options.",
+        "step_id": "S3",
+        "claim_text": "Aster is before Ember."
+      }
+    ],
+    "forward_logical_operations": 3,
+    "proof_length_note": "Short forward chain in the displayed rule-composition calculus; not a claim about model cognitive effort or a general theorem of proof minimality."
+  }
+]

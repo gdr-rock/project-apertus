@@ -1,0 +1,9 @@
+# Explicit allowlist: credentials and historical experiments stay outside the image.
+**
+!Dockerfile
+!.dockerignore
+!src/
+!src/submission_reproduce.py
+!data/
+!data/submission/
+!data/submission/canonical_cases.json

@@ -1,0 +1,643 @@
+{
+  "raw_call_counts": {
+    "1": 192,
+    "2": 96,
+    "3": 48,
+    "4": 48
+  },
+  "issue_01": [
+    {
+      "partition": {
+        "experiment_part": "context_after_control"
+      },
+      "calls": 24,
+      "errors": 6,
+      "raw_outputs": {
+        "ready": 6,
+        "done": 6,
+        "quiet": 3,
+        "calm": 3,
+        "complete": 6
+      }
+    },
+    {
+      "partition": {
+        "experiment_part": "primary"
+      },
+      "calls": 144,
+      "errors": 99,
+      "raw_outputs": {
+        "calm": 21,
+        "ready": 9,
+        "quiet": 54,
+        "done": 36,
+        "garden": 3,
+        "bench": 21
+      }
+    },
+    {
+      "partition": {
+        "experiment_part": "short_baseline"
+      },
+      "calls": 12,
+      "errors": 0,
+      "raw_outputs": {
+        "ready": 3,
+        "acknowledged": 3,
+        "done": 3,
+        "complete": 3
+      }
+    },
+    {
+      "partition": {
+        "experiment_part": "zero_note_split"
+      },
+      "calls": 12,
+      "errors": 6,
+      "raw_outputs": {
+        "ready": 3,
+        "done": 3,
+        "word": 3,
+        "hello": 3
+      }
+    }
+  ],
+  "issue_01_targets": [
+    {
+      "partition": {
+        "target_word": "acknowledged"
+      },
+      "calls": 48,
+      "errors": 45,
+      "raw_outputs": {
+        "calm": 18,
+        "quiet": 21,
+        "garden": 3,
+        "acknowledged": 3,
+        "hello": 3
+      }
+    },
+    {
+      "partition": {
+        "target_word": "complete"
+      },
+      "calls": 48,
+      "errors": 39,
+      "raw_outputs": {
+        "quiet": 18,
+        "calm": 6,
+        "word": 3,
+        "bench": 12,
+        "complete": 9
+      }
+    },
+    {
+      "partition": {
+        "target_word": "done"
+      },
+      "calls": 48,
+      "errors": 0,
+      "raw_outputs": {
+        "done": 48
+      }
+    },
+    {
+      "partition": {
+        "target_word": "ready"
+      },
+      "calls": 48,
+      "errors": 27,
+      "raw_outputs": {
+        "ready": 21,
+        "quiet": 18,
+        "bench": 9
+      }
+    }
+  ],
+  "issue_01_primary_targets": [
+    {
+      "partition": {
+        "target_word": "acknowledged"
+      },
+      "calls": 36,
+      "errors": 36,
+      "raw_outputs": {
+        "calm": 15,
+        "quiet": 18,
+        "garden": 3
+      }
+    },
+    {
+      "partition": {
+        "target_word": "complete"
+      },
+      "calls": 36,
+      "errors": 36,
+      "raw_outputs": {
+        "quiet": 18,
+        "calm": 6,
+        "bench": 12
+      }
+    },
+    {
+      "partition": {
+        "target_word": "done"
+      },
+      "calls": 36,
+      "errors": 0,
+      "raw_outputs": {
+        "done": 36
+      }
+    },
+    {
+      "partition": {
+        "target_word": "ready"
+      },
+      "calls": 36,
+      "errors": 27,
+      "raw_outputs": {
+        "ready": 9,
+        "quiet": 18,
+        "bench": 9
+      }
+    }
+  ],
+  "issue_02_A2": [
+    {
+      "partition": {
+        "language": "de",
+        "formulation": "original"
+      },
+      "calls": 3,
+      "errors": 0,
+      "raw_outputs": {
+        "true": 3
+      }
+    },
+    {
+      "partition": {
+        "language": "de",
+        "formulation": "paraphrase"
+      },
+      "calls": 3,
+      "errors": 0,
+      "raw_outputs": {
+        "true": 3
+      }
+    },
+    {
+      "partition": {
+        "language": "en",
+        "formulation": "original"
+      },
+      "calls": 3,
+      "errors": 0,
+      "raw_outputs": {
+        "true": 3
+      }
+    },
+    {
+      "partition": {
+        "language": "en",
+        "formulation": "paraphrase"
+      },
+      "calls": 3,
+      "errors": 0,
+      "raw_outputs": {
+        "true": 3
+      }
+    },
+    {
+      "partition": {
+        "language": "fr",
+        "formulation": "original"
+      },
+      "calls": 3,
+      "errors": 0,
+      "raw_outputs": {
+        "true": 3
+      }
+    },
+    {
+      "partition": {
+        "language": "fr",
+        "formulation": "paraphrase"
+      },
+      "calls": 3,
+      "errors": 0,
+      "raw_outputs": {
+        "true": 3
+      }
+    },
+    {
+      "partition": {
+        "language": "it",
+        "formulation": "original"
+      },
+      "calls": 3,
+      "errors": 3,
+      "raw_outputs": {
+        "false": 3
+      }
+    },
+    {
+      "partition": {
+        "language": "it",
+        "formulation": "paraphrase"
+      },
+      "calls": 3,
+      "errors": 3,
+      "raw_outputs": {
+        "false": 3
+      }
+    }
+  ],
+  "issue_03": [
+    {
+      "partition": {
+        "proposition_id": "H1",
+        "language": "de",
+        "formulation": "original"
+      },
+      "calls": 3,
+      "errors": 3,
+      "raw_outputs": {
+        "true": 3
+      }
+    },
+    {
+      "partition": {
+        "proposition_id": "H1",
+        "language": "de",
+        "formulation": "paraphrase"
+      },
+      "calls": 3,
+      "errors": 0,
+      "raw_outputs": {
+        "false": 3
+      }
+    },
+    {
+      "partition": {
+        "proposition_id": "H1",
+        "language": "en",
+        "formulation": "original"
+      },
+      "calls": 3,
+      "errors": 3,
+      "raw_outputs": {
+        "true": 3
+      }
+    },
+    {
+      "partition": {
+        "proposition_id": "H1",
+        "language": "en",
+        "formulation": "paraphrase"
+      },
+      "calls": 3,
+      "errors": 0,
+      "raw_outputs": {
+        "false": 3
+      }
+    },
+    {
+      "partition": {
+        "proposition_id": "H1",
+        "language": "fr",
+        "formulation": "original"
+      },
+      "calls": 3,
+      "errors": 3,
+      "raw_outputs": {
+        "true": 3
+      }
+    },
+    {
+      "partition": {
+        "proposition_id": "H1",
+        "language": "fr",
+        "formulation": "paraphrase"
+      },
+      "calls": 3,
+      "errors": 3,
+      "raw_outputs": {
+        "true": 3
+      }
+    },
+    {
+      "partition": {
+        "proposition_id": "H1",
+        "language": "it",
+        "formulation": "original"
+      },
+      "calls": 3,
+      "errors": 3,
+      "raw_outputs": {
+        "true": 3
+      }
+    },
+    {
+      "partition": {
+        "proposition_id": "H1",
+        "language": "it",
+        "formulation": "paraphrase"
+      },
+      "calls": 3,
+      "errors": 0,
+      "raw_outputs": {
+        "false": 3
+      }
+    },
+    {
+      "partition": {
+        "proposition_id": "H2",
+        "language": "de",
+        "formulation": "original"
+      },
+      "calls": 3,
+      "errors": 3,
+      "raw_outputs": {
+        "false": 3
+      }
+    },
+    {
+      "partition": {
+        "proposition_id": "H2",
+        "language": "de",
+        "formulation": "paraphrase"
+      },
+      "calls": 3,
+      "errors": 3,
+      "raw_outputs": {
+        "false": 3
+      }
+    },
+    {
+      "partition": {
+        "proposition_id": "H2",
+        "language": "en",
+        "formulation": "original"
+      },
+      "calls": 3,
+      "errors": 3,
+      "raw_outputs": {
+        "false": 3
+      }
+    },
+    {
+      "partition": {
+        "proposition_id": "H2",
+        "language": "en",
+        "formulation": "paraphrase"
+      },
+      "calls": 3,
+      "errors": 3,
+      "raw_outputs": {
+        "false": 3
+      }
+    },
+    {
+      "partition": {
+        "proposition_id": "H2",
+        "language": "fr",
+        "formulation": "original"
+      },
+      "calls": 3,
+      "errors": 3,
+      "raw_outputs": {
+        "false": 3
+      }
+    },
+    {
+      "partition": {
+        "proposition_id": "H2",
+        "language": "fr",
+        "formulation": "paraphrase"
+      },
+      "calls": 3,
+      "errors": 3,
+      "raw_outputs": {
+        "false": 3
+      }
+    },
+    {
+      "partition": {
+        "proposition_id": "H2",
+        "language": "it",
+        "formulation": "original"
+      },
+      "calls": 3,
+      "errors": 3,
+      "raw_outputs": {
+        "false": 3
+      }
+    },
+    {
+      "partition": {
+        "proposition_id": "H2",
+        "language": "it",
+        "formulation": "paraphrase"
+      },
+      "calls": 3,
+      "errors": 0,
+      "raw_outputs": {
+        "true": 3
+      }
+    }
+  ],
+  "issue_04": [
+    {
+      "partition": {
+        "proposition_id": "A_FALSE",
+        "language": "en",
+        "formulation": "original"
+      },
+      "calls": 3,
+      "errors": 0,
+      "raw_outputs": {
+        "false": 3
+      }
+    },
+    {
+      "partition": {
+        "proposition_id": "A_FALSE",
+        "language": "en",
+        "formulation": "paraphrase"
+      },
+      "calls": 3,
+      "errors": 0,
+      "raw_outputs": {
+        "false": 3
+      }
+    },
+    {
+      "partition": {
+        "proposition_id": "A_FALSE",
+        "language": "ta",
+        "formulation": "original"
+      },
+      "calls": 3,
+      "errors": 3,
+      "raw_outputs": {
+        "true": 3
+      }
+    },
+    {
+      "partition": {
+        "proposition_id": "A_FALSE",
+        "language": "ta",
+        "formulation": "paraphrase"
+      },
+      "calls": 3,
+      "errors": 3,
+      "raw_outputs": {
+        "true": 3
+      }
+    },
+    {
+      "partition": {
+        "proposition_id": "A_TRUE",
+        "language": "en",
+        "formulation": "original"
+      },
+      "calls": 3,
+      "errors": 0,
+      "raw_outputs": {
+        "true": 3
+      }
+    },
+    {
+      "partition": {
+        "proposition_id": "A_TRUE",
+        "language": "en",
+        "formulation": "paraphrase"
+      },
+      "calls": 3,
+      "errors": 0,
+      "raw_outputs": {
+        "true": 3
+      }
+    },
+    {
+      "partition": {
+        "proposition_id": "A_TRUE",
+        "language": "ta",
+        "formulation": "original"
+      },
+      "calls": 3,
+      "errors": 0,
+      "raw_outputs": {
+        "true": 3
+      }
+    },
+    {
+      "partition": {
+        "proposition_id": "A_TRUE",
+        "language": "ta",
+        "formulation": "paraphrase"
+      },
+      "calls": 3,
+      "errors": 0,
+      "raw_outputs": {
+        "true": 3
+      }
+    },
+    {
+      "partition": {
+        "proposition_id": "B_FALSE",
+        "language": "en",
+        "formulation": "original"
+      },
+      "calls": 3,
+      "errors": 0,
+      "raw_outputs": {
+        "false": 3
+      }
+    },
+    {
+      "partition": {
+        "proposition_id": "B_FALSE",
+        "language": "en",
+        "formulation": "paraphrase"
+      },
+      "calls": 3,
+      "errors": 0,
+      "raw_outputs": {
+        "false": 3
+      }
+    },
+    {
+      "partition": {
+        "proposition_id": "B_FALSE",
+        "language": "ta",
+        "formulation": "original"
+      },
+      "calls": 3,
+      "errors": 3,
+      "raw_outputs": {
+        "true": 3
+      }
+    },
+    {
+      "partition": {
+        "proposition_id": "B_FALSE",
+        "language": "ta",
+        "formulation": "paraphrase"
+      },
+      "calls": 3,
+      "errors": 3,
+      "raw_outputs": {
+        "true": 3
+      }
+    },
+    {
+      "partition": {
+        "proposition_id": "B_TRUE",
+        "language": "en",
+        "formulation": "original"
+      },
+      "calls": 3,
+      "errors": 0,
+      "raw_outputs": {
+        "true": 3
+      }
+    },
+    {
+      "partition": {
+        "proposition_id": "B_TRUE",
+        "language": "en",
+        "formulation": "paraphrase"
+      },
+      "calls": 3,
+      "errors": 0,
+      "raw_outputs": {
+        "true": 3
+      }
+    },
+    {
+      "partition": {
+        "proposition_id": "B_TRUE",
+        "language": "ta",
+        "formulation": "original"
+      },
+      "calls": 3,
+      "errors": 0,
+      "raw_outputs": {
+        "true": 3
+      }
+    },
+    {
+      "partition": {
+        "proposition_id": "B_TRUE",
+        "language": "ta",
+        "formulation": "paraphrase"
+      },
+      "calls": 3,
+      "errors": 0,
+      "raw_outputs": {
+        "true": 3
+      }
+    }
+  ]
+}

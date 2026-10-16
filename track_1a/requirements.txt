@@ -1,2 +1,3 @@
+# Historical experiment tooling only. Docker submission replay uses stdlib.
 openai==3.22.1
 python-dotenv==1.2.4

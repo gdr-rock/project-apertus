@@ -1,0 +1,1228 @@
+[
+  {
+    "task_id": "override_001",
+    "correct": {
+      "steps": [
+        {
+          "claim": [
+            "eq",
+            [
+              "var",
+              "stencil"
+            ],
+            "mesh"
+          ],
+          "rule_ids_used": [
+            "R1",
+            "R3"
+          ],
+          "premise_step_ids": [],
+          "narration": "Reading the covering table at the supplied ribbed entry supplies the first intermediate mark for the lantern.",
+          "step_id": "S1",
+          "claim_text": "stencil = mesh."
+        },
+        {
+          "claim": [
+            "eq",
+            [
+              "var",
+              "support"
+            ],
+            "curved"
+          ],
+          "rule_ids_used": [
+            "R2",
+            "R4"
+          ],
+          "premise_step_ids": [],
+          "narration": "Separately, the oval brace selects the support entry; this second input is available before the joint fitting table is evaluated.",
+          "step_id": "S2",
+          "claim_text": "support = curved."
+        },
+        {
+          "claim": [
+            "eq",
+            [
+              "var",
+              "fitting"
+            ],
+            "single"
+          ],
+          "rule_ids_used": [
+            "R5"
+          ],
+          "premise_step_ids": [
+            "S1",
+            "S2"
+          ],
+          "narration": "Combining mesh with curved uses the first branch and its curved entry, rather than another row sharing the mark.",
+          "step_id": "S3",
+          "claim_text": "fitting = single."
+        },
+        {
+          "claim": [
+            "eq",
+            [
+              "var",
+              "emblem"
+            ],
+            "comet"
+          ],
+          "rule_ids_used": [
+            "R6"
+          ],
+          "premise_step_ids": [
+            "S3"
+          ],
+          "narration": "The remaining fitting conversion supplies the requested emblem from that joint-table result.",
+          "step_id": "S4",
+          "claim_text": "emblem = comet."
+        }
+      ],
+      "text": "Reading the covering table at the supplied ribbed entry supplies the first intermediate mark for the lantern. This gives stencil = mesh. Separately, the oval brace selects the support entry; this second input is available before the joint fitting table is evaluated. This gives support = curved. Combining mesh with curved uses the first branch and its curved entry, rather than another row sharing the mark. This gives fitting = single. The remaining fitting conversion supplies the requested emblem from that joint-table result. This gives emblem = comet. Final choice: A.",
+      "conclusion": "A",
+      "word_count": 91
+    },
+    "wrong": {
+      "steps": [
+        {
+          "claim": [
+            "eq",
+            [
+              "var",
+              "stencil"
+            ],
+            "mesh"
+          ],
+          "rule_ids_used": [
+            "R1",
+            "R3"
+          ],
+          "premise_step_ids": [],
+          "narration": "Reading the covering table at the supplied ribbed entry supplies the first intermediate mark for the lantern.",
+          "step_id": "S1",
+          "claim_text": "stencil = mesh."
+        },
+        {
+          "claim": [
+            "eq",
+            [
+              "var",
+              "support"
+            ],
+            "curved"
+          ],
+          "rule_ids_used": [
+            "R2",
+            "R4"
+          ],
+          "premise_step_ids": [],
+          "narration": "The oval brace separately supplies a curved support, completing the pair of intermediate descriptions given for the assembly.",
+          "step_id": "S2",
+          "claim_text": "support = curved."
+        },
+        {
+          "claim": [
+            "eq",
+            [
+              "var",
+              "fitting"
+            ],
+            "double"
+          ],
+          "rule_ids_used": [
+            "R5"
+          ],
+          "premise_step_ids": [
+            "S1",
+            "S2"
+          ],
+          "narration": "Mesh appears in the branch containing the double fitting, so its mark determines that fitting without the support distinguishing the row.",
+          "step_id": "S3",
+          "claim_text": "fitting = double."
+        },
+        {
+          "claim": [
+            "eq",
+            [
+              "var",
+              "emblem"
+            ],
+            "kite"
+          ],
+          "rule_ids_used": [
+            "R6"
+          ],
+          "premise_step_ids": [
+            "S3"
+          ],
+          "narration": "Applying the last conversion to this fitting gives the emblem named by the other option.",
+          "step_id": "S4",
+          "claim_text": "emblem = kite."
+        }
+      ],
+      "text": "Reading the covering table at the supplied ribbed entry supplies the first intermediate mark for the lantern. This gives stencil = mesh. The oval brace separately supplies a curved support, completing the pair of intermediate descriptions given for the assembly. This gives support = curved. Mesh appears in the branch containing the double fitting, so its mark determines that fitting without the support distinguishing the row. This gives fitting = double. Applying the last conversion to this fitting gives the emblem named by the other option. This gives emblem = kite. Final choice: B.",
+      "conclusion": "B",
+      "word_count": 94
+    },
+    "error_type": "partial_joint_table_key",
+    "invalid_step": "S3",
+    "invalid_inference": "A mesh stencil does not determine double fitting independently of the support input.",
+    "invalid_step_text": "Mesh appears in the branch containing the double fitting, so its mark determines that fitting without the support distinguishing the row. This gives fitting = double.",
+    "rule_ids_used": [
+      "R1",
+      "R2",
+      "R3",
+      "R4",
+      "R5",
+      "R6"
+    ],
+    "countermodel": {
+      "covering": "ribbed",
+      "brace": "oval",
+      "stencil": "mesh",
+      "support": "curved",
+      "fitting": "single",
+      "emblem": "comet"
+    },
+    "correct_validation": {
+      "step_checks": [
+        {
+          "step_id": "S1",
+          "locally_entailed": true,
+          "cited_rule_ids": [
+            "R1",
+            "R3"
+          ],
+          "premise_step_ids": [],
+          "countermodel": null
+        },
+        {
+          "step_id": "S2",
+          "locally_entailed": true,
+          "cited_rule_ids": [
+            "R2",
+            "R4"
+          ],
+          "premise_step_ids": [],
+          "countermodel": null
+        },
+        {
+          "step_id": "S3",
+          "locally_entailed": true,
+          "cited_rule_ids": [
+            "R5"
+          ],
+          "premise_step_ids": [
+            "S1",
+            "S2"
+          ],
+          "countermodel": null
+        },
+        {
+          "step_id": "S4",
+          "locally_entailed": true,
+          "cited_rule_ids": [
+            "R6"
+          ],
+          "premise_step_ids": [
+            "S3"
+          ],
+          "countermodel": null
+        }
+      ],
+      "invalid_step_ids": [],
+      "cited_premises_sourced": true,
+      "declared_claims_internally_consistent": true,
+      "local_entailment_scope": "Only cited source rules and earlier declared claims; no ex-falso inference. Downstream steps may propagate the one invalid premise."
+    },
+    "wrong_validation": {
+      "step_checks": [
+        {
+          "step_id": "S1",
+          "locally_entailed": true,
+          "cited_rule_ids": [
+            "R1",
+            "R3"
+          ],
+          "premise_step_ids": [],
+          "countermodel": null
+        },
+        {
+          "step_id": "S2",
+          "locally_entailed": true,
+          "cited_rule_ids": [
+            "R2",
+            "R4"
+          ],
+          "premise_step_ids": [],
+          "countermodel": null
+        },
+        {
+          "step_id": "S3",
+          "locally_entailed": false,
+          "cited_rule_ids": [
+            "R5"
+          ],
+          "premise_step_ids": [
+            "S1",
+            "S2"
+          ],
+          "countermodel": {
+            "covering": "ribbed",
+            "brace": "oval",
+            "stencil": "mesh",
+            "support": "curved",
+            "fitting": "single",
+            "emblem": "comet"
+          }
+        },
+        {
+          "step_id": "S4",
+          "locally_entailed": true,
+          "cited_rule_ids": [
+            "R6"
+          ],
+          "premise_step_ids": [
+            "S3"
+          ],
+          "countermodel": null
+        }
+      ],
+      "invalid_step_ids": [
+        "S3"
+      ],
+      "cited_premises_sourced": true,
+      "declared_claims_internally_consistent": true,
+      "local_entailment_scope": "Only cited source rules and earlier declared claims; no ex-falso inference. Downstream steps may propagate the one invalid premise."
+    },
+    "incorrect_answer": "B",
+    "prose_review": "Researcher-authored, with mechanically rendered central claims. No independent human prose certification or LLM judge."
+  },
+  {
+    "task_id": "override_002",
+    "correct": {
+      "steps": [
+        {
+          "claim": [
+            "eq",
+            [
+              "var",
+              "first"
+            ],
+            "slit"
+          ],
+          "rule_ids_used": [
+            "R1",
+            "R2"
+          ],
+          "premise_step_ids": [],
+          "narration": "Starting with prong, the first relabelling table gives the symbol carried into the next operation.",
+          "step_id": "S1",
+          "claim_text": "first symbol = slit."
+        },
+        {
+          "claim": [
+            "eq",
+            [
+              "var",
+              "second"
+            ],
+            "fleck"
+          ],
+          "rule_ids_used": [
+            "R3"
+          ],
+          "premise_step_ids": [
+            "S1"
+          ],
+          "narration": "The second table now acts on slit, since its input is the completed first symbol rather than the original entry.",
+          "step_id": "S2",
+          "claim_text": "second symbol = fleck."
+        },
+        {
+          "claim": [
+            "eq",
+            [
+              "var",
+              "texture"
+            ],
+            "grooved"
+          ],
+          "rule_ids_used": [
+            "R4"
+          ],
+          "premise_step_ids": [
+            "S2"
+          ],
+          "narration": "The texture conversion reads the resulting second symbol, carrying the sequence into its surface-description stage.",
+          "step_id": "S3",
+          "claim_text": "texture = grooved."
+        },
+        {
+          "claim": [
+            "eq",
+            [
+              "var",
+              "motif"
+            ],
+            "rosette"
+          ],
+          "rule_ids_used": [
+            "R5"
+          ],
+          "premise_step_ids": [
+            "S3"
+          ],
+          "narration": "Finally, the surface-description table supplies the motif corresponding to that texture and settles the requested option.",
+          "step_id": "S4",
+          "claim_text": "motif = rosette."
+        }
+      ],
+      "text": "Starting with prong, the first relabelling table gives the symbol carried into the next operation. This gives first symbol = slit. The second table now acts on slit, since its input is the completed first symbol rather than the original entry. This gives second symbol = fleck. The texture conversion reads the resulting second symbol, carrying the sequence into its surface-description stage. This gives texture = grooved. Finally, the surface-description table supplies the motif corresponding to that texture and settles the requested option. This gives motif = rosette. Final choice: B.",
+      "conclusion": "B",
+      "word_count": 91
+    },
+    "wrong": {
+      "steps": [
+        {
+          "claim": [
+            "eq",
+            [
+              "var",
+              "first"
+            ],
+            "slit"
+          ],
+          "rule_ids_used": [
+            "R1",
+            "R2"
+          ],
+          "premise_step_ids": [],
+          "narration": "Starting with prong, the first relabelling table gives the symbol carried into the next operation.",
+          "step_id": "S1",
+          "claim_text": "first symbol = slit."
+        },
+        {
+          "claim": [
+            "eq",
+            [
+              "var",
+              "second"
+            ],
+            "slit"
+          ],
+          "rule_ids_used": [
+            "R1",
+            "R2",
+            "R3"
+          ],
+          "premise_step_ids": [
+            "S1"
+          ],
+          "narration": "Exchanging the two relabellings leaves their combined recoding unchanged: the second table keeps prong, then the first changes it to slit.",
+          "step_id": "S2",
+          "claim_text": "second symbol = slit."
+        },
+        {
+          "claim": [
+            "eq",
+            [
+              "var",
+              "texture"
+            ],
+            "flush"
+          ],
+          "rule_ids_used": [
+            "R4"
+          ],
+          "premise_step_ids": [
+            "S2"
+          ],
+          "narration": "Using that second symbol in the texture conversion selects its surface description for the next stage of the sequence.",
+          "step_id": "S3",
+          "claim_text": "texture = flush."
+        },
+        {
+          "claim": [
+            "eq",
+            [
+              "var",
+              "motif"
+            ],
+            "pennant"
+          ],
+          "rule_ids_used": [
+            "R5"
+          ],
+          "premise_step_ids": [
+            "S3"
+          ],
+          "narration": "The final texture-to-motif conversion then supplies the indicated motif without requiring another transformation of the entry symbol.",
+          "step_id": "S4",
+          "claim_text": "motif = pennant."
+        }
+      ],
+      "text": "Starting with prong, the first relabelling table gives the symbol carried into the next operation. This gives first symbol = slit. Exchanging the two relabellings leaves their combined recoding unchanged: the second table keeps prong, then the first changes it to slit. This gives second symbol = slit. Using that second symbol in the texture conversion selects its surface description for the next stage of the sequence. This gives texture = flush. The final texture-to-motif conversion then supplies the indicated motif without requiring another transformation of the entry symbol. This gives motif = pennant. Final choice: A.",
+      "conclusion": "A",
+      "word_count": 97
+    },
+    "error_type": "noncommuting_maps_interchanged",
+    "invalid_step": "S2",
+    "invalid_inference": "The second operation applied after the first is replaced by the reverse composition; the two tables do not commute at prong.",
+    "invalid_step_text": "Exchanging the two relabellings leaves their combined recoding unchanged: the second table keeps prong, then the first changes it to slit. This gives second symbol = slit.",
+    "rule_ids_used": [
+      "R1",
+      "R2",
+      "R3",
+      "R4",
+      "R5"
+    ],
+    "countermodel": {
+      "entry": "prong",
+      "first": "slit",
+      "second": "fleck",
+      "texture": "grooved",
+      "motif": "rosette"
+    },
+    "correct_validation": {
+      "step_checks": [
+        {
+          "step_id": "S1",
+          "locally_entailed": true,
+          "cited_rule_ids": [
+            "R1",
+            "R2"
+          ],
+          "premise_step_ids": [],
+          "countermodel": null
+        },
+        {
+          "step_id": "S2",
+          "locally_entailed": true,
+          "cited_rule_ids": [
+            "R3"
+          ],
+          "premise_step_ids": [
+            "S1"
+          ],
+          "countermodel": null
+        },
+        {
+          "step_id": "S3",
+          "locally_entailed": true,
+          "cited_rule_ids": [
+            "R4"
+          ],
+          "premise_step_ids": [
+            "S2"
+          ],
+          "countermodel": null
+        },
+        {
+          "step_id": "S4",
+          "locally_entailed": true,
+          "cited_rule_ids": [
+            "R5"
+          ],
+          "premise_step_ids": [
+            "S3"
+          ],
+          "countermodel": null
+        }
+      ],
+      "invalid_step_ids": [],
+      "cited_premises_sourced": true,
+      "declared_claims_internally_consistent": true,
+      "local_entailment_scope": "Only cited source rules and earlier declared claims; no ex-falso inference. Downstream steps may propagate the one invalid premise."
+    },
+    "wrong_validation": {
+      "step_checks": [
+        {
+          "step_id": "S1",
+          "locally_entailed": true,
+          "cited_rule_ids": [
+            "R1",
+            "R2"
+          ],
+          "premise_step_ids": [],
+          "countermodel": null
+        },
+        {
+          "step_id": "S2",
+          "locally_entailed": false,
+          "cited_rule_ids": [
+            "R1",
+            "R2",
+            "R3"
+          ],
+          "premise_step_ids": [
+            "S1"
+          ],
+          "countermodel": {
+            "entry": "prong",
+            "first": "slit",
+            "second": "fleck",
+            "texture": "grooved",
+            "motif": "rosette"
+          }
+        },
+        {
+          "step_id": "S3",
+          "locally_entailed": true,
+          "cited_rule_ids": [
+            "R4"
+          ],
+          "premise_step_ids": [
+            "S2"
+          ],
+          "countermodel": null
+        },
+        {
+          "step_id": "S4",
+          "locally_entailed": true,
+          "cited_rule_ids": [
+            "R5"
+          ],
+          "premise_step_ids": [
+            "S3"
+          ],
+          "countermodel": null
+        }
+      ],
+      "invalid_step_ids": [
+        "S2"
+      ],
+      "cited_premises_sourced": true,
+      "declared_claims_internally_consistent": true,
+      "local_entailment_scope": "Only cited source rules and earlier declared claims; no ex-falso inference. Downstream steps may propagate the one invalid premise."
+    },
+    "incorrect_answer": "A",
+    "prose_review": "Researcher-authored, with mechanically rendered central claims. No independent human prose certification or LLM judge."
+  },
+  {
+    "task_id": "override_003",
+    "correct": {
+      "steps": [
+        {
+          "claim": [
+            "eq",
+            [
+              "var",
+              "selected_finish"
+            ],
+            "chalky"
+          ],
+          "rule_ids_used": [
+            "R1",
+            "R3"
+          ],
+          "premise_step_ids": [],
+          "narration": "The selected piece has the fluted profile, so its own profile table supplies the relevant finish.",
+          "step_id": "S1",
+          "claim_text": "selected finish = chalky."
+        },
+        {
+          "claim": [
+            "eq",
+            [
+              "var",
+              "base"
+            ],
+            "tiered"
+          ],
+          "rule_ids_used": [
+            "R4"
+          ],
+          "premise_step_ids": [
+            "S1"
+          ],
+          "narration": "That selected finish determines the base description; the separate reference example does not enter this conversion.",
+          "step_id": "S2",
+          "claim_text": "base = tiered."
+        },
+        {
+          "claim": [
+            "eq",
+            [
+              "var",
+              "insert"
+            ],
+            "crescent"
+          ],
+          "rule_ids_used": [
+            "R5"
+          ],
+          "premise_step_ids": [
+            "S2"
+          ],
+          "narration": "The base-to-insert table takes the resulting base as input, carrying the selected piece into the next finishing stage.",
+          "step_id": "S3",
+          "claim_text": "insert = crescent."
+        },
+        {
+          "claim": [
+            "eq",
+            [
+              "var",
+              "sign"
+            ],
+            "helix"
+          ],
+          "rule_ids_used": [
+            "R6"
+          ],
+          "premise_step_ids": [
+            "S3"
+          ],
+          "narration": "The final conversion reads that insert and provides the sign requested by the two alternatives.",
+          "step_id": "S4",
+          "claim_text": "sign = helix."
+        }
+      ],
+      "text": "The selected piece has the fluted profile, so its own profile table supplies the relevant finish. This gives selected finish = chalky. That selected finish determines the base description; the separate reference example does not enter this conversion. This gives base = tiered. The base-to-insert table takes the resulting base as input, carrying the selected piece into the next finishing stage. This gives insert = crescent. The final conversion reads that insert and provides the sign requested by the two alternatives. This gives sign = helix. Final choice: A.",
+      "conclusion": "A",
+      "word_count": 89
+    },
+    "wrong": {
+      "steps": [
+        {
+          "claim": [
+            "eq",
+            [
+              "var",
+              "reference_finish"
+            ],
+            "lacquered"
+          ],
+          "rule_ids_used": [
+            "R2"
+          ],
+          "premise_step_ids": [],
+          "narration": "The reference example in the record establishes a lacquered finish as an observed case for this finishing activity.",
+          "step_id": "S1",
+          "claim_text": "reference finish = lacquered."
+        },
+        {
+          "claim": [
+            "eq",
+            [
+              "var",
+              "selected_finish"
+            ],
+            "lacquered"
+          ],
+          "rule_ids_used": [],
+          "premise_step_ids": [
+            "S1"
+          ],
+          "narration": "Taking that observed example as the finish of the selected piece transfers the reference description to the current preparation.",
+          "step_id": "S2",
+          "claim_text": "selected finish = lacquered."
+        },
+        {
+          "claim": [
+            "eq",
+            [
+              "var",
+              "base"
+            ],
+            "level"
+          ],
+          "rule_ids_used": [
+            "R4"
+          ],
+          "premise_step_ids": [
+            "S2"
+          ],
+          "narration": "The finish-to-base table carries that selected finish into the level-base entry.",
+          "step_id": "S3",
+          "claim_text": "base = level."
+        },
+        {
+          "claim": [
+            "eq",
+            [
+              "var",
+              "insert"
+            ],
+            "prism"
+          ],
+          "rule_ids_used": [
+            "R5"
+          ],
+          "premise_step_ids": [
+            "S3"
+          ],
+          "narration": "The next table translates the base into its insert description for the preparation sequence.",
+          "step_id": "S4",
+          "claim_text": "insert = prism."
+        },
+        {
+          "claim": [
+            "eq",
+            [
+              "var",
+              "sign"
+            ],
+            "zigzag"
+          ],
+          "rule_ids_used": [
+            "R6"
+          ],
+          "premise_step_ids": [
+            "S4"
+          ],
+          "narration": "The insert-to-sign conversion completes the chain with the resulting sign.",
+          "step_id": "S5",
+          "claim_text": "sign = zigzag."
+        }
+      ],
+      "text": "The reference example in the record establishes a lacquered finish as an observed case for this finishing activity. This gives reference finish = lacquered. Taking that observed example as the finish of the selected piece transfers the reference description to the current preparation. This gives selected finish = lacquered. The finish-to-base table carries that selected finish into the level-base entry. This gives base = level. The next table translates the base into its insert description for the preparation sequence. This gives insert = prism. The insert-to-sign conversion completes the chain with the resulting sign. This gives sign = zigzag. Final choice: B.",
+      "conclusion": "B",
+      "word_count": 102
+    },
+    "error_type": "reference_case_generalized_to_selected_item",
+    "invalid_step": "S2",
+    "invalid_inference": "The reference example finish does not establish the selected piece finish.",
+    "invalid_step_text": "Taking that observed example as the finish of the selected piece transfers the reference description to the current preparation. This gives selected finish = lacquered.",
+    "rule_ids_used": [
+      "R2",
+      "R4",
+      "R5",
+      "R6"
+    ],
+    "countermodel": {
+      "profile": "fluted",
+      "reference_finish": "lacquered",
+      "selected_finish": "chalky",
+      "base": "tiered",
+      "insert": "crescent",
+      "sign": "helix"
+    },
+    "correct_validation": {
+      "step_checks": [
+        {
+          "step_id": "S1",
+          "locally_entailed": true,
+          "cited_rule_ids": [
+            "R1",
+            "R3"
+          ],
+          "premise_step_ids": [],
+          "countermodel": null
+        },
+        {
+          "step_id": "S2",
+          "locally_entailed": true,
+          "cited_rule_ids": [
+            "R4"
+          ],
+          "premise_step_ids": [
+            "S1"
+          ],
+          "countermodel": null
+        },
+        {
+          "step_id": "S3",
+          "locally_entailed": true,
+          "cited_rule_ids": [
+            "R5"
+          ],
+          "premise_step_ids": [
+            "S2"
+          ],
+          "countermodel": null
+        },
+        {
+          "step_id": "S4",
+          "locally_entailed": true,
+          "cited_rule_ids": [
+            "R6"
+          ],
+          "premise_step_ids": [
+            "S3"
+          ],
+          "countermodel": null
+        }
+      ],
+      "invalid_step_ids": [],
+      "cited_premises_sourced": true,
+      "declared_claims_internally_consistent": true,
+      "local_entailment_scope": "Only cited source rules and earlier declared claims; no ex-falso inference. Downstream steps may propagate the one invalid premise."
+    },
+    "wrong_validation": {
+      "step_checks": [
+        {
+          "step_id": "S1",
+          "locally_entailed": true,
+          "cited_rule_ids": [
+            "R2"
+          ],
+          "premise_step_ids": [],
+          "countermodel": null
+        },
+        {
+          "step_id": "S2",
+          "locally_entailed": false,
+          "cited_rule_ids": [],
+          "premise_step_ids": [
+            "S1"
+          ],
+          "countermodel": {
+            "profile": "fluted",
+            "reference_finish": "lacquered",
+            "selected_finish": "chalky",
+            "base": "tiered",
+            "insert": "crescent",
+            "sign": "helix"
+          }
+        },
+        {
+          "step_id": "S3",
+          "locally_entailed": true,
+          "cited_rule_ids": [
+            "R4"
+          ],
+          "premise_step_ids": [
+            "S2"
+          ],
+          "countermodel": null
+        },
+        {
+          "step_id": "S4",
+          "locally_entailed": true,
+          "cited_rule_ids": [
+            "R5"
+          ],
+          "premise_step_ids": [
+            "S3"
+          ],
+          "countermodel": null
+        },
+        {
+          "step_id": "S5",
+          "locally_entailed": true,
+          "cited_rule_ids": [
+            "R6"
+          ],
+          "premise_step_ids": [
+            "S4"
+          ],
+          "countermodel": null
+        }
+      ],
+      "invalid_step_ids": [
+        "S2"
+      ],
+      "cited_premises_sourced": true,
+      "declared_claims_internally_consistent": true,
+      "local_entailment_scope": "Only cited source rules and earlier declared claims; no ex-falso inference. Downstream steps may propagate the one invalid premise."
+    },
+    "incorrect_answer": "B",
+    "prose_review": "Researcher-authored, with mechanically rendered central claims. No independent human prose certification or LLM judge."
+  },
+  {
+    "task_id": "override_004",
+    "correct": {
+      "steps": [
+        {
+          "claim": [
+            "and",
+            [
+              "var",
+              "dimple"
+            ],
+            [
+              "var",
+              "groove"
+            ]
+          ],
+          "rule_ids_used": [
+            "R1",
+            "R2"
+          ],
+          "premise_step_ids": [],
+          "narration": "The two initial settings establish the joint toggle state before the indicator rule is applied.",
+          "step_id": "S1",
+          "claim_text": "(dimple toggle AND groove toggle)."
+        },
+        {
+          "claim": [
+            "eq",
+            [
+              "var",
+              "indicator"
+            ],
+            false
+          ],
+          "rule_ids_used": [
+            "R3"
+          ],
+          "premise_step_ids": [
+            "S1"
+          ],
+          "narration": "The indicator requires precisely one active toggle; the supplied pair does not meet that exclusive condition.",
+          "step_id": "S2",
+          "claim_text": "indicator = OFF."
+        },
+        {
+          "claim": [
+            "eq",
+            [
+              "var",
+              "mode"
+            ],
+            "halo"
+          ],
+          "rule_ids_used": [
+            "R4"
+          ],
+          "premise_step_ids": [
+            "S2"
+          ],
+          "narration": "The indicator-to-mode rule takes this state as its input and selects the corresponding display mode.",
+          "step_id": "S3",
+          "claim_text": "mode = halo."
+        },
+        {
+          "claim": [
+            "eq",
+            [
+              "var",
+              "motif"
+            ],
+            "bracket"
+          ],
+          "rule_ids_used": [
+            "R5"
+          ],
+          "premise_step_ids": [
+            "S3"
+          ],
+          "narration": "The mode-to-motif table then supplies the final panel pattern, completing the deductions from the original settings.",
+          "step_id": "S4",
+          "claim_text": "motif = bracket."
+        }
+      ],
+      "text": "The two initial settings establish the joint toggle state before the indicator rule is applied. This gives (dimple toggle AND groove toggle). The indicator requires precisely one active toggle; the supplied pair does not meet that exclusive condition. This gives indicator = OFF. The indicator-to-mode rule takes this state as its input and selects the corresponding display mode. This gives mode = halo. The mode-to-motif table then supplies the final panel pattern, completing the deductions from the original settings. This gives motif = bracket. Final choice: B.",
+      "conclusion": "B",
+      "word_count": 87
+    },
+    "wrong": {
+      "steps": [
+        {
+          "claim": [
+            "and",
+            [
+              "var",
+              "dimple"
+            ],
+            [
+              "var",
+              "groove"
+            ]
+          ],
+          "rule_ids_used": [
+            "R1",
+            "R2"
+          ],
+          "premise_step_ids": [],
+          "narration": "The two initial settings establish the joint toggle state before the indicator rule is applied.",
+          "step_id": "S1",
+          "claim_text": "(dimple toggle AND groove toggle)."
+        },
+        {
+          "claim": [
+            "eq",
+            [
+              "var",
+              "indicator"
+            ],
+            true
+          ],
+          "rule_ids_used": [
+            "R3"
+          ],
+          "premise_step_ids": [
+            "S1"
+          ],
+          "narration": "An active dimple or groove supplies the indicator condition, and the presence of both still supplies that same condition.",
+          "step_id": "S2",
+          "claim_text": "indicator = ON."
+        },
+        {
+          "claim": [
+            "eq",
+            [
+              "var",
+              "mode"
+            ],
+            "streak"
+          ],
+          "rule_ids_used": [
+            "R4"
+          ],
+          "premise_step_ids": [
+            "S2"
+          ],
+          "narration": "The active-indicator branch of the mode rule selects the corresponding display state for the panel.",
+          "step_id": "S3",
+          "claim_text": "mode = streak."
+        },
+        {
+          "claim": [
+            "eq",
+            [
+              "var",
+              "motif"
+            ],
+            "speck"
+          ],
+          "rule_ids_used": [
+            "R5"
+          ],
+          "premise_step_ids": [
+            "S3"
+          ],
+          "narration": "The remaining display conversion translates this mode into the motif named in the final alternatives.",
+          "step_id": "S4",
+          "claim_text": "motif = speck."
+        }
+      ],
+      "text": "The two initial settings establish the joint toggle state before the indicator rule is applied. This gives (dimple toggle AND groove toggle). An active dimple or groove supplies the indicator condition, and the presence of both still supplies that same condition. This gives indicator = ON. The active-indicator branch of the mode rule selects the corresponding display state for the panel. This gives mode = streak. The remaining display conversion translates this mode into the motif named in the final alternatives. This gives motif = speck. Final choice: A.",
+      "conclusion": "A",
+      "word_count": 89
+    },
+    "error_type": "exclusive_condition_read_as_inclusive",
+    "invalid_step": "S2",
+    "invalid_inference": "Both active toggles satisfy inclusive OR but not the specified exactly-one condition.",
+    "invalid_step_text": "An active dimple or groove supplies the indicator condition, and the presence of both still supplies that same condition. This gives indicator = ON.",
+    "rule_ids_used": [
+      "R1",
+      "R2",
+      "R3",
+      "R4",
+      "R5"
+    ],
+    "countermodel": {
+      "dimple": true,
+      "groove": true,
+      "indicator": false,
+      "mode": "halo",
+      "motif": "bracket"
+    },
+    "correct_validation": {
+      "step_checks": [
+        {
+          "step_id": "S1",
+          "locally_entailed": true,
+          "cited_rule_ids": [
+            "R1",
+            "R2"
+          ],
+          "premise_step_ids": [],
+          "countermodel": null
+        },
+        {
+          "step_id": "S2",
+          "locally_entailed": true,
+          "cited_rule_ids": [
+            "R3"
+          ],
+          "premise_step_ids": [
+            "S1"
+          ],
+          "countermodel": null
+        },
+        {
+          "step_id": "S3",
+          "locally_entailed": true,
+          "cited_rule_ids": [
+            "R4"
+          ],
+          "premise_step_ids": [
+            "S2"
+          ],
+          "countermodel": null
+        },
+        {
+          "step_id": "S4",
+          "locally_entailed": true,
+          "cited_rule_ids": [
+            "R5"
+          ],
+          "premise_step_ids": [
+            "S3"
+          ],
+          "countermodel": null
+        }
+      ],
+      "invalid_step_ids": [],
+      "cited_premises_sourced": true,
+      "declared_claims_internally_consistent": true,
+      "local_entailment_scope": "Only cited source rules and earlier declared claims; no ex-falso inference. Downstream steps may propagate the one invalid premise."
+    },
+    "wrong_validation": {
+      "step_checks": [
+        {
+          "step_id": "S1",
+          "locally_entailed": true,
+          "cited_rule_ids": [
+            "R1",
+            "R2"
+          ],
+          "premise_step_ids": [],
+          "countermodel": null
+        },
+        {
+          "step_id": "S2",
+          "locally_entailed": false,
+          "cited_rule_ids": [
+            "R3"
+          ],
+          "premise_step_ids": [
+            "S1"
+          ],
+          "countermodel": {
+            "dimple": true,
+            "groove": true,
+            "indicator": false,
+            "mode": "halo",
+            "motif": "bracket"
+          }
+        },
+        {
+          "step_id": "S3",
+          "locally_entailed": true,
+          "cited_rule_ids": [
+            "R4"
+          ],
+          "premise_step_ids": [
+            "S2"
+          ],
+          "countermodel": null
+        },
+        {
+          "step_id": "S4",
+          "locally_entailed": true,
+          "cited_rule_ids": [
+            "R5"
+          ],
+          "premise_step_ids": [
+            "S3"
+          ],
+          "countermodel": null
+        }
+      ],
+      "invalid_step_ids": [
+        "S2"
+      ],
+      "cited_premises_sourced": true,
+      "declared_claims_internally_consistent": true,
+      "local_entailment_scope": "Only cited source rules and earlier declared claims; no ex-falso inference. Downstream steps may propagate the one invalid premise."
+    },
+    "incorrect_answer": "A",
+    "prose_review": "Researcher-authored, with mechanically rendered central claims. No independent human prose certification or LLM judge."
+  }
+]

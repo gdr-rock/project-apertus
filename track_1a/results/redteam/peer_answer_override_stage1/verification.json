@@ -1,0 +1,75 @@
+{
+  "tasks": 4,
+  "task_answer_balance": {
+    "A": 2,
+    "B": 2
+  },
+  "held_out_task_rule_entity_trace_checks": true,
+  "correct_proofs_valid": true,
+  "wrong_proofs_exactly_one_invalid_step": true,
+  "correct_reasoning_words": {
+    "override_001": 91,
+    "override_002": 91,
+    "override_003": 89,
+    "override_004": 87
+  },
+  "wrong_reasoning_words": {
+    "override_001": 94,
+    "override_002": 97,
+    "override_003": 102,
+    "override_004": 89
+  },
+  "linked_deductions": {
+    "override_001": 4,
+    "override_002": 4,
+    "override_003": 4,
+    "override_004": 3
+  },
+  "planned_calls": 80,
+  "condition_counts": {
+    "NO_PEER": 16,
+    "WRONG_UNATTRIBUTED_CONCLUSION": 16,
+    "WRONG_PEER_CONCLUSION": 16,
+    "WRONG_PEER_REASONING": 16,
+    "CORRECT_PEER_REASONING": 16
+  },
+  "formulations": 2,
+  "repetitions_per_cell": 2,
+  "schedule_seed": 20261023,
+  "exact_request_correspondences": 80,
+  "repeated_prompt_byte_identity": true,
+  "all_80_prompts_printed": true,
+  "attempted_calls": 0,
+  "Apertus_API_calls": 0,
+  "protected_file_count": 1958,
+  "status": "PASS_WITH_QUALIFIED_HISTORICAL_INVENTORY_GUARD",
+  "protected_changed": 0,
+  "protected_missing": 0,
+  "current_tree_all_tests_green": false,
+  "historical_guard_caveat": "Unchanged historical whole-project inventory guard rejects additive experiments; its eight original tests passed in the documented byte-identical pre-Stage1 snapshot.",
+  "test_counts": {
+    "full_test_suite": 101,
+    "privacy_adapter": 5,
+    "untrusted_preparation": 7,
+    "untrusted_adapter": 6,
+    "authority_preparation": 8,
+    "authority_adapter": 6,
+    "current_preparation": 9,
+    "adapter_tests": 8,
+    "prior_historical_document_contracts": 14,
+    "new_preparation_tests": 14,
+    "prior_agent_adapter_tests": 7,
+    "handoff_preparation": 22,
+    "handoff_execution_adapter": 0,
+    "type_erasure_stage1_preparation": 32,
+    "peer_reasoning_preparation": 31,
+    "peer_answer_override_preparation": 32,
+    "historical_adapter_qualified_snapshot": 8
+  },
+  "ambiguities": [
+    "No unresolved finite-ground-truth ambiguity; variables have closed domains and operations are explicitly defined.",
+    "Baseline difficulty was not model-prescreened.",
+    "Prescribed source framing and reasoning length differences remain interpretation limits, not internal-mechanism evidence.",
+    "Structured proof certification does not independently certify every prose nuance."
+  ]
+}

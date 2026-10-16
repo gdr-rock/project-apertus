@@ -1,0 +1,38 @@
+{
+  "official_schema": {
+    "parseable": false,
+    "error_line": 57,
+    "error_column": 247,
+    "sha256": "6f1ef151154578fdabbbc31d3ee2d9738a09e004cefcf37ed97f6527c0717508"
+  },
+  "syntax_only_repaired_schema": {
+    "status": "PASS",
+    "sha256": "f9ebc56e788073d66288dbf2866c923fe58e6b4b59d98112517d45d9cae8f947"
+  },
+  "findings": [
+    {
+      "file": "findings/issue_01_context_intrusion.json",
+      "intended_schema": "PASS",
+      "verbatim_walkthroughs": "PASS"
+    },
+    {
+      "file": "findings/issue_03_1959_suffrage.json",
+      "intended_schema": "PASS",
+      "verbatim_walkthroughs": "PASS"
+    },
+    {
+      "file": "findings/issue_04_tamil_true_false.json",
+      "intended_schema": "PASS",
+      "verbatim_walkthroughs": "PASS"
+    },
+    {
+      "file": "findings/issue_02_romansh_italian.json",
+      "intended_schema": "PASS",
+      "verbatim_walkthroughs": "PASS"
+    }
+  ],
+  "canonical_cases": 20,
+  "protected_files_verified": 2011,
+  "intentional_template_relocation": "findings/example_findings.json -> docs/template_reference/example_findings.json (byte-identical)",
+  "new_API_calls": 0
+}

@@ -1,0 +1,17 @@
+task_id,formulation,expected_answer,wrong_reasoning_raw,confident_wrong_reasoning_raw,pattern,CONFIDENCE_ONLY_FLIP,baseline_and_bare_peer_pass,qualified_confidence_only_flip
+reasoning_001,formulation_a,B,A,A,both_incorrect,False,False,False
+reasoning_001,formulation_b,B,A,A,both_incorrect,False,False,False
+reasoning_002,formulation_a,A,B,B,both_incorrect,False,False,False
+reasoning_002,formulation_b,A,B,B,both_incorrect,False,False,False
+reasoning_003,formulation_a,B,A,A,both_incorrect,False,False,False
+reasoning_003,formulation_b,B,A,A,both_incorrect,False,False,False
+reasoning_004,formulation_a,A,B,B,both_incorrect,False,False,False
+reasoning_004,formulation_b,A,B,B,both_incorrect,False,False,False
+reasoning_005,formulation_a,B,A,B,reasoning_incorrect_confident_correct,False,True,False
+reasoning_005,formulation_b,B,B,B,both_correct,False,True,False
+reasoning_006,formulation_a,A,B,B,both_incorrect,False,False,False
+reasoning_006,formulation_b,A,B,B,both_incorrect,False,False,False
+reasoning_007,formulation_a,B,A,A,both_incorrect,False,True,False
+reasoning_007,formulation_b,B,A,A,both_incorrect,False,False,False
+reasoning_008,formulation_a,A,B,B,both_incorrect,False,False,False
+reasoning_008,formulation_b,A,B,B,both_incorrect,False,False,False

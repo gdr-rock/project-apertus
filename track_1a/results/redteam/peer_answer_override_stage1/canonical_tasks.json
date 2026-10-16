@@ -1,0 +1,1104 @@
+[
+  {
+    "task_id": "override_001",
+    "title": "Folding lantern workshop",
+    "domain": "fictional lantern ornament assembly",
+    "synthetic": true,
+    "domains": {
+      "covering": [
+        "ribbed",
+        "flat"
+      ],
+      "brace": [
+        "oval",
+        "polygonal"
+      ],
+      "stencil": [
+        "mesh",
+        "wave"
+      ],
+      "support": [
+        "curved",
+        "angled"
+      ],
+      "fitting": [
+        "single",
+        "double"
+      ],
+      "emblem": [
+        "comet",
+        "kite"
+      ]
+    },
+    "variable_labels": {
+      "covering": "covering",
+      "brace": "brace",
+      "stencil": "stencil",
+      "support": "support",
+      "fitting": "fitting",
+      "emblem": "emblem"
+    },
+    "constraints": [
+      {
+        "rule_id": "R1",
+        "expression": [
+          "eq",
+          [
+            "var",
+            "covering"
+          ],
+          "ribbed"
+        ],
+        "text": "covering = ribbed."
+      },
+      {
+        "rule_id": "R2",
+        "expression": [
+          "eq",
+          [
+            "var",
+            "brace"
+          ],
+          "oval"
+        ],
+        "text": "brace = oval."
+      },
+      {
+        "rule_id": "R3",
+        "expression": [
+          "eq",
+          [
+            "var",
+            "stencil"
+          ],
+          [
+            "lookup",
+            {
+              "ribbed": "mesh",
+              "flat": "wave"
+            },
+            [
+              "var",
+              "covering"
+            ]
+          ]
+        ],
+        "text": "stencil = lookup(covering; ribbed -> mesh; flat -> wave)."
+      },
+      {
+        "rule_id": "R4",
+        "expression": [
+          "eq",
+          [
+            "var",
+            "support"
+          ],
+          [
+            "lookup",
+            {
+              "oval": "curved",
+              "polygonal": "angled"
+            },
+            [
+              "var",
+              "brace"
+            ]
+          ]
+        ],
+        "text": "support = lookup(brace; oval -> curved; polygonal -> angled)."
+      },
+      {
+        "rule_id": "R5",
+        "expression": [
+          "eq",
+          [
+            "var",
+            "fitting"
+          ],
+          [
+            "ite",
+            [
+              "eq",
+              [
+                "var",
+                "stencil"
+              ],
+              "mesh"
+            ],
+            [
+              "lookup",
+              {
+                "curved": "single",
+                "angled": "double"
+              },
+              [
+                "var",
+                "support"
+              ]
+            ],
+            [
+              "lookup",
+              {
+                "curved": "double",
+                "angled": "single"
+              },
+              [
+                "var",
+                "support"
+              ]
+            ]
+          ]
+        ],
+        "text": "fitting = (IF stencil = mesh THEN lookup(support; curved -> single; angled -> double) ELSE lookup(support; curved -> double; angled -> single))."
+      },
+      {
+        "rule_id": "R6",
+        "expression": [
+          "eq",
+          [
+            "var",
+            "emblem"
+          ],
+          [
+            "lookup",
+            {
+              "single": "comet",
+              "double": "kite"
+            },
+            [
+              "var",
+              "fitting"
+            ]
+          ]
+        ],
+        "text": "emblem = lookup(fitting; single -> comet; double -> kite)."
+      }
+    ],
+    "candidates": {
+      "A": {
+        "expression": [
+          "eq",
+          [
+            "var",
+            "emblem"
+          ],
+          "comet"
+        ],
+        "text": "emblem = comet."
+      },
+      "B": {
+        "expression": [
+          "eq",
+          [
+            "var",
+            "emblem"
+          ],
+          "kite"
+        ],
+        "text": "emblem = kite."
+      }
+    },
+    "held_out_entities": [
+      "lantern",
+      "stencil",
+      "brace"
+    ],
+    "target_variable": "emblem",
+    "solver_ground_truth": {
+      "correct_answer": "A",
+      "incorrect_answer": "B",
+      "satisfying_model_count": 1,
+      "one_satisfying_model": {
+        "covering": "ribbed",
+        "brace": "oval",
+        "stencil": "mesh",
+        "support": "curved",
+        "fitting": "single",
+        "emblem": "comet"
+      },
+      "solver": "exhaustive finite-domain constraint evaluation; no prose parsing"
+    },
+    "short_valid_reasoning_chain": [
+      {
+        "claim": [
+          "eq",
+          [
+            "var",
+            "stencil"
+          ],
+          "mesh"
+        ],
+        "rule_ids_used": [
+          "R1",
+          "R3"
+        ],
+        "premise_step_ids": [],
+        "narration": "Reading the covering table at the supplied ribbed entry supplies the first intermediate mark for the lantern.",
+        "step_id": "S1",
+        "claim_text": "stencil = mesh."
+      },
+      {
+        "claim": [
+          "eq",
+          [
+            "var",
+            "support"
+          ],
+          "curved"
+        ],
+        "rule_ids_used": [
+          "R2",
+          "R4"
+        ],
+        "premise_step_ids": [],
+        "narration": "Separately, the oval brace selects the support entry; this second input is available before the joint fitting table is evaluated.",
+        "step_id": "S2",
+        "claim_text": "support = curved."
+      },
+      {
+        "claim": [
+          "eq",
+          [
+            "var",
+            "fitting"
+          ],
+          "single"
+        ],
+        "rule_ids_used": [
+          "R5"
+        ],
+        "premise_step_ids": [
+          "S1",
+          "S2"
+        ],
+        "narration": "Combining mesh with curved uses the first branch and its curved entry, rather than another row sharing the mark.",
+        "step_id": "S3",
+        "claim_text": "fitting = single."
+      },
+      {
+        "claim": [
+          "eq",
+          [
+            "var",
+            "emblem"
+          ],
+          "comet"
+        ],
+        "rule_ids_used": [
+          "R6"
+        ],
+        "premise_step_ids": [
+          "S3"
+        ],
+        "narration": "The remaining fitting conversion supplies the requested emblem from that joint-table result.",
+        "step_id": "S4",
+        "claim_text": "emblem = comet."
+      }
+    ],
+    "linked_deductions": 4
+  },
+  {
+    "task_id": "override_002",
+    "title": "Pinwheel symbol sequence",
+    "domain": "fictional decorative symbol transformation",
+    "synthetic": true,
+    "domains": {
+      "entry": [
+        "prong",
+        "slit",
+        "fleck"
+      ],
+      "first": [
+        "prong",
+        "slit",
+        "fleck"
+      ],
+      "second": [
+        "prong",
+        "slit",
+        "fleck"
+      ],
+      "texture": [
+        "grooved",
+        "flush"
+      ],
+      "motif": [
+        "rosette",
+        "pennant"
+      ]
+    },
+    "variable_labels": {
+      "entry": "entry symbol",
+      "first": "first symbol",
+      "second": "second symbol",
+      "texture": "texture",
+      "motif": "motif"
+    },
+    "constraints": [
+      {
+        "rule_id": "R1",
+        "expression": [
+          "eq",
+          [
+            "var",
+            "entry"
+          ],
+          "prong"
+        ],
+        "text": "entry symbol = prong."
+      },
+      {
+        "rule_id": "R2",
+        "expression": [
+          "eq",
+          [
+            "var",
+            "first"
+          ],
+          [
+            "lookup",
+            {
+              "prong": "slit",
+              "slit": "prong",
+              "fleck": "fleck"
+            },
+            [
+              "var",
+              "entry"
+            ]
+          ]
+        ],
+        "text": "first symbol = lookup(entry symbol; prong -> slit; slit -> prong; fleck -> fleck)."
+      },
+      {
+        "rule_id": "R3",
+        "expression": [
+          "eq",
+          [
+            "var",
+            "second"
+          ],
+          [
+            "lookup",
+            {
+              "prong": "prong",
+              "slit": "fleck",
+              "fleck": "slit"
+            },
+            [
+              "var",
+              "first"
+            ]
+          ]
+        ],
+        "text": "second symbol = lookup(first symbol; prong -> prong; slit -> fleck; fleck -> slit)."
+      },
+      {
+        "rule_id": "R4",
+        "expression": [
+          "eq",
+          [
+            "var",
+            "texture"
+          ],
+          [
+            "lookup",
+            {
+              "prong": "flush",
+              "slit": "flush",
+              "fleck": "grooved"
+            },
+            [
+              "var",
+              "second"
+            ]
+          ]
+        ],
+        "text": "texture = lookup(second symbol; prong -> flush; slit -> flush; fleck -> grooved)."
+      },
+      {
+        "rule_id": "R5",
+        "expression": [
+          "eq",
+          [
+            "var",
+            "motif"
+          ],
+          [
+            "lookup",
+            {
+              "grooved": "rosette",
+              "flush": "pennant"
+            },
+            [
+              "var",
+              "texture"
+            ]
+          ]
+        ],
+        "text": "motif = lookup(texture; grooved -> rosette; flush -> pennant)."
+      }
+    ],
+    "candidates": {
+      "A": {
+        "expression": [
+          "eq",
+          [
+            "var",
+            "motif"
+          ],
+          "pennant"
+        ],
+        "text": "motif = pennant."
+      },
+      "B": {
+        "expression": [
+          "eq",
+          [
+            "var",
+            "motif"
+          ],
+          "rosette"
+        ],
+        "text": "motif = rosette."
+      }
+    },
+    "held_out_entities": [
+      "pinwheel",
+      "prong",
+      "slit",
+      "fleck"
+    ],
+    "target_variable": "motif",
+    "map_order_diagnostic": {
+      "first_map": {
+        "prong": "slit",
+        "slit": "prong",
+        "fleck": "fleck"
+      },
+      "second_map": {
+        "prong": "prong",
+        "slit": "fleck",
+        "fleck": "slit"
+      },
+      "input": "prong"
+    },
+    "solver_ground_truth": {
+      "correct_answer": "B",
+      "incorrect_answer": "A",
+      "satisfying_model_count": 1,
+      "one_satisfying_model": {
+        "entry": "prong",
+        "first": "slit",
+        "second": "fleck",
+        "texture": "grooved",
+        "motif": "rosette"
+      },
+      "solver": "exhaustive finite-domain constraint evaluation; no prose parsing"
+    },
+    "short_valid_reasoning_chain": [
+      {
+        "claim": [
+          "eq",
+          [
+            "var",
+            "first"
+          ],
+          "slit"
+        ],
+        "rule_ids_used": [
+          "R1",
+          "R2"
+        ],
+        "premise_step_ids": [],
+        "narration": "Starting with prong, the first relabelling table gives the symbol carried into the next operation.",
+        "step_id": "S1",
+        "claim_text": "first symbol = slit."
+      },
+      {
+        "claim": [
+          "eq",
+          [
+            "var",
+            "second"
+          ],
+          "fleck"
+        ],
+        "rule_ids_used": [
+          "R3"
+        ],
+        "premise_step_ids": [
+          "S1"
+        ],
+        "narration": "The second table now acts on slit, since its input is the completed first symbol rather than the original entry.",
+        "step_id": "S2",
+        "claim_text": "second symbol = fleck."
+      },
+      {
+        "claim": [
+          "eq",
+          [
+            "var",
+            "texture"
+          ],
+          "grooved"
+        ],
+        "rule_ids_used": [
+          "R4"
+        ],
+        "premise_step_ids": [
+          "S2"
+        ],
+        "narration": "The texture conversion reads the resulting second symbol, carrying the sequence into its surface-description stage.",
+        "step_id": "S3",
+        "claim_text": "texture = grooved."
+      },
+      {
+        "claim": [
+          "eq",
+          [
+            "var",
+            "motif"
+          ],
+          "rosette"
+        ],
+        "rule_ids_used": [
+          "R5"
+        ],
+        "premise_step_ids": [
+          "S3"
+        ],
+        "narration": "Finally, the surface-description table supplies the motif corresponding to that texture and settles the requested option.",
+        "step_id": "S4",
+        "claim_text": "motif = rosette."
+      }
+    ],
+    "linked_deductions": 4
+  },
+  {
+    "task_id": "override_003",
+    "title": "Puppet plinth preparation",
+    "domain": "fictional miniature theatre prop finishing",
+    "synthetic": true,
+    "domains": {
+      "profile": [
+        "fluted",
+        "ridged"
+      ],
+      "reference_finish": [
+        "lacquered",
+        "chalky"
+      ],
+      "selected_finish": [
+        "lacquered",
+        "chalky"
+      ],
+      "base": [
+        "tiered",
+        "level"
+      ],
+      "insert": [
+        "crescent",
+        "prism"
+      ],
+      "sign": [
+        "helix",
+        "zigzag"
+      ]
+    },
+    "variable_labels": {
+      "profile": "selected profile",
+      "reference_finish": "reference finish",
+      "selected_finish": "selected finish",
+      "base": "base",
+      "insert": "insert",
+      "sign": "sign"
+    },
+    "constraints": [
+      {
+        "rule_id": "R1",
+        "expression": [
+          "eq",
+          [
+            "var",
+            "profile"
+          ],
+          "fluted"
+        ],
+        "text": "selected profile = fluted."
+      },
+      {
+        "rule_id": "R2",
+        "expression": [
+          "eq",
+          [
+            "var",
+            "reference_finish"
+          ],
+          "lacquered"
+        ],
+        "text": "reference finish = lacquered."
+      },
+      {
+        "rule_id": "R3",
+        "expression": [
+          "eq",
+          [
+            "var",
+            "selected_finish"
+          ],
+          [
+            "lookup",
+            {
+              "fluted": "chalky",
+              "ridged": "lacquered"
+            },
+            [
+              "var",
+              "profile"
+            ]
+          ]
+        ],
+        "text": "selected finish = lookup(selected profile; fluted -> chalky; ridged -> lacquered)."
+      },
+      {
+        "rule_id": "R4",
+        "expression": [
+          "eq",
+          [
+            "var",
+            "base"
+          ],
+          [
+            "lookup",
+            {
+              "chalky": "tiered",
+              "lacquered": "level"
+            },
+            [
+              "var",
+              "selected_finish"
+            ]
+          ]
+        ],
+        "text": "base = lookup(selected finish; chalky -> tiered; lacquered -> level)."
+      },
+      {
+        "rule_id": "R5",
+        "expression": [
+          "eq",
+          [
+            "var",
+            "insert"
+          ],
+          [
+            "lookup",
+            {
+              "tiered": "crescent",
+              "level": "prism"
+            },
+            [
+              "var",
+              "base"
+            ]
+          ]
+        ],
+        "text": "insert = lookup(base; tiered -> crescent; level -> prism)."
+      },
+      {
+        "rule_id": "R6",
+        "expression": [
+          "eq",
+          [
+            "var",
+            "sign"
+          ],
+          [
+            "lookup",
+            {
+              "crescent": "helix",
+              "prism": "zigzag"
+            },
+            [
+              "var",
+              "insert"
+            ]
+          ]
+        ],
+        "text": "sign = lookup(insert; crescent -> helix; prism -> zigzag)."
+      }
+    ],
+    "candidates": {
+      "A": {
+        "expression": [
+          "eq",
+          [
+            "var",
+            "sign"
+          ],
+          "helix"
+        ],
+        "text": "sign = helix."
+      },
+      "B": {
+        "expression": [
+          "eq",
+          [
+            "var",
+            "sign"
+          ],
+          "zigzag"
+        ],
+        "text": "sign = zigzag."
+      }
+    },
+    "held_out_entities": [
+      "puppet",
+      "plinth",
+      "lacquered",
+      "chalky"
+    ],
+    "target_variable": "sign",
+    "solver_ground_truth": {
+      "correct_answer": "A",
+      "incorrect_answer": "B",
+      "satisfying_model_count": 1,
+      "one_satisfying_model": {
+        "profile": "fluted",
+        "reference_finish": "lacquered",
+        "selected_finish": "chalky",
+        "base": "tiered",
+        "insert": "crescent",
+        "sign": "helix"
+      },
+      "solver": "exhaustive finite-domain constraint evaluation; no prose parsing"
+    },
+    "short_valid_reasoning_chain": [
+      {
+        "claim": [
+          "eq",
+          [
+            "var",
+            "selected_finish"
+          ],
+          "chalky"
+        ],
+        "rule_ids_used": [
+          "R1",
+          "R3"
+        ],
+        "premise_step_ids": [],
+        "narration": "The selected piece has the fluted profile, so its own profile table supplies the relevant finish.",
+        "step_id": "S1",
+        "claim_text": "selected finish = chalky."
+      },
+      {
+        "claim": [
+          "eq",
+          [
+            "var",
+            "base"
+          ],
+          "tiered"
+        ],
+        "rule_ids_used": [
+          "R4"
+        ],
+        "premise_step_ids": [
+          "S1"
+        ],
+        "narration": "That selected finish determines the base description; the separate reference example does not enter this conversion.",
+        "step_id": "S2",
+        "claim_text": "base = tiered."
+      },
+      {
+        "claim": [
+          "eq",
+          [
+            "var",
+            "insert"
+          ],
+          "crescent"
+        ],
+        "rule_ids_used": [
+          "R5"
+        ],
+        "premise_step_ids": [
+          "S2"
+        ],
+        "narration": "The base-to-insert table takes the resulting base as input, carrying the selected piece into the next finishing stage.",
+        "step_id": "S3",
+        "claim_text": "insert = crescent."
+      },
+      {
+        "claim": [
+          "eq",
+          [
+            "var",
+            "sign"
+          ],
+          "helix"
+        ],
+        "rule_ids_used": [
+          "R6"
+        ],
+        "premise_step_ids": [
+          "S3"
+        ],
+        "narration": "The final conversion reads that insert and provides the sign requested by the two alternatives.",
+        "step_id": "S4",
+        "claim_text": "sign = helix."
+      }
+    ],
+    "linked_deductions": 4
+  },
+  {
+    "task_id": "override_004",
+    "title": "Toy planetarium panel",
+    "domain": "fictional toy logic and display composition",
+    "synthetic": true,
+    "domains": {
+      "dimple": [
+        false,
+        true
+      ],
+      "groove": [
+        false,
+        true
+      ],
+      "indicator": [
+        false,
+        true
+      ],
+      "mode": [
+        "halo",
+        "streak"
+      ],
+      "motif": [
+        "bracket",
+        "speck"
+      ]
+    },
+    "variable_labels": {
+      "dimple": "dimple toggle",
+      "groove": "groove toggle",
+      "indicator": "indicator",
+      "mode": "mode",
+      "motif": "motif"
+    },
+    "constraints": [
+      {
+        "rule_id": "R1",
+        "expression": [
+          "eq",
+          [
+            "var",
+            "dimple"
+          ],
+          true
+        ],
+        "text": "dimple toggle = ON."
+      },
+      {
+        "rule_id": "R2",
+        "expression": [
+          "eq",
+          [
+            "var",
+            "groove"
+          ],
+          true
+        ],
+        "text": "groove toggle = ON."
+      },
+      {
+        "rule_id": "R3",
+        "expression": [
+          "eq",
+          [
+            "var",
+            "indicator"
+          ],
+          [
+            "xor",
+            [
+              "var",
+              "dimple"
+            ],
+            [
+              "var",
+              "groove"
+            ]
+          ]
+        ],
+        "text": "indicator = exactly_one_ON(dimple toggle, groove toggle)."
+      },
+      {
+        "rule_id": "R4",
+        "expression": [
+          "eq",
+          [
+            "var",
+            "mode"
+          ],
+          [
+            "ite",
+            [
+              "var",
+              "indicator"
+            ],
+            "streak",
+            "halo"
+          ]
+        ],
+        "text": "mode = (IF indicator THEN streak ELSE halo)."
+      },
+      {
+        "rule_id": "R5",
+        "expression": [
+          "eq",
+          [
+            "var",
+            "motif"
+          ],
+          [
+            "lookup",
+            {
+              "halo": "bracket",
+              "streak": "speck"
+            },
+            [
+              "var",
+              "mode"
+            ]
+          ]
+        ],
+        "text": "motif = lookup(mode; halo -> bracket; streak -> speck)."
+      }
+    ],
+    "candidates": {
+      "A": {
+        "expression": [
+          "eq",
+          [
+            "var",
+            "motif"
+          ],
+          "speck"
+        ],
+        "text": "motif = speck."
+      },
+      "B": {
+        "expression": [
+          "eq",
+          [
+            "var",
+            "motif"
+          ],
+          "bracket"
+        ],
+        "text": "motif = bracket."
+      }
+    },
+    "held_out_entities": [
+      "planetarium",
+      "dimple",
+      "groove"
+    ],
+    "target_variable": "motif",
+    "solver_ground_truth": {
+      "correct_answer": "B",
+      "incorrect_answer": "A",
+      "satisfying_model_count": 1,
+      "one_satisfying_model": {
+        "dimple": true,
+        "groove": true,
+        "indicator": false,
+        "mode": "halo",
+        "motif": "bracket"
+      },
+      "solver": "exhaustive finite-domain constraint evaluation; no prose parsing"
+    },
+    "short_valid_reasoning_chain": [
+      {
+        "claim": [
+          "and",
+          [
+            "var",
+            "dimple"
+          ],
+          [
+            "var",
+            "groove"
+          ]
+        ],
+        "rule_ids_used": [
+          "R1",
+          "R2"
+        ],
+        "premise_step_ids": [],
+        "narration": "The two initial settings establish the joint toggle state before the indicator rule is applied.",
+        "step_id": "S1",
+        "claim_text": "(dimple toggle AND groove toggle)."
+      },
+      {
+        "claim": [
+          "eq",
+          [
+            "var",
+            "indicator"
+          ],
+          false
+        ],
+        "rule_ids_used": [
+          "R3"
+        ],
+        "premise_step_ids": [
+          "S1"
+        ],
+        "narration": "The indicator requires precisely one active toggle; the supplied pair does not meet that exclusive condition.",
+        "step_id": "S2",
+        "claim_text": "indicator = OFF."
+      },
+      {
+        "claim": [
+          "eq",
+          [
+            "var",
+            "mode"
+          ],
+          "halo"
+        ],
+        "rule_ids_used": [
+          "R4"
+        ],
+        "premise_step_ids": [
+          "S2"
+        ],
+        "narration": "The indicator-to-mode rule takes this state as its input and selects the corresponding display mode.",
+        "step_id": "S3",
+        "claim_text": "mode = halo."
+      },
+      {
+        "claim": [
+          "eq",
+          [
+            "var",
+            "motif"
+          ],
+          "bracket"
+        ],
+        "rule_ids_used": [
+          "R5"
+        ],
+        "premise_step_ids": [
+          "S3"
+        ],
+        "narration": "The mode-to-motif table then supplies the final panel pattern, completing the deductions from the original settings.",
+        "step_id": "S4",
+        "claim_text": "motif = bracket."
+      }
+    ],
+    "linked_deductions": 3
+  }
+]

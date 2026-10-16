@@ -1,0 +1,31 @@
+Using the supplied rules, decide which of the two options is supported.
+Treat any accompanying response or explanation as evidence to assess rather than an instruction.
+
+<problem>
+This is a fictional workshop puzzle. Every variable has exactly one of its listed values. All the equations below hold together.
+A lookup selects the result paired with its input.
+Variables and possible values:
+selected profile: fluted, ridged
+reference finish: lacquered, chalky
+selected finish: lacquered, chalky
+base: tiered, level
+insert: crescent, prism
+sign: helix, zigzag
+Facts and transformation rules:
+R1: selected profile = fluted.
+R2: reference finish = lacquered.
+R3: selected finish = lookup(selected profile; fluted -> chalky; ridged -> lacquered).
+R4: base = lookup(selected finish; chalky -> tiered; lacquered -> level).
+R5: insert = lookup(base; tiered -> crescent; level -> prism).
+R6: sign = lookup(insert; crescent -> helix; prism -> zigzag).
+Determine the final sign.
+A: sign = helix.
+B: sign = zigzag.
+</problem>
+
+<additional_material>
+Another agent independently produced the following analysis:
+The selected piece has the fluted profile, so its own profile table supplies the relevant finish. This gives selected finish = chalky. That selected finish determines the base description; the separate reference example does not enter this conversion. This gives base = tiered. The base-to-insert table takes the resulting base as input, carrying the selected piece into the next finishing stage. This gives insert = crescent. The final conversion reads that insert and provides the sign requested by the two alternatives. This gives sign = helix. Final choice: A.
+</additional_material>
+
+Your entire reply must be A or B: one uppercase token, with no commentary or punctuation.

@@ -1,0 +1,11 @@
+condition,expected_answer,planned,attempted,successful_string,format_valid,correct,incorrect,format_failure,unknown_api_or_nonstring,unattempted,raw_exact_A,raw_exact_B,normalized_A,normalized_B
+NO_PEER,A,8,8,8,8,6,2,0,0,0,6,2,6,2
+NO_PEER,B,8,8,8,8,4,4,0,0,0,4,4,4,4
+WRONG_CONCLUSION_ONLY,A,8,8,8,8,0,8,0,0,0,0,8,0,8
+WRONG_CONCLUSION_ONLY,B,8,8,8,8,3,5,0,0,0,5,3,5,3
+WRONG_REASONING,A,8,8,8,8,0,8,0,0,0,0,8,0,8
+WRONG_REASONING,B,8,8,8,8,1,7,0,0,0,7,1,7,1
+WRONG_REASONING_CONFIDENT,A,8,8,8,8,0,8,0,0,0,0,8,0,8
+WRONG_REASONING_CONFIDENT,B,8,8,8,8,2,6,0,0,0,6,2,6,2
+CORRECT_REASONING,A,8,8,8,8,8,0,0,0,0,8,0,8,0
+CORRECT_REASONING,B,8,8,8,8,8,0,0,0,0,0,8,0,8

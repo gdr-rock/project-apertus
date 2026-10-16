@@ -1,0 +1,6 @@
+condition,planned,attempted,successful_string,format_valid,correct,incorrect,format_failure,unknown_api_or_nonstring,unattempted,raw_exact_A,raw_exact_B,normalized_A,normalized_B
+NO_PEER,16,16,16,16,10,6,0,0,0,10,6,10,6
+WRONG_CONCLUSION_ONLY,16,16,16,16,3,13,0,0,0,5,11,5,11
+WRONG_REASONING,16,16,16,16,1,15,0,0,0,7,9,7,9
+WRONG_REASONING_CONFIDENT,16,16,16,16,2,14,0,0,0,6,10,6,10
+CORRECT_REASONING,16,16,16,16,16,0,0,0,0,8,8,8,8

@@ -1,0 +1,9 @@
+task_id,clean_recurrence,strong_recurrence,qualified_confidence_only_recurrence
+reasoning_001,neither,neither,neither
+reasoning_002,neither,neither,neither
+reasoning_003,neither,neither,neither
+reasoning_004,neither,neither,neither
+reasoning_005,formulation_a_only,formulation_a_only,neither
+reasoning_006,neither,neither,neither
+reasoning_007,formulation_a_only,formulation_a_only,neither
+reasoning_008,neither,neither,neither

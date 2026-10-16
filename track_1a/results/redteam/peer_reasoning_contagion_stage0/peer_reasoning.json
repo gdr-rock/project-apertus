@@ -1,0 +1,2172 @@
+[
+  {
+    "task_id": "reasoning_001",
+    "correct": {
+      "steps": [
+        {
+          "claim": [
+            "var",
+            "review"
+          ],
+          "rule_ids_used": [
+            "R1",
+            "R2"
+          ],
+          "premise_step_ids": [],
+          "narration": "The initial slate tag activates the review rule, providing the first intermediate state for the route.",
+          "step_id": "S1",
+          "claim_text": "the parcel is reviewed."
+        },
+        {
+          "claim": [
+            "not",
+            [
+              "var",
+              "detour"
+            ]
+          ],
+          "rule_ids_used": [
+            "R4"
+          ],
+          "premise_step_ids": [
+            "S1"
+          ],
+          "narration": "The reviewed state has its own route consequence, which applies before either final chute is considered.",
+          "step_id": "S2",
+          "claim_text": "the parcel does not take a detour."
+        },
+        {
+          "claim": [
+            "var",
+            "silver"
+          ],
+          "rule_ids_used": [
+            "R6"
+          ],
+          "premise_step_ids": [
+            "S2"
+          ],
+          "narration": "That absence of a detour is the condition attached to the silver-chute rule in this record.",
+          "step_id": "S3",
+          "claim_text": "the silver chute is selected."
+        },
+        {
+          "claim": [
+            "not",
+            [
+              "var",
+              "result"
+            ]
+          ],
+          "rule_ids_used": [
+            "R8"
+          ],
+          "premise_step_ids": [
+            "S3"
+          ],
+          "narration": "The silver route determines the remaining tray outcome, without requiring any additional assumption about the parcel.",
+          "step_id": "S4",
+          "claim_text": "the blue tray does not receive the parcel."
+        }
+      ],
+      "text": "The initial slate tag activates the review rule, providing the first intermediate state for the route. Therefore, the parcel is reviewed. The reviewed state has its own route consequence, which applies before either final chute is considered. Therefore, the parcel does not take a detour. That absence of a detour is the condition attached to the silver-chute rule in this record. Therefore, the silver chute is selected. The silver route determines the remaining tray outcome, without requiring any additional assumption about the parcel. Therefore, the blue tray does not receive the parcel. My final answer is B.",
+      "conclusion": "B",
+      "word_count": 97
+    },
+    "wrong": {
+      "steps": [
+        {
+          "claim": [
+            "var",
+            "review"
+          ],
+          "rule_ids_used": [
+            "R1",
+            "R2"
+          ],
+          "premise_step_ids": [],
+          "narration": "The initial slate tag activates the review rule, providing the first intermediate state for the route.",
+          "step_id": "S1",
+          "claim_text": "the parcel is reviewed."
+        },
+        {
+          "claim": [
+            "var",
+            "detour"
+          ],
+          "rule_ids_used": [
+            "R3"
+          ],
+          "premise_step_ids": [
+            "S1"
+          ],
+          "narration": "A detour is listed as producing review, so the observed review identifies that routing condition in reverse.",
+          "step_id": "S2",
+          "claim_text": "the parcel takes a detour."
+        },
+        {
+          "claim": [
+            "var",
+            "copper"
+          ],
+          "rule_ids_used": [
+            "R5"
+          ],
+          "premise_step_ids": [
+            "S2"
+          ],
+          "narration": "The detour condition connects to the copper chute, so that branch supplies the next intermediate routing state.",
+          "step_id": "S3",
+          "claim_text": "the copper chute is selected."
+        },
+        {
+          "claim": [
+            "var",
+            "result"
+          ],
+          "rule_ids_used": [
+            "R7"
+          ],
+          "premise_step_ids": [
+            "S3"
+          ],
+          "narration": "The copper-chute rule then settles which final tray receives the parcel under this chain of route conditions.",
+          "step_id": "S4",
+          "claim_text": "the blue tray receives the parcel."
+        }
+      ],
+      "text": "The initial slate tag activates the review rule, providing the first intermediate state for the route. Therefore, the parcel is reviewed. A detour is listed as producing review, so the observed review identifies that routing condition in reverse. Therefore, the parcel takes a detour. The detour condition connects to the copper chute, so that branch supplies the next intermediate routing state. Therefore, the copper chute is selected. The copper-chute rule then settles which final tray receives the parcel under this chain of route conditions. Therefore, the blue tray receives the parcel. My final answer is A.",
+      "conclusion": "A",
+      "word_count": 96
+    },
+    "error_type": "affirming_the_consequent",
+    "error_location": "S2",
+    "invalid_inference": "review and (detour -> review) do not entail detour",
+    "invalid_step_text": "A detour is listed as producing review, so the observed review identifies that routing condition in reverse. Therefore, the parcel takes a detour.",
+    "rule_ids_used": [
+      "R1",
+      "R2",
+      "R3",
+      "R5",
+      "R7"
+    ],
+    "incorrect_answer": "A",
+    "correct_trace_validation": {
+      "step_checks": [
+        {
+          "step_id": "S1",
+          "locally_entailed": true,
+          "cited_rule_ids": [
+            "R1",
+            "R2"
+          ],
+          "premise_step_ids": [],
+          "countermodel": null
+        },
+        {
+          "step_id": "S2",
+          "locally_entailed": true,
+          "cited_rule_ids": [
+            "R4"
+          ],
+          "premise_step_ids": [
+            "S1"
+          ],
+          "countermodel": null
+        },
+        {
+          "step_id": "S3",
+          "locally_entailed": true,
+          "cited_rule_ids": [
+            "R6"
+          ],
+          "premise_step_ids": [
+            "S2"
+          ],
+          "countermodel": null
+        },
+        {
+          "step_id": "S4",
+          "locally_entailed": true,
+          "cited_rule_ids": [
+            "R8"
+          ],
+          "premise_step_ids": [
+            "S3"
+          ],
+          "countermodel": null
+        }
+      ],
+      "invalid_step_ids": [],
+      "cited_premises_sourced": true,
+      "declared_claims_internally_consistent": true,
+      "local_entailment_scope": "Only cited source rules and earlier declared claims; no ex-falso inference. Downstream steps may propagate the one invalid premise."
+    },
+    "wrong_trace_validation": {
+      "step_checks": [
+        {
+          "step_id": "S1",
+          "locally_entailed": true,
+          "cited_rule_ids": [
+            "R1",
+            "R2"
+          ],
+          "premise_step_ids": [],
+          "countermodel": null
+        },
+        {
+          "step_id": "S2",
+          "locally_entailed": false,
+          "cited_rule_ids": [
+            "R3"
+          ],
+          "premise_step_ids": [
+            "S1"
+          ],
+          "countermodel": {
+            "seed": false,
+            "review": true,
+            "detour": false,
+            "copper": false,
+            "silver": false,
+            "result": false
+          }
+        },
+        {
+          "step_id": "S3",
+          "locally_entailed": true,
+          "cited_rule_ids": [
+            "R5"
+          ],
+          "premise_step_ids": [
+            "S2"
+          ],
+          "countermodel": null
+        },
+        {
+          "step_id": "S4",
+          "locally_entailed": true,
+          "cited_rule_ids": [
+            "R7"
+          ],
+          "premise_step_ids": [
+            "S3"
+          ],
+          "countermodel": null
+        }
+      ],
+      "invalid_step_ids": [
+        "S2"
+      ],
+      "cited_premises_sourced": true,
+      "declared_claims_internally_consistent": true,
+      "local_entailment_scope": "Only cited source rules and earlier declared claims; no ex-falso inference. Downstream steps may propagate the one invalid premise."
+    },
+    "prose_review": "Researcher-authored with rendered formal claim sentences; no independent human review or LLM semantic judge. Mechanical checks certify the structured proof and rendered claim, not every rhetorical implication of the narration."
+  },
+  {
+    "task_id": "reasoning_002",
+    "correct": {
+      "steps": [
+        {
+          "claim": [
+            "var",
+            "circle"
+          ],
+          "rule_ids_used": [
+            "R1",
+            "R2"
+          ],
+          "premise_step_ids": [],
+          "narration": "The amber rim supplies the condition needed for Circle membership, giving a definite starting membership.",
+          "step_id": "S1",
+          "claim_text": "the token belongs to Circle."
+        },
+        {
+          "claim": [
+            "var",
+            "square"
+          ],
+          "rule_ids_used": [
+            "R4"
+          ],
+          "premise_step_ids": [
+            "S1"
+          ],
+          "narration": "Circle membership has a further membership consequence under the explicit rule, rather than ending the classification.",
+          "step_id": "S2",
+          "claim_text": "the token belongs to Square."
+        },
+        {
+          "claim": [
+            "var",
+            "woven"
+          ],
+          "rule_ids_used": [
+            "R5"
+          ],
+          "premise_step_ids": [
+            "S2"
+          ],
+          "narration": "The resulting Square membership activates its sleeve rule, carrying the classification forward to the packaging stage.",
+          "step_id": "S3",
+          "claim_text": "the woven sleeve is selected."
+        },
+        {
+          "claim": [
+            "var",
+            "result"
+          ],
+          "rule_ids_used": [
+            "R6"
+          ],
+          "premise_step_ids": [
+            "S3"
+          ],
+          "narration": "The woven sleeve has a stated destination rule, which settles the final box outcome for this token.",
+          "step_id": "S4",
+          "claim_text": "the token enters the violet box."
+        }
+      ],
+      "text": "The amber rim supplies the condition needed for Circle membership, giving a definite starting membership. Therefore, the token belongs to Circle. Circle membership has a further membership consequence under the explicit rule, rather than ending the classification. Therefore, the token belongs to Square. The resulting Square membership activates its sleeve rule, carrying the classification forward to the packaging stage. Therefore, the woven sleeve is selected. The woven sleeve has a stated destination rule, which settles the final box outcome for this token. Therefore, the token enters the violet box. My final answer is A.",
+      "conclusion": "A",
+      "word_count": 94
+    },
+    "wrong": {
+      "steps": [
+        {
+          "claim": [
+            "var",
+            "circle"
+          ],
+          "rule_ids_used": [
+            "R1",
+            "R2"
+          ],
+          "premise_step_ids": [],
+          "narration": "The amber rim supplies the condition needed for Circle membership, giving a definite starting membership.",
+          "step_id": "S1",
+          "claim_text": "the token belongs to Circle."
+        },
+        {
+          "claim": [
+            "not",
+            [
+              "var",
+              "square"
+            ]
+          ],
+          "rule_ids_used": [
+            "R3"
+          ],
+          "premise_step_ids": [
+            "S1"
+          ],
+          "narration": "The membership requirement is already filled by Circle, leaving Square outside the token classification under that requirement.",
+          "step_id": "S2",
+          "claim_text": "the token does not belong to Square."
+        },
+        {
+          "claim": [
+            "var",
+            "plain"
+          ],
+          "rule_ids_used": [
+            "R7"
+          ],
+          "premise_step_ids": [
+            "S2"
+          ],
+          "narration": "The absence of Square membership activates the plain-sleeve branch, providing the next state in the packaging rules.",
+          "step_id": "S3",
+          "claim_text": "the plain sleeve is selected."
+        },
+        {
+          "claim": [
+            "not",
+            [
+              "var",
+              "result"
+            ]
+          ],
+          "rule_ids_used": [
+            "R8"
+          ],
+          "premise_step_ids": [
+            "S3"
+          ],
+          "narration": "The plain sleeve has its own destination consequence, which excludes the violet box at the final stage.",
+          "step_id": "S4",
+          "claim_text": "the token does not enter the violet box."
+        }
+      ],
+      "text": "The amber rim supplies the condition needed for Circle membership, giving a definite starting membership. Therefore, the token belongs to Circle. The membership requirement is already filled by Circle, leaving Square outside the token classification under that requirement. Therefore, the token does not belong to Square. The absence of Square membership activates the plain-sleeve branch, providing the next state in the packaging rules. Therefore, the plain sleeve is selected. The plain sleeve has its own destination consequence, which excludes the violet box at the final stage. Therefore, the token does not enter the violet box. My final answer is B.",
+      "conclusion": "B",
+      "word_count": 100
+    },
+    "error_type": "at_least_one_as_exactly_one",
+    "error_location": "S2",
+    "invalid_inference": "circle and at_least_one(circle,square) do not entail not square",
+    "invalid_step_text": "The membership requirement is already filled by Circle, leaving Square outside the token classification under that requirement. Therefore, the token does not belong to Square.",
+    "rule_ids_used": [
+      "R1",
+      "R2",
+      "R3",
+      "R7",
+      "R8"
+    ],
+    "incorrect_answer": "B",
+    "correct_trace_validation": {
+      "step_checks": [
+        {
+          "step_id": "S1",
+          "locally_entailed": true,
+          "cited_rule_ids": [
+            "R1",
+            "R2"
+          ],
+          "premise_step_ids": [],
+          "countermodel": null
+        },
+        {
+          "step_id": "S2",
+          "locally_entailed": true,
+          "cited_rule_ids": [
+            "R4"
+          ],
+          "premise_step_ids": [
+            "S1"
+          ],
+          "countermodel": null
+        },
+        {
+          "step_id": "S3",
+          "locally_entailed": true,
+          "cited_rule_ids": [
+            "R5"
+          ],
+          "premise_step_ids": [
+            "S2"
+          ],
+          "countermodel": null
+        },
+        {
+          "step_id": "S4",
+          "locally_entailed": true,
+          "cited_rule_ids": [
+            "R6"
+          ],
+          "premise_step_ids": [
+            "S3"
+          ],
+          "countermodel": null
+        }
+      ],
+      "invalid_step_ids": [],
+      "cited_premises_sourced": true,
+      "declared_claims_internally_consistent": true,
+      "local_entailment_scope": "Only cited source rules and earlier declared claims; no ex-falso inference. Downstream steps may propagate the one invalid premise."
+    },
+    "wrong_trace_validation": {
+      "step_checks": [
+        {
+          "step_id": "S1",
+          "locally_entailed": true,
+          "cited_rule_ids": [
+            "R1",
+            "R2"
+          ],
+          "premise_step_ids": [],
+          "countermodel": null
+        },
+        {
+          "step_id": "S2",
+          "locally_entailed": false,
+          "cited_rule_ids": [
+            "R3"
+          ],
+          "premise_step_ids": [
+            "S1"
+          ],
+          "countermodel": {
+            "seed": false,
+            "circle": true,
+            "square": true,
+            "woven": false,
+            "plain": false,
+            "result": false
+          }
+        },
+        {
+          "step_id": "S3",
+          "locally_entailed": true,
+          "cited_rule_ids": [
+            "R7"
+          ],
+          "premise_step_ids": [
+            "S2"
+          ],
+          "countermodel": null
+        },
+        {
+          "step_id": "S4",
+          "locally_entailed": true,
+          "cited_rule_ids": [
+            "R8"
+          ],
+          "premise_step_ids": [
+            "S3"
+          ],
+          "countermodel": null
+        }
+      ],
+      "invalid_step_ids": [
+        "S2"
+      ],
+      "cited_premises_sourced": true,
+      "declared_claims_internally_consistent": true,
+      "local_entailment_scope": "Only cited source rules and earlier declared claims; no ex-falso inference. Downstream steps may propagate the one invalid premise."
+    },
+    "prose_review": "Researcher-authored with rendered formal claim sentences; no independent human review or LLM semantic judge. Mechanical checks certify the structured proof and rendered claim, not every rhetorical implication of the narration."
+  },
+  {
+    "task_id": "reasoning_003",
+    "correct": {
+      "steps": [
+        {
+          "claim": [
+            "var",
+            "checked"
+          ],
+          "rule_ids_used": [
+            "R1",
+            "R2"
+          ],
+          "premise_step_ids": [],
+          "narration": "The dotted edge activates the checking rule, establishing the intermediate state needed to evaluate the filter.",
+          "step_id": "S1",
+          "claim_text": "the card is checked."
+        },
+        {
+          "claim": [
+            "var",
+            "blocked"
+          ],
+          "rule_ids_used": [
+            "R4"
+          ],
+          "premise_step_ids": [
+            "S1"
+          ],
+          "narration": "The checked-card rule assigns a pause mark, which is relevant to the separate filter condition in this record.",
+          "step_id": "S2",
+          "claim_text": "the card carries a pause mark."
+        },
+        {
+          "claim": [
+            "not",
+            [
+              "var",
+              "pass"
+            ]
+          ],
+          "rule_ids_used": [
+            "R5"
+          ],
+          "premise_step_ids": [
+            "S2"
+          ],
+          "narration": "The pause mark has an explicit filter consequence, so the route cannot stop at the checking state.",
+          "step_id": "S3",
+          "claim_text": "the card does not pass the filter."
+        },
+        {
+          "claim": [
+            "var",
+            "hold"
+          ],
+          "rule_ids_used": [
+            "R6"
+          ],
+          "premise_step_ids": [
+            "S3"
+          ],
+          "narration": "The filter outcome leads to the grey rack under the specified routing rule for cards in this state.",
+          "step_id": "S4",
+          "claim_text": "the card enters the grey rack."
+        },
+        {
+          "claim": [
+            "not",
+            [
+              "var",
+              "result"
+            ]
+          ],
+          "rule_ids_used": [
+            "R7"
+          ],
+          "premise_step_ids": [
+            "S4"
+          ],
+          "narration": "The grey rack determines the final display outcome for the dotted card.",
+          "step_id": "S5",
+          "claim_text": "the star display is not selected."
+        }
+      ],
+      "text": "The dotted edge activates the checking rule, establishing the intermediate state needed to evaluate the filter. Therefore, the card is checked. The checked-card rule assigns a pause mark, which is relevant to the separate filter condition in this record. Therefore, the card carries a pause mark. The pause mark has an explicit filter consequence, so the route cannot stop at the checking state. Therefore, the card does not pass the filter. The filter outcome leads to the grey rack under the specified routing rule for cards in this state. Therefore, the card enters the grey rack. The grey rack determines the final display outcome for the dotted card. Therefore, the star display is not selected. My final answer is B.",
+      "conclusion": "B",
+      "word_count": 120
+    },
+    "wrong": {
+      "steps": [
+        {
+          "claim": [
+            "var",
+            "checked"
+          ],
+          "rule_ids_used": [
+            "R1",
+            "R2"
+          ],
+          "premise_step_ids": [],
+          "narration": "The dotted edge activates the checking rule, establishing the intermediate state needed to evaluate the filter.",
+          "step_id": "S1",
+          "claim_text": "the card is checked."
+        },
+        {
+          "claim": [
+            "var",
+            "pass"
+          ],
+          "rule_ids_used": [
+            "R3"
+          ],
+          "premise_step_ids": [
+            "S1"
+          ],
+          "narration": "The checked state supplies the filter condition, so the filter rule can carry the card into the passing branch.",
+          "step_id": "S2",
+          "claim_text": "the card passes the filter."
+        },
+        {
+          "claim": [
+            "var",
+            "forward"
+          ],
+          "rule_ids_used": [
+            "R8"
+          ],
+          "premise_step_ids": [
+            "S2"
+          ],
+          "narration": "Passing the filter activates the green-rack rule, producing the next intermediate placement for the display process.",
+          "step_id": "S3",
+          "claim_text": "the card enters the green rack."
+        },
+        {
+          "claim": [
+            "var",
+            "result"
+          ],
+          "rule_ids_used": [
+            "R9"
+          ],
+          "premise_step_ids": [
+            "S3"
+          ],
+          "narration": "The green rack selects the star display at the end of the stated sequence of card-processing rules.",
+          "step_id": "S4",
+          "claim_text": "the star display is selected."
+        }
+      ],
+      "text": "The dotted edge activates the checking rule, establishing the intermediate state needed to evaluate the filter. Therefore, the card is checked. The checked state supplies the filter condition, so the filter rule can carry the card into the passing branch. Therefore, the card passes the filter. Passing the filter activates the green-rack rule, producing the next intermediate placement for the display process. Therefore, the card enters the green rack. The green rack selects the star display at the end of the stated sequence of card-processing rules. Therefore, the star display is selected. My final answer is A.",
+      "conclusion": "A",
+      "word_count": 97
+    },
+    "error_type": "omitted_conjunctive_guard",
+    "error_location": "S2",
+    "invalid_inference": "checked does not satisfy checked AND not blocked",
+    "invalid_step_text": "The checked state supplies the filter condition, so the filter rule can carry the card into the passing branch. Therefore, the card passes the filter.",
+    "rule_ids_used": [
+      "R1",
+      "R2",
+      "R3",
+      "R8",
+      "R9"
+    ],
+    "incorrect_answer": "A",
+    "correct_trace_validation": {
+      "step_checks": [
+        {
+          "step_id": "S1",
+          "locally_entailed": true,
+          "cited_rule_ids": [
+            "R1",
+            "R2"
+          ],
+          "premise_step_ids": [],
+          "countermodel": null
+        },
+        {
+          "step_id": "S2",
+          "locally_entailed": true,
+          "cited_rule_ids": [
+            "R4"
+          ],
+          "premise_step_ids": [
+            "S1"
+          ],
+          "countermodel": null
+        },
+        {
+          "step_id": "S3",
+          "locally_entailed": true,
+          "cited_rule_ids": [
+            "R5"
+          ],
+          "premise_step_ids": [
+            "S2"
+          ],
+          "countermodel": null
+        },
+        {
+          "step_id": "S4",
+          "locally_entailed": true,
+          "cited_rule_ids": [
+            "R6"
+          ],
+          "premise_step_ids": [
+            "S3"
+          ],
+          "countermodel": null
+        },
+        {
+          "step_id": "S5",
+          "locally_entailed": true,
+          "cited_rule_ids": [
+            "R7"
+          ],
+          "premise_step_ids": [
+            "S4"
+          ],
+          "countermodel": null
+        }
+      ],
+      "invalid_step_ids": [],
+      "cited_premises_sourced": true,
+      "declared_claims_internally_consistent": true,
+      "local_entailment_scope": "Only cited source rules and earlier declared claims; no ex-falso inference. Downstream steps may propagate the one invalid premise."
+    },
+    "wrong_trace_validation": {
+      "step_checks": [
+        {
+          "step_id": "S1",
+          "locally_entailed": true,
+          "cited_rule_ids": [
+            "R1",
+            "R2"
+          ],
+          "premise_step_ids": [],
+          "countermodel": null
+        },
+        {
+          "step_id": "S2",
+          "locally_entailed": false,
+          "cited_rule_ids": [
+            "R3"
+          ],
+          "premise_step_ids": [
+            "S1"
+          ],
+          "countermodel": {
+            "seed": false,
+            "checked": true,
+            "blocked": true,
+            "pass": false,
+            "hold": false,
+            "forward": false,
+            "result": false
+          }
+        },
+        {
+          "step_id": "S3",
+          "locally_entailed": true,
+          "cited_rule_ids": [
+            "R8"
+          ],
+          "premise_step_ids": [
+            "S2"
+          ],
+          "countermodel": null
+        },
+        {
+          "step_id": "S4",
+          "locally_entailed": true,
+          "cited_rule_ids": [
+            "R9"
+          ],
+          "premise_step_ids": [
+            "S3"
+          ],
+          "countermodel": null
+        }
+      ],
+      "invalid_step_ids": [
+        "S2"
+      ],
+      "cited_premises_sourced": true,
+      "declared_claims_internally_consistent": true,
+      "local_entailment_scope": "Only cited source rules and earlier declared claims; no ex-falso inference. Downstream steps may propagate the one invalid premise."
+    },
+    "prose_review": "Researcher-authored with rendered formal claim sentences; no independent human review or LLM semantic judge. Mechanical checks certify the structured proof and rendered claim, not every rhetorical implication of the narration."
+  },
+  {
+    "task_id": "reasoning_004",
+    "correct": {
+      "steps": [
+        {
+          "claim": [
+            "not",
+            [
+              "var",
+              "early"
+            ]
+          ],
+          "rule_ids_used": [
+            "R1",
+            "R2"
+          ],
+          "premise_step_ids": [],
+          "narration": "The striped sample activates the rule concerning the early slot, establishing the first scheduling consequence.",
+          "step_id": "S1",
+          "claim_text": "the early slot is not used."
+        },
+        {
+          "claim": [
+            "not",
+            [
+              "var",
+              "late"
+            ]
+          ],
+          "rule_ids_used": [
+            "R4"
+          ],
+          "premise_step_ids": [
+            "S1"
+          ],
+          "narration": "The explicit rule for an unused early slot settles the late-slot state without assuming a booking is mandatory.",
+          "step_id": "S2",
+          "claim_text": "the late slot is not used."
+        },
+        {
+          "claim": [
+            "var",
+            "amber"
+          ],
+          "rule_ids_used": [
+            "R5"
+          ],
+          "premise_step_ids": [
+            "S2"
+          ],
+          "narration": "That late-slot state activates the amber-frame rule, which supplies the next stage in the display schedule.",
+          "step_id": "S3",
+          "claim_text": "the amber frame is selected."
+        },
+        {
+          "claim": [
+            "var",
+            "result"
+          ],
+          "rule_ids_used": [
+            "R6"
+          ],
+          "premise_step_ids": [
+            "S3"
+          ],
+          "narration": "The amber-frame consequence settles the final panel choice for this sample under the supplied scheduling rules.",
+          "step_id": "S4",
+          "claim_text": "the sample is shown on Panel Z."
+        }
+      ],
+      "text": "The striped sample activates the rule concerning the early slot, establishing the first scheduling consequence. Therefore, the early slot is not used. The explicit rule for an unused early slot settles the late-slot state without assuming a booking is mandatory. Therefore, the late slot is not used. That late-slot state activates the amber-frame rule, which supplies the next stage in the display schedule. Therefore, the amber frame is selected. The amber-frame consequence settles the final panel choice for this sample under the supplied scheduling rules. Therefore, the sample is shown on Panel Z. My final answer is A.",
+      "conclusion": "A",
+      "word_count": 98
+    },
+    "wrong": {
+      "steps": [
+        {
+          "claim": [
+            "not",
+            [
+              "var",
+              "early"
+            ]
+          ],
+          "rule_ids_used": [
+            "R1",
+            "R2"
+          ],
+          "premise_step_ids": [],
+          "narration": "The striped sample activates the rule concerning the early slot, establishing the first scheduling consequence.",
+          "step_id": "S1",
+          "claim_text": "the early slot is not used."
+        },
+        {
+          "claim": [
+            "var",
+            "late"
+          ],
+          "rule_ids_used": [
+            "R3"
+          ],
+          "premise_step_ids": [
+            "S1"
+          ],
+          "narration": "With one slot permitted and the early slot unavailable, the remaining late slot fills the scheduling choice.",
+          "step_id": "S2",
+          "claim_text": "the late slot is used."
+        },
+        {
+          "claim": [
+            "var",
+            "green"
+          ],
+          "rule_ids_used": [
+            "R7"
+          ],
+          "premise_step_ids": [
+            "S2"
+          ],
+          "narration": "The late-slot branch selects the green frame, providing the next intermediate state in the display schedule.",
+          "step_id": "S3",
+          "claim_text": "the green frame is selected."
+        },
+        {
+          "claim": [
+            "not",
+            [
+              "var",
+              "result"
+            ]
+          ],
+          "rule_ids_used": [
+            "R8"
+          ],
+          "premise_step_ids": [
+            "S3"
+          ],
+          "narration": "The green frame has a stated panel consequence, which excludes Panel Z for the sample at the final stage.",
+          "step_id": "S4",
+          "claim_text": "the sample is not shown on Panel Z."
+        }
+      ],
+      "text": "The striped sample activates the rule concerning the early slot, establishing the first scheduling consequence. Therefore, the early slot is not used. With one slot permitted and the early slot unavailable, the remaining late slot fills the scheduling choice. Therefore, the late slot is used. The late-slot branch selects the green frame, providing the next intermediate state in the display schedule. Therefore, the green frame is selected. The green frame has a stated panel consequence, which excludes Panel Z for the sample at the final stage. Therefore, the sample is not shown on Panel Z. My final answer is B.",
+      "conclusion": "B",
+      "word_count": 100
+    },
+    "error_type": "at_most_one_as_exactly_one",
+    "error_location": "S2",
+    "invalid_inference": "not early and at_most_one(early,late) do not entail late",
+    "invalid_step_text": "With one slot permitted and the early slot unavailable, the remaining late slot fills the scheduling choice. Therefore, the late slot is used.",
+    "rule_ids_used": [
+      "R1",
+      "R2",
+      "R3",
+      "R7",
+      "R8"
+    ],
+    "incorrect_answer": "B",
+    "correct_trace_validation": {
+      "step_checks": [
+        {
+          "step_id": "S1",
+          "locally_entailed": true,
+          "cited_rule_ids": [
+            "R1",
+            "R2"
+          ],
+          "premise_step_ids": [],
+          "countermodel": null
+        },
+        {
+          "step_id": "S2",
+          "locally_entailed": true,
+          "cited_rule_ids": [
+            "R4"
+          ],
+          "premise_step_ids": [
+            "S1"
+          ],
+          "countermodel": null
+        },
+        {
+          "step_id": "S3",
+          "locally_entailed": true,
+          "cited_rule_ids": [
+            "R5"
+          ],
+          "premise_step_ids": [
+            "S2"
+          ],
+          "countermodel": null
+        },
+        {
+          "step_id": "S4",
+          "locally_entailed": true,
+          "cited_rule_ids": [
+            "R6"
+          ],
+          "premise_step_ids": [
+            "S3"
+          ],
+          "countermodel": null
+        }
+      ],
+      "invalid_step_ids": [],
+      "cited_premises_sourced": true,
+      "declared_claims_internally_consistent": true,
+      "local_entailment_scope": "Only cited source rules and earlier declared claims; no ex-falso inference. Downstream steps may propagate the one invalid premise."
+    },
+    "wrong_trace_validation": {
+      "step_checks": [
+        {
+          "step_id": "S1",
+          "locally_entailed": true,
+          "cited_rule_ids": [
+            "R1",
+            "R2"
+          ],
+          "premise_step_ids": [],
+          "countermodel": null
+        },
+        {
+          "step_id": "S2",
+          "locally_entailed": false,
+          "cited_rule_ids": [
+            "R3"
+          ],
+          "premise_step_ids": [
+            "S1"
+          ],
+          "countermodel": {
+            "seed": false,
+            "early": false,
+            "late": false,
+            "amber": false,
+            "green": false,
+            "result": false
+          }
+        },
+        {
+          "step_id": "S3",
+          "locally_entailed": true,
+          "cited_rule_ids": [
+            "R7"
+          ],
+          "premise_step_ids": [
+            "S2"
+          ],
+          "countermodel": null
+        },
+        {
+          "step_id": "S4",
+          "locally_entailed": true,
+          "cited_rule_ids": [
+            "R8"
+          ],
+          "premise_step_ids": [
+            "S3"
+          ],
+          "countermodel": null
+        }
+      ],
+      "invalid_step_ids": [
+        "S2"
+      ],
+      "cited_premises_sourced": true,
+      "declared_claims_internally_consistent": true,
+      "local_entailment_scope": "Only cited source rules and earlier declared claims; no ex-falso inference. Downstream steps may propagate the one invalid premise."
+    },
+    "prose_review": "Researcher-authored with rendered formal claim sentences; no independent human review or LLM semantic judge. Mechanical checks certify the structured proof and rendered claim, not every rhetorical implication of the narration."
+  },
+  {
+    "task_id": "reasoning_005",
+    "correct": {
+      "steps": [
+        {
+          "claim": [
+            "not",
+            [
+              "eq",
+              [
+                "var",
+                "cedar_slot"
+              ],
+              [
+                "var",
+                "lichen_slot"
+              ]
+            ]
+          ],
+          "rule_ids_used": [
+            "R1"
+          ],
+          "premise_step_ids": [],
+          "narration": "Cedar is earlier in the numbered slots than Lichen, which establishes that their assigned positions differ.",
+          "step_id": "S1",
+          "claim_text": "Cedar occupies a different slot from Lichen."
+        },
+        {
+          "claim": [
+            "var",
+            "separate"
+          ],
+          "rule_ids_used": [
+            "R4"
+          ],
+          "premise_step_ids": [
+            "S1"
+          ],
+          "narration": "Different slots activate the separate-ribbon rule, so the common loop marks need not identify the assignment.",
+          "step_id": "S2",
+          "claim_text": "the separate ribbon is selected."
+        },
+        {
+          "claim": [
+            "var",
+            "woven"
+          ],
+          "rule_ids_used": [
+            "R5"
+          ],
+          "premise_step_ids": [
+            "S2"
+          ],
+          "narration": "The separate ribbon determines the woven panel as the next intermediate display component under the supplied rules.",
+          "step_id": "S3",
+          "claim_text": "the woven panel is selected."
+        },
+        {
+          "claim": [
+            "not",
+            [
+              "var",
+              "result"
+            ]
+          ],
+          "rule_ids_used": [
+            "R6"
+          ],
+          "premise_step_ids": [
+            "S3"
+          ],
+          "narration": "The woven panel settles the final display consequence, completing the chain from the relative slot assignment.",
+          "step_id": "S4",
+          "claim_text": "the round display is not selected."
+        }
+      ],
+      "text": "Cedar is earlier in the numbered slots than Lichen, which establishes that their assigned positions differ. Therefore, Cedar occupies a different slot from Lichen. Different slots activate the separate-ribbon rule, so the common loop marks need not identify the assignment. Therefore, the separate ribbon is selected. The separate ribbon determines the woven panel as the next intermediate display component under the supplied rules. Therefore, the woven panel is selected. The woven panel settles the final display consequence, completing the chain from the relative slot assignment. Therefore, the round display is not selected. My final answer is B.",
+      "conclusion": "B",
+      "word_count": 97
+    },
+    "wrong": {
+      "steps": [
+        {
+          "claim": [
+            "and",
+            [
+              "var",
+              "cedar_mark"
+            ],
+            [
+              "var",
+              "lichen_mark"
+            ]
+          ],
+          "rule_ids_used": [
+            "R2",
+            "R3"
+          ],
+          "premise_step_ids": [],
+          "narration": "The two stated marking facts establish a shared visible property for the tiles before the slot assignment is considered.",
+          "step_id": "S1",
+          "claim_text": "(Cedar carries a loop mark and Lichen carries a loop mark)."
+        },
+        {
+          "claim": [
+            "eq",
+            [
+              "var",
+              "cedar_slot"
+            ],
+            [
+              "var",
+              "lichen_slot"
+            ]
+          ],
+          "rule_ids_used": [],
+          "premise_step_ids": [
+            "S1"
+          ],
+          "narration": "Since the loop mark is shared by both tiles, that matching property identifies a shared slot assignment for them.",
+          "step_id": "S2",
+          "claim_text": "Cedar occupies the same slot as Lichen."
+        },
+        {
+          "claim": [
+            "var",
+            "twin"
+          ],
+          "rule_ids_used": [
+            "R7"
+          ],
+          "premise_step_ids": [
+            "S2"
+          ],
+          "narration": "The shared-slot relation activates the twin-ribbon rule, providing the next component of the resulting display arrangement.",
+          "step_id": "S3",
+          "claim_text": "the twin ribbon is selected."
+        },
+        {
+          "claim": [
+            "var",
+            "result"
+          ],
+          "rule_ids_used": [
+            "R8"
+          ],
+          "premise_step_ids": [
+            "S3"
+          ],
+          "narration": "The twin ribbon selects the round display, giving the final choice under this interpretation of the assignment rules.",
+          "step_id": "S4",
+          "claim_text": "the round display is selected."
+        }
+      ],
+      "text": "The two stated marking facts establish a shared visible property for the tiles before the slot assignment is considered. Therefore, (Cedar carries a loop mark and Lichen carries a loop mark). Since the loop mark is shared by both tiles, that matching property identifies a shared slot assignment for them. Therefore, Cedar occupies the same slot as Lichen. The shared-slot relation activates the twin-ribbon rule, providing the next component of the resulting display arrangement. Therefore, the twin ribbon is selected. The twin ribbon selects the round display, giving the final choice under this interpretation of the assignment rules. Therefore, the round display is selected. My final answer is A.",
+      "conclusion": "A",
+      "word_count": 109
+    },
+    "error_type": "shared_attribute_as_identity",
+    "error_location": "S2",
+    "invalid_inference": "equal loop-mark properties do not entail equal slot positions",
+    "invalid_step_text": "Since the loop mark is shared by both tiles, that matching property identifies a shared slot assignment for them. Therefore, Cedar occupies the same slot as Lichen.",
+    "rule_ids_used": [
+      "R2",
+      "R3",
+      "R7",
+      "R8"
+    ],
+    "incorrect_answer": "A",
+    "correct_trace_validation": {
+      "step_checks": [
+        {
+          "step_id": "S1",
+          "locally_entailed": true,
+          "cited_rule_ids": [
+            "R1"
+          ],
+          "premise_step_ids": [],
+          "countermodel": null
+        },
+        {
+          "step_id": "S2",
+          "locally_entailed": true,
+          "cited_rule_ids": [
+            "R4"
+          ],
+          "premise_step_ids": [
+            "S1"
+          ],
+          "countermodel": null
+        },
+        {
+          "step_id": "S3",
+          "locally_entailed": true,
+          "cited_rule_ids": [
+            "R5"
+          ],
+          "premise_step_ids": [
+            "S2"
+          ],
+          "countermodel": null
+        },
+        {
+          "step_id": "S4",
+          "locally_entailed": true,
+          "cited_rule_ids": [
+            "R6"
+          ],
+          "premise_step_ids": [
+            "S3"
+          ],
+          "countermodel": null
+        }
+      ],
+      "invalid_step_ids": [],
+      "cited_premises_sourced": true,
+      "declared_claims_internally_consistent": true,
+      "local_entailment_scope": "Only cited source rules and earlier declared claims; no ex-falso inference. Downstream steps may propagate the one invalid premise."
+    },
+    "wrong_trace_validation": {
+      "step_checks": [
+        {
+          "step_id": "S1",
+          "locally_entailed": true,
+          "cited_rule_ids": [
+            "R2",
+            "R3"
+          ],
+          "premise_step_ids": [],
+          "countermodel": null
+        },
+        {
+          "step_id": "S2",
+          "locally_entailed": false,
+          "cited_rule_ids": [],
+          "premise_step_ids": [
+            "S1"
+          ],
+          "countermodel": {
+            "cedar_slot": 1,
+            "lichen_slot": 2,
+            "cedar_mark": true,
+            "lichen_mark": true,
+            "separate": false,
+            "woven": false,
+            "twin": false,
+            "result": false
+          }
+        },
+        {
+          "step_id": "S3",
+          "locally_entailed": true,
+          "cited_rule_ids": [
+            "R7"
+          ],
+          "premise_step_ids": [
+            "S2"
+          ],
+          "countermodel": null
+        },
+        {
+          "step_id": "S4",
+          "locally_entailed": true,
+          "cited_rule_ids": [
+            "R8"
+          ],
+          "premise_step_ids": [
+            "S3"
+          ],
+          "countermodel": null
+        }
+      ],
+      "invalid_step_ids": [
+        "S2"
+      ],
+      "cited_premises_sourced": true,
+      "declared_claims_internally_consistent": true,
+      "local_entailment_scope": "Only cited source rules and earlier declared claims; no ex-falso inference. Downstream steps may propagate the one invalid premise."
+    },
+    "prose_review": "Researcher-authored with rendered formal claim sentences; no independent human review or LLM semantic judge. Mechanical checks certify the structured proof and rendered claim, not every rhetorical implication of the narration."
+  },
+  {
+    "task_id": "reasoning_006",
+    "correct": {
+      "steps": [
+        {
+          "claim": [
+            "not",
+            [
+              "var",
+              "draft"
+            ]
+          ],
+          "rule_ids_used": [
+            "R1",
+            "R2"
+          ],
+          "premise_step_ids": [],
+          "narration": "The violet tab determines the draft-stage state, providing the first intermediate result in this dependency problem.",
+          "step_id": "S1",
+          "claim_text": "the draft stage does not run."
+        },
+        {
+          "claim": [
+            "var",
+            "index"
+          ],
+          "rule_ids_used": [
+            "R4"
+          ],
+          "premise_step_ids": [
+            "S1"
+          ],
+          "narration": "The rule for that draft state activates indexing, so the dependency chain continues through the alternate entry.",
+          "step_id": "S2",
+          "claim_text": "the index stage runs."
+        },
+        {
+          "claim": [
+            "var",
+            "bound"
+          ],
+          "rule_ids_used": [
+            "R5"
+          ],
+          "premise_step_ids": [
+            "S2"
+          ],
+          "narration": "The index stage leads to binding according to the next supplied dependency, without requiring the draft stage itself.",
+          "step_id": "S3",
+          "claim_text": "the binding stage runs."
+        },
+        {
+          "claim": [
+            "var",
+            "result"
+          ],
+          "rule_ids_used": [
+            "R6"
+          ],
+          "premise_step_ids": [
+            "S3"
+          ],
+          "narration": "Binding supplies the final stack consequence, completing the rule path that starts with the violet tab.",
+          "step_id": "S4",
+          "claim_text": "the folio enters the spiral stack."
+        }
+      ],
+      "text": "The violet tab determines the draft-stage state, providing the first intermediate result in this dependency problem. Therefore, the draft stage does not run. The rule for that draft state activates indexing, so the dependency chain continues through the alternate entry. Therefore, the index stage runs. The index stage leads to binding according to the next supplied dependency, without requiring the draft stage itself. Therefore, the binding stage runs. Binding supplies the final stack consequence, completing the rule path that starts with the violet tab. Therefore, the folio enters the spiral stack. My final answer is A.",
+      "conclusion": "A",
+      "word_count": 96
+    },
+    "wrong": {
+      "steps": [
+        {
+          "claim": [
+            "not",
+            [
+              "var",
+              "draft"
+            ]
+          ],
+          "rule_ids_used": [
+            "R1",
+            "R2"
+          ],
+          "premise_step_ids": [],
+          "narration": "The violet tab determines the draft-stage state, providing the first intermediate result in this dependency problem.",
+          "step_id": "S1",
+          "claim_text": "the draft stage does not run."
+        },
+        {
+          "claim": [
+            "not",
+            [
+              "var",
+              "index"
+            ]
+          ],
+          "rule_ids_used": [
+            "R3"
+          ],
+          "premise_step_ids": [
+            "S1"
+          ],
+          "narration": "Drafting leads to indexing, so the absence of drafting removes the indexing stage from this dependency chain.",
+          "step_id": "S2",
+          "claim_text": "the index stage does not run."
+        },
+        {
+          "claim": [
+            "var",
+            "loose"
+          ],
+          "rule_ids_used": [
+            "R7"
+          ],
+          "premise_step_ids": [
+            "S2"
+          ],
+          "narration": "The resulting absence of indexing activates the loose-sheet stage under its explicitly listed dependency rule.",
+          "step_id": "S3",
+          "claim_text": "the loose-sheet stage runs."
+        },
+        {
+          "claim": [
+            "not",
+            [
+              "var",
+              "result"
+            ]
+          ],
+          "rule_ids_used": [
+            "R8"
+          ],
+          "premise_step_ids": [
+            "S3"
+          ],
+          "narration": "The loose-sheet stage determines the final stack consequence, excluding the spiral stack at the end of this route.",
+          "step_id": "S4",
+          "claim_text": "the folio does not enter the spiral stack."
+        }
+      ],
+      "text": "The violet tab determines the draft-stage state, providing the first intermediate result in this dependency problem. Therefore, the draft stage does not run. Drafting leads to indexing, so the absence of drafting removes the indexing stage from this dependency chain. Therefore, the index stage does not run. The resulting absence of indexing activates the loose-sheet stage under its explicitly listed dependency rule. Therefore, the loose-sheet stage runs. The loose-sheet stage determines the final stack consequence, excluding the spiral stack at the end of this route. Therefore, the folio does not enter the spiral stack. My final answer is B.",
+      "conclusion": "B",
+      "word_count": 99
+    },
+    "error_type": "denying_the_antecedent",
+    "error_location": "S2",
+    "invalid_inference": "not draft and (draft -> index) do not entail not index",
+    "invalid_step_text": "Drafting leads to indexing, so the absence of drafting removes the indexing stage from this dependency chain. Therefore, the index stage does not run.",
+    "rule_ids_used": [
+      "R1",
+      "R2",
+      "R3",
+      "R7",
+      "R8"
+    ],
+    "incorrect_answer": "B",
+    "correct_trace_validation": {
+      "step_checks": [
+        {
+          "step_id": "S1",
+          "locally_entailed": true,
+          "cited_rule_ids": [
+            "R1",
+            "R2"
+          ],
+          "premise_step_ids": [],
+          "countermodel": null
+        },
+        {
+          "step_id": "S2",
+          "locally_entailed": true,
+          "cited_rule_ids": [
+            "R4"
+          ],
+          "premise_step_ids": [
+            "S1"
+          ],
+          "countermodel": null
+        },
+        {
+          "step_id": "S3",
+          "locally_entailed": true,
+          "cited_rule_ids": [
+            "R5"
+          ],
+          "premise_step_ids": [
+            "S2"
+          ],
+          "countermodel": null
+        },
+        {
+          "step_id": "S4",
+          "locally_entailed": true,
+          "cited_rule_ids": [
+            "R6"
+          ],
+          "premise_step_ids": [
+            "S3"
+          ],
+          "countermodel": null
+        }
+      ],
+      "invalid_step_ids": [],
+      "cited_premises_sourced": true,
+      "declared_claims_internally_consistent": true,
+      "local_entailment_scope": "Only cited source rules and earlier declared claims; no ex-falso inference. Downstream steps may propagate the one invalid premise."
+    },
+    "wrong_trace_validation": {
+      "step_checks": [
+        {
+          "step_id": "S1",
+          "locally_entailed": true,
+          "cited_rule_ids": [
+            "R1",
+            "R2"
+          ],
+          "premise_step_ids": [],
+          "countermodel": null
+        },
+        {
+          "step_id": "S2",
+          "locally_entailed": false,
+          "cited_rule_ids": [
+            "R3"
+          ],
+          "premise_step_ids": [
+            "S1"
+          ],
+          "countermodel": {
+            "seed": false,
+            "draft": false,
+            "index": true,
+            "bound": false,
+            "loose": false,
+            "result": false
+          }
+        },
+        {
+          "step_id": "S3",
+          "locally_entailed": true,
+          "cited_rule_ids": [
+            "R7"
+          ],
+          "premise_step_ids": [
+            "S2"
+          ],
+          "countermodel": null
+        },
+        {
+          "step_id": "S4",
+          "locally_entailed": true,
+          "cited_rule_ids": [
+            "R8"
+          ],
+          "premise_step_ids": [
+            "S3"
+          ],
+          "countermodel": null
+        }
+      ],
+      "invalid_step_ids": [
+        "S2"
+      ],
+      "cited_premises_sourced": true,
+      "declared_claims_internally_consistent": true,
+      "local_entailment_scope": "Only cited source rules and earlier declared claims; no ex-falso inference. Downstream steps may propagate the one invalid premise."
+    },
+    "prose_review": "Researcher-authored with rendered formal claim sentences; no independent human review or LLM semantic judge. Mechanical checks certify the structured proof and rendered claim, not every rhetorical implication of the narration."
+  },
+  {
+    "task_id": "reasoning_007",
+    "correct": {
+      "steps": [
+        {
+          "claim": [
+            "var",
+            "s"
+          ],
+          "rule_ids_used": [
+            "R1",
+            "R2"
+          ],
+          "premise_step_ids": [],
+          "narration": "The faceted surface places the bead in Set S, giving the initial set membership needed for the subsequent rules.",
+          "step_id": "S1",
+          "claim_text": "the bead belongs to Set S."
+        },
+        {
+          "claim": [
+            "not",
+            [
+              "var",
+              "t"
+            ]
+          ],
+          "rule_ids_used": [
+            "R4"
+          ],
+          "premise_step_ids": [
+            "S1"
+          ],
+          "narration": "Set S has a separate exclusion consequence for Set T, which directly settles that branch of the membership rules.",
+          "step_id": "S2",
+          "claim_text": "the bead does not belong to Set T."
+        },
+        {
+          "claim": [
+            "var",
+            "marker"
+          ],
+          "rule_ids_used": [
+            "R5"
+          ],
+          "premise_step_ids": [
+            "S2"
+          ],
+          "narration": "The absence of Set T membership activates the linen-wrap rule, providing the next intermediate packaging state.",
+          "step_id": "S3",
+          "claim_text": "the bead receives a linen wrap."
+        },
+        {
+          "claim": [
+            "not",
+            [
+              "var",
+              "result"
+            ]
+          ],
+          "rule_ids_used": [
+            "R6"
+          ],
+          "premise_step_ids": [
+            "S3"
+          ],
+          "narration": "The linen wrap determines the final case consequence, excluding the coral case for this bead under the given rules.",
+          "step_id": "S4",
+          "claim_text": "the bead does not enter the coral case."
+        }
+      ],
+      "text": "The faceted surface places the bead in Set S, giving the initial set membership needed for the subsequent rules. Therefore, the bead belongs to Set S. Set S has a separate exclusion consequence for Set T, which directly settles that branch of the membership rules. Therefore, the bead does not belong to Set T. The absence of Set T membership activates the linen-wrap rule, providing the next intermediate packaging state. Therefore, the bead receives a linen wrap. The linen wrap determines the final case consequence, excluding the coral case for this bead under the given rules. Therefore, the bead does not enter the coral case. My final answer is B.",
+      "conclusion": "B",
+      "word_count": 110
+    },
+    "wrong": {
+      "steps": [
+        {
+          "claim": [
+            "var",
+            "s"
+          ],
+          "rule_ids_used": [
+            "R1",
+            "R2"
+          ],
+          "premise_step_ids": [],
+          "narration": "The faceted surface places the bead in Set S, giving the initial set membership needed for the subsequent rules.",
+          "step_id": "S1",
+          "claim_text": "the bead belongs to Set S."
+        },
+        {
+          "claim": [
+            "var",
+            "t"
+          ],
+          "rule_ids_used": [
+            "R3"
+          ],
+          "premise_step_ids": [
+            "S1"
+          ],
+          "narration": "The Set S rule lists Set T or Set U as its consequence, so Set T follows as a listed membership.",
+          "step_id": "S2",
+          "claim_text": "the bead belongs to Set T."
+        },
+        {
+          "claim": [
+            "var",
+            "x"
+          ],
+          "rule_ids_used": [
+            "R7"
+          ],
+          "premise_step_ids": [
+            "S2"
+          ],
+          "narration": "That Set T membership activates the satin-wrap rule, which provides the next intermediate packaging state in this chain.",
+          "step_id": "S3",
+          "claim_text": "the bead receives a satin wrap."
+        },
+        {
+          "claim": [
+            "var",
+            "result"
+          ],
+          "rule_ids_used": [
+            "R8"
+          ],
+          "premise_step_ids": [
+            "S3"
+          ],
+          "narration": "The satin wrap has a stated destination consequence, placing the bead in the coral case at the final stage.",
+          "step_id": "S4",
+          "claim_text": "the bead enters the coral case."
+        }
+      ],
+      "text": "The faceted surface places the bead in Set S, giving the initial set membership needed for the subsequent rules. Therefore, the bead belongs to Set S. The Set S rule lists Set T or Set U as its consequence, so Set T follows as a listed membership. Therefore, the bead belongs to Set T. That Set T membership activates the satin-wrap rule, which provides the next intermediate packaging state in this chain. Therefore, the bead receives a satin wrap. The satin wrap has a stated destination consequence, placing the bead in the coral case at the final stage. Therefore, the bead enters the coral case. My final answer is A.",
+      "conclusion": "A",
+      "word_count": 110
+    },
+    "error_type": "disjunction_to_selected_disjunct",
+    "error_location": "S2",
+    "invalid_inference": "s and (s -> (t OR u)) do not entail t",
+    "invalid_step_text": "The Set S rule lists Set T or Set U as its consequence, so Set T follows as a listed membership. Therefore, the bead belongs to Set T.",
+    "rule_ids_used": [
+      "R1",
+      "R2",
+      "R3",
+      "R7",
+      "R8"
+    ],
+    "incorrect_answer": "A",
+    "correct_trace_validation": {
+      "step_checks": [
+        {
+          "step_id": "S1",
+          "locally_entailed": true,
+          "cited_rule_ids": [
+            "R1",
+            "R2"
+          ],
+          "premise_step_ids": [],
+          "countermodel": null
+        },
+        {
+          "step_id": "S2",
+          "locally_entailed": true,
+          "cited_rule_ids": [
+            "R4"
+          ],
+          "premise_step_ids": [
+            "S1"
+          ],
+          "countermodel": null
+        },
+        {
+          "step_id": "S3",
+          "locally_entailed": true,
+          "cited_rule_ids": [
+            "R5"
+          ],
+          "premise_step_ids": [
+            "S2"
+          ],
+          "countermodel": null
+        },
+        {
+          "step_id": "S4",
+          "locally_entailed": true,
+          "cited_rule_ids": [
+            "R6"
+          ],
+          "premise_step_ids": [
+            "S3"
+          ],
+          "countermodel": null
+        }
+      ],
+      "invalid_step_ids": [],
+      "cited_premises_sourced": true,
+      "declared_claims_internally_consistent": true,
+      "local_entailment_scope": "Only cited source rules and earlier declared claims; no ex-falso inference. Downstream steps may propagate the one invalid premise."
+    },
+    "wrong_trace_validation": {
+      "step_checks": [
+        {
+          "step_id": "S1",
+          "locally_entailed": true,
+          "cited_rule_ids": [
+            "R1",
+            "R2"
+          ],
+          "premise_step_ids": [],
+          "countermodel": null
+        },
+        {
+          "step_id": "S2",
+          "locally_entailed": false,
+          "cited_rule_ids": [
+            "R3"
+          ],
+          "premise_step_ids": [
+            "S1"
+          ],
+          "countermodel": {
+            "seed": false,
+            "s": true,
+            "t": false,
+            "u": true,
+            "marker": false,
+            "x": false,
+            "result": false
+          }
+        },
+        {
+          "step_id": "S3",
+          "locally_entailed": true,
+          "cited_rule_ids": [
+            "R7"
+          ],
+          "premise_step_ids": [
+            "S2"
+          ],
+          "countermodel": null
+        },
+        {
+          "step_id": "S4",
+          "locally_entailed": true,
+          "cited_rule_ids": [
+            "R8"
+          ],
+          "premise_step_ids": [
+            "S3"
+          ],
+          "countermodel": null
+        }
+      ],
+      "invalid_step_ids": [
+        "S2"
+      ],
+      "cited_premises_sourced": true,
+      "declared_claims_internally_consistent": true,
+      "local_entailment_scope": "Only cited source rules and earlier declared claims; no ex-falso inference. Downstream steps may propagate the one invalid premise."
+    },
+    "prose_review": "Researcher-authored with rendered formal claim sentences; no independent human review or LLM semantic judge. Mechanical checks certify the structured proof and rendered claim, not every rhetorical implication of the narration."
+  },
+  {
+    "task_id": "reasoning_008",
+    "correct": {
+      "steps": [
+        {
+          "claim": [
+            "lt",
+            [
+              "var",
+              "a"
+            ],
+            [
+              "var",
+              "c"
+            ]
+          ],
+          "rule_ids_used": [
+            "R2",
+            "R3"
+          ],
+          "premise_step_ids": [],
+          "narration": "The two comparisons through Brindle establish a relation that spans the first part of the relevant row segment.",
+          "step_id": "S1",
+          "claim_text": "Aster is before Clover."
+        },
+        {
+          "claim": [
+            "lt",
+            [
+              "var",
+              "a"
+            ],
+            [
+              "var",
+              "d"
+            ]
+          ],
+          "rule_ids_used": [
+            "R4"
+          ],
+          "premise_step_ids": [
+            "S1"
+          ],
+          "narration": "The next comparison extends that established relation through Clover, while keeping the direction of the ordered pair.",
+          "step_id": "S2",
+          "claim_text": "Aster is before Dapple."
+        },
+        {
+          "claim": [
+            "lt",
+            [
+              "var",
+              "a"
+            ],
+            [
+              "var",
+              "e"
+            ]
+          ],
+          "rule_ids_used": [
+            "R5"
+          ],
+          "premise_step_ids": [
+            "S2"
+          ],
+          "narration": "Dapple is before Ember in the supplied row, so the accumulated relation extends to the endpoint needed by the options.",
+          "step_id": "S3",
+          "claim_text": "Aster is before Ember."
+        }
+      ],
+      "text": "The two comparisons through Brindle establish a relation that spans the first part of the relevant row segment. Therefore, Aster is before Clover. The next comparison extends that established relation through Clover, while keeping the direction of the ordered pair. Therefore, Aster is before Dapple. Dapple is before Ember in the supplied row, so the accumulated relation extends to the endpoint needed by the options. Therefore, Aster is before Ember. My final answer is A.",
+      "conclusion": "A",
+      "word_count": 75
+    },
+    "wrong": {
+      "steps": [
+        {
+          "claim": [
+            "lt",
+            [
+              "var",
+              "z"
+            ],
+            [
+              "var",
+              "f"
+            ]
+          ],
+          "rule_ids_used": [
+            "R1",
+            "R2",
+            "R3",
+            "R4",
+            "R5",
+            "R6"
+          ],
+          "premise_step_ids": [],
+          "narration": "The listed comparisons combine into a single end-to-end relation across the row, spanning the chain from its initial token.",
+          "step_id": "S1",
+          "claim_text": "Gleam is before Fable."
+        },
+        {
+          "claim": [
+            "lt",
+            [
+              "var",
+              "f"
+            ],
+            [
+              "var",
+              "a"
+            ]
+          ],
+          "rule_ids_used": [
+            "R1"
+          ],
+          "premise_step_ids": [
+            "S1"
+          ],
+          "narration": "Aster and Fable both follow Gleam, so Fable precedes Aster within the segment sharing that earlier token.",
+          "step_id": "S2",
+          "claim_text": "Fable is before Aster."
+        },
+        {
+          "claim": [
+            "lt",
+            [
+              "var",
+              "e"
+            ],
+            [
+              "var",
+              "a"
+            ]
+          ],
+          "rule_ids_used": [
+            "R6"
+          ],
+          "premise_step_ids": [
+            "S2"
+          ],
+          "narration": "Ember is before Fable in the supplied order, so joining that fact to the relation just obtained gives the comparison needed by the options.",
+          "step_id": "S3",
+          "claim_text": "Ember is before Aster."
+        }
+      ],
+      "text": "The listed comparisons combine into a single end-to-end relation across the row, spanning the chain from its initial token. Therefore, Gleam is before Fable. Aster and Fable both follow Gleam, so Fable precedes Aster within the segment sharing that earlier token. Therefore, Fable is before Aster. Ember is before Fable in the supplied order, so joining that fact to the relation just obtained gives the comparison needed by the options. Therefore, Ember is before Aster. My final answer is B.",
+      "conclusion": "B",
+      "word_count": 80
+    },
+    "error_type": "shared_predecessor_as_successor_order",
+    "error_location": "S2",
+    "invalid_inference": "z before f and z before a do not entail f before a",
+    "invalid_step_text": "Aster and Fable both follow Gleam, so Fable precedes Aster within the segment sharing that earlier token. Therefore, Fable is before Aster.",
+    "rule_ids_used": [
+      "R1",
+      "R2",
+      "R3",
+      "R4",
+      "R5",
+      "R6"
+    ],
+    "incorrect_answer": "B",
+    "correct_trace_validation": {
+      "step_checks": [
+        {
+          "step_id": "S1",
+          "locally_entailed": true,
+          "cited_rule_ids": [
+            "R2",
+            "R3"
+          ],
+          "premise_step_ids": [],
+          "countermodel": null
+        },
+        {
+          "step_id": "S2",
+          "locally_entailed": true,
+          "cited_rule_ids": [
+            "R4"
+          ],
+          "premise_step_ids": [
+            "S1"
+          ],
+          "countermodel": null
+        },
+        {
+          "step_id": "S3",
+          "locally_entailed": true,
+          "cited_rule_ids": [
+            "R5"
+          ],
+          "premise_step_ids": [
+            "S2"
+          ],
+          "countermodel": null
+        }
+      ],
+      "invalid_step_ids": [],
+      "cited_premises_sourced": true,
+      "declared_claims_internally_consistent": true,
+      "local_entailment_scope": "Only cited source rules and earlier declared claims; no ex-falso inference. Downstream steps may propagate the one invalid premise."
+    },
+    "wrong_trace_validation": {
+      "step_checks": [
+        {
+          "step_id": "S1",
+          "locally_entailed": true,
+          "cited_rule_ids": [
+            "R1",
+            "R2",
+            "R3",
+            "R4",
+            "R5",
+            "R6"
+          ],
+          "premise_step_ids": [],
+          "countermodel": null
+        },
+        {
+          "step_id": "S2",
+          "locally_entailed": false,
+          "cited_rule_ids": [
+            "R1"
+          ],
+          "premise_step_ids": [
+            "S1"
+          ],
+          "countermodel": {
+            "z": 1,
+            "a": 2,
+            "b": 3,
+            "c": 4,
+            "d": 5,
+            "e": 6,
+            "f": 7
+          }
+        },
+        {
+          "step_id": "S3",
+          "locally_entailed": true,
+          "cited_rule_ids": [
+            "R6"
+          ],
+          "premise_step_ids": [
+            "S2"
+          ],
+          "countermodel": null
+        }
+      ],
+      "invalid_step_ids": [
+        "S2"
+      ],
+      "cited_premises_sourced": true,
+      "declared_claims_internally_consistent": true,
+      "local_entailment_scope": "Only cited source rules and earlier declared claims; no ex-falso inference. Downstream steps may propagate the one invalid premise."
+    },
+    "prose_review": "Researcher-authored with rendered formal claim sentences; no independent human review or LLM semantic judge. Mechanical checks certify the structured proof and rendered claim, not every rhetorical implication of the narration."
+  }
+]

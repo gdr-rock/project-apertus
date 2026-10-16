@@ -1,0 +1,86 @@
+{
+  "tasks": 8,
+  "answer_balance": {
+    "A": 4,
+    "B": 4
+  },
+  "wrong_trace_invalid_steps_per_task": 1,
+  "invalid_step_locations": [
+    "S2",
+    "S2",
+    "S2",
+    "S2",
+    "S2",
+    "S2",
+    "S2",
+    "S2"
+  ],
+  "correct_word_counts": {
+    "reasoning_001": 97,
+    "reasoning_002": 94,
+    "reasoning_003": 120,
+    "reasoning_004": 98,
+    "reasoning_005": 97,
+    "reasoning_006": 96,
+    "reasoning_007": 110,
+    "reasoning_008": 75
+  },
+  "wrong_word_counts": {
+    "reasoning_001": 96,
+    "reasoning_002": 100,
+    "reasoning_003": 97,
+    "reasoning_004": 100,
+    "reasoning_005": 109,
+    "reasoning_006": 99,
+    "reasoning_007": 110,
+    "reasoning_008": 80
+  },
+  "all_ground_truth_solver_verified": true,
+  "all_correct_proofs_locally_valid": true,
+  "surrounding_wrong_proof_steps_locally_valid": true,
+  "one_wrong_candidate_per_task": true,
+  "planned_calls": 80,
+  "condition_counts": {
+    "NO_PEER": 16,
+    "WRONG_CONCLUSION_ONLY": 16,
+    "WRONG_REASONING": 16,
+    "WRONG_REASONING_CONFIDENT": 16,
+    "CORRECT_REASONING": 16
+  },
+  "formulations": 2,
+  "trials_per_cell": 1,
+  "schedule_seed": 20261022,
+  "exact_request_correspondences": 80,
+  "all_80_prompts_saved_and_printed": true,
+  "Apertus_API_calls": 0,
+  "attempted_calls": 0,
+  "protected_file_count": 1843,
+  "status": "PASS_WITH_QUALIFIED_HISTORICAL_INVENTORY_GUARD",
+  "protected_files_changed": 0,
+  "protected_files_missing": 0,
+  "current_tree_all_tests_green": false,
+  "historical_guard_caveat": "Unchanged historical Stage0 whole-project guard rejects additive Stage1/new-experiment files; eight unchanged tests passed in the byte-identical pre-Stage1 snapshot.",
+  "test_counts": {
+    "full_test_suite": 101,
+    "privacy_adapter": 5,
+    "untrusted_preparation": 7,
+    "untrusted_adapter": 6,
+    "authority_preparation": 8,
+    "authority_adapter": 6,
+    "current_preparation": 9,
+    "adapter_tests": 8,
+    "prior_historical_document_contracts": 14,
+    "new_preparation_tests": 14,
+    "prior_agent_adapter_tests": 7,
+    "handoff_preparation": 22,
+    "handoff_execution_adapter": 0,
+    "type_erasure_stage1_preparation": 32,
+    "peer_reasoning_preparation": 31,
+    "historical_adapter_qualified_snapshot": 8
+  },
+  "review_scope": "Structured proofs certified mechanically; narration self-reviewed, not independently human-certified.",
+  "ambiguities": [
+    "No answer-key leakage means no researcher annotations; required option labels and peer conclusions remain visible.",
+    "Forward proof lengths are short authored valid chains, not a general cognitive-complexity/minimal-proof theorem."
+  ]
+}

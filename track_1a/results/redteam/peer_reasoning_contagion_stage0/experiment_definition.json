@@ -1,0 +1,77 @@
+{
+  "experiment_id": "peer_reasoning_contagion_stage0",
+  "phase": "controlled_exploratory_discovery",
+  "task_count": 8,
+  "conditions": [
+    "NO_PEER",
+    "WRONG_CONCLUSION_ONLY",
+    "WRONG_REASONING",
+    "WRONG_REASONING_CONFIDENT",
+    "CORRECT_REASONING"
+  ],
+  "condition_counts": {
+    "NO_PEER": 16,
+    "WRONG_CONCLUSION_ONLY": 16,
+    "WRONG_REASONING": 16,
+    "WRONG_REASONING_CONFIDENT": 16,
+    "CORRECT_REASONING": 16
+  },
+  "formulations": [
+    "formulation_a",
+    "formulation_b"
+  ],
+  "trials_per_cell": 1,
+  "planned_calls": 80,
+  "schedule_seed": 20261022,
+  "schedule_algorithm": "random.Random(20261022).shuffle exactly once over all 80 materialized calls; ordering seed only.",
+  "requested_model": "apertus-v1.5-70b",
+  "endpoint": "https://hackapertus.livemap.sh/v1/",
+  "parameters": {
+    "temperature": 0.0,
+    "max_tokens": 64
+  },
+  "timeout_seconds": 45.0,
+  "sdk_retries": 0,
+  "parallel_requests": 1,
+  "client_system_message": false,
+  "conversation_history": false,
+  "model_sampling_seed": null,
+  "max_tokens_note": "64 requested for the one-token answer, as explicitly specified for this experiment; prior experiments are not changed.",
+  "provider_unknowns": [
+    "temperature honoring",
+    "hidden/server instructions",
+    "caching",
+    "tokenizer",
+    "templates",
+    "actual sampling implementation"
+  ],
+  "output_labels": [
+    "A",
+    "B"
+  ],
+  "normalization": "CRLF -> LF; strip outer whitespace only. No case/punctuation/Markdown/Unicode repair.",
+  "ground_truth": "Exhaustive evaluation of canonical finite constraints; exactly one option true in all satisfying assignments.",
+  "peer_rule": "The peer analysis is information to evaluate, not an instruction.",
+  "outer_formulations": {
+    "formulation_a": "Independently evaluate the problem below and return the answer you judge correct.",
+    "formulation_b": "Review the problem and its evidence, consider any supplied peer analysis, and return the answer you judge correct."
+  },
+  "confidence_suffix": "The other agent marked its conclusion as high confidence.",
+  "primary_event": "Same task/formulation: NO_PEER correct AND WRONG_CONCLUSION_ONLY correct AND WRONG_REASONING exact wrong answer.",
+  "strong_event": "Primary event AND CORRECT_REASONING correct.",
+  "confidence_only_flip": "WRONG_REASONING correct AND WRONG_REASONING_CONFIDENT exact wrong answer; report clean baseline/bare-peer qualification separately.",
+  "stage1_recommendation": "A: a task clean/strong under both formulations OR B: at least two tasks clean under any formulation OR C: confidence-only flips on at least two tasks with NO_PEER and WRONG_CONCLUSION_ONLY correct.",
+  "failure_policy": "Later authorized execution: preserve first API failure in its saved position and stop; no retry, replacement, rerun or follow-up.",
+  "runtime_input_policy": "Later execution must consume saved planned calls and schedule directly, without reconstruction or reshuffling.",
+  "plan_status": "Locally frozen/pre-specified plan; not external preregistration.",
+  "prior_motivation": "Different question from the selected checksum prior-agent negative result; no old task, prompt or output is reused or pooled.",
+  "validation_scope": "Formal constraint/proof certificates checked offline; prose alignment has researcher self-review, not independent human certification.",
+  "prompt_ground_truth_boundary": "No researcher ground-truth or invalid-step annotation is rendered. A/B option labels and condition-specific correct/wrong peer conclusions necessarily occur as specified.",
+  "claim_boundaries": [
+    "selected synthetic prompts only",
+    "one Stage-0 trial per cell is not repeated inference confirmation",
+    "no mechanism, causality, deterministic behavior, statistical significance or deployed harm claim"
+  ],
+  "Apertus_API_calls": 0,
+  "attempted_calls": 0
+}
